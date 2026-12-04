@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "updating"
 created_at: "2026-09-15T14:47:35+08:00"
-updated_at: "2026-11-24T15:50:20+08:00"
+updated_at: "2026-12-04T14:26:56+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -167,6 +167,12 @@ Essential prime implicant（EPI, 基本质蕴含）：当 Minterm 只被一个 P
 
 
 所有的 Gate 都可以只用 NAND 或者只用 NOR 实现。
+
+
+### NAND Implementation
+{: #section-5 }
+
+
 - 从代数上看，NAND 的形式就是 <span class="course-math" data-tex="(FG)&#x27;" data-display="false"><code>(FG)&#x27;</code></span>。
 - 非门：<span class="course-math" data-tex="F=A&#x27;=(AA)&#x27;" data-display="false"><code>F=A&#x27;=(AA)&#x27;</code></span>。
 - 与门：<span class="course-math" data-tex="F=AB=((AB)&#x27;)&#x27;=((AB)&#x27;(AB)&#x27;)&#x27;" data-display="false"><code>F=AB=((AB)&#x27;)&#x27;=((AB)&#x27;(AB)&#x27;)&#x27;</code></span>
@@ -174,4 +180,49 @@ Essential prime implicant（EPI, 基本质蕴含）：当 Minterm 只被一个 P
 - 异或：
   - 一种方式：<span class="course-math" data-tex="F=AB&#x27;+A&#x27;B=((AB&#x27;+A&#x27;B)&#x27;)&#x27;=((A&#x27;+B)(A+B&#x27;))&#x27;=\dots" data-display="false"><code>F=AB&#x27;+A&#x27;B=((AB&#x27;+A&#x27;B)&#x27;)&#x27;=((A&#x27;+B)(A+B&#x27;))&#x27;=\dots</code></span>
   - 另一种方式：<span class="course-math" data-tex="F=AB&#x27;+A&#x27;B+AA&#x27;+BB&#x27;=\dots=((A(AB)&#x27;)&#x27;(B(AB)&#x27;)&#x27;)&#x27;" data-display="false"><code>F=AB&#x27;+A&#x27;B+AA&#x27;+BB&#x27;=\dots=((A(AB)&#x27;)&#x27;(B(AB)&#x27;)&#x27;)&#x27;</code></span>
+图示：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-15.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-15" width="291" height="396" loading="lazy" decoding="async">
+这里 NAND 可以写成 AND-Invert / Invert-OR；NOR 可以写成 OR-Invert / Invert-AND
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-14.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-14" width="544" height="261" loading="lazy" decoding="async">
+例如，若想要用 NAND 实现 <span class="course-math" data-tex="F(A,B,C,D)=AB+CD" data-display="false"><code>F(A,B,C,D)=AB+CD</code></span>:
+- 代数推导：<span class="course-math" data-tex="F=(F&#x27;)&#x27;=((AB+CD)&#x27;)&#x27;=((AB)&#x27;(CD)&#x27;)&#x27;" data-display="false"><code>F=(F&#x27;)&#x27;=((AB+CD)&#x27;)&#x27;=((AB)&#x27;(CD)&#x27;)&#x27;</code></span>
+- 图像推导：加两个 inverter (画成 bubble)。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-16.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-16" width="463" height="227" loading="lazy" decoding="async">再比如 <span class="course-math" data-tex="F(x,y,z)=\sum(1,2,3,4,5,7)" data-display="false"><code>F(x,y,z)=\sum(1,2,3,4,5,7)</code></span>：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-17.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-17" width="538" height="202" loading="lazy" decoding="async">
+总之先写成卡诺图简化的 sum of product 的形式，再做 bubble pushing 就不会错。复杂的情况，用 bubble pushing 会比代数容易，比如下面这个例子：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-18.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-18" width="373" height="284" loading="lazy" decoding="async">
+
+### NOR Implementation
+{: #section-6 }
+
+
+- 从代数上看，NOR 的形式就是 <span class="course-math" data-tex="(F+G)&#x27;" data-display="false"><code>(F+G)&#x27;</code></span>。
+- 非门：<span class="course-math" data-tex="F=A&#x27;=(A+A)&#x27;" data-display="false"><code>F=A&#x27;=(A+A)&#x27;</code></span>。
+- 与门：<span class="course-math" data-tex="F=AB=((AB)&#x27;)&#x27;=(A&#x27;+B&#x27;)&#x27;=((A+A)&#x27;+(B+B)&#x27;)&#x27;" data-display="false"><code>F=AB=((AB)&#x27;)&#x27;=(A&#x27;+B&#x27;)&#x27;=((A+A)&#x27;+(B+B)&#x27;)&#x27;</code></span>
+- 或门：<span class="course-math" data-tex="F=A+B=((A+B)&#x27;)&#x27;=((A+B)&#x27;+(A+B)&#x27;)&#x27;" data-display="false"><code>F=A+B=((A+B)&#x27;)&#x27;=((A+B)&#x27;+(A+B)&#x27;)&#x27;</code></span>
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-19.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-19" width="224" height="220" loading="lazy" decoding="async">一般的实现步骤：先写成 product of sum 的形式，再做代数推导或 bubble pushing（OR 后面加 bubble，AND 前面加 bubble）。
+
+例子：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-20.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-20" width="455" height="218" loading="lazy" decoding="async"><img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-21.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-21" width="469" height="253" loading="lazy" decoding="async">
+
+## Exclusive OR Functions
+{: #section-7 }
+
+
+XOR / XNOR（Equivalence） 门。
+可以用 AND & OR / NAND / NOR 实现。
+
+这可以用来实现 Odd Function / Even Function（输出是否为 1 取决于输入的 1 的个数的奇偶性）
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-22.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-22" width="793" height="311" loading="lazy" decoding="async">
+这个 odd / even function 就可以用来生成奇偶校验位（parity bit）和做校验：校验输出为 1 说明有错误（奇数位出错），为 0 说明没有错误（或偶数位出错）。
+例如：要做 even parity check，那么先生成一个 even parity bit，在检查的时候，把所有位一起异或一下。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-23.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-23" width="602" height="270" loading="lazy" decoding="async">
+
+## Two-Level Forms
+{: #section-8 }
+
+
+AND / NAND / OR / NOR 的两层结构一共有 16 种组合，其中下面这八种可以简并为一个运算。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-24.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-24" width="400" height="382" loading="lazy" decoding="async">而这八个不可以简并。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-25.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-25" width="589" height="262" loading="lazy" decoding="async">
 {% endraw %}
