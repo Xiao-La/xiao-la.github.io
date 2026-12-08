@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-10-12T15:33:52+08:00"
-updated_at: "2026-11-15T12:45:11+08:00"
+updated_at: "2026-12-08T11:55:32+08:00"
 reference: false
 order: 4
 layout: "course"
@@ -17,8 +17,12 @@ excerpt: "离散数学 · Number Theory - 数论"
 ---
 
 {% raw %}
-
 以下讨论整数；标准除法的除数、同余的模数取正整数。
+
+
+## 整除与同余
+{: #section-1 }
+
 
 **整除（Divisibility）。** 若 <span class="course-math" data-tex="a\neq 0" data-display="false"><code>a\neq 0</code></span> 且 <span class="course-math" data-tex="b=ak" data-display="false"><code>b=ak</code></span>，则称 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> 整除 <span class="course-math" data-tex="b" data-display="false"><code>b</code></span>，记作 <span class="course-math" data-tex="a\mid b" data-display="false"><code>a\mid b</code></span>。
 
@@ -50,68 +54,8 @@ excerpt: "离散数学 · Number Theory - 数论"
 <span class="course-math course-math-display" data-tex="(a+b)\bmod m=((a\bmod m)+(b\bmod m))\bmod m" data-display="true"><code>(a+b)\bmod m=((a\bmod m)+(b\bmod m))\bmod m</code></span>
 <span class="course-math course-math-display" data-tex="ab\bmod m = ((a\bmod m)(b\bmod m))\bmod m" data-display="true"><code>ab\bmod m = ((a\bmod m)(b\bmod m))\bmod m</code></span>
 
-## 群（Group）
-{: #section-1 }
-
-
-**群（Group）**：一个集合 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span>，有 **一个** 二元运算 <span class="course-math" data-tex="*" data-display="false"><code>*</code></span>，符合以下四个条件：
-- **封闭性（Closure）：** <span class="course-math" data-tex="a,b\in G\to a*b=c \in G" data-display="false"><code>a,b\in G\to a*b=c \in G</code></span>
-- **结合律（Associativity）：** <span class="course-math" data-tex="(a*b)*c=a*(b*c)" data-display="false"><code>(a*b)*c=a*(b*c)</code></span>
-- **单位元（Identity Element）：** 存在唯一的元素 <span class="course-math" data-tex="1_{e}" data-display="false"><code>1_{e}</code></span>，使得对任意 <span class="course-math" data-tex="a\in G" data-display="false"><code>a\in G</code></span>，有 <span class="course-math" data-tex="a*1_{e}=a" data-display="false"><code>a*1_{e}=a</code></span>
-- **逆元（Inverse）：** 对任意 <span class="course-math" data-tex="a\in G" data-display="false"><code>a\in G</code></span>，都存在一个元素 <span class="course-math" data-tex="a^{-1}" data-display="false"><code>a^{-1}</code></span>，使得 <span class="course-math" data-tex="a*a^{-1}=1_{e}" data-display="false"><code>a*a^{-1}=1_{e}</code></span>
-记作 <span class="course-math" data-tex="(G,*)" data-display="false"><code>(G,*)</code></span>。
-
-例如，这些都是群：
-- <span class="course-math" data-tex="(\mathbb{Z},+),(\mathbb{Q},+), (\mathbb{R},+),(\mathbb{M}_{n\times n},+),(\mathbb{Q}^{*},\times),(\mathbb{R}^{*},\times)" data-display="false"><code>(\mathbb{Z},+),(\mathbb{Q},+), (\mathbb{R},+),(\mathbb{M}_{n\times n},+),(\mathbb{Q}^{*},\times),(\mathbb{R}^{*},\times)</code></span>
-- General Linear Group：所有可逆 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 阶矩阵的集合，在矩阵乘法上是群。
-
-**阿贝尔群（Abelian Group）：** 若 <span class="course-math" data-tex="*" data-display="false"><code>*</code></span> 运算满足可交换性。
-
-
-### 置换群（Permutation Group）
-{: #section-2 }
-
-
-令 <span class="course-math" data-tex="s_{n}= \langle 1,2, \dots,n \rangle" data-display="false"><code>s_{n}= \langle 1,2, \dots,n \rangle</code></span>，记 <span class="course-math" data-tex="P_{n}" data-display="false"><code>P_{n}</code></span> 为 <span class="course-math" data-tex="s_{n}" data-display="false"><code>s_{n}</code></span> 的所有排列组成的集合。
-对 <span class="course-math" data-tex="\pi,\rho \in P_{n}" data-display="false"><code>\pi,\rho \in P_{n}</code></span>，定义一种运算 <span class="course-math" data-tex="\pi \circ \rho" data-display="false"><code>\pi \circ \rho</code></span>，就是用 <span class="course-math" data-tex="\pi" data-display="false"><code>\pi</code></span> 来重排 <span class="course-math" data-tex="\rho" data-display="false"><code>\rho</code></span>。
-那么，<span class="course-math" data-tex="(P_{n},\circ)" data-display="false"><code>(P_{n},\circ)</code></span> 是一个群，我们称为置换群（Permutation Group）。
-置换群不是阿贝尔群。
-
-置换群与置换矩阵**一一对应**。所以这里的运算 <span class="course-math" data-tex="\circ" data-display="false"><code>\circ</code></span> 可以看成对应的置换矩阵的 **矩阵乘法**。
-
-
-## 环（Ring）
-{: #section-3 }
-
-
-若 <span class="course-math" data-tex="(R,+)" data-display="false"><code>(R,+)</code></span> 是一个阿贝尔群，那么我们再定义一个运算 <span class="course-math" data-tex="\times" data-display="false"><code>\times</code></span>，使得：
-- **封闭性（Closure）：** <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 对 <span class="course-math" data-tex="\times" data-display="false"><code>\times</code></span> 封闭。
-- **结合律（Associativity）：** <span class="course-math" data-tex="(a\times b)\times c=a\times(b\times c)" data-display="false"><code>(a\times b)\times c=a\times(b\times c)</code></span>
-- **分配律（Distributivity）：** <span class="course-math" data-tex="a\times(b+c)=a\times b+a\times c" data-display="false"><code>a\times(b+c)=a\times b+a\times c</code></span>，且 <span class="course-math" data-tex="(a+b)\times c=a\times c+b\times c" data-display="false"><code>(a+b)\times c=a\times c+b\times c</code></span>
-那么我们说 <span class="course-math" data-tex="(R,+,\times)" data-display="false"><code>(R,+,\times)</code></span> 是一个环（Ring）。
-
-**交换环（Commutative Ring）：** 若 <span class="course-math" data-tex="\times" data-display="false"><code>\times</code></span> 运算满足可交换性。
-
-**整环（Integral Domain）：** 若一个**交换环**符合两个性质：
-- **乘法单位元（Identity Element）：** <span class="course-math" data-tex="a\times1=1\times a=a" data-display="false"><code>a\times1=1\times a=a</code></span>
-- **非零积（Nonzero Product）：** 若 <span class="course-math" data-tex="a\times b=0" data-display="false"><code>a\times b=0</code></span>，那么 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> 或 <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> 必有一个是 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。
-
-例如 <span class="course-math" data-tex="(\mathbb{Z},+,\times)" data-display="false"><code>(\mathbb{Z},+,\times)</code></span> 就是整环。<span class="course-math" data-tex="(\mathbb{Z}_{m},+,\times)" data-display="false"><code>(\mathbb{Z}_{m},+,\times)</code></span> 是交换环；<span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 为素数时是整环，为合数时不是整环。
-
-
-## 域（Field）
-{: #section-4 }
-
-
-若一个**整环**的乘法还满足任意非零元素**存在逆元**，那么说它是一个 **域（Field）**。
-
-<span class="course-math" data-tex="(\mathbb{Q},+,\times),(\mathbb{R},+,\times)" data-display="false"><code>(\mathbb{Q},+,\times),(\mathbb{R},+,\times)</code></span> 是域，而且叫 **无限域（Infinite field）**。
-<span class="course-math" data-tex="(\mathbb{Z}_{p},+_{p},\times _{p})" data-display="false"><code>(\mathbb{Z}_{p},+_{p},\times _{p})</code></span> 叫做素数域（Prime field）。
-**有限域（Finite Field）** 的元素个数是素数幂 <span class="course-math" data-tex="p^{m}" data-display="false"><code>p^{m}</code></span>，通常记作 <span class="course-math" data-tex="\mathbb{F}_{p^{m}}" data-display="false"><code>\mathbb{F}_{p^{m}}</code></span>。
-
-
 ## 整数的表示
-{: #section-5 }
+{: #section-2 }
 
 
 常用这些进制：Decimal (base 10), Binary (base 2), Octal (base 8), Hexadecimal (base 16)。
@@ -244,7 +188,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 
 ## 素数与合数
-{: #section-6 }
+{: #section-3 }
 
 
 唯一分解定理 / 算术基本定理：每个大于 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span> 的整数都可以用唯一的方式写成：一个素数，或按不减的顺序排列的至少两个素数的乘积。
@@ -258,7 +202,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 <span class="course-math course-math-display" data-tex="\operatorname{lcm}(a,b)=p_{1}^{\max(a_{1},b_{1})}p_{2}^{\max(a_{2},b_{2})}\dots p_{n}^{\max(a_{n},b_{n})}" data-display="true"><code>\operatorname{lcm}(a,b)=p_{1}^{\max(a_{1},b_{1})}p_{2}^{\max(a_{2},b_{2})}\dots p_{n}^{\max(a_{n},b_{n})}</code></span>
 
 ### 欧几里得算法（辗转相除法, Euclidean Algorithm）
-{: #section-7 }
+{: #section-4 }
 
 
 <pre class="course-pseudocode">\begin{algorithm}
@@ -281,7 +225,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 设 <span class="course-math" data-tex="a&gt;b" data-display="false"><code>a&gt;b</code></span>，欧几里得算法中，while 循环执行的次数是 <span class="course-math" data-tex="O(\log b)" data-display="false"><code>O(\log b)</code></span>。若考虑除法操作的复杂度 <span class="course-math" data-tex="O(\log ^{2}a)" data-display="false"><code>O(\log ^{2}a)</code></span>，总的复杂度可以写成 <span class="course-math" data-tex="O(\log ^{3}a)" data-display="false"><code>O(\log ^{3}a)</code></span>。这是多项式时间的。
 
 ### 正确性
-{: #section-8 }
+{: #section-5 }
 
 
 欧几里得算法的正确性依赖于这个引理：
@@ -294,7 +238,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 - 那么 <span class="course-math" data-tex="\text{LHS}=\text{RHS}" data-display="false"><code>\text{LHS}=\text{RHS}</code></span>。
 
 ### 时间复杂度证明
-{: #section-9 }
+{: #section-6 }
 
 
  while 循环的次数 <span class="course-math" data-tex="n=O(\log b)" data-display="false"><code>n=O(\log b)</code></span> 的。一种证明方法：
@@ -315,7 +259,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 
 ### 裴蜀定理（Bezout's Theorem）
-{: #section-10 }
+{: #section-7 }
 
 
 **裴蜀定理**：<span class="course-math" data-tex="a,b" data-display="false"><code>a,b</code></span> 的最大公因数可以写成 <span class="course-math" data-tex="a,b" data-display="false"><code>a,b</code></span> 的线性组合：
@@ -347,7 +291,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 
 ### 梅森素数（Mersenne Primes）
-{: #section-11 }
+{: #section-8 }
 
 
 梅森素数：可以写成 <span class="course-math" data-tex="2^{p}-1" data-display="false"><code>2^{p}-1</code></span> 形式的素数，其中 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 是素数。
@@ -356,7 +300,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 
 ### 素数相关的猜想
-{: #section-12 }
+{: #section-9 }
 
 
 **哥德巴赫猜想（Goldbach's Conjecture，1+1）：** 每个大于 <span class="course-math" data-tex="2" data-display="false"><code>2</code></span> 的偶数都能写成两个素数的和。
@@ -367,7 +311,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 
 ## 线性同余式
-{: #section-13 }
+{: #section-10 }
 
 
 线性同余式（Linear Congruence）：
@@ -400,7 +344,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 
 ### 中国剩余定理（The Chinese Remainder Theorem, CRT）
-{: #section-14 }
+{: #section-11 }
 
 
 若 <span class="course-math" data-tex="m_{1},m_{2},\dots,m_{n}" data-display="false"><code>m_{1},m_{2},\dots,m_{n}</code></span> **两两互素**，那么线性同余方程组
@@ -424,7 +368,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 - 另一个方程也类似，
 
 ## 费马小定理
-{: #section-15 }
+{: #section-12 }
 
 
 **费马小定理（Fermat’s little theorem）**：若 <span class="course-math" data-tex="p\not\mid x" data-display="false"><code>p\not\mid x</code></span>，有
@@ -437,7 +381,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 <span class="course-math course-math-display" data-tex="x^{p-1}\equiv1 \pmod{p}" data-display="true"><code>x^{p-1}\equiv1 \pmod{p}</code></span>
 
 ### 欧拉定理
-{: #section-16 }
+{: #section-13 }
 
 
 欧拉函数（Euler's totient function）： <span class="course-math" data-tex="\phi(n)" data-display="false"><code>\phi(n)</code></span> ，表示 <span class="course-math" data-tex="\mathbb{Z}_{n}" data-display="false"><code>\mathbb{Z}_{n}</code></span> 中与 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 互素的数的个数：
@@ -451,7 +395,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 
 ## 本原根 / 生成元（Primitive Root）
-{: #section-17 }
+{: #section-14 }
 
 
 模素数 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 的本原根是一个整数 <span class="course-math" data-tex="r\in \mathbb{Z}_{p}" data-display="false"><code>r\in \mathbb{Z}_{p}</code></span> 使得所有 <span class="course-math" data-tex="\mathbb{Z}_{p}" data-display="false"><code>\mathbb{Z}_{p}</code></span> 中的非零元素都是 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 的幂。
@@ -459,7 +403,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 
 ## 总结
-{: #section-18 }
+{: #section-15 }
 
 
 
@@ -482,140 +426,4 @@ excerpt: "离散数学 · Number Theory - 数论"
 
   <span class="course-math" data-tex="x^{\phi(n)}\equiv1\bmod n" data-display="false"><code>x^{\phi(n)}\equiv1\bmod n</code></span> if <span class="course-math" data-tex="\gcd(x,n)=1" data-display="false"><code>\gcd(x,n)=1</code></span>
   <span class="course-math" data-tex="x^{p-1}\equiv1\bmod p" data-display="false"><code>x^{p-1}\equiv1\bmod p</code></span> if <span class="course-math" data-tex="x\not\equiv0\bmod p" data-display="false"><code>x\not\equiv0\bmod p</code></span>
-
-
-
-## 应用
-{: #section-19 }
-
-
-
-### 伪随机数生成器
-{: #section-20 }
-
-
-**线性同余法（Linear Congruential Method）。** 四个参数：
-- 模数 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span>
-- 乘数 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span>
-- 增量 <span class="course-math" data-tex="c" data-display="false"><code>c</code></span>
-- 种子 <span class="course-math" data-tex="x_{0}" data-display="false"><code>x_{0}</code></span>
-那么可以得到伪随机数序列 <span class="course-math" data-tex="x_{1},x_{2},\dots,x_{n},\dots" data-display="false"><code>x_{1},x_{2},\dots,x_{n},\dots</code></span>，这里 <span class="course-math" data-tex="0\leq x_{i}&lt;m" data-display="false"><code>0\leq x_{i}&lt;m</code></span>：
-<span class="course-math course-math-display" data-tex="x_{n+1}=(ax_{n}+c)\pmod{m}" data-display="true"><code>x_{n+1}=(ax_{n}+c)\pmod{m}</code></span>
-这种方法很容易被攻击，不能用于安全性依赖于随机性的情景。
-
-
-### 哈希函数
-{: #section-21 }
-
-
-把任意长度的数据映射到固定长度。
-例如简单地使用哈希函数 <span class="course-math" data-tex="h(x)=x\bmod n" data-display="false"><code>h(x)=x\bmod n</code></span>，把 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 存到位置 <span class="course-math" data-tex="h(x)" data-display="false"><code>h(x)</code></span> 就是一种数据结构：哈希表。遇到哈希冲突，可以向后移一位存，或者在那个位置开一个链表。
-**Bloom Filter：** 一种概率性的数据结构，查询在常数时间，且让“假阳性”的概率尽可能低。
-
-
-## 数论在密码学中的应用
-{: #section-22 }
-
-
-Cryptography（密码学）=kryptos（秘密）+graphos（写）
-这个词来自 Edgar Allan Poe。
-
-
-### 对称密码学
-{: #section-23 }
-
-
-直到 1970s。
-对称：加密和解密的钥匙是相同的。因此，要提前协商一个私钥（Private Key）<span class="course-math" data-tex="k" data-display="false"><code>k</code></span>。
-例如凯撒密码：
-- 加密： <span class="course-math" data-tex="i\to(i+k)\bmod26" data-display="false"><code>i\to(i+k)\bmod26</code></span>
-- 解密：<span class="course-math" data-tex="j\to (j-k) \bmod26" data-display="false"><code>j\to (j-k) \bmod26</code></span>
-- 问题在于，密钥只有 <span class="course-math" data-tex="26" data-display="false"><code>26</code></span> 种。
-- 更进一步，有更一般的置换密码（Substitution Cipher）：把原字母表对应到另一个顺序的字母表，这样就有 <span class="course-math" data-tex="26!" data-display="false"><code>26!</code></span> 种密钥了。
-- 但是，仍然可以通过统计字母（的组合）出现的频率来破解密钥。
-
-Kerckhoffs's Principle：即使算法已知了，只要密钥未知，系统也应该安全。
-
-### 非对称密码学
-{: #section-24 }
-
-
-概念：1976 W.Diffie, M.Hellman, ***New directions in cryptography***: **"We stand today on the brink of a revolution in cryptography."**
-实现：R.**R**ivest, A.**S**hamir, L.**A**dleman,  ***A method for obtaining digital signatures and public-key cryptosystems***
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Number%20Theory%20-%20%E6%95%B0%E8%AE%BA-11.webp' | relative_url }}{% raw %}" alt="Number Theory - 数论-11" width="438" height="127" loading="lazy" decoding="async">
-在公钥密码学中，不再需要提前协商密钥了。不过由于效率比较慢，通常可以通过 **公钥密码学** 来传递 **对称密码学** 的 **密钥**，然后后续使用对称加密。
-另一方面，可以存在 **数字签名** 了。私钥可以用来证明身份，所有人都能用公钥来核验。
-
-**RSA 算法。** （Plain RSA）选择两个不同的大质数 <span class="course-math" data-tex="p,q" data-display="false"><code>p,q</code></span>，令 <span class="course-math" data-tex="n=pq" data-display="false"><code>n=pq</code></span>，那么 <span class="course-math" data-tex="\phi(n)=(p-1)(q-1)" data-display="false"><code>\phi(n)=(p-1)(q-1)</code></span>。加密（Encryption）和解密（Decryption）的密钥 <span class="course-math" data-tex="e,d" data-display="false"><code>e,d</code></span> 需要满足：
-<span class="course-math course-math-display" data-tex="\gcd(e,\phi(n))=1" data-display="true"><code>\gcd(e,\phi(n))=1</code></span>
-<span class="course-math course-math-display" data-tex="ed\equiv 1 \pmod{\phi(n)}" data-display="true"><code>ed\equiv 1 \pmod{\phi(n)}</code></span>
-那么加密：
-<span class="course-math course-math-display" data-tex="C=M^{e} \bmod n" data-display="true"><code>C=M^{e} \bmod n</code></span>
-解密：
-<span class="course-math course-math-display" data-tex="M=C^{d} \bmod n" data-display="true"><code>M=C^{d} \bmod n</code></span>
-这里公钥就是 <span class="course-math" data-tex="(e,n)" data-display="false"><code>(e,n)</code></span>，私钥就是 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span>。
-
-正确性证明：只需要证明
-<span class="course-math course-math-display" data-tex="\forall x\in \mathbb{Z}_{n},x^{ed}\equiv x\pmod{n}" data-display="true"><code>\forall x\in \mathbb{Z}_{n},x^{ed}\equiv x\pmod{n}</code></span>
-- Case 1: <span class="course-math" data-tex="\gcd(x,n)=1" data-display="false"><code>\gcd(x,n)=1</code></span>。那么由欧拉定理，<span class="course-math" data-tex="x^{\phi(n)}\equiv1 \pmod{n}" data-display="false"><code>x^{\phi(n)}\equiv1 \pmod{n}</code></span>。于是
-<span class="course-math course-math-display" data-tex="x^{ed}\equiv x^{k\phi(n)+1}\equiv(x^{\phi(n)})^{k}\cdot x\equiv x \pmod{n}" data-display="true"><code>x^{ed}\equiv x^{k\phi(n)+1}\equiv(x^{\phi(n)})^{k}\cdot x\equiv x \pmod{n}</code></span>
-- 这也可以通过费马小定理+中国剩余定理证明。
-- Case 2: <span class="course-math" data-tex="\gcd(x,n)=p" data-display="false"><code>\gcd(x,n)=p</code></span>。那么 <span class="course-math" data-tex="x=tp,\gcd(t,q)=1" data-display="false"><code>x=tp,\gcd(t,q)=1</code></span>。 只需证明
-<span class="course-math course-math-display" data-tex="x^{ed}-x=x(x^{ed-1}-1)\equiv0 \pmod{n}" data-display="true"><code>x^{ed}-x=x(x^{ed-1}-1)\equiv0 \pmod{n}</code></span>
-- 这里 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 有因子 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span>，<span class="course-math" data-tex="x^{ed-1}-1=x^{k(p-1)(q-1)}-1" data-display="false"><code>x^{ed-1}-1=x^{k(p-1)(q-1)}-1</code></span> 有因子 <span class="course-math" data-tex="q" data-display="false"><code>q</code></span>（由费马小定理），于是成立。
-- Case 3: <span class="course-math" data-tex="\gcd(x,n)=q" data-display="false"><code>\gcd(x,n)=q</code></span>。这与 Case 2 相同。
-- Case 4: <span class="course-math" data-tex="\gcd(x,n)=n" data-display="false"><code>\gcd(x,n)=n</code></span>，那么 <span class="course-math" data-tex="x=0" data-display="false"><code>x=0</code></span>，显然成立。
-
-安全性：给定了 <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> 和 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span>，算出 <span class="course-math" data-tex="\phi(n)" data-display="false"><code>\phi(n)</code></span> 和分解 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 一样都很难，进而算出 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 也是很难的。实际使用上，RSA 的密钥大概是 1024 到 2048 位。
-
-应用：SSL/TLS 协议；数字签名。
-数字签名：最朴素的方法就是
-<span class="course-math course-math-display" data-tex="S=M^{d}\bmod n" data-display="true"><code>S=M^{d}\bmod n</code></span>
-验证签名：
-<span class="course-math course-math-display" data-tex="M=S^{e} \bmod n" data-display="true"><code>M=S^{e} \bmod n</code></span>
-但是这不安全，因为可以从已有的签名 <span class="course-math" data-tex="(M_{1},S_{1}),(M_{2},S_{2})" data-display="false"><code>(M_{1},S_{1}),(M_{2},S_{2})</code></span>中构造新的签名 <span class="course-math" data-tex="(M_{1}M_{2},S_{1}S_{2})" data-display="false"><code>(M_{1}M_{2},S_{1}S_{2})</code></span>。
-实际上需要一整套安全的标准。
-
-
-### 离散对数问题
-{: #section-25 }
-
-
-整数 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 以 <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> 为底的 **离散对数（Discrete Logarithm）<span class="course-math" data-tex="x" data-display="false"><code>x</code></span>**，为满足下式：
-<span class="course-math course-math-display" data-tex="b^{x}\equiv y\pmod n" data-display="true"><code>b^{x}\equiv y\pmod n</code></span>
-给定 <span class="course-math" data-tex="b,y,n" data-display="false"><code>b,y,n</code></span>，计算 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 就是离散对数问题，这是很困难的。
-
-**El Gamal 加密。**
-- 私钥：<span class="course-math" data-tex="x" data-display="false"><code>x</code></span>。这里 <span class="course-math" data-tex="1&lt;x&lt;p-2" data-display="false"><code>1&lt;x&lt;p-2</code></span>。
-- 公钥：<span class="course-math" data-tex="p,g,y" data-display="false"><code>p,g,y</code></span>。这里 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 是一个素数，<span class="course-math" data-tex="g" data-display="false"><code>g</code></span> 是 <span class="course-math" data-tex="\mathbb{Z}_{p}" data-display="false"><code>\mathbb{Z}_{p}</code></span> 的一个生成元，且 <span class="course-math" data-tex="y=g ^{x}\bmod p" data-display="false"><code>y=g ^{x}\bmod p</code></span>。
-- 加密：要加密 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span>。选一个随机数 <span class="course-math" data-tex="k\in \mathbb{Z}_{p-1}" data-display="false"><code>k\in \mathbb{Z}_{p-1}</code></span>，令
-<span class="course-math course-math-display" data-tex="a=g ^{k} \bmod p, b=My ^{k} \bmod p" data-display="true"><code>a=g ^{k} \bmod p, b=My ^{k} \bmod p</code></span>
-- 那么密文就是 <span class="course-math" data-tex="(a,b)" data-display="false"><code>(a,b)</code></span>。
-- 解密： <span class="course-math" data-tex="M=b(a^{x})^{-1}\bmod p" data-display="false"><code>M=b(a^{x})^{-1}\bmod p</code></span>。
-
-用于数字签名：选取随机数 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span>，满足 <span class="course-math" data-tex="\gcd(k,p-1)=1" data-display="false"><code>\gcd(k,p-1)=1</code></span>。
-<span class="course-math course-math-display" data-tex="a=g ^{k} \bmod p, b= k ^{-1} (M-xa)\bmod (p-1)" data-display="true"><code>a=g ^{k} \bmod p, b= k ^{-1} (M-xa)\bmod (p-1)</code></span>
-验证：
-<span class="course-math course-math-display" data-tex="y ^{a} a^{b} \equiv g ^{M} \pmod{p}" data-display="true"><code>y ^{a} a^{b} \equiv g ^{M} \pmod{p}</code></span>
-
-**Diffie-Hellman Key Exchange Protocol**
-这里 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 是 <span class="course-math" data-tex="\mathbb{Z}_{p}" data-display="false"><code>\mathbb{Z}_{p}</code></span> 的一个生成元，<span class="course-math" data-tex="X_{A},X_{B}" data-display="false"><code>X_{A},X_{B}</code></span> 保密作为私钥，于是就在只交换 <span class="course-math" data-tex="Y_{A},Y_{B}" data-display="false"><code>Y_{A},Y_{B}</code></span> 的情况下得到了相同的密钥 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span>。
-
-| User A | User B |
-| --- | --- |
-| Generate random <span class="course-math" data-tex="X_A&lt;p" data-display="false"><code>X_A&lt;p</code></span> | Generate random <span class="course-math" data-tex="X_B&lt;p" data-display="false"><code>X_B&lt;p</code></span> |
-| Calculate <span class="course-math" data-tex="Y_A=\alpha^{X_A}\bmod p" data-display="false"><code>Y_A=\alpha^{X_A}\bmod p</code></span> | Calculate <span class="course-math" data-tex="Y_B=\alpha^{X_B}\bmod p" data-display="false"><code>Y_B=\alpha^{X_B}\bmod p</code></span> |
-| <span class="course-math" data-tex="Y_A\rightarrow" data-display="false"><code>Y_A\rightarrow</code></span> | <span class="course-math" data-tex="\leftarrow Y_B" data-display="false"><code>\leftarrow Y_B</code></span> |
-| Calculate <span class="course-math" data-tex="k=(Y_B)^{X_A}\bmod p" data-display="false"><code>k=(Y_B)^{X_A}\bmod p</code></span> | Calculate <span class="course-math" data-tex="k=(Y_A)^{X_B}\bmod p" data-display="false"><code>k=(Y_A)^{X_B}\bmod p</code></span> |
-
-量子计算对于大整数分解问题与离散对数问题有较快的解决，因此挑战了公钥密码学。后量子时代的公钥密码学需要解决密钥封装（KEM），数字签名；需要找其他的困难问题。技术路线有：
-- Lattice, Code, Isogeny, Multivariable, Hash
-密码学除了加密解密之外：
-- 数字签名
-- 零知识证明
-- 保护隐私的数据查询
-- 网上（无需信任中心化服务器与彼此）的打牌
-- 电子投票（E-Voting）
-- 电子拍卖
-- 全同态加密（加密 <span class="course-math" data-tex="E(m)" data-display="false"><code>E(m)</code></span>，且要可以用来算 <span class="course-math" data-tex="E(f(m))" data-display="false"><code>E(f(m))</code></span>）
 {% endraw %}

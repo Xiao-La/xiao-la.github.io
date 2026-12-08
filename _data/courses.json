@@ -973,7 +973,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-11-20T18:00:00+08:00",
-        "updated_at": "2026-12-04T14:27:12+08:00",
+        "updated_at": "2026-12-08T11:53:49+08:00",
         "reference": false,
         "order": 6
       }
@@ -986,7 +986,7 @@
     "coverage": "持续补充",
     "status": "updating",
     "url": "/courses/discrete-mathematics/",
-    "count": 7,
+    "count": 10,
     "notes": [
       {
         "title": "Set and Function - 集合与函数",
@@ -996,7 +996,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-03T17:09:42+08:00",
-        "updated_at": "2026-11-26T17:48:19+08:00",
+        "updated_at": "2026-12-08T11:55:32+08:00",
         "reference": false,
         "order": 1
       },
@@ -1032,9 +1032,33 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-10-12T15:33:52+08:00",
-        "updated_at": "2026-11-15T12:45:11+08:00",
+        "updated_at": "2026-12-08T11:55:32+08:00",
         "reference": false,
         "order": 4
+      },
+      {
+        "title": "Algebraic Structures - 代数结构",
+        "url": "/courses/discrete-mathematics/algebraic-structures/",
+        "course_id": "discrete-mathematics",
+        "course_title": "离散数学",
+        "section": "",
+        "status": "updating",
+        "created_at": "2026-10-14T21:43:17+08:00",
+        "updated_at": "2026-12-08T11:55:20+08:00",
+        "reference": false,
+        "order": 5
+      },
+      {
+        "title": "Applications of Number Theory - 数论的应用",
+        "url": "/courses/discrete-mathematics/applications-of-number-theory/",
+        "course_id": "discrete-mathematics",
+        "course_title": "离散数学",
+        "section": "",
+        "status": "updating",
+        "created_at": "2026-10-26T22:06:04+08:00",
+        "updated_at": "2026-12-08T11:55:20+08:00",
+        "reference": false,
+        "order": 6
       },
       {
         "title": "Counting - 计数",
@@ -1046,7 +1070,7 @@
         "created_at": "2026-11-09T14:04:06+08:00",
         "updated_at": "2026-11-16T17:32:42+08:00",
         "reference": false,
-        "order": 5
+        "order": 7
       },
       {
         "title": "Recurrence - 递归",
@@ -1058,7 +1082,19 @@
         "created_at": "2026-11-11T20:08:35+08:00",
         "updated_at": "2026-11-13T14:14:44+08:00",
         "reference": false,
-        "order": 6
+        "order": 8
+      },
+      {
+        "title": "Relation - 关系",
+        "url": "/courses/discrete-mathematics/relation/",
+        "course_id": "discrete-mathematics",
+        "course_title": "离散数学",
+        "section": "",
+        "status": "updating",
+        "created_at": "2026-11-16T17:33:09+08:00",
+        "updated_at": "2026-12-08T11:55:32+08:00",
+        "reference": false,
+        "order": 9
       },
       {
         "title": "Graph Theorem - 图论",
@@ -1068,9 +1104,9 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-11-25T20:35:00+08:00",
-        "updated_at": "2026-12-04T14:27:12+08:00",
+        "updated_at": "2026-12-08T11:53:49+08:00",
         "reference": false,
-        "order": 7
+        "order": 10
       }
     ],
     "resources": []

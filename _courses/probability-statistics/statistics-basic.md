@@ -5,7 +5,7 @@ course_title: "概率与统计"
 section: ""
 status: "updating"
 created_at: "2026-11-20T18:00:00+08:00"
-updated_at: "2026-12-04T14:27:12+08:00"
+updated_at: "2026-12-08T11:53:49+08:00"
 reference: false
 order: 6
 layout: "course"
@@ -39,7 +39,7 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 合起来可以写成：
 <span class="course-math course-math-display" data-tex="X_1,\dots,X_n \overset{\text{i.i.d.}}{\sim} X" data-display="true"><code>X_1,\dots,X_n \overset{\text{i.i.d.}}{\sim} X</code></span>
 
-### 统计量
+## 统计量
 {: #section-2 }
 
 
@@ -69,12 +69,12 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 | <span class="course-math" data-tex="Q_{0.75}" data-display="false"><code>Q_{0.75}</code></span>，也记作 <span class="course-math" data-tex="Q_3" data-display="false"><code>Q_3</code></span> | 样本上四分位数 / 第三四分位数     |
 | <span class="course-math" data-tex="Q_3-Q_1" data-display="false"><code>Q_3-Q_1</code></span>            | 样本四分位距（sample IQR）   |
 
-### 估计
+## 估计
 {: #section-3 }
 
 
 
-#### 点估计
+### 点估计
 {: #section-4 }
 
 
@@ -120,7 +120,7 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 
 
 只用无偏是不够的，例如对泊松分布，<span class="course-math" data-tex="\overline{X}" data-display="false"><code>\overline{X}</code></span> 和 <span class="course-math" data-tex="S^{2}" data-display="false"><code>S^{2}</code></span> 都是 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span> 的无偏估计量，而且对于任意 <span class="course-math" data-tex="c\in \mathbb{R}" data-display="false"><code>c\in \mathbb{R}</code></span>，由期望的线性性，<span class="course-math" data-tex="c\overline{X} + (1-c)S^{2}" data-display="false"><code>c\overline{X} + (1-c)S^{2}</code></span> 也是无偏估计量（有两个无偏估计量，则有无穷多个无偏估计量）。
-于是考虑用 <span class="course-math" data-tex="\operatorname{Var}(\hat{\theta} )=\mathrm{E}(\hat{\theta}-\theta)^{2}" data-display="false"><code>\operatorname{Var}(\hat{\theta} )=\mathrm{E}(\hat{\theta}-\theta)^{2}</code></span> 来评估估计量的好坏。
+于是考虑用 <span class="course-math" data-tex="\operatorname{Var}(\hat{\theta} )=\mathrm{E}(\hat{\theta}-\mathrm{E}(\hat{\theta}))^{2}=\mathrm{E}(\hat{\theta}-\theta)^{2}" data-display="false"><code>\operatorname{Var}(\hat{\theta} )=\mathrm{E}(\hat{\theta}-\mathrm{E}(\hat{\theta}))^{2}=\mathrm{E}(\hat{\theta}-\theta)^{2}</code></span> 来评估估计量的好坏。
 
 定义 **相对有效性（Relative Efficiency）：**  设 <span class="course-math" data-tex="X_1,\dots,X_n" data-display="false"><code>X_1,\dots,X_n</code></span> 是来自总体 <span class="course-math" data-tex="X\sim f(x;\theta_1,\dots,\theta_k)" data-display="false"><code>X\sim f(x;\theta_1,\dots,\theta_k)</code></span> 的简单随机样本，<span class="course-math" data-tex="\hat\theta_{l1}" data-display="false"><code>\hat\theta_{l1}</code></span> 和 <span class="course-math" data-tex="\hat\theta_{l2}" data-display="false"><code>\hat\theta_{l2}</code></span> 是 <span class="course-math" data-tex="\theta_l" data-display="false"><code>\theta_l</code></span> 的**两个无偏估计量**，<span class="course-math" data-tex="\boldsymbol\Theta" data-display="false"><code>\boldsymbol\Theta</code></span> 是参数空间。若
 <span class="course-math course-math-display" data-tex="\text{对任意 }\boldsymbol\theta\in\boldsymbol\Theta:\quad \text{Var}_{\boldsymbol\theta}(\hat\theta_{l1})\le\text{Var}_{\boldsymbol\theta}(\hat\theta_{l2})," data-display="true"><code>\text{对任意 }\boldsymbol\theta\in\boldsymbol\Theta:\quad \text{Var}_{\boldsymbol\theta}(\hat\theta_{l1})\le\text{Var}_{\boldsymbol\theta}(\hat\theta_{l2}),</code></span>
@@ -214,5 +214,60 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 
 一种构造点估计量的方法。
 
-矩估计只利用了矩的信息，而 **极大似然法**（method of maximum likelihood）**直接利用总体分布的形式**。
+矩估计只利用了矩的信息，而 **极大似然法**（method of maximum likelihood）**直接利用总体分布的形式**。它的思想是，取那组使得观测到手头数据的可能性最大的参数。
+
+用似然（Likelihood）这个词，是因为它描述的是估计的参数有多像真的参数。
+
+定义 **似然函数与极大似然估计（Maximum Likelihood Estimation）**
+设 <span class="course-math" data-tex="\boldsymbol X=(X_1,\dots,X_n)" data-display="false"><code>\boldsymbol X=(X_1,\dots,X_n)</code></span> 是来自 <span class="course-math" data-tex="X\sim f(x;\boldsymbol\theta)" data-display="false"><code>X\sim f(x;\boldsymbol\theta)</code></span> 的简单随机样本，观测值为 <span class="course-math" data-tex="\boldsymbol x=(x_1,\dots,x_n)" data-display="false"><code>\boldsymbol x=(x_1,\dots,x_n)</code></span>，<span class="course-math" data-tex="\boldsymbol\Theta" data-display="false"><code>\boldsymbol\Theta</code></span> 是参数空间。
+**似然函数**（likelihood function）是 <span class="course-math" data-tex="\boldsymbol\theta" data-display="false"><code>\boldsymbol\theta</code></span> 的函数，衡量观测到 <span class="course-math" data-tex="\boldsymbol X=\boldsymbol x" data-display="false"><code>\boldsymbol X=\boldsymbol x</code></span> 的可能性（乘积就相当于求联合分布）：
+<span class="course-math course-math-display" data-tex="\mathcal L(\boldsymbol\theta;x_1,\dots,x_n)=\prod_{i=1}^nf(x_i;\boldsymbol\theta),\quad\boldsymbol\theta\in\boldsymbol\Theta" data-display="true"><code>\mathcal L(\boldsymbol\theta;x_1,\dots,x_n)=\prod_{i=1}^nf(x_i;\boldsymbol\theta),\quad\boldsymbol\theta\in\boldsymbol\Theta</code></span>
+若存在 <span class="course-math" data-tex="\hat{\boldsymbol\theta}=\hat{\boldsymbol\theta}(x_1,\dots,x_n)" data-display="false"><code>\hat{\boldsymbol\theta}=\hat{\boldsymbol\theta}(x_1,\dots,x_n)</code></span> 使得
+<span class="course-math course-math-display" data-tex="\mathcal L(\hat{\boldsymbol\theta})=\max_{\boldsymbol\theta\in\boldsymbol\Theta}\mathcal L(\boldsymbol\theta;x_1,\dots,x_n)," data-display="true"><code>\mathcal L(\hat{\boldsymbol\theta})=\max_{\boldsymbol\theta\in\boldsymbol\Theta}\mathcal L(\boldsymbol\theta;x_1,\dots,x_n),</code></span>
+则 <span class="course-math" data-tex="\hat{\boldsymbol\theta}(x_1,\dots,x_n)" data-display="false"><code>\hat{\boldsymbol\theta}(x_1,\dots,x_n)</code></span> 称为 <span class="course-math" data-tex="\boldsymbol\theta" data-display="false"><code>\boldsymbol\theta</code></span> 的**极大似然估计值（Maximum Likelihood Estimate / MLE）**，相应的 <span class="course-math" data-tex="\hat{\boldsymbol\theta}(X_1,\dots,X_n)" data-display="false"><code>\hat{\boldsymbol\theta}(X_1,\dots,X_n)</code></span> 称为**极大似然估计量（Estimator）**。两者都记作 <span class="course-math" data-tex="\hat{\boldsymbol\theta}" data-display="false"><code>\hat{\boldsymbol\theta}</code></span>。
+
+最大化 <span class="course-math" data-tex="\mathcal L" data-display="false"><code>\mathcal L</code></span> 等价于最大化**对数似然函数**（log-likelihood function）：
+<span class="course-math course-math-display" data-tex="\ell(\boldsymbol\theta;\boldsymbol x)=\log\mathcal L(\boldsymbol\theta;\boldsymbol x)=\sum_{i=1}^n\log f(x_i;\boldsymbol\theta)" data-display="true"><code>\ell(\boldsymbol\theta;\boldsymbol x)=\log\mathcal L(\boldsymbol\theta;\boldsymbol x)=\sum_{i=1}^n\log f(x_i;\boldsymbol\theta)</code></span>
+所以要求某个参数的最大似然估计值，令 <span class="course-math" data-tex="\ell" data-display="false"><code>\ell</code></span> 对这个参数求的（偏）导为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 即可。
+
+一个不能求导的例子：<span class="course-math" data-tex="X\sim U(0,\theta)" data-display="false"><code>X\sim U(0,\theta)</code></span>，要估计 <span class="course-math" data-tex="\theta" data-display="false"><code>\theta</code></span>，那么
+<span class="course-math course-math-display" data-tex="\mathcal L(\theta;\boldsymbol x)=\prod_{i=1}^n\frac1\theta=\frac1{\theta^n}\ \Longrightarrow\ \ell=-n\log\theta,\qquad\frac{d\ell}{d\theta}=-\frac n\theta\ne0" data-display="true"><code>\mathcal L(\theta;\boldsymbol x)=\prod_{i=1}^n\frac1\theta=\frac1{\theta^n}\ \Longrightarrow\ \ell=-n\log\theta,\qquad\frac{d\ell}{d\theta}=-\frac n\theta\ne0</code></span>导数**永远不等于 0**。
+这里的方法是，观察到 <span class="course-math" data-tex="\mathcal{L}" data-display="false"><code>\mathcal{L}</code></span> 是 <span class="course-math" data-tex="\theta" data-display="false"><code>\theta</code></span> 的单调递减函数，且这里 <span class="course-math" data-tex="\theta\geq X_{(n)}" data-display="false"><code>\theta\geq X_{(n)}</code></span>，于是取估计值 <span class="course-math" data-tex="\hat{\theta}=X_{(n)}" data-display="false"><code>\hat{\theta}=X_{(n)}</code></span> 能使得 <span class="course-math" data-tex="\mathcal{L}" data-display="false"><code>\mathcal{L}</code></span> 最大。事实上，若 <span class="course-math" data-tex="\theta &lt;X_{(n)}" data-display="false"><code>\theta &lt;X_{(n)}</code></span>，那么不可能观测到 <span class="course-math" data-tex="X_{(n)}" data-display="false"><code>X_{(n)}</code></span>，于是完整的似然函数为：
+<span class="course-math course-math-display" data-tex="\mathcal L(\theta;\boldsymbol x)=\begin{cases}\dfrac1{\theta^n}, &amp; \theta\ge x_{(n)}\\[6pt]0, &amp; \theta&lt;x_{(n)}\end{cases}" data-display="true"><code>\mathcal L(\theta;\boldsymbol x)=\begin{cases}\dfrac1{\theta^n}, &amp; \theta\ge x_{(n)}\\[6pt]0, &amp; \theta&lt;x_{(n)}\end{cases}</code></span>
+看这个完整的似然函数，最大值就显然了。
+通常，**当参数出现在分布的定义域（支撑集）里时**，比如 <span class="course-math" data-tex="U(0,\theta)" data-display="false"><code>U(0,\theta)</code></span>、<span class="course-math" data-tex="U(a,b)" data-display="false"><code>U(a,b)</code></span>，或带位置参数的指数分布，求导就容易失效。遇到这种情况，就直接分析 <span class="course-math" data-tex="\mathcal L" data-display="false"><code>\mathcal L</code></span> 的单调性。
+
+极大似然法是一个非常强大的方法。**在温和的正则条件下**（under mild regularity conditions）（也就是说，分布足够光滑，且支撑集不依赖于参数），**矩估计和 MLE 都是相合的、渐近无偏的**估计量，且大样本时，MLE **近似服从正态分布**，这叫**渐近正态性**（asymptotic normality）。
+
+
+### 区间估计
+{: #section-10 }
+
+
+相比于点估计，区间估计是给出一个参数的估计范围。一般做法是：找**两个统计量** <span class="course-math" data-tex="\hat\theta_1(X_1,\dots,X_n)\le\hat\theta_2(X_1,\dots,X_n)" data-display="false"><code>\hat\theta_1(X_1,\dots,X_n)\le\hat\theta_2(X_1,\dots,X_n)</code></span>，用**随机区间** <span class="course-math" data-tex="(\hat\theta_1,\hat\theta_2)" data-display="false"><code>(\hat\theta_1,\hat\theta_2)</code></span> 来估计 <span class="course-math" data-tex="\theta" data-display="false"><code>\theta</code></span> 的范围。
+- 这里区间的两端都是统计量，所以是随机变量，依据样本而变化。
+- 精度（Precision）和覆盖概率（Coverage Probability）需要权衡。区间越宽，覆盖概率越大，但精度就越低。
+- 置信区间（Confidence Interval, CI）是最常用的一种区间估计。
+
+定义 **置信区间（Confidence Interval）：**
+设 <span class="course-math" data-tex="X_1,\dots,X_n" data-display="false"><code>X_1,\dots,X_n</code></span> 是来自总体 <span class="course-math" data-tex="X\sim f(x;\theta_1,\dots,\theta_k)" data-display="false"><code>X\sim f(x;\theta_1,\dots,\theta_k)</code></span> 的简单随机样本。对任意 <span class="course-math" data-tex="\alpha\in(0,1)" data-display="false"><code>\alpha\in(0,1)</code></span>，若存在两个统计量 <span class="course-math" data-tex="\hat\theta_{l1}(X_1,\dots,X_n)" data-display="false"><code>\hat\theta_{l1}(X_1,\dots,X_n)</code></span> 和 <span class="course-math" data-tex="\hat\theta_{l2}(X_1,\dots,X_n)" data-display="false"><code>\hat\theta_{l2}(X_1,\dots,X_n)</code></span>，使得
+<span class="course-math course-math-display" data-tex="P_{\boldsymbol\theta}\big(\hat\theta_{l1}&lt;\theta_l&lt;\hat\theta_{l2}\big)\ge1-\alpha,\quad\forall\boldsymbol\theta\in\boldsymbol\Theta," data-display="true"><code>P_{\boldsymbol\theta}\big(\hat\theta_{l1}&lt;\theta_l&lt;\hat\theta_{l2}\big)\ge1-\alpha,\quad\forall\boldsymbol\theta\in\boldsymbol\Theta,</code></span>
+则称 <span class="course-math" data-tex="(\hat\theta_{l1},\hat\theta_{l2})" data-display="false"><code>(\hat\theta_{l1},\hat\theta_{l2})</code></span> 为 <span class="course-math" data-tex="\theta_l" data-display="false"><code>\theta_l</code></span> 的**置信水平为 <span class="course-math" data-tex="1-\alpha" data-display="false"><code>1-\alpha</code></span> 的置信区间**（confidence interval with confidence level <span class="course-math" data-tex="1-\alpha" data-display="false"><code>1-\alpha</code></span>），简称 **<span class="course-math" data-tex="100(1-\alpha)\%" data-display="false"><code>100(1-\alpha)\%</code></span> 置信区间**。
+<span class="course-math" data-tex="\hat\theta_{l1}" data-display="false"><code>\hat\theta_{l1}</code></span> 和 <span class="course-math" data-tex="\hat\theta_{l2}" data-display="false"><code>\hat\theta_{l2}</code></span> 分别称为**置信下限**（confidence lower limit）和**置信上限**（confidence upper limit）。
+
+常用的 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 是 **0.1、0.05、0.01**，分别对应 **90%、95%、99%** 置信区间。
+
+例如：<span class="course-math" data-tex="X_1,\dots,X_n" data-display="false"><code>X_1,\dots,X_n</code></span> 是来自 <span class="course-math" data-tex="X\sim N(\mu,\sigma^2)" data-display="false"><code>X\sim N(\mu,\sigma^2)</code></span> 的简单随机样本，**<span class="course-math" data-tex="\sigma^2" data-display="false"><code>\sigma^2</code></span> 已知**。求未知参数 <span class="course-math" data-tex="\mu" data-display="false"><code>\mu</code></span> 的 <span class="course-math" data-tex="100(1-\alpha)\%" data-display="false"><code>100(1-\alpha)\%</code></span> 置信区间。
+- 从点估计 <span class="course-math" data-tex="\overline{X}" data-display="false"><code>\overline{X}</code></span> 出发，构建区间 <span class="course-math" data-tex="(\overline{X}-c_{1},\overline{X}+c_{2})" data-display="false"><code>(\overline{X}-c_{1},\overline{X}+c_{2})</code></span>。这里 <span class="course-math" data-tex="\overline{X}\sim N\left( \mu,  \frac{\sigma ^{2}}{n} \right)" data-display="false"><code>\overline{X}\sim N\left( \mu,  \frac{\sigma ^{2}}{n} \right)</code></span>。
+- 于是标准化之后得到 <span class="course-math" data-tex="1-\alpha=P(\mu-c_2&lt;\bar X&lt;\mu+c_1)=P\Big(-\frac{\sqrt n c_2}{\sigma}&lt;Z&lt;\frac{\sqrt n c_1}{\sigma}\Big)" data-display="false"><code>1-\alpha=P(\mu-c_2&lt;\bar X&lt;\mu+c_1)=P\Big(-\frac{\sqrt n c_2}{\sigma}&lt;Z&lt;\frac{\sqrt n c_1}{\sigma}\Big)</code></span>。
+- 要让宽度 <span class="course-math" data-tex="c_{1}+c_{2}" data-display="false"><code>c_{1}+c_{2}</code></span> 最小，只需取 <span class="course-math" data-tex="c_{1}=c_{2}= z_{\alpha / 2} \frac{\sigma}{\sqrt{n}}" data-display="false"><code>c_{1}=c_{2}= z_{\alpha / 2} \frac{\sigma}{\sqrt{n}}</code></span>。
+- 这里 <span class="course-math" data-tex="z_{\alpha / 2}" data-display="false"><code>z_{\alpha / 2}</code></span> 为**上 <span class="course-math" data-tex="\alpha/2" data-display="false"><code>\alpha/2</code></span> 分位点**（upper <span class="course-math" data-tex="\alpha/2" data-display="false"><code>\alpha/2</code></span>-quantile），定义为 <span class="course-math" data-tex="P(Z&gt;z_{\alpha / 2}) = \frac{\alpha}{2}" data-display="false"><code>P(Z&gt;z_{\alpha / 2}) = \frac{\alpha}{2}</code></span>，其中 <span class="course-math" data-tex="Z\sim N(0,1)" data-display="false"><code>Z\sim N(0,1)</code></span>，这可以查表得到。（例如 <span class="course-math" data-tex="z_{0.025}" data-display="false"><code>z_{0.025}</code></span> 是 <span class="course-math" data-tex="N(0,1)" data-display="false"><code>N(0,1)</code></span> 的 97.5% 分位数）
+**结论：<span class="course-math" data-tex="\sigma^2" data-display="false"><code>\sigma^2</code></span> 已知时，<span class="course-math" data-tex="\mu" data-display="false"><code>\mu</code></span> 的 <span class="course-math" data-tex="100(1-\alpha)\%" data-display="false"><code>100(1-\alpha)\%</code></span> 置信区间为**
+<span class="course-math course-math-display" data-tex="\Big(\bar X-z_{\alpha/2}\frac{\sigma}{\sqrt n},\ \ \bar X+z_{\alpha/2}\frac{\sigma}{\sqrt n}\Big)" data-display="true"><code>\Big(\bar X-z_{\alpha/2}\frac{\sigma}{\sqrt n},\ \ \bar X+z_{\alpha/2}\frac{\sigma}{\sqrt n}\Big)</code></span>
+常简写为 <span class="course-math" data-tex="\bar X\pm z_{\alpha/2}\frac{\sigma}{\sqrt n}" data-display="false"><code>\bar X\pm z_{\alpha/2}\frac{\sigma}{\sqrt n}</code></span>。
+
+如何理解一个代入了样本观测值算出来的置信区间，例如一个 95% 置信区间？
+- 不能理解为，这个区间覆盖真值的概率为 95%，因为它要么覆盖了，要么没覆盖，没有随机性。
+- 也不能理解为，95% 的样本观测值落在这个区间里。
+- 正确的理解方式是：抽 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 组样本，每组用同一种方法算出一个“95% 置信区间”，那么当 <span class="course-math" data-tex="M\to \infty" data-display="false"><code>M\to \infty</code></span> 时，盖住真值的区间所占比例**依概率收敛**到 95%。
 {% endraw %}

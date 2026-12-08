@@ -7,7 +7,7 @@ status: "updating"
 created_at: "2026-11-11T20:08:35+08:00"
 updated_at: "2026-11-13T14:14:44+08:00"
 reference: false
-order: 6
+order: 8
 layout: "course"
 permalink: "/courses/discrete-mathematics/recurrence/"
 course_page: true

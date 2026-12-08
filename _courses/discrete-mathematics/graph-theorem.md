@@ -5,9 +5,9 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-11-25T20:35:00+08:00"
-updated_at: "2026-12-04T14:27:12+08:00"
+updated_at: "2026-12-08T11:53:49+08:00"
 reference: false
-order: 7
+order: 10
 layout: "course"
 permalink: "/courses/discrete-mathematics/graph-theorem/"
 course_page: true
@@ -134,4 +134,103 @@ Cut Edges：删掉之后图就不连通的边。
 如果这些量不同，那么不可能同构。
 如果这些不变量一样，可以尝试通过路径 / degree sequence 来构建双射。
 图同构的判定问题是困难的，目前不清楚是不是 NPC，不过主流观点认为不是。
+
+
+## 欧拉回路（Euler Circuit）
+{: #section-5 }
+
+
+图论的起始：1736 年欧拉研究 Konigsberg seven-bridge problem。
+
+欧拉路径（Euler Path）：一个简单路径，包含图中所有边。
+欧拉回路（Euler Circuit）：一个简单回路，包含图中所有边。
+这里的 "Simple" 可以包含重复的顶点。
+
+有欧拉回路 <span class="course-math" data-tex="\Leftrightarrow" data-display="false"><code>\Leftrightarrow</code></span> 图连通，每个顶点的度数都是偶数。
+- <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：回路每经过一个顶点，都会给这个顶点贡献度数 2；由于起点和终点一样，也会给这个顶点贡献度数 2。
+- <span class="course-math" data-tex="\Leftarrow" data-display="false"><code>\Leftarrow</code></span>：若满足条件，有这样一个找欧拉回路的算法：<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-13.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-13" width="522" height="208" loading="lazy" decoding="async">
+有欧拉路径 <span class="course-math" data-tex="\Leftrightarrow" data-display="false"><code>\Leftrightarrow</code></span> 图连通，有且仅有两个顶点的度数是奇数。
+- <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：路径每经过一个中间顶点，都会给这个顶点贡献度数 2；起点和终点各额外贡献 1。
+- <span class="course-math" data-tex="\Leftarrow" data-display="false"><code>\Leftarrow</code></span>：和上面的算法类似。
+
+相关问题：(k-Postman) Chinese Postman Problem
+
+
+## 哈密顿回路（Hamilton Circuit）
+{: #section-6 }
+
+
+哈密顿回路（Hamilton Circuit）：一个回路，经过每个顶点恰好一次。
+哈密顿路径（Hamilton Path）：一个路径，经过每个顶点恰好一次。
+
+没有什么简单的充要条件可以判定哈密顿回路的存在性。
+一些充分条件（条件太强了，没那么好用）：
+- **Dirac's Theorem：** 如果 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 是一个 <span class="course-math" data-tex="n\geq3" data-display="false"><code>n\geq3</code></span> 个顶点的简单图，每个顶点的度数 <span class="course-math" data-tex="\geq n / 2" data-display="false"><code>\geq n / 2</code></span>，那么 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 有哈密顿回路。
+- **Ore's Theorem：** <span class="course-math" data-tex="\mathrm{deg}(u)+\mathrm{deg}(v)\geq n" data-display="false"><code>\mathrm{deg}(u)+\mathrm{deg}(v)\geq n</code></span> 对于每一对不相邻的顶点。
+哈密顿路径的存在性是 NPC 问题。
+
+习题：证明 <span class="course-math" data-tex="Q_{n}(n\geq2)" data-display="false"><code>Q_{n}(n\geq2)</code></span> 有哈密顿回路。
+
+相关问题：
+TSP（判定性版本是 NPC 的）
+在 <span class="course-math" data-tex="6\times6" data-display="false"><code>6\times6</code></span> 棋盘中 Knight 遍历所有格子并回到起点。（<span class="course-math" data-tex="5\times5" data-display="false"><code>5\times5</code></span> 不行）
+
+
+## 最短路问题（Shortest Path Problems）
+{: #section-7 }
+
+
+带权图（Weighted Graph）：<span class="course-math" data-tex="G^{\alpha}" data-display="false"><code>G^{\alpha}</code></span>，其中有一个权重函数（weight function）<span class="course-math" data-tex="\alpha:E\to \mathbb{R}" data-display="false"><code>\alpha:E\to \mathbb{R}</code></span>。一个路径的权重是 <span class="course-math" data-tex="\alpha(P)=\sum _{i=1}^{k}\alpha(e_{i})" data-display="false"><code>\alpha(P)=\sum _{i=1}^{k}\alpha(e_{i})</code></span>，其中 <span class="course-math" data-tex="P=e_{1}e_{2} \dots e_{k}" data-display="false"><code>P=e_{1}e_{2} \dots e_{k}</code></span>。最小带权距离就是两点之间最小的路径权重。
+
+单源最短路（The Single-Source Shortest Paths, SSSP），对于非负权重的边，有 Dijkstra's Algorithm：
+- 令 <span class="course-math" data-tex="d(v_{0})=0" data-display="false"><code>d(v_{0})=0</code></span>（起点），其他的 <span class="course-math" data-tex="d(v)=\infty" data-display="false"><code>d(v)=\infty</code></span>，令 <span class="course-math" data-tex="S=\varnothing" data-display="false"><code>S=\varnothing</code></span>。
+- 不断引入不在 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中且 <span class="course-math" data-tex="d(v)" data-display="false"><code>d(v)</code></span> 最小的新的节点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，用它来更新所有相邻的顶点 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span>：<span class="course-math" data-tex="d(u)\leftarrow \min \{ d(u),d(v)+\alpha(u,v) \}" data-display="false"><code>d(u)\leftarrow \min \{ d(u),d(v)+\alpha(u,v) \}</code></span>，再把 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 加进 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中，直到 <span class="course-math" data-tex="S=V" data-display="false"><code>S=V</code></span>。
+复杂度：
+- 用数组每次找最小的 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，需要 <span class="course-math" data-tex="O(n^{2})" data-display="false"><code>O(n^{2})</code></span>。
+- 斐波那契堆优化，需要 <span class="course-math" data-tex="O(m+n\log n)" data-display="false"><code>O(m+n\log n)</code></span>。
+对于有负权重的边的图，有 Bellman-Ford algorithm <span class="course-math" data-tex="O(nm)" data-display="false"><code>O(nm)</code></span>。
+
+单源最短路，2025 Duan Ran 等人改进到 <span class="course-math" data-tex="O(m\log ^{2 / 3}n)" data-display="false"><code>O(m\log ^{2 / 3}n)</code></span>。
+
+## 平面图（Planar Graphs）
+{: #section-8 }
+
+
+如果一个图可以被画在一个平面上，使得没有交叉的边，那么它就叫平面图（Planar Graph），这个画法就是这个图的平面表示（Planar representation）。
+例如 <span class="course-math" data-tex="K_{4}" data-display="false"><code>K_{4}</code></span> 就是平面图。要证明是平面图，找到一种画法就好。
+要证明不是平面图，需要用到一些平面图的**必要条件**，或用 Kuratowski's Theorem。
+
+**欧拉公式（Euler's Formula）**：如果 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 是一个连通的平面图，那么 <span class="course-math" data-tex="r=e-v+2" data-display="false"><code>r=e-v+2</code></span>，其中 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 是平面表示中被图分成的区域个数（面数），<span class="course-math" data-tex="e" data-display="false"><code>e</code></span> 是边数，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是顶点数。
+- 证明：对边的条数做数学归纳法。
+- Base Case：<span class="course-math" data-tex="e=1,v=2,r=1" data-display="false"><code>e=1,v=2,r=1</code></span>，满足等式。
+- I.H.：<span class="course-math" data-tex="r_{k}=e_{k}-v_{k}+2" data-display="false"><code>r_{k}=e_{k}-v_{k}+2</code></span> 对 <span class="course-math" data-tex="G_{k}" data-display="false"><code>G_{k}</code></span>。
+- I.S.：比 <span class="course-math" data-tex="G_{k}" data-display="false"><code>G_{k}</code></span> 多一条边。
+  - Case 1：顶点个数不变。这时候 <span class="course-math" data-tex="r_{k+1}=r_{k}+1,e_{k+1}=e_{k}+1,v_{k+1}=v_{k}" data-display="false"><code>r_{k+1}=r_{k}+1,e_{k+1}=e_{k}+1,v_{k+1}=v_{k}</code></span>，等式仍然成立。
+  - Case 2：顶点个数多 1。这时候 <span class="course-math" data-tex="r_{k+1}=r_{k},e_{k+1}=e_{k}+1,v_{k+1}=v_{k}+1" data-display="false"><code>r_{k+1}=r_{k},e_{k+1}=e_{k}+1,v_{k+1}=v_{k}+1</code></span>，等式仍然成立。
+
+定义区域的度（degree of a region）：这个区域边界的边数。如果一条边在边界出现了两次，就给度贡献 2。这里也有握手定理： <span class="course-math" data-tex="2e=\sum _{R}\mathrm{deg}(R)" data-display="false"><code>2e=\sum _{R}\mathrm{deg}(R)</code></span>。
+
+**推论 1：** 若 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 是一个连通的简单平面图，且 <span class="course-math" data-tex="v\geq3" data-display="false"><code>v\geq3</code></span>，那么 <span class="course-math" data-tex="e\leq3v-6" data-display="false"><code>e\leq3v-6</code></span>。
+- 每个区域的度至少是 3，那么 <span class="course-math" data-tex="2e=\sum _{R}\mathrm{deg}(R)\geq 3r=3(e-v+2)\implies  e\leq3v-6" data-display="false"><code>2e=\sum _{R}\mathrm{deg}(R)\geq 3r=3(e-v+2)\implies  e\leq3v-6</code></span>。
+
+**推论 2：** 若 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 是一个连通的简单平面图，那么 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 有一个度数不超过 5 的顶点。
+- 假设所有顶点的度数都 <span class="course-math" data-tex="\geq6" data-display="false"><code>\geq6</code></span>，那么 <span class="course-math" data-tex="2e=\sum _{v}\mathrm{deg}(v)\geq6v\implies e\geq3v&gt;3v-6" data-display="false"><code>2e=\sum _{v}\mathrm{deg}(v)\geq6v\implies e\geq3v&gt;3v-6</code></span>，与推论 1 矛盾。
+
+**推论 3：** 在一个连通的简单平面图中，如果 <span class="course-math" data-tex="v\geq3" data-display="false"><code>v\geq3</code></span> 且**没有长度为 3 的回路**，那么 <span class="course-math" data-tex="e\leq2v-4" data-display="false"><code>e\leq2v-4</code></span>。
+- 这是因为此时 <span class="course-math" data-tex="\mathrm{deg}(R)\geq4" data-display="false"><code>\mathrm{deg}(R)\geq4</code></span>，于是 <span class="course-math" data-tex="2e=\sum _{R}\mathrm{deg}(R)\geq4r=4(e-v+2)\implies e\leq2v-4" data-display="false"><code>2e=\sum _{R}\mathrm{deg}(R)\geq4r=4(e-v+2)\implies e\leq2v-4</code></span>。
+
+<span class="course-math" data-tex="K_{5}" data-display="false"><code>K_{5}</code></span> 不是平面图，可以由推论 1 看出。<span class="course-math" data-tex="K_{3,3}" data-display="false"><code>K_{3,3}</code></span> 不是平面图，可以由推论 3 看出。
+
+**推论：** 柏拉图多面体（Platonic Solid） / 正凸多面体 只有 5 种，面数分别为 <span class="course-math" data-tex="4,6,8,12,20" data-display="false"><code>4,6,8,12,20</code></span>。
+- 两个握手定理得到 <span class="course-math" data-tex="pr=qv=2e" data-display="false"><code>pr=qv=2e</code></span>，
+- 欧拉公式得到 <span class="course-math" data-tex="r=e-v+2" data-display="false"><code>r=e-v+2</code></span>。
+- 这几个式子推出 <span class="course-math" data-tex="\frac{1}{p}+ \frac{1}{q}= \frac{1}{2}+\frac{1}{e}" data-display="false"><code>\frac{1}{p}+ \frac{1}{q}= \frac{1}{2}+\frac{1}{e}</code></span>。
+- 这里 <span class="course-math" data-tex="p,q\geq3" data-display="false"><code>p,q\geq3</code></span> 为正整数，要让 <span class="course-math" data-tex="\frac{1}{p}+\frac{1}{q}&gt; \frac{1}{2}" data-display="false"><code>\frac{1}{p}+\frac{1}{q}&gt; \frac{1}{2}</code></span>，<span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 和 <span class="course-math" data-tex="q" data-display="false"><code>q</code></span> 的取值就只有 <span class="course-math" data-tex="(3,3),(3,4),(4,3),(3,5),(5,3)" data-display="false"><code>(3,3),(3,4),(4,3),(3,5),(5,3)</code></span> 这五组，对应五种正多面体。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-14.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-14" width="466" height="130" loading="lazy" decoding="async">凸多面体可以做平面嵌入，也就是说，选定一个面无限扩大，让其他顶点向上面做投影。所以它们是平面图，适用于欧拉公式。
+
+**Kuratowski's Theorem：** 一个图是非平面图，**当且仅当**它有一个同胚于 <span class="course-math" data-tex="K_{3,3}" data-display="false"><code>K_{3,3}</code></span> 或 <span class="course-math" data-tex="K_{5}" data-display="false"><code>K_{5}</code></span> 的子图。
+- 同胚（Homeomorphic）：如果一个图是平面图，那么对它做一次 elementary subdivision，也就是把一条边 <span class="course-math" data-tex="\{ u,v \}" data-display="false"><code>\{ u,v \}</code></span> 换成 <span class="course-math" data-tex="\{ u,w \},\{ w,v \}" data-display="false"><code>\{ u,w \},\{ w,v \}</code></span>，其中 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是一个新顶点，那么得到的图也是平面图。两个图如果都可以从同一个图经过一系列这样的操作得到，那么说它们同胚。
+
+
+应用：集成电路设计，路网设计
 {% endraw %}

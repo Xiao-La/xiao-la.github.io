@@ -7,7 +7,7 @@ status: "updating"
 created_at: "2026-11-09T14:04:06+08:00"
 updated_at: "2026-11-16T17:32:42+08:00"
 reference: false
-order: 5
+order: 7
 layout: "course"
 permalink: "/courses/discrete-mathematics/counting/"
 course_page: true
