@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-11-11T20:08:35+08:00"
-updated_at: "2026-11-13T14:14:44+08:00"
+updated_at: "2026-12-09T17:46:17+08:00"
 reference: false
 order: 8
 layout: "course"
@@ -63,10 +63,14 @@ excerpt: "离散数学 · Recurrence - 递归"
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;&amp;c_{1}a_{n-1}+c_{2}a_{n-2} \\&#10;= &amp;  c_{1}(\alpha_{1}r_{1}^{n-1}+\alpha _{2}r_{2}^{n-1})+c_{2}(\alpha_{1}r_{1}^{n-2}+\alpha _{2}r_{2}^{n-2}) \\&#10;= &amp; \alpha _{1} r_{1}^{n-2}(c_{1}r_{1}+c_{2})+ \alpha _{2}r_{2}^{n-2}(c_{1}r_{2}+c_{2}) \\&#10;=&amp; \alpha_{1}r_{1}^{n-2} \cdot r_{1}^{2} + \alpha_{2}r_{2}^{n-2}\cdot r_{2}^{2} \\&#10;=&amp; \alpha_{1} r_{1}^{n} + \alpha _{2} r_{2}^{n}=a_{n}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;&amp;c_{1}a_{n-1}+c_{2}a_{n-2} \\&#10;= &amp;  c_{1}(\alpha_{1}r_{1}^{n-1}+\alpha _{2}r_{2}^{n-1})+c_{2}(\alpha_{1}r_{1}^{n-2}+\alpha _{2}r_{2}^{n-2}) \\&#10;= &amp; \alpha _{1} r_{1}^{n-2}(c_{1}r_{1}+c_{2})+ \alpha _{2}r_{2}^{n-2}(c_{1}r_{2}+c_{2}) \\&#10;=&amp; \alpha_{1}r_{1}^{n-2} \cdot r_{1}^{2} + \alpha_{2}r_{2}^{n-2}\cdot r_{2}^{2} \\&#10;=&amp; \alpha_{1} r_{1}^{n} + \alpha _{2} r_{2}^{n}=a_{n}&#10;\end{aligned}</code></span>
 - “仅当”：如果初始条件确定了，那么 <span class="course-math" data-tex="a_{n}" data-display="false"><code>a_{n}</code></span> 就会完全确定下来。而因为 <span class="course-math" data-tex="r_{1}\neq r_{2}" data-display="false"><code>r_{1}\neq r_{2}</code></span>，方程组 <span class="course-math" data-tex="\alpha_{1}+\alpha_{2}=a_{0},\ \alpha_{1}r_{1}+\alpha_{2}r_{2}=a_{1}" data-display="false"><code>\alpha_{1}+\alpha_{2}=a_{0},\ \alpha_{1}r_{1}+\alpha_{2}r_{2}=a_{1}</code></span> 总有解，也就是说对任意初始条件，都能找到这种形式的一个解。那么它就应该是唯一的解。
 
-若这个二次的特征方程有重根 <span class="course-math" data-tex="r_{0}" data-display="false"><code>r_{0}</code></span>，那么
+若这个二次的特征方程有重根 <span class="course-math" data-tex="r_{0}" data-display="false"><code>r_{0}</code></span>，那么 <span class="course-math" data-tex="\{ a_{n} \}" data-display="false"><code>\{ a_{n} \}</code></span> 是解，**当且仅当**
 <span class="course-math course-math-display" data-tex="a_{n}=\alpha_{1}r_{0}^{n}+\alpha_{2}nr_{0}^{n}" data-display="true"><code>a_{n}=\alpha_{1}r_{0}^{n}+\alpha_{2}nr_{0}^{n}</code></span>
 证明：
-- 重根：令 <span class="course-math" data-tex="f(r)=r^{n}-c_{1} r^{n-1} - c_{2}r^{n-2}-\dots-c_{k}r^{n-k}" data-display="false"><code>f(r)=r^{n}-c_{1} r^{n-1} - c_{2}r^{n-2}-\dots-c_{k}r^{n-k}</code></span>，那么有 <span class="course-math" data-tex="f(r_{0})=f&#x27;(r_{0})=0" data-display="false"><code>f(r_{0})=f&#x27;(r_{0})=0</code></span>，从而可以推出 <span class="course-math" data-tex="nr_{0}^{n}" data-display="false"><code>nr_{0}^{n}</code></span> 也是解。
+- “当”：<span class="course-math" data-tex="r_{0}^{n}" data-display="false"><code>r_{0}^{n}</code></span> 是解，只需说明 <span class="course-math" data-tex="nr_{0}^{n}" data-display="false"><code>nr_{0}^{n}</code></span> 也是解。令 <span class="course-math" data-tex="f(r)=r^{n}-c_{1} r^{n-1} - c_{2}r^{n-2}=r^{n-2}(r^{2}-c_{1}r-c_{2})" data-display="false"><code>f(r)=r^{n}-c_{1} r^{n-1} - c_{2}r^{n-2}=r^{n-2}(r^{2}-c_{1}r-c_{2})</code></span>，由于 <span class="course-math" data-tex="r_{0}" data-display="false"><code>r_{0}</code></span> 是 <span class="course-math" data-tex="r^{2}-c_{1}r-c_{2}" data-display="false"><code>r^{2}-c_{1}r-c_{2}</code></span> 的重根，有 <span class="course-math" data-tex="f(r_{0})=f&#x27;(r_{0})=0" data-display="false"><code>f(r_{0})=f&#x27;(r_{0})=0</code></span>，从而
+
+<span class="course-math course-math-display" data-tex="r_{0}f&#x27;(r_{0})=nr_{0}^{n}-c_{1}(n-1)r_{0}^{n-1}-c_{2}(n-2)r_{0}^{n-2}=0" data-display="true"><code>r_{0}f&#x27;(r_{0})=nr_{0}^{n}-c_{1}(n-1)r_{0}^{n-1}-c_{2}(n-2)r_{0}^{n-2}=0</code></span>
+这正说明 <span class="course-math" data-tex="nr_{0}^{n}" data-display="false"><code>nr_{0}^{n}</code></span> 满足递归式。
+- “仅当”：与不等根的情况相同，方程组 <span class="course-math" data-tex="\alpha_{1}=a_{0},\ \alpha_{1}r_{0}+\alpha_{2}r_{0}=a_{1}" data-display="false"><code>\alpha_{1}=a_{0},\ \alpha_{1}r_{0}+\alpha_{2}r_{0}=a_{1}</code></span> 总有解（<span class="course-math" data-tex="c_{2}\neq 0" data-display="false"><code>c_{2}\neq 0</code></span> 保证 <span class="course-math" data-tex="r_{0}\neq 0" data-display="false"><code>r_{0}\neq 0</code></span>），所以它就是唯一的解。
 
 考虑 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 阶的情况，若特征方程 <span class="course-math" data-tex="r^{k}-\sum _{i=1}^{k} c_{i}r^{k-i} = 0" data-display="false"><code>r^{k}-\sum _{i=1}^{k} c_{i}r^{k-i} = 0</code></span> 有 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个不同的根，那么解的形式就是
 <span class="course-math course-math-display" data-tex="a_{n}=\sum _{i=1}^{k}\alpha_{i}r_{i}^{n}" data-display="true"><code>a_{n}=\sum _{i=1}^{k}\alpha_{i}r_{i}^{n}</code></span>
