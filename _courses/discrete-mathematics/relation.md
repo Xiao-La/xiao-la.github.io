@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-11-16T17:33:09+08:00"
-updated_at: "2026-12-08T11:55:32+08:00"
+updated_at: "2026-12-09T17:07:11+08:00"
 reference: false
 order: 9
 layout: "course"
@@ -50,6 +50,7 @@ excerpt: "离散数学 · Relation - 关系"
 1. <span class="course-math" data-tex="aRb" data-display="false"><code>aRb</code></span>
 2. <span class="course-math" data-tex="[a]=[b]" data-display="false"><code>[a]=[b]</code></span>
 3. <span class="course-math" data-tex="[a]\cap[b]\neq \varnothing" data-display="false"><code>[a]\cap[b]\neq \varnothing</code></span>。
+
 证明：
 - <span class="course-math" data-tex="1\implies2" data-display="false"><code>1\implies2</code></span>：若 <span class="course-math" data-tex="x\in[a]" data-display="false"><code>x\in[a]</code></span>，那么 <span class="course-math" data-tex="(a,x)\in R" data-display="false"><code>(a,x)\in R</code></span>，于是 <span class="course-math" data-tex="(x,a)\in R" data-display="false"><code>(x,a)\in R</code></span>，由于 <span class="course-math" data-tex="(a,b)\in R" data-display="false"><code>(a,b)\in R</code></span>，那么有 <span class="course-math" data-tex="(x,b)\in R" data-display="false"><code>(x,b)\in R</code></span>，于是 <span class="course-math" data-tex="(b,x)\in R" data-display="false"><code>(b,x)\in R</code></span>，也就是说 <span class="course-math" data-tex="x\in[b]" data-display="false"><code>x\in[b]</code></span>，所以 <span class="course-math" data-tex="[a]\subseteq [b]" data-display="false"><code>[a]\subseteq [b]</code></span>。由对称性，<span class="course-math" data-tex="[b]\subseteq[a]" data-display="false"><code>[b]\subseteq[a]</code></span>。于是 <span class="course-math" data-tex="[a]=[b]" data-display="false"><code>[a]=[b]</code></span>。
 - <span class="course-math" data-tex="2\implies3" data-display="false"><code>2\implies3</code></span>：由 2，得到 <span class="course-math" data-tex="[a] \cap[b]=[a]=[b]" data-display="false"><code>[a] \cap[b]=[a]=[b]</code></span>。由自反性，<span class="course-math" data-tex="(a,a)\in R" data-display="false"><code>(a,a)\in R</code></span>，于是 <span class="course-math" data-tex="a\in [a]" data-display="false"><code>a\in [a]</code></span>。那么 <span class="course-math" data-tex="[a]\cap[b]\neq \varnothing" data-display="false"><code>[a]\cap[b]\neq \varnothing</code></span>。
@@ -76,10 +77,11 @@ excerpt: "离散数学 · Relation - 关系"
 
 **字典序（Lexicographic Ordering）：** 有两个偏序集 <span class="course-math" data-tex="(A_{1},\preceq _{1})" data-display="false"><code>(A_{1},\preceq _{1})</code></span> 和 <span class="course-math" data-tex="(A_{2},\preceq _{2})" data-display="false"><code>(A_{2},\preceq _{2})</code></span>，那么称 <span class="course-math" data-tex="A_{1}\times A_{2}" data-display="false"><code>A_{1}\times A_{2}</code></span> 上的字典序 <span class="course-math" data-tex="(a_{1},a_{2})\preceq (b_{1},b_{2})" data-display="false"><code>(a_{1},a_{2})\preceq (b_{1},b_{2})</code></span>，定义为要么 <span class="course-math" data-tex="a_{1} \prec _{1}b_{1}" data-display="false"><code>a_{1} \prec _{1}b_{1}</code></span>，要么 <span class="course-math" data-tex="a_{1}=b_{1}" data-display="false"><code>a_{1}=b_{1}</code></span> 且 <span class="course-math" data-tex="a_{2}\preceq _{2} b_{2}" data-display="false"><code>a_{2}\preceq _{2} b_{2}</code></span>。
 
-**Hasse Diagram：** 去掉偏序的有向图表示中：
+**Hasse Diagram：** 在偏序的有向图表示中：
 - 去掉由自反性得到的边，也就是自环。
 - 去掉由传递性得到的边，也就是去掉 <span class="course-math" data-tex="(x,y)" data-display="false"><code>(x,y)</code></span> 若存在 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 使得有边 <span class="course-math" data-tex="(x,z)" data-display="false"><code>(x,z)</code></span> 和 <span class="course-math" data-tex="(z,y)" data-display="false"><code>(z,y)</code></span>。
 - 去掉箭头，把箭头起始的点放在指向的点的 **下方** 来表示序。
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Set%20and%20Function%20-%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%87%BD%E6%95%B0-3.webp' | relative_url }}{% raw %}" alt="Set and Function - 集合与函数-3" width="277" height="194" loading="lazy" decoding="async">
 定义 <span class="course-math" data-tex="(S,\preceq)" data-display="false"><code>(S,\preceq)</code></span> 的 **极大/极小元（Maximal / Minimal Element） <span class="course-math" data-tex="a" data-display="false"><code>a</code></span>：**  不存在 <span class="course-math" data-tex="b\in S" data-display="false"><code>b\in S</code></span> 使得 <span class="course-math" data-tex="a\prec b" data-display="false"><code>a\prec b</code></span> / <span class="course-math" data-tex="b\prec a" data-display="false"><code>b\prec a</code></span>。
 定义 <span class="course-math" data-tex="(S,\preceq)" data-display="false"><code>(S,\preceq)</code></span> 的  **最大/最小元（Greatest / Least Element）<span class="course-math" data-tex="a" data-display="false"><code>a</code></span>：** 任意 <span class="course-math" data-tex="b\in S" data-display="false"><code>b\in S</code></span> 都有 <span class="course-math" data-tex="b\preceq a" data-display="false"><code>b\preceq a</code></span> / <span class="course-math" data-tex="a \preceq b" data-display="false"><code>a \preceq b</code></span>。
@@ -92,6 +94,7 @@ excerpt: "离散数学 · Relation - 关系"
 
 良序集上可以用归纳法（The principle of well-ordered induction）：
 - Inductive Step：对任意 <span class="course-math" data-tex="y\in S" data-display="false"><code>y\in S</code></span>，若 <span class="course-math" data-tex="P(x)" data-display="false"><code>P(x)</code></span> 对任意 <span class="course-math" data-tex="x\in S,x\prec y" data-display="false"><code>x\in S,x\prec y</code></span> 成立，则 <span class="course-math" data-tex="P(y)" data-display="false"><code>P(y)</code></span> 成立。
+
 （证明：考虑所有反例组成的集合，一定会有一个最小元，根据 I.S. 这个最小元将会成立）
 （不需要 Base Case，因为 I.S. 可以直接推出最小元成立）
 
@@ -127,9 +130,11 @@ excerpt: "离散数学 · Relation - 关系"
 表示 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 元关系的方式：
 - 用显式的列表/表格存它的元组。这就是一个关系数据库（Relational Database）。
 - 用一个从定义域到 <span class="course-math" data-tex="\{ T,F \}" data-display="false"><code>\{ T,F \}</code></span> 上的函数表示。
+
 表示二元关系的方式：
 - 零一矩阵。
 - 有向图。
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Set%20and%20Function%20-%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%87%BD%E6%95%B0-1.webp' | relative_url }}{% raw %}" alt="Set and Function - 集合与函数-1" width="504" height="149" loading="lazy" decoding="async">
 
 ## 闭包（Closures of Relations）
@@ -163,6 +168,7 @@ excerpt: "离散数学 · Relation - 关系"
 
 **引理：** 若 <span class="course-math" data-tex="\lvert A \rvert=n" data-display="false"><code>\lvert A \rvert=n</code></span>，那么，若存在一个 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> 到 <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> （<span class="course-math" data-tex="a\neq b" data-display="false"><code>a\neq b</code></span>）的路径，就会有一个长度 <span class="course-math" data-tex="\leq n-1" data-display="false"><code>\leq n-1</code></span> 的路径。
 - 证明：把路径上的所有回路删掉，那么每个顶点最多被访问一次，只有 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个顶点，最长路径就只有 <span class="course-math" data-tex="n-1" data-display="false"><code>n-1</code></span>。
+
 于是连通关系可以写成：
 <span class="course-math course-math-display" data-tex="R^{*}= \bigcup _{k=1}^{n} R^{k}" data-display="true"><code>R^{*}= \bigcup _{k=1}^{n} R^{k}</code></span>
 **定理：** <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 的传递闭包（Transitive Closure）就是它的连通关系（Connectivity Relation） <span class="course-math" data-tex="R^{*}" data-display="false"><code>R^{*}</code></span>。
@@ -179,6 +185,7 @@ excerpt: "离散数学 · Relation - 关系"
 - 那么传递闭包对应矩阵就是 <span class="course-math" data-tex="\boldsymbol{M}_{R^{*}}= \boldsymbol{M}_{R}\lor\boldsymbol{M}_{R}^{[2]}\lor \dots \lor\boldsymbol{M}_{R}^{[n]}" data-display="false"><code>\boldsymbol{M}_{R^{*}}= \boldsymbol{M}_{R}\lor\boldsymbol{M}_{R}^{[2]}\lor \dots \lor\boldsymbol{M}_{R}^{[n]}</code></span>（<span class="course-math" data-tex="\boldsymbol{M}_{R}^{[k]}" data-display="false"><code>\boldsymbol{M}_{R}^{[k]}</code></span> 是布尔矩阵乘积的 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 次幂，<span class="course-math" data-tex="\lor" data-display="false"><code>\lor</code></span> 是逐项取或）。
 - 硬算是 <span class="course-math" data-tex="\Theta(n^{4})" data-display="false"><code>\Theta(n^{4})</code></span> 的，若矩阵乘法视为 <span class="course-math" data-tex="\Theta(n^{3})" data-display="false"><code>\Theta(n^{3})</code></span>。
 - 改进的算法：Roy-Warshall（<span class="course-math" data-tex="\Theta(n^{3})" data-display="false"><code>\Theta(n^{3})</code></span>），类似于 Floyd，不断引入第 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个节点（<span class="course-math" data-tex="k=1,2, \dots n" data-display="false"><code>k=1,2, \dots n</code></span>），看能不能改善连通性（让更多的边连通），这样迭代到 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的时候就求出了中间只经过编号 <span class="course-math" data-tex="\leq k" data-display="false"><code>\leq k</code></span> 的节点的连通性。
+
 <pre class="course-pseudocode">\begin{algorithm}
 \begin{algorithmic}
   \Procedure{Roy-Warshall}{$\boldsymbol{M}_R$}
@@ -211,8 +218,10 @@ excerpt: "离散数学 · Relation - 关系"
 
 可以用 E-R 图表示关系数据库（Entity-Relationship）<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Set%20and%20Function%20-%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%87%BD%E6%95%B0-2.webp' | relative_url }}{% raw %}" alt="Set and Function - 集合与函数-2" width="502" height="450" loading="lazy" decoding="async">若 <span class="course-math" data-tex="A=A_{1}\times A_{2}\times \dots \times A_{n}" data-display="false"><code>A=A_{1}\times A_{2}\times \dots \times A_{n}</code></span> 上有一个关系 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span>，那么有一些运算符：
 - 选择（Selection Operator）：定义一个条件 <span class="course-math" data-tex="C:A\to \{ T,F \}" data-display="false"><code>C:A\to \{ T,F \}</code></span>。那么选择就是选出关系中满足这个条件的一些行：
+
 <span class="course-math course-math-display" data-tex="s_{C}(R)=\{ a\in R \mid C(a)=T \}" data-display="true"><code>s_{C}(R)=\{ a\in R \mid C(a)=T \}</code></span>
 - 投影（Projection Operator）：令一系列 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span> 到 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 之间的下标 <span class="course-math" data-tex="\{ i_{k} \}=(i_{1},i_{2}, \dots, i_{m})" data-display="false"><code>\{ i_{k} \}=(i_{1},i_{2}, \dots, i_{m})</code></span>，那么投影就是保留这些下标对应的一些列：
+
 <span class="course-math course-math-display" data-tex="P_{\{ i_{k} \}}: A\to A_{i_{1}}\times A_{i_{2}}\times \dots \times A_{i_{m}}" data-display="true"><code>P_{\{ i_{k} \}}: A\to A_{i_{1}}\times A_{i_{2}}\times \dots \times A_{i_{m}}</code></span>
 <span class="course-math course-math-display" data-tex="P_{\{ i_{k} \}}(a_{1},a_{2}, \dots, a_{n}) = (a_{i_{1}},a_{i_{2}},\dots,a_{i_{m}})" data-display="true"><code>P_{\{ i_{k} \}}(a_{1},a_{2}, \dots, a_{n}) = (a_{i_{1}},a_{i_{2}},\dots,a_{i_{m}})</code></span>
 - 合并（Join Operator）：若 <span class="course-math" data-tex="R_{1}" data-display="false"><code>R_{1}</code></span> 中有 <span class="course-math" data-tex="(A,B)" data-display="false"><code>(A,B)</code></span>，<span class="course-math" data-tex="R_{2}" data-display="false"><code>R_{2}</code></span> 中有 <span class="course-math" data-tex="(B,C)" data-display="false"><code>(B,C)</code></span>，那么合并的关系 <span class="course-math" data-tex="J(R_{1},R_{2})" data-display="false"><code>J(R_{1},R_{2})</code></span> 中就有 <span class="course-math" data-tex="(A,B,C)" data-display="false"><code>(A,B,C)</code></span>。

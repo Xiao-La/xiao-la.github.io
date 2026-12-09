@@ -5,7 +5,7 @@ course_title: "生命科学概论"
 section: ""
 status: "completed"
 created_at: "2026-03-09T10:20:36+08:00"
-updated_at: "2026-10-08T21:22:39+08:00"
+updated_at: "2026-12-09T17:16:02+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -44,9 +44,10 @@ excerpt: "生命科学概论 · Brain and Mind - 脑与心智"
   - Ion channels（离子通道）
 - Receptor potential（受体电位） *分级，叠加*
 - Action potential（动作电位） *全或无*
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Brain%20and%20Mind%20-%20%E8%84%91%E4%B8%8E%E5%BF%83%E6%99%BA-1.webp' | relative_url }}{% raw %}" alt="Brain and Mind - 脑与心智-1" width="599" height="229" loading="lazy" decoding="async">
 Sensory adaptation
-- Tonic 紧张型 - 持续持续
+- Tonic 紧张型 - 持续感受
 - Phasic 瞬变型 - 感受变化
 
 Circadian Rhythm（昼夜节律）
@@ -55,6 +56,7 @@ Circadian Rhythm（昼夜节律）
 
 Parasympathetic（副交感神经） - rest and digest function
 - acetylcholine（乙酰胆碱） - cholinergic（胆碱能）
+
 Sympathetic（交感神经） - fight or flight response
 - 节前神经元：acetylcholine（乙酰胆碱），cholinergic（胆碱能）。
 - 多数节后神经元：norepinephrine（去甲肾上腺素），adrenergic（肾上腺素能）；汗腺等例外使用乙酰胆碱。

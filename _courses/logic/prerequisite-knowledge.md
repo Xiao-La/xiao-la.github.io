@@ -5,7 +5,7 @@ course_title: "数理逻辑导论"
 section: ""
 status: "completed"
 created_at: "2026-02-25T10:20:41+08:00"
-updated_at: "2026-10-09T16:13:40+08:00"
+updated_at: "2026-12-09T17:16:02+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -26,6 +26,7 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 可以用集合的外延（Extension）和内涵（Intension）定义一个集合。
  - 外延：列出所有元素。
  - 内涵：用某种共性：<span class="course-math" data-tex="\{x\mid \varphi(x)\}" data-display="false"><code>\{x\mid \varphi(x)\}</code></span>。
+
 子集（Subset）和真子集（Proper Subset）的定义与以往相同。
 
 幂集（Power Set）：
@@ -76,6 +77,7 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 - 自反（Reflexive）：<span class="course-math" data-tex="\forall x \in A, xRx" data-display="false"><code>\forall x \in A, xRx</code></span>。
 - 对称（Symmetric）： <span class="course-math" data-tex="\forall x,y \in A, xRy\implies yRx" data-display="false"><code>\forall x,y \in A, xRy\implies yRx</code></span>。
 - 传递（Transitive）：<span class="course-math" data-tex="\forall x,y,z \in A, xRy, yRz \implies xRz" data-display="false"><code>\forall x,y,z \in A, xRy, yRz \implies xRz</code></span>。
+
 则称 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 是 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 上的一个等价关系。
 
 
@@ -120,11 +122,13 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 一元函数可以定义为一个二元关系 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span>：
 - <span class="course-math" data-tex="\forall x \in X, \exists y \in Y, s.t. xRy" data-display="false"><code>\forall x \in X, \exists y \in Y, s.t. xRy</code></span>。
 - <span class="course-math" data-tex="y,z \in Y , xRy, xRz \implies y=z" data-display="false"><code>y,z \in Y , xRy, xRz \implies y=z</code></span>
+
 记号：
 <span class="course-math course-math-display" data-tex="f: A\to B" data-display="true"><code>f: A\to B</code></span>
 - 定义域（Domain）为 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>。
 - 陪域/上域（Codomain）为 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> ，是所有可能的取值。
 - 值域（Range）为实际取到的值，是 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 的子集。
+
 若 <span class="course-math" data-tex="\langle x,y \rangle \in f" data-display="false"><code>\langle x,y \rangle \in f</code></span>，通常记 <span class="course-math" data-tex="f(x)=y" data-display="false"><code>f(x)=y</code></span>。
 自然也有 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 元函数（n-ary function）：
 <span class="course-math course-math-display" data-tex="f:A_{1}\times A_{2}\times\dots \times A_{n}\to B" data-display="true"><code>f:A_{1}\times A_{2}\times\dots \times A_{n}\to B</code></span>
@@ -141,11 +145,12 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 {: #section-10 }
 
 
-- 归纳定义（Inductive Definiton）。例如定义 <span class="course-math" data-tex="\mathbb{N}" data-display="false"><code>\mathbb{N}</code></span>：<span class="course-math" data-tex="0\in \mathbb{N}" data-display="false"><code>0\in \mathbb{N}</code></span>，且 <span class="course-math" data-tex="n \in \mathbb{N}\implies n+1 \in \mathbb{N}" data-display="false"><code>n \in \mathbb{N}\implies n+1 \in \mathbb{N}</code></span>，且只有前两个规则产生的元素才属于 <span class="course-math" data-tex="\mathbb{N}" data-display="false"><code>\mathbb{N}</code></span>。
+- 归纳定义（Inductive Definition）。例如定义 <span class="course-math" data-tex="\mathbb{N}" data-display="false"><code>\mathbb{N}</code></span>：<span class="course-math" data-tex="0\in \mathbb{N}" data-display="false"><code>0\in \mathbb{N}</code></span>，且 <span class="course-math" data-tex="n \in \mathbb{N}\implies n+1 \in \mathbb{N}" data-display="false"><code>n \in \mathbb{N}\implies n+1 \in \mathbb{N}</code></span>，且只有前两个规则产生的元素才属于 <span class="course-math" data-tex="\mathbb{N}" data-display="false"><code>\mathbb{N}</code></span>。
 - 归纳证明（Proof by Induction）。若要证明 <span class="course-math" data-tex="P(x) \forall x" data-display="false"><code>P(x) \forall x</code></span>：
   - 先证明 <span class="course-math" data-tex="P(n_{0})" data-display="false"><code>P(n_{0})</code></span> 成立（Base case）。
   - 归纳假设：对任意 <span class="course-math" data-tex="k\geq n_0" data-display="false"><code>k\geq n_0</code></span>，假设 <span class="course-math" data-tex="P(k)" data-display="false"><code>P(k)</code></span> 成立。
   - 归纳：证明 <span class="course-math" data-tex="P(k+1)" data-display="false"><code>P(k+1)</code></span> 成立。
 - 递归定义（Recursive Definition）：
+
 <span class="course-math course-math-display" data-tex="\begin{cases}&#10;f(0)=g(0) \\&#10;f(n&#x27;)=h(f(n))&#10;\end{cases}" data-display="true"><code>\begin{cases}&#10;f(0)=g(0) \\&#10;f(n&#x27;)=h(f(n))&#10;\end{cases}</code></span>
 {% endraw %}

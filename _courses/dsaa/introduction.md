@@ -5,7 +5,7 @@ course_title: "数据结构与算法分析"
 section: ""
 status: "updating"
 created_at: "2026-09-08T16:23:16+08:00"
-updated_at: "2026-11-15T12:52:35+08:00"
+updated_at: "2026-12-09T17:12:05+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -24,9 +24,11 @@ excerpt: "数据结构与算法分析 · Introduction"
 
 定义：一个良定义的计算步骤，接受输入（input）并产生输出（output）
 - 用于解决计算问题（Computational problem）
+
 例如：排序问题 (Sorting Problems)
 - 输入： 一个包含 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个数字的序列
 - 输出：一个输入序列的排列，使得这些数呈升序。
+
 一个具体的输入叫做实例（instance）。
 算法应能解决所有可能的实例。
 
@@ -42,6 +44,7 @@ excerpt: "数据结构与算法分析 · Introduction"
 - 逻辑运算，移位，比较
 - 数据的移动：变量赋值
 - 控制：循环，子进程/方法的调用
+
 假设所有的操作都消耗相同的时间。
 算法的运行时间（Runtime）取决于初等操作的次数。
 
@@ -75,8 +78,9 @@ excerpt: "数据结构与算法分析 · Introduction"
 
 Proof by loop invariant （通过循环不变量证明）
 - 循环不变量：在循环的过程中，一个永远正确的陈述，可以反映算法的进度。
-- 类似与数学归纳法，我们先说明这个循环不变量在初始时是正确的（Initialisation），再说明 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 次迭代中正确可推第 <span class="course-math" data-tex="i+1" data-display="false"><code>i+1</code></span> 次迭代中正确（Maintenance），最后说明算法结束时这个循环不变量可以推出算法正确（Termination）
+- 类似于数学归纳法，我们先说明这个循环不变量在初始时是正确的（Initialisation），再说明 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 次迭代中正确可推第 <span class="course-math" data-tex="i+1" data-display="false"><code>i+1</code></span> 次迭代中正确（Maintenance），最后说明算法结束时这个循环不变量可以推出算法正确（Termination）
 - 例如，对于插入排序，循环不变量可以是：
+
 >  在每次迭代开始时，子数组 <span class="course-math" data-tex="A[1\dots j-1]" data-display="false"><code>A[1\dots j-1]</code></span> 包含了原数组 <span class="course-math" data-tex="A[1\dots j-1]" data-display="false"><code>A[1\dots j-1]</code></span> 的所有元素，且是排好序的。
 - 通过说明 Initialisation, Maintenance, Termination 即可证明。
 
@@ -222,8 +226,10 @@ A design paradigms: Divide-and-conquer.
 有三种方式：
 - Substitution Method：先猜测一个解，再结合定义，用归纳法证明。
 - Recursion Tree：用于猜测解，以及若画的严格的时候也可以直接证明解。
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Introduction-6.webp' | relative_url }}{% raw %}" alt="Introduction-6" width="474" height="341" loading="lazy" decoding="async">
 - Master Theorem：对于形式
+
 <span class="course-math course-math-display" data-tex="T(n)=aT(n / b) + f(n)" data-display="true"><code>T(n)=aT(n / b) + f(n)</code></span>
 其中 <span class="course-math" data-tex="a\geq 1, b&gt;1" data-display="false"><code>a\geq 1, b&gt;1</code></span>。
 我们称 <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 为 driving function（表示 divide 和 combine 的代价），而 <span class="course-math" data-tex="T(n)" data-display="false"><code>T(n)</code></span> 称为 master recurrence（表示我们分成 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> 个子问题，每个需要 <span class="course-math" data-tex="T(n / b)" data-display="false"><code>T(n / b)</code></span> 的时间解决）。另外称 <span class="course-math" data-tex="n^{\log_{b}a}" data-display="false"><code>n^{\log_{b}a}</code></span> 为 watershed function。
@@ -231,6 +237,7 @@ A design paradigms: Divide-and-conquer.
 1. If there exists a constant <span class="course-math" data-tex="\epsilon&gt;0" data-display="false"><code>\epsilon&gt;0</code></span> such that <span class="course-math" data-tex="f(n)=O(n^{\log_{b}a-\epsilon})" data-display="false"><code>f(n)=O(n^{\log_{b}a-\epsilon})</code></span>, then <span class="course-math" data-tex="T(n)=\Theta(n^{\log_{b}a})" data-display="false"><code>T(n)=\Theta(n^{\log_{b}a})</code></span>.
 2. If there exists a constant <span class="course-math" data-tex="k\geq 0" data-display="false"><code>k\geq 0</code></span> such that <span class="course-math" data-tex="f(n)=\Theta(n^{\log_{b}a}\lg^{k}n)" data-display="false"><code>f(n)=\Theta(n^{\log_{b}a}\lg^{k}n)</code></span>, then <span class="course-math" data-tex="T(n)=\Theta(n^{\log_{b}a}\lg^{k+1}n)" data-display="false"><code>T(n)=\Theta(n^{\log_{b}a}\lg^{k+1}n)</code></span>.
 3. If there exists a constant <span class="course-math" data-tex="\epsilon&gt;0" data-display="false"><code>\epsilon&gt;0</code></span> such that <span class="course-math" data-tex="f(n)=\Omega(n^{\log_{b}a+\epsilon})" data-display="false"><code>f(n)=\Omega(n^{\log_{b}a+\epsilon})</code></span>, and if <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> additionally satisfies the ***regularity condition*** <span class="course-math" data-tex="af(n/b)\leq cf(n)" data-display="false"><code>af(n/b)\leq cf(n)</code></span> for some constant <span class="course-math" data-tex="c&lt;1" data-display="false"><code>c&lt;1</code></span> and all sufficiently large <span class="course-math" data-tex="n" data-display="false"><code>n</code></span>, then <span class="course-math" data-tex="T(n)=\Theta(f(n))" data-display="false"><code>T(n)=\Theta(f(n))</code></span>.
+
 三种情况分别为：
 - <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 相比于 watershed 来说小一个多项式的量级（慢  <span class="course-math" data-tex="\Theta(n^{\varepsilon})" data-display="false"><code>\Theta(n^{\varepsilon})</code></span>）。
 - <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 和 watershed 差不多量级（差的只是 <span class="course-math" data-tex="\log^kn" data-display="false"><code>\log^kn</code></span> 的量级）。

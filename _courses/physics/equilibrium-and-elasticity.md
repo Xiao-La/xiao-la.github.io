@@ -25,6 +25,7 @@ excerpt: "大学物理（上）/（下） · Equilibrium and Elasticity - 平衡
 **平衡（equilibrium）** 状态需要运动状态不变，故而它的条件：
 1. 线动量为常数：<span class="course-math" data-tex="F_{\mathrm{net}}=\frac{\mathrm{d}p}{\mathrm{d}t}=0" data-display="false"><code>F_{\mathrm{net}}=\frac{\mathrm{d}p}{\mathrm{d}t}=0</code></span>。
 2. 角动量为常数：<span class="course-math" data-tex="\tau_{\mathrm{net}}=\frac{\mathrm{d}\mathscr{l}}{\mathrm{d}t}=0" data-display="false"><code>\tau_{\mathrm{net}}=\frac{\mathrm{d}\mathscr{l}}{\mathrm{d}t}=0</code></span>（需对任意参考点都成立）。
+
 进一步的，静态平衡（Static Equilibrium）需要 <span class="course-math" data-tex="p=0, \mathscr{l}=0" data-display="false"><code>p=0, \mathscr{l}=0</code></span>。
 
 *对于合力矩为 0，理论上根据参考点的不同，可列无数个方程；但最多有多少个方程相互独立，取决于系统的自由度。*

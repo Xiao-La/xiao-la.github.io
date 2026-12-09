@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-03-11T16:31:38+08:00"
-updated_at: "2026-10-09T17:19:46+08:00"
+updated_at: "2026-12-09T17:12:05+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -155,7 +155,7 @@ excerpt: "线性代数 · The Properties of Matrices - 矩阵的性质"
 
 >  零向量与任何向量线性相关。
 >  行阶梯矩阵的非零行之间是线性无关的。
->  在 <span class="course-math" data-tex="\mathbb{R}^{2}" data-display="false"><code>\mathbb{R}^{2}</code></span> 中，两个向量线性相关说明它们同一条直线上，三个向量之间一定是线性相关的。
+>  在 <span class="course-math" data-tex="\mathbb{R}^{2}" data-display="false"><code>\mathbb{R}^{2}</code></span> 中，两个向量线性相关说明它们在同一条直线上，三个向量之间一定是线性相关的。
 >  在 <span class="course-math" data-tex="\mathbb{R}^m" data-display="false"><code>\mathbb{R}^m</code></span> 中，任何 <span class="course-math" data-tex="n(n&gt;m)" data-display="false"><code>n(n&gt;m)</code></span> 个向量必然线性相关。
 
 

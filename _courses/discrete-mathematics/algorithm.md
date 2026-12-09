@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-09-30T19:28:05+08:00"
-updated_at: "2026-11-13T20:14:57+08:00"
+updated_at: "2026-12-09T17:09:28+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -104,6 +104,7 @@ NP 是 nondeterministic polynomial-time。（另一种定义：能在 nondetermi
 - 这里的 yes-input 就是合数。
 - 证书：一个整数 <span class="course-math" data-tex="a(1&lt;a&lt;n)" data-display="false"><code>a(1&lt;a&lt;n)</code></span>，使得 <span class="course-math" data-tex="a\mid n" data-display="false"><code>a\mid n</code></span>。
 - 给定一个 yes-input，我们用这个证书（整数 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span>）可以在 <span class="course-math" data-tex="O((\log _{2}n)^{2})" data-display="false"><code>O((\log _{2}n)^{2})</code></span> 内检查它确实是 yes-input。因此它是属于 NP 的。
+
 DKnapsack 也属于 NP。验证一个子集，只需要求和即可。
 
 
@@ -116,7 +117,7 @@ DKnapsack 也属于 NP。验证一个子集，只需要求和即可。
 **例如，** Q：乘两个正数，Q'：加两个数，那么 Q 可以被归约为 Q'，通过一个对数变换：
 <span class="course-math course-math-display" data-tex="xy=\exp(\log x+\log y)" data-display="true"><code>xy=\exp(\log x+\log y)</code></span>
 
-**多项式时间归约（Polynomial-Time Reduction）**： 设有问题 <span class="course-math" data-tex="L_{1},L_{2}" data-display="false"><code>L_{1},L_{2}</code></span>，那么 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个多项式时间归约，是一个可在多项式时间内计算的变换 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span>，使得 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 把 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 的任一 yes-input 映射到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个 yes-input，把 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 的任一 no-input 映射到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个 no-input，
+**多项式时间归约（Polynomial-Time Reduction）**： 设有问题 <span class="course-math" data-tex="L_{1},L_{2}" data-display="false"><code>L_{1},L_{2}</code></span>，那么 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个多项式时间归约，是一个可在多项式时间内计算的变换 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span>，使得 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 把 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 的任一 yes-input 映射到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个 yes-input，把 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 的任一 no-input 映射到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个 no-input。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Algorithm%20-%20%E7%AE%97%E6%B3%95-1.webp' | relative_url }}{% raw %}" alt="Algorithm - 算法-1" width="413" height="207" loading="lazy" decoding="async">
 记作：
 <span class="course-math course-math-display" data-tex="L_{1}\leq_{{P}}L_{2}" data-display="true"><code>L_{1}\leq_{{P}}L_{2}</code></span>
@@ -136,11 +137,13 @@ DKnapsack 也属于 NP。验证一个子集，只需要求和即可。
 **Class NPC** 包含了所有符合下列条件的问题 <span class="course-math" data-tex="L" data-display="false"><code>L</code></span>：
 - <span class="course-math" data-tex="L\in \mathrm{NP}" data-display="false"><code>L\in \mathrm{NP}</code></span>
 - <span class="course-math" data-tex="\forall L&#x27; \in \mathrm{NP}, L&#x27;\leq _{P}L" data-display="false"><code>\forall L&#x27; \in \mathrm{NP}, L&#x27;\leq _{P}L</code></span>
+
 直观来说这代表 NPC 中包含了 NP 中最难的问题。
 
 定理：对某个 <span class="course-math" data-tex="L\in\text{NPC}" data-display="false"><code>L\in\text{NPC}</code></span>：
 - 若 <span class="course-math" data-tex="L \in \mathrm{P}" data-display="false"><code>L \in \mathrm{P}</code></span>，则 <span class="course-math" data-tex="\mathrm{NP}=\mathrm{P}" data-display="false"><code>\mathrm{NP}=\mathrm{P}</code></span>。
 - 若 <span class="course-math" data-tex="L \notin \mathrm{P}" data-display="false"><code>L \notin \mathrm{P}</code></span>，则 <span class="course-math" data-tex="\mathrm{NP}\neq{}\mathrm{P}" data-display="false"><code>\mathrm{NP}\neq{}\mathrm{P}</code></span>。且所有 NPC 里的问题也都不属于 P。
+
 那么，要么所有 NPC 问题都在多项式时间内可解，要么所有 NPC 问题都在多项式时间内不可解。
 
 假如 <span class="course-math" data-tex="\mathrm{P}\neq{}\mathrm{NP}" data-display="false"><code>\mathrm{P}\neq{}\mathrm{NP}</code></span>，那么可以画这样一个集合关系图：

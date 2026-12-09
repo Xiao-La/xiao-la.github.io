@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2025-12-10T17:22:32+08:00"
-updated_at: "2026-10-09T17:19:46+08:00"
+updated_at: "2026-12-09T17:12:05+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -34,7 +34,7 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 
 <span class="course-math" data-tex="n\times m" data-display="false"><code>n\times m</code></span> 和 <span class="course-math" data-tex="m \times p" data-display="false"><code>m \times p</code></span> 的矩阵可以相乘得到一个 <span class="course-math" data-tex="n\times p" data-display="false"><code>n\times p</code></span> 的矩阵，矩阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 和矩阵 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 相乘，得到矩阵 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 中的第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 行第 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 列的数为
 <span class="course-math course-math-display" data-tex="c_{ij}=\sum_{k}a_{ik}b_{kj}" data-display="true"><code>c_{ij}=\sum_{k}a_{ik}b_{kj}</code></span>
-有几种视角来解释矩阵乘法；
+有几种视角来解释矩阵乘法：
 1. 新矩阵中，第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 行第 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 列的数由 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 行与 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 的第 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 列做向量点乘得到。
 2. 新矩阵的列由 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的列组合而来。
    >  <span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;a&amp;b \\&#10;c&amp;d \\&#10;e&amp;f&#10;\end{bmatrix}&#10;\begin{bmatrix}&#10;x&amp;y \\&#10;z&amp;l&#10;\end{bmatrix}&#10;\text{的第1列为：}x\begin{bmatrix}&#10;a \\&#10;c \\&#10;e&#10;\end{bmatrix}&#10;+z \begin{bmatrix}&#10;b \\&#10;d \\&#10;f&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;a&amp;b \\&#10;c&amp;d \\&#10;e&amp;f&#10;\end{bmatrix}&#10;\begin{bmatrix}&#10;x&amp;y \\&#10;z&amp;l&#10;\end{bmatrix}&#10;\text{的第1列为：}x\begin{bmatrix}&#10;a \\&#10;c \\&#10;e&#10;\end{bmatrix}&#10;+z \begin{bmatrix}&#10;b \\&#10;d \\&#10;f&#10;\end{bmatrix}</code></span>
@@ -44,6 +44,7 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 矩阵乘法满足：
 1. 结合律（Associative Law）：<span class="course-math" data-tex="(AB)C=A(BC)" data-display="false"><code>(AB)C=A(BC)</code></span>。
 2. 分配律（Distributive Law）：<span class="course-math" data-tex="(A+B)C=AC+BC" data-display="false"><code>(A+B)C=AC+BC</code></span>。
+
 但不满足交换律（Commutative Law）：<span class="course-math" data-tex="AB" data-display="false"><code>AB</code></span> 与 <span class="course-math" data-tex="BA" data-display="false"><code>BA</code></span> 不一定相等。
 
 方矩阵的幂： <span class="course-math" data-tex="A^0=I_{n}, A^k=A^{k-1}A" data-display="false"><code>A^0=I_{n}, A^k=A^{k-1}A</code></span>。
@@ -60,6 +61,7 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 - 可交换两行的置换矩阵。
 - 将 <span class="course-math" data-tex="I_{n}" data-display="false"><code>I_{n}</code></span> 中的 <span class="course-math" data-tex="(i,j)" data-display="false"><code>(i,j)</code></span> 位置（<span class="course-math" data-tex="i\neq j" data-display="false"><code>i\neq j</code></span>）替换为 <span class="course-math" data-tex="l" data-display="false"><code>l</code></span> 得到的矩阵。用它左乘另一个矩阵，可以把该矩阵的第 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 行乘以 <span class="course-math" data-tex="l" data-display="false"><code>l</code></span> 加到第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 行上去。
 - 将单位矩阵中第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 行的 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span> 替换为 <span class="course-math" data-tex="k\neq 0" data-display="false"><code>k\neq 0</code></span> 得到的矩阵。用它左乘以另一个矩阵，可以把该矩阵的第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 行乘以 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span>。
+
 >  【左行右列】以上如果换成右乘这些变换矩阵，会变成初等列变换。
 
 
@@ -117,6 +119,7 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 <span class="course-math course-math-display" data-tex="A=LU" data-display="true"><code>A=LU</code></span>
 其中 <span class="course-math" data-tex="L" data-display="false"><code>L</code></span> 是下三角矩阵（Lower triangle matrix），对角元素为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。高斯消元的乘子（Multiplier）记录在对角线（Diagonal）的下方。
 - <span class="course-math" data-tex="l_{ij}" data-display="false"><code>l_{ij}</code></span> 表示高斯消元中的步骤：<span class="course-math" data-tex="E_{i} \leftarrow E_{i}-l_{ij}E_{j}" data-display="false"><code>E_{i} \leftarrow E_{i}-l_{ij}E_{j}</code></span>。
+
 <span class="course-math" data-tex="U" data-display="false"><code>U</code></span> 是上三角矩阵，对角元素为主元。
 
 >  若发现高斯消元中需要进行交换两行的操作，则引入 <span class="course-math" data-tex="A&#x27;=PA" data-display="false"><code>A&#x27;=PA</code></span>，然后再对 <span class="course-math" data-tex="A&#x27;" data-display="false"><code>A&#x27;</code></span> 进行高斯消元。一般的，有：

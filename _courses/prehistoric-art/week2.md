@@ -61,8 +61,10 @@ Academic journals. (specific topics)
 - Impact Factor (IF)
 - Higher citation, higher IF is more prestigious
 - Most prestigious : **Cell, Science, Nature** (IF 45.1, 47.3, 56.1)
+
 "Predatory journals"
 - Not real peer-reviewed journals.
+
 Peer-review process
 - Preprint online
 - May take multiple years

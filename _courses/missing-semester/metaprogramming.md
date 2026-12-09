@@ -34,6 +34,7 @@ excerpt: "MIT Missing Semester · Metaprogramming - 元编程"
 1. MAJOR version：不兼容的 API 修改。
 2. MINOR version：向下兼容的功能性新增。
 3. PATCH version：向下兼容的问题修正。
+
 依赖遵守语义化版本时，主版本相同且版本不低于所需版本，公共 API 应保持兼容（主版本为 0 时不作此保证）。
 
 ## 持续集成系统

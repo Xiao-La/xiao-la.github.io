@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-10-12T15:33:52+08:00"
-updated_at: "2026-12-08T11:55:32+08:00"
+updated_at: "2026-12-09T17:09:28+08:00"
 reference: false
 order: 4
 layout: "course"
@@ -32,6 +32,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 - <span class="course-math" data-tex="a\mid b,a\mid c\to{}a\mid (b+c)" data-display="false"><code>a\mid b,a\mid c\to{}a\mid (b+c)</code></span>
 - <span class="course-math" data-tex="a\mid b\to a\mid bc" data-display="false"><code>a\mid b\to a\mid bc</code></span>
 - <span class="course-math" data-tex="a\mid b,b\mid c\to{}a\mid c" data-display="false"><code>a\mid b,b\mid c\to{}a\mid c</code></span>
+
 结合这些性质，推出：
 <span class="course-math course-math-display" data-tex="a\mid b,a\mid c\to{}a\mid mb+nc" data-display="true"><code>a\mid b,a\mid c\to{}a\mid mb+nc</code></span>
 （整除两个数，那么也整除它们的线性组合）
@@ -65,7 +66,8 @@ excerpt: "离散数学 · Number Theory - 数论"
 <span class="course-math course-math-display" data-tex="n=(a_{k}a_{k-1}\dots a_{0})_{b}" data-display="true"><code>n=(a_{k}a_{k-1}\dots a_{0})_{b}</code></span>
 - 从其他进制转 <span class="course-math" data-tex="10" data-display="false"><code>10</code></span> 进制，只需根据定义计算即可。
 - 在 <span class="course-math" data-tex="2,8,16" data-display="false"><code>2,8,16</code></span> 进制内互转，只需要 grouping：
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Number%20Theory%20-%20%E6%95%B0%E8%AE%BA-1.webp' | relative_url }}{% raw %}" alt="Number Theory - 数论-1" width="400" height="95" loading="lazy" decoding="async">
+
+<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;&amp;(101011111)_{2}=(\underline{101}\,\overline{011}\,\underline{111})_{2}=(537)_{8} \\&#10;&amp;(7016)_{8}=(\underline{111}\,\overline{000}\,\underline{001}\,\overline{110})_{2}=(\underline{1110}\,\overline{0000}\,\underline{1110})_{2}=(E0E)_{16}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;&amp;(101011111)_{2}=(\underline{101}\,\overline{011}\,\underline{111})_{2}=(537)_{8} \\&#10;&amp;(7016)_{8}=(\underline{111}\,\overline{000}\,\underline{001}\,\overline{110})_{2}=(\underline{1110}\,\overline{0000}\,\underline{1110})_{2}=(E0E)_{16}&#10;\end{aligned}</code></span>
 由于：
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;n&amp;=a_{k}b^{k}+a_{k-1}b^{k-1}+\dots+a_{2}b^{2}+a_{1}b+a_{0} \\&#10;&amp;=b(a_{k}b^{k-1}+a_{k-1}b^{k-2}+\dots+a_{2}b+a_{1})+a_{0} \\&#10;&amp;=b(b(a_{k}b^{k-2}+a_{k-1}b^{k-3}+\dots+a_{2})+a_{1})+a_{0} \\&#10;&amp;=\dots&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;n&amp;=a_{k}b^{k}+a_{k-1}b^{k-1}+\dots+a_{2}b^{2}+a_{1}b+a_{0} \\&#10;&amp;=b(a_{k}b^{k-1}+a_{k-1}b^{k-2}+\dots+a_{2}b+a_{1})+a_{0} \\&#10;&amp;=b(b(a_{k}b^{k-2}+a_{k-1}b^{k-3}+\dots+a_{2})+a_{1})+a_{0} \\&#10;&amp;=\dots&#10;\end{aligned}</code></span>
 那么要从 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 构造它的 base-<span class="course-math" data-tex="b" data-display="false"><code>b</code></span> 展开，就相当于不停去除以 <span class="course-math" data-tex="b" data-display="false"><code>b</code></span>，取余数，就得到了 <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> 进制下的低位到高位。
@@ -247,8 +249,10 @@ excerpt: "离散数学 · Number Theory - 数论"
 - 若 <span class="course-math" data-tex="r_{i+1}\leq \frac{1}{2}r_{i}" data-display="false"><code>r_{i+1}\leq \frac{1}{2}r_{i}</code></span>，那么直接得到 <span class="course-math" data-tex="r_{i+2}&lt;r_{i+1}\leq \frac{1}{2}r_{i}" data-display="false"><code>r_{i+2}&lt;r_{i+1}\leq \frac{1}{2}r_{i}</code></span>。
 - 若 <span class="course-math" data-tex="r_{i+1}&gt; \frac{1}{2} r_{i}" data-display="false"><code>r_{i+1}&gt; \frac{1}{2} r_{i}</code></span>，那么得到 <span class="course-math" data-tex="r_{i+2}=r_{i}\bmod r_{i+1}=r_{i}-r_{i+1}&lt; \frac{1}{2}r_{i}" data-display="false"><code>r_{i+2}=r_{i}\bmod r_{i+1}=r_{i}-r_{i+1}&lt; \frac{1}{2}r_{i}</code></span>.
 - 最后 <span class="course-math" data-tex="r_{n}\geq1" data-display="false"><code>r_{n}\geq1</code></span>，于是：
+
 <span class="course-math course-math-display" data-tex="b=r_{1}&gt;2r_{3}&gt;2^{2}r_{5}&gt; \dots&gt; 2^{i}r_{2i+1} &gt; \dots &gt; 2^{(n-1)/2} r_{n}\geq 2^{(n-1) / 2}" data-display="true"><code>b=r_{1}&gt;2r_{3}&gt;2^{2}r_{5}&gt; \dots&gt; 2^{i}r_{2i+1} &gt; \dots &gt; 2^{(n-1)/2} r_{n}\geq 2^{(n-1) / 2}</code></span>
 - 于是 <span class="course-math" data-tex="\frac{n-1}{2}\leq \log(b)" data-display="false"><code>\frac{n-1}{2}\leq \log(b)</code></span>，有 <span class="course-math" data-tex="n=O(\log b)" data-display="false"><code>n=O(\log b)</code></span>。
+
 另一种证明方法：注意到
 <span class="course-math course-math-display" data-tex="q_{1},q_{2}, \dots, q _{n-1}\geq1, \quad q _{n} \geq2" data-display="true"><code>q_{1},q_{2}, \dots, q _{n-1}\geq1, \quad q _{n} \geq2</code></span>
 那么
@@ -307,7 +311,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 - 陈景润（1973, 1+2）：充分大的偶数可以写成（1 个素数）+（1 个素数或 2 个素数的积）。用筛法（Sieve Method）做的最好的成果。
 
 **孪生素数猜想（Twin-prime Conjecture）：** 有无穷多组孪生素数（在无穷远处也有孪生素数）。
-- 张益唐：无穷远处素数之间的距离是有界的。
+- 张益唐：有无穷多对相邻素数的距离小于某个常数（7000 万）。
 
 
 ## 线性同余式
@@ -327,7 +331,8 @@ excerpt: "离散数学 · Number Theory - 数论"
 进一步，若 <span class="course-math" data-tex="a,m" data-display="false"><code>a,m</code></span> 互素，那么这个存在的逆，模 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 是**唯一的**。
 **证明：**
 - 由裴蜀定理：
-<span class="course-math course-math-display" data-tex="\gcd(a,m)=1=sa+tm\implies sa=1-tm=1\pmod{m}\implies \overline{a}=s" data-display="true"><code>\gcd(a,m)=1=sa+tm\implies sa=1-tm=1\pmod{m}\implies \overline{a}=s</code></span>
+
+<span class="course-math course-math-display" data-tex="\gcd(a,m)=1=sa+tm\implies sa=1-tm\equiv1\pmod{m}\implies \overline{a}=s" data-display="true"><code>\gcd(a,m)=1=sa+tm\implies sa=1-tm\equiv1\pmod{m}\implies \overline{a}=s</code></span>
 - 唯一性：假设不唯一，也就是说存在 <span class="course-math" data-tex="a_{1}\not\equiv a_{2}\pmod{m}" data-display="false"><code>a_{1}\not\equiv a_{2}\pmod{m}</code></span> 使得 <span class="course-math" data-tex="a_{1}a\equiv a_{2}a\equiv 1\pmod{m}" data-display="false"><code>a_{1}a\equiv a_{2}a\equiv 1\pmod{m}</code></span>。那么有 <span class="course-math" data-tex="m\mid(a_{1}-a_{2})a\implies m\mid a_{1}-a_{2}" data-display="false"><code>m\mid(a_{1}-a_{2})a\implies m\mid a_{1}-a_{2}</code></span>。那么就有 <span class="course-math" data-tex="a_{1}\equiv a_{2}\pmod{m}" data-display="false"><code>a_{1}\equiv a_{2}\pmod{m}</code></span>，矛盾。
 
 当模逆存在时（<span class="course-math" data-tex="\gcd(a,m)=1" data-display="false"><code>\gcd(a,m)=1</code></span>），求解线性同余式，只需要找到 <span class="course-math" data-tex="\overline{a}=s" data-display="false"><code>\overline{a}=s</code></span>，其中 <span class="course-math" data-tex="1=sa+tm" data-display="false"><code>1=sa+tm</code></span>。
@@ -352,10 +357,13 @@ excerpt: "离散数学 · Number Theory - 数论"
 有模 <span class="course-math" data-tex="m=m_{1}m_{2}\dots m_{n}" data-display="false"><code>m=m_{1}m_{2}\dots m_{n}</code></span> 意义上的唯一解。
 **证明。**
 - 令 <span class="course-math" data-tex="M_{k}=m / m_{k}" data-display="false"><code>M_{k}=m / m_{k}</code></span>，那么有 <span class="course-math" data-tex="\gcd(M_{k},m_{k})=1" data-display="false"><code>\gcd(M_{k},m_{k})=1</code></span>。那么存在一个 <span class="course-math" data-tex="y_{k}" data-display="false"><code>y_{k}</code></span> 是 <span class="course-math" data-tex="M_{k}" data-display="false"><code>M_{k}</code></span> 模 <span class="course-math" data-tex="m_{k}" data-display="false"><code>m_{k}</code></span> 的逆，也就是
+
 <span class="course-math course-math-display" data-tex="M_{k}y_{k}\equiv1\pmod{m_{k}}" data-display="true"><code>M_{k}y_{k}\equiv1\pmod{m_{k}}</code></span>
 - 构造
+
 <span class="course-math course-math-display" data-tex="x=\sum _{i=1}^{n}a_{i}M_{i}y_{i}" data-display="true"><code>x=\sum _{i=1}^{n}a_{i}M_{i}y_{i}</code></span>
 - 那么 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 满足线性方程组，因为：
+
 <span class="course-math course-math-display" data-tex="x\equiv a_{j}M_{j}y_{j}\equiv a_{j}\pmod{m_{j}}" data-display="true"><code>x\equiv a_{j}M_{j}y_{j}\equiv a_{j}\pmod{m_{j}}</code></span>
 **唯一性。** 可以证明这个解是唯一的。
 
@@ -365,13 +373,13 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 若模数不互素：拆。例如方程组 <span class="course-math" data-tex="x\equiv8\pmod{15}, x\equiv2\pmod{21}" data-display="false"><code>x\equiv8\pmod{15}, x\equiv2\pmod{21}</code></span>，模数不互素，那么可以拆：
 - 把 <span class="course-math" data-tex="x\equiv8 \pmod{15}" data-display="false"><code>x\equiv8 \pmod{15}</code></span> 写成 <span class="course-math" data-tex="x=15k+8" data-display="false"><code>x=15k+8</code></span>，那么可以拆 <span class="course-math" data-tex="x\equiv2 \pmod{3}" data-display="false"><code>x\equiv2 \pmod{3}</code></span>，<span class="course-math" data-tex="x\equiv3\pmod{5}" data-display="false"><code>x\equiv3\pmod{5}</code></span> 两个方程。
-- 另一个方程也类似，
+- 另一个方程也类似。
 
 ## 费马小定理
 {: #section-12 }
 
 
-**费马小定理（Fermat’s little theorem）**：若 <span class="course-math" data-tex="p\not\mid x" data-display="false"><code>p\not\mid x</code></span>，有
+**费马小定理（Fermat’s little theorem）**：若 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 是素数且 <span class="course-math" data-tex="p\not\mid x" data-display="false"><code>p\not\mid x</code></span>，有
 <span class="course-math course-math-display" data-tex="x^{p-1}\equiv1 \pmod{p}" data-display="true"><code>x^{p-1}\equiv1 \pmod{p}</code></span>
 证明：只需证明：
 <span class="course-math course-math-display" data-tex="\{ 1,2, \dots, p-1 \}=\{ x,2x, \dots , (p-1)x\quad\pmod{p} \}" data-display="true"><code>\{ 1,2, \dots, p-1 \}=\{ x,2x, \dots , (p-1)x\quad\pmod{p} \}</code></span>

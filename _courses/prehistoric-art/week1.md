@@ -5,7 +5,7 @@ course_title: "旧石器艺术与符号"
 section: ""
 status: "updating"
 created_at: "2026-09-09T10:24:19+08:00"
-updated_at: "2026-10-13T12:13:22+08:00"
+updated_at: "2026-12-09T17:16:02+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -22,7 +22,7 @@ Culture: “patterns of learned behaviour and ideas that humans acquire as membe
 - Culture knowledge
 - Tool : survival; overcome biological and individual limitations; information
 - Culture is Symbolic
-- Linguistic anthropolog
+- Linguistic anthropology
 
 Verbal communication
 - Verbal language
@@ -65,5 +65,6 @@ Peircian levels
 - Icon - imitate and resemble
 - Index - some physical link / causal relationship
 - Symbol - Arbitrary relationship
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Week1.webp' | relative_url }}{% raw %}" alt="Week1" width="189" height="281" loading="lazy" decoding="async">
 {% endraw %}

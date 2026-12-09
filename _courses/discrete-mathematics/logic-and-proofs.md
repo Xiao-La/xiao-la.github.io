@@ -36,6 +36,7 @@ excerpt: "离散数学 · Logic and Proofs - 逻辑与证明"
 
 真值表（Truth table）：表示不同的命题之间，所有真值（T/F）之间的关系。
 - 行数：若涉及 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个命题，则有 <span class="course-math" data-tex="2^{n}" data-display="false"><code>2^{n}</code></span> 行。
+
 例如异或的真值表：
 
 | <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> | <span class="course-math" data-tex="q" data-display="false"><code>q</code></span> | <span class="course-math" data-tex="p \oplus q" data-display="false"><code>p \oplus q</code></span> |

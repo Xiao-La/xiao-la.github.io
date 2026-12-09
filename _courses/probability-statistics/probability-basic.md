@@ -5,7 +5,7 @@ course_title: "概率与统计"
 section: ""
 status: "updating"
 created_at: "2026-09-09T16:58:35+08:00"
-updated_at: "2026-10-13T12:01:07+08:00"
+updated_at: "2026-12-09T17:13:02+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -54,18 +54,21 @@ excerpt: "概率与统计 · Probability Basic - 概率基础"
 - 非负性（Non-negativity）：对任意 <span class="course-math" data-tex="A\subseteq\Omega" data-display="false"><code>A\subseteq\Omega</code></span>，<span class="course-math" data-tex="P(A)\geq 0" data-display="false"><code>P(A)\geq 0</code></span>。
 - 规范性（Normalization）：<span class="course-math" data-tex="P(\Omega)=1" data-display="false"><code>P(\Omega)=1</code></span>。
 - 可加性（Additivity）：对于任何互斥事件 <span class="course-math" data-tex="A_{1},A_{2},\dots" data-display="false"><code>A_{1},A_{2},\dots</code></span>，有
+
 <span class="course-math course-math-display" data-tex="P\left( \bigcup_{i=1}^\infty A_{i}\right)=\sum_{i=1}^{\infty}P(A_{i})" data-display="true"><code>P\left( \bigcup_{i=1}^\infty A_{i}\right)=\sum_{i=1}^{\infty}P(A_{i})</code></span>
 概率空间（Probability Space）：<span class="course-math" data-tex="(\Omega,A,P)" data-display="false"><code>(\Omega,A,P)</code></span>，其中 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 表示事件集合。
 
 由公理可以推出概率的一些性质：
 - <span class="course-math" data-tex="P(\varnothing)=0" data-display="false"><code>P(\varnothing)=0</code></span>。
 - 有限可加性（Finite Additivity）：当 <span class="course-math" data-tex="A_1,\dots,A_n" data-display="false"><code>A_1,\dots,A_n</code></span> 两两互斥时，
+
 <span class="course-math course-math-display" data-tex="P\left( \bigcup_{i=1}^n A_{i}\right)=\sum_{i=1}^{n}P(A_{i})" data-display="true"><code>P\left( \bigcup_{i=1}^n A_{i}\right)=\sum_{i=1}^{n}P(A_{i})</code></span>
 - <span class="course-math" data-tex="P(\overline{A})=1-P(A)" data-display="false"><code>P(\overline{A})=1-P(A)</code></span>。
 - <span class="course-math" data-tex="0\leq P(A)\leq 1" data-display="false"><code>0\leq P(A)\leq 1</code></span>
 - 单调性（Monotonicity）：若 <span class="course-math" data-tex="A\subseteq B" data-display="false"><code>A\subseteq B</code></span>，则 <span class="course-math" data-tex="P(A)\leq P(B)" data-display="false"><code>P(A)\leq P(B)</code></span> 且 <span class="course-math" data-tex="P(B-A)=P(B)-P(A)" data-display="false"><code>P(B-A)=P(B)-P(A)</code></span>。
 - 加法定律（The addition law）：<span class="course-math" data-tex="P(A\cup B)=P(A)+P(B)-P(AB)" data-display="false"><code>P(A\cup B)=P(A)+P(B)-P(AB)</code></span>。
 - 容斥原理（The inclusion-exclusion principle）：（<span class="course-math" data-tex="A_{1},A_{2},\dots,A_{n}" data-display="false"><code>A_{1},A_{2},\dots,A_{n}</code></span> 不必互斥）：
+
 <span class="course-math course-math-display" data-tex="P\left(\bigcup_{i=1}^{n} A_i\right)&#10;=&#10;\sum_{i=1}^{n}P(A_i)&#10;-\sum_{1\le i&lt;j\le n}P(A_i\cap A_j)&#10;+\sum_{1\le i&lt;j&lt;k\le n}P(A_i\cap A_j\cap A_k)&#10;-\cdots&#10;+(-1)^{n+1}P(A_1\cap\cdots\cap A_n)" data-display="true"><code>P\left(\bigcup_{i=1}^{n} A_i\right)&#10;=&#10;\sum_{i=1}^{n}P(A_i)&#10;-\sum_{1\le i&lt;j\le n}P(A_i\cap A_j)&#10;+\sum_{1\le i&lt;j&lt;k\le n}P(A_i\cap A_j\cap A_k)&#10;-\cdots&#10;+(-1)^{n+1}P(A_1\cap\cdots\cap A_n)</code></span>
 结合加法定律，利用数学归纳法即可证明容斥原理。
 
@@ -81,6 +84,7 @@ excerpt: "概率与统计 · Probability Basic - 概率基础"
 一个随机试验满足：
 - 样本空间 <span class="course-math" data-tex="\Omega" data-display="false"><code>\Omega</code></span> 中只有有限个样本点： <span class="course-math" data-tex="\Omega=\{\omega_{1},\omega_{2},\dots,\omega_n\}" data-display="false"><code>\Omega=\{\omega_{1},\omega_{2},\dots,\omega_n\}</code></span>。
 - 每个样本点是等可能的：<span class="course-math" data-tex="P(\{ \omega_{1} \})=\dots=P(\{ \omega_{n} \})=\frac{1}{n}" data-display="false"><code>P(\{ \omega_{1} \})=\dots=P(\{ \omega_{n} \})=\frac{1}{n}</code></span>
+
 那么计算概率只需要数样本点：
 <span class="course-math course-math-display" data-tex="P(A)= \frac{k}{n}" data-display="true"><code>P(A)= \frac{k}{n}</code></span>
 其中 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 是事件 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 包含的样本点个数。
@@ -98,16 +102,18 @@ excerpt: "概率与统计 · Probability Basic - 概率基础"
 -  样本空间：等价于一个 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 位的二进制数，其中有 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 位为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。故样本点个数为 <span class="course-math" data-tex="\binom{n}{m}" data-display="false"><code>\binom{n}{m}</code></span>。
 -  中奖这个事件的样本点个数为 <span class="course-math" data-tex="\binom{n-1}{m-1}" data-display="false"><code>\binom{n-1}{m-1}</code></span>，相当于固定你的顺序那一位为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span> 的排列方法数。
 - 那么中奖概率为 <span class="course-math" data-tex="\frac{\binom{n-1}{m-1}}{\binom{n}{m}}= \frac{m}{n}" data-display="false"><code>\frac{\binom{n-1}{m-1}}{\binom{n}{m}}= \frac{m}{n}</code></span>。
+
 例：<span class="course-math" data-tex="n(&lt;365)" data-display="false"><code>n(&lt;365)</code></span> 个人的生日存在重复的概率为？
 - 样本空间：把所有人的生日排成一列，共有 <span class="course-math" data-tex="365^n" data-display="false"><code>365^n</code></span> 种。
 - “<span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个人的生日不存在重复“的样本点个数：<span class="course-math" data-tex="A_{365}^n" data-display="false"><code>A_{365}^n</code></span> 种。
 - 故原事件的概率为 <span class="course-math" data-tex="1- A_{365}^n/365^n" data-display="false"><code>1- A_{365}^n/365^n</code></span>。
+
 例：错位排列的概率。
 - 考虑补事件 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>：至少有一个人到了它应该在的位置。
 - 设 <span class="course-math" data-tex="A_{i}" data-display="false"><code>A_{i}</code></span> 为：编号为 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 的人到了它应该在的位置。
 - 那么容斥原理： <span class="course-math" data-tex="P(A)=P(A_{1}\cup A_{2}\cup\dots\cup A_{n})=\sum P(A_{i})-\sum P(A_{i}\cap A_{j})+\sum P(A_{i}\cap A_{j}\cap A_{k})\dots" data-display="false"><code>P(A)=P(A_{1}\cup A_{2}\cup\dots\cup A_{n})=\sum P(A_{i})-\sum P(A_{i}\cap A_{j})+\sum P(A_{i}\cap A_{j}\cap A_{k})\dots</code></span>
 - 其中 <span class="course-math" data-tex="P(A_{i})= \frac{(n-1)!}{n!}, P(A_{i}\cap A_{j})= \frac{(n-2)!}{n!}" data-display="false"><code>P(A_{i})= \frac{(n-1)!}{n!}, P(A_{i}\cap A_{j})= \frac{(n-2)!}{n!}</code></span>，以此类推。
-- 最终可以算出 <span class="course-math" data-tex="P(A)=1-\frac{1}{2!}+\frac{1}{3!}+\dots+(-1)^{n-1} \frac{1}{n!}" data-display="false"><code>P(A)=1-\frac{1}{2!}+\frac{1}{3!}+\dots+(-1)^{n-1} \frac{1}{n!}</code></span>。
+- 最终可以算出 <span class="course-math" data-tex="P(A)=1-\frac{1}{2!}+\frac{1}{3!}-\dots+(-1)^{n-1} \frac{1}{n!}" data-display="false"><code>P(A)=1-\frac{1}{2!}+\frac{1}{3!}-\dots+(-1)^{n-1} \frac{1}{n!}</code></span>。
 - 当 <span class="course-math" data-tex="n\to \infty" data-display="false"><code>n\to \infty</code></span>，<span class="course-math" data-tex="P(A)\to 1-\frac{1}{e}" data-display="false"><code>P(A)\to 1-\frac{1}{e}</code></span>。
 - 错位排列的概率 <span class="course-math" data-tex="P(\overline{A})\to \frac{1}{e}" data-display="false"><code>P(\overline{A})\to \frac{1}{e}</code></span>。
 - 错排数 <span class="course-math" data-tex="D_{n}=n!P(\overline{A})" data-display="false"><code>D_{n}=n!P(\overline{A})</code></span>。

@@ -29,10 +29,12 @@ excerpt: "微分几何 · Coordinate Systems and Vectors - 坐标系与向量"
 - 极坐标。
 - 柱坐标。
 - 球坐标。
+
 另外还有：
 - 椭圆柱坐标。
 - 抛物柱坐标。
 - 抛物坐标。
+
 其中，笛卡尔坐标可以唯一地表示空间中的每一点；而极坐标，柱坐标等却在原点处有“缺陷”。以极坐标为例，<span class="course-math" data-tex="x^{1}=\rho \cos \varphi, x^{2}=\rho \sin \varphi" data-display="false"><code>x^{1}=\rho \cos \varphi, x^{2}=\rho \sin \varphi</code></span>，那么 <span class="course-math" data-tex="\rho=0" data-display="false"><code>\rho=0</code></span>，<span class="course-math" data-tex="\varphi" data-display="false"><code>\varphi</code></span> 可以取任何值，都会指向原点。要避免的话，只能去平移坐标系。
 
 **Line element / metric（线元 / 度量）：** <span class="course-math" data-tex="dl" data-display="false"><code>dl</code></span>，有时也指 <span class="course-math" data-tex="dl^{2}" data-display="false"><code>dl^{2}</code></span>，按一般的求和记号可以写成

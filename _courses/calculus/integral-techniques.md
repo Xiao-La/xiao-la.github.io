@@ -5,7 +5,7 @@ course_title: "高等数学（上）/（下）"
 section: "上"
 status: "completed"
 created_at: "2025-11-07T10:47:03+08:00"
-updated_at: "2026-10-13T12:13:22+08:00"
+updated_at: "2026-12-09T17:13:02+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -38,10 +38,11 @@ excerpt: "高等数学（上）/（下） · Integral Techniques - 积分技巧"
 - <span class="course-math" data-tex="\frac{1}{a^2+x^2}, \frac{1}{\sqrt{1-ax^2}}, \frac{1}{\lvert ax\rvert \sqrt{a^2x^2-1}}\dots" data-display="false"><code>\frac{1}{a^2+x^2}, \frac{1}{\sqrt{1-ax^2}}, \frac{1}{\lvert ax\rvert \sqrt{a^2x^2-1}}\dots</code></span> 考虑反三角函数
 - 三角函数积分公式表：<a href="{% endraw %}{{ '/courses/references/integral-1/' | relative_url }}{% raw %}">Integral-1</a>
 - Wallis 公式：
+
 <span class="course-math course-math-display" data-tex="\int^{\pi/2}_{0}\sin^nx\,\mathrm{d}x=\int^{\pi/2}_{0}\cos^nx\,\mathrm{d}x=\begin{cases}&#10;\frac{n-1}{n} \cdot  \frac{n-3}{n-2}\dots \frac{2}{3}\cdot 1 &amp; (\text{n为奇数})\\&#10;\frac{n-1}{n}\cdot \frac{n-3}{n-2} \dots \frac{1}{2} \cdot \frac{\pi}{2} &amp; (\text{n为偶数})&#10;\end{cases}" data-display="true"><code>\int^{\pi/2}_{0}\sin^nx\,\mathrm{d}x=\int^{\pi/2}_{0}\cos^nx\,\mathrm{d}x=\begin{cases}&#10;\frac{n-1}{n} \cdot  \frac{n-3}{n-2}\dots \frac{2}{3}\cdot 1 &amp; (\text{n为奇数})\\&#10;\frac{n-1}{n}\cdot \frac{n-3}{n-2} \dots \frac{1}{2} \cdot \frac{\pi}{2} &amp; (\text{n为偶数})&#10;\end{cases}</code></span>
 - 对分子为多项式，分母为二次式的平方根的形式，有如下的恒等式：<span class="course-math course-math-display" data-tex="\int \frac{P_{n}(x)}{\sqrt{ ax^2+bx+c }}\,\mathrm{d}x=Q_{n-1}(x)\sqrt{ ax^2+bx+c }  + \int \frac{K}{\sqrt{ ax^2+bx+c } }\,\mathrm{d}x" data-display="true"><code>\int \frac{P_{n}(x)}{\sqrt{ ax^2+bx+c }}\,\mathrm{d}x=Q_{n-1}(x)\sqrt{ ax^2+bx+c }  + \int \frac{K}{\sqrt{ ax^2+bx+c } }\,\mathrm{d}x</code></span> 其中 <span class="course-math" data-tex="P_{n}" data-display="false"><code>P_{n}</code></span> 为一个 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 次多项式，<span class="course-math" data-tex="Q_{n-1}" data-display="false"><code>Q_{n-1}</code></span> 为一个 <span class="course-math" data-tex="n-1" data-display="false"><code>n-1</code></span> 次多项式，可以通过待定系数法确定。这个恒等式可以通过求导证明。
 - 对于这个形式，使用倒数代换 <span class="course-math" data-tex="u=\frac{1}{ax+b}" data-display="false"><code>u=\frac{1}{ax+b}</code></span> 往往能消掉一次项：
-  <span class="course-math course-math-display" data-tex="\int \frac{1}{(ax+b)\sqrt{ cx^2+\mathrm{d}x+e }}\,\mathrm{d}x" data-display="true"><code>\int \frac{1}{(ax+b)\sqrt{ cx^2+\mathrm{d}x+e }}\,\mathrm{d}x</code></span>
+  <span class="course-math course-math-display" data-tex="\int \frac{1}{(ax+b)\sqrt{ cx^2+dx+e }}\,\mathrm{d}x" data-display="true"><code>\int \frac{1}{(ax+b)\sqrt{ cx^2+dx+e }}\,\mathrm{d}x</code></span>
 - 以下公式最好直接背，因为三角换元容易造成难以处理的绝对值：
   <span class="course-math course-math-display" data-tex="\int\frac{\mathrm{d}x}{\sqrt{ x^2\pm a^2}} = \ln\lvert x+\sqrt{ x^2\pm a^2 }\rvert +C" data-display="true"><code>\int\frac{\mathrm{d}x}{\sqrt{ x^2\pm a^2}} = \ln\lvert x+\sqrt{ x^2\pm a^2 }\rvert +C</code></span>
 
@@ -84,8 +85,17 @@ excerpt: "高等数学（上）/（下） · Integral Techniques - 积分技巧"
 特别的，
 <span class="course-math course-math-display" data-tex="\int f(x)\,\mathrm{d}x=xf(x)-\int x\,\mathrm{d}f(x)" data-display="true"><code>\int f(x)\,\mathrm{d}x=xf(x)-\int x\,\mathrm{d}f(x)</code></span>
 也就是说如果一个函数的反函数容易积分，则分部积分法可用。
-表格法：
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Integral-1.webp' | relative_url }}{% raw %}" alt="Integral-1" width="467" height="313" loading="lazy" decoding="async">
+表格法：例如 <span class="course-math" data-tex="\int x^{2}e^{x}\,\mathrm{d}x" data-display="false"><code>\int x^{2}e^{x}\,\mathrm{d}x</code></span>，取 <span class="course-math" data-tex="u=x^{2},v=e^{x}" data-display="false"><code>u=x^{2},v=e^{x}</code></span>，把 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 一直求导到 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 一直积分：
+
+| <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 及其导数 | 符号 | <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 及其积分 |
+| --- | --- | --- |
+| <span class="course-math" data-tex="x^{2}" data-display="false"><code>x^{2}</code></span> | <span class="course-math" data-tex="+" data-display="false"><code>+</code></span> | <span class="course-math" data-tex="e^{x}" data-display="false"><code>e^{x}</code></span> |
+| <span class="course-math" data-tex="2x" data-display="false"><code>2x</code></span> | <span class="course-math" data-tex="-" data-display="false"><code>-</code></span> | <span class="course-math" data-tex="e^{x}" data-display="false"><code>e^{x}</code></span> |
+| <span class="course-math" data-tex="2" data-display="false"><code>2</code></span> | <span class="course-math" data-tex="+" data-display="false"><code>+</code></span> | <span class="course-math" data-tex="e^{x}" data-display="false"><code>e^{x}</code></span> |
+| <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> |  | <span class="course-math" data-tex="e^{x}" data-display="false"><code>e^{x}</code></span> |
+
+每行的 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 乘下一行的 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，符号正负交替：
+<span class="course-math course-math-display" data-tex="\int x^{2}e^{x}\,\mathrm{d}x=x^{2}e^{x}-2xe^{x}+2e^{x}+C" data-display="true"><code>\int x^{2}e^{x}\,\mathrm{d}x=x^{2}e^{x}-2xe^{x}+2e^{x}+C</code></span>
 
 ### 部分分式（Integration Using Partial Fractions）
 {: #section-8 }

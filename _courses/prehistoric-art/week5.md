@@ -36,6 +36,7 @@ Funerary behaviour
 Palaeolithic = Old Stone Age（旧石器时代）
 Middle Palaeolithic
 - various hominins
+
 Upper Palaeolithic
 - humans
 {% endraw %}

@@ -41,9 +41,11 @@ Body modifications to express messages
 Art
 - Abstract art
 - Figurative art
+
 Or
 - Parietal art
 - Portable art
+
 Or
 - Utilitarian
 - Non-utilitarian

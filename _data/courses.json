@@ -51,7 +51,7 @@
         "section": "上",
         "status": "completed",
         "created_at": "2025-11-10T23:17:07+08:00",
-        "updated_at": "2026-10-09T16:13:40+08:00",
+        "updated_at": "2026-12-09T17:14:08+08:00",
         "reference": false,
         "order": 4
       },
@@ -75,7 +75,7 @@
         "section": "上",
         "status": "completed",
         "created_at": "2025-11-26T11:11:49+08:00",
-        "updated_at": "2026-10-09T16:13:40+08:00",
+        "updated_at": "2026-12-09T17:14:08+08:00",
         "reference": false,
         "order": 6
       },
@@ -99,7 +99,7 @@
         "section": "上",
         "status": "completed",
         "created_at": "2025-12-11T10:26:58+08:00",
-        "updated_at": "2026-10-09T16:13:40+08:00",
+        "updated_at": "2026-12-09T17:14:08+08:00",
         "reference": false,
         "order": 8
       },
@@ -111,7 +111,7 @@
         "section": "上",
         "status": "completed",
         "created_at": "2025-12-20T17:42:17+08:00",
-        "updated_at": "2026-11-13T20:14:57+08:00",
+        "updated_at": "2026-12-09T17:14:08+08:00",
         "reference": false,
         "order": 9
       },
@@ -123,7 +123,7 @@
         "section": "下",
         "status": "completed",
         "created_at": "2026-02-27T16:45:43+08:00",
-        "updated_at": "2026-10-13T11:49:54+08:00",
+        "updated_at": "2026-12-09T17:14:08+08:00",
         "reference": false,
         "order": 10
       },
@@ -135,7 +135,7 @@
         "section": "下",
         "status": "completed",
         "created_at": "2026-04-01T21:34:20+08:00",
-        "updated_at": "2026-10-09T16:13:40+08:00",
+        "updated_at": "2026-12-09T17:14:08+08:00",
         "reference": false,
         "order": 11
       },
@@ -159,7 +159,7 @@
         "section": "下",
         "status": "completed",
         "created_at": "2026-04-28T15:01:35+08:00",
-        "updated_at": "2026-10-13T11:49:54+08:00",
+        "updated_at": "2026-12-09T17:14:08+08:00",
         "reference": false,
         "order": 13
       },
@@ -171,7 +171,7 @@
         "section": "下",
         "status": "completed",
         "created_at": "2026-05-09T15:54:47+08:00",
-        "updated_at": "2026-10-13T12:13:22+08:00",
+        "updated_at": "2026-12-09T17:14:08+08:00",
         "reference": false,
         "order": 14
       },
@@ -242,7 +242,7 @@
         "section": "上",
         "status": "completed",
         "created_at": "2025-11-07T10:47:03+08:00",
-        "updated_at": "2026-10-13T12:13:22+08:00",
+        "updated_at": "2026-12-09T17:13:02+08:00",
         "reference": false,
         "order": 3
       },
@@ -302,7 +302,7 @@
         "section": "下",
         "status": "completed",
         "created_at": "2026-02-27T10:23:55+08:00",
-        "updated_at": "2026-10-13T12:13:22+08:00",
+        "updated_at": "2026-12-09T17:13:02+08:00",
         "reference": false,
         "order": 8
       },
@@ -326,7 +326,7 @@
         "section": "下",
         "status": "completed",
         "created_at": "2026-04-07T16:57:39+08:00",
-        "updated_at": "2026-11-13T20:15:05+08:00",
+        "updated_at": "2026-12-09T17:13:02+08:00",
         "reference": false,
         "order": 10
       },
@@ -373,7 +373,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2025-12-10T17:22:32+08:00",
-        "updated_at": "2026-10-09T17:19:46+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 1
       },
@@ -385,7 +385,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-01-18T18:16:22+08:00",
-        "updated_at": "2026-10-09T17:19:46+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 2
       },
@@ -397,7 +397,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-03-11T16:31:38+08:00",
-        "updated_at": "2026-10-09T17:19:46+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 3
       },
@@ -409,7 +409,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-03-11T17:54:23+08:00",
-        "updated_at": "2026-10-09T17:19:46+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 4
       },
@@ -421,7 +421,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-01-23T16:59:59+08:00",
-        "updated_at": "2026-10-09T17:19:46+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 5
       },
@@ -433,7 +433,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-04-03T14:42:42+08:00",
-        "updated_at": "2026-10-09T17:19:46+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 6
       },
@@ -445,7 +445,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-05-06T16:22:03+08:00",
-        "updated_at": "2026-10-13T11:47:00+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 7
       },
@@ -457,7 +457,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-05-15T17:06:00+08:00",
-        "updated_at": "2026-10-09T17:19:46+08:00",
+        "updated_at": "2026-12-09T17:17:14+08:00",
         "reference": false,
         "order": 8
       },
@@ -469,7 +469,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-05-25T17:29:01+08:00",
-        "updated_at": "2026-10-09T17:19:46+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 9
       },
@@ -504,7 +504,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-03-03T12:07:59+08:00",
-        "updated_at": "2026-10-13T12:13:22+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 1
       },
@@ -516,7 +516,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-03-03T12:24:02+08:00",
-        "updated_at": "2026-10-13T12:13:22+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 2
       },
@@ -563,7 +563,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2025-12-22T14:23:58+08:00",
-        "updated_at": "2026-11-13T19:45:00+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 1
       }
@@ -586,7 +586,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-02-25T08:08:59+08:00",
-        "updated_at": "2026-10-13T12:13:22+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 1
       },
@@ -598,7 +598,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-03-09T10:20:36+08:00",
-        "updated_at": "2026-10-08T21:22:39+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 2
       },
@@ -610,7 +610,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-05-06T08:20:12+08:00",
-        "updated_at": "2026-10-13T12:13:22+08:00",
+        "updated_at": "2026-12-09T17:16:22+08:00",
         "reference": false,
         "order": 3
       }
@@ -642,7 +642,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2025-11-04T10:04:38+08:00",
-        "updated_at": "2026-10-13T11:49:54+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 1
       }
@@ -688,7 +688,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-02-25T10:20:41+08:00",
-        "updated_at": "2026-10-09T16:13:40+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 1
       },
@@ -700,7 +700,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-03-11T10:39:43+08:00",
-        "updated_at": "2026-11-13T19:42:22+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 2
       },
@@ -712,7 +712,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-04-29T11:06:10+08:00",
-        "updated_at": "2026-11-13T19:45:00+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 3
       },
@@ -724,7 +724,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-05-27T11:32:43+08:00",
-        "updated_at": "2026-11-13T19:45:00+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 4
       },
@@ -771,7 +771,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-01-21T17:25:14+08:00",
-        "updated_at": "2026-11-15T12:18:01+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 1
       },
@@ -783,7 +783,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-01-23T22:29:30+08:00",
-        "updated_at": "2026-11-15T12:45:11+08:00",
+        "updated_at": "2026-12-09T17:16:22+08:00",
         "reference": false,
         "order": 2
       },
@@ -807,7 +807,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-03-15T22:40:47+08:00",
-        "updated_at": "2026-10-08T21:33:39+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 4
       },
@@ -819,7 +819,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-06-24T14:25:48+08:00",
-        "updated_at": "2026-10-08T21:14:49+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 5
       },
@@ -831,7 +831,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-06-26T17:44:24+08:00",
-        "updated_at": "2026-10-08T21:14:49+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 6
       },
@@ -843,7 +843,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-06-28T20:48:18+08:00",
-        "updated_at": "2026-10-09T16:13:40+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 7
       }
@@ -913,7 +913,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-09T16:58:35+08:00",
-        "updated_at": "2026-10-13T12:01:07+08:00",
+        "updated_at": "2026-12-09T17:13:02+08:00",
         "reference": false,
         "order": 1
       },
@@ -937,7 +937,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-07-25T14:57:40+08:00",
-        "updated_at": "2026-10-13T14:04:27+08:00",
+        "updated_at": "2026-12-09T17:13:02+08:00",
         "reference": false,
         "order": 3
       },
@@ -949,7 +949,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-10-10T16:52:41+08:00",
-        "updated_at": "2026-11-07T20:24:04+08:00",
+        "updated_at": "2026-12-09T17:13:02+08:00",
         "reference": false,
         "order": 4
       },
@@ -996,7 +996,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-03T17:09:42+08:00",
-        "updated_at": "2026-12-08T11:55:32+08:00",
+        "updated_at": "2026-12-09T17:09:28+08:00",
         "reference": false,
         "order": 1
       },
@@ -1020,7 +1020,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-30T19:28:05+08:00",
-        "updated_at": "2026-11-13T20:14:57+08:00",
+        "updated_at": "2026-12-09T17:09:28+08:00",
         "reference": false,
         "order": 3
       },
@@ -1032,7 +1032,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-10-12T15:33:52+08:00",
-        "updated_at": "2026-12-08T11:55:32+08:00",
+        "updated_at": "2026-12-09T17:09:28+08:00",
         "reference": false,
         "order": 4
       },
@@ -1092,7 +1092,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-11-16T17:33:09+08:00",
-        "updated_at": "2026-12-08T11:55:32+08:00",
+        "updated_at": "2026-12-09T17:07:11+08:00",
         "reference": false,
         "order": 9
       },
@@ -1104,7 +1104,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-11-25T20:35:00+08:00",
-        "updated_at": "2026-12-08T11:53:49+08:00",
+        "updated_at": "2026-12-09T16:44:09+08:00",
         "reference": false,
         "order": 10
       }
@@ -1117,7 +1117,7 @@
     "coverage": "持续补充",
     "status": "updating",
     "url": "/courses/digital-logic/",
-    "count": 6,
+    "count": 7,
     "notes": [
       {
         "title": "Number Systems - 数字系统",
@@ -1127,7 +1127,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-08T13:58:29+08:00",
-        "updated_at": "2026-11-13T20:14:57+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 1
       },
@@ -1139,7 +1139,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-15T14:47:35+08:00",
-        "updated_at": "2026-12-04T14:26:56+08:00",
+        "updated_at": "2026-12-09T16:46:54+08:00",
         "reference": false,
         "order": 2
       },
@@ -1175,7 +1175,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-10-20T15:28:58+08:00",
-        "updated_at": "2026-11-17T14:27:29+08:00",
+        "updated_at": "2026-12-09T16:49:53+08:00",
         "reference": false,
         "order": 5
       },
@@ -1187,9 +1187,21 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-11-17T14:28:13+08:00",
-        "updated_at": "2026-11-26T17:46:44+08:00",
+        "updated_at": "2026-12-09T16:45:19+08:00",
         "reference": false,
         "order": 6
+      },
+      {
+        "title": "Arithmetic Circuit - 算术电路",
+        "url": "/courses/digital-logic/arithmetic-circuit/",
+        "course_id": "digital-logic",
+        "course_title": "数字逻辑",
+        "section": "",
+        "status": "updating",
+        "created_at": "2026-12-08T14:16:45+08:00",
+        "updated_at": "2026-12-09T16:45:19+08:00",
+        "reference": false,
+        "order": 7
       }
     ],
     "resources": []
@@ -1210,7 +1222,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-08T16:23:16+08:00",
-        "updated_at": "2026-11-15T12:52:35+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 1
       },
@@ -1222,7 +1234,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-29T16:21:34+08:00",
-        "updated_at": "2026-11-15T12:52:35+08:00",
+        "updated_at": "2026-12-09T16:42:03+08:00",
         "reference": false,
         "order": 2
       },
@@ -1234,7 +1246,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-11-06T22:04:29+08:00",
-        "updated_at": "2026-11-16T16:34:14+08:00",
+        "updated_at": "2026-12-09T17:12:05+08:00",
         "reference": false,
         "order": 3
       },
@@ -1270,7 +1282,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-12-01T16:26:46+08:00",
-        "updated_at": "2026-12-04T14:26:56+08:00",
+        "updated_at": "2026-12-09T16:42:09+08:00",
         "reference": false,
         "order": 6
       }
@@ -1293,7 +1305,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-09T10:24:19+08:00",
-        "updated_at": "2026-10-13T12:13:22+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 1
       },
@@ -1317,7 +1329,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-23T11:00:22+08:00",
-        "updated_at": "2026-10-13T12:13:22+08:00",
+        "updated_at": "2026-12-09T17:16:22+08:00",
         "reference": false,
         "order": 3
       },
@@ -1376,7 +1388,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-11T14:01:00+08:00",
-        "updated_at": "2026-10-24T21:54:26+08:00",
+        "updated_at": "2026-12-09T17:16:02+08:00",
         "reference": false,
         "order": 1
       }

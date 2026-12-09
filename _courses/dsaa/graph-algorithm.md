@@ -5,7 +5,7 @@ course_title: "数据结构与算法分析"
 section: ""
 status: "updating"
 created_at: "2026-12-01T16:26:46+08:00"
-updated_at: "2026-12-04T14:26:56+08:00"
+updated_at: "2026-12-09T16:42:09+08:00"
 reference: false
 order: 6
 layout: "course"
@@ -29,6 +29,7 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
   - input size：<span class="course-math" data-tex="\Theta(n+m)" data-display="false"><code>\Theta(n+m)</code></span>。
 - 邻接矩阵（Adjacency-Matrix）：一个 <span class="course-math" data-tex="n\times n" data-display="false"><code>n\times n</code></span> 矩阵，若 <span class="course-math" data-tex="(u,v)\in E" data-display="false"><code>(u,v)\in E</code></span>，则 <span class="course-math" data-tex="a_{uv}=1" data-display="false"><code>a_{uv}=1</code></span>，否则 <span class="course-math" data-tex="a_{uv}=0" data-display="false"><code>a_{uv}=0</code></span>。对于无向图，这是一个对称矩阵。
   - input size：<span class="course-math" data-tex="\Theta(n^{2})" data-display="false"><code>\Theta(n^{2})</code></span>。
+
 我们说一个图是稀疏的（Sparse），若 <span class="course-math" data-tex="m=o(n^{2})" data-display="false"><code>m=o(n^{2})</code></span>，这时候用邻接表更好。我们说一个图是稠密的（Dense），若 <span class="course-math" data-tex="m=\Theta(n^{2})" data-display="false"><code>m=\Theta(n^{2})</code></span>，这时候用邻接矩阵更好。
 
 
@@ -38,11 +39,54 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 
 广度优先搜索（Breadth-First search / BFS）：从一个源点（source）出发，可以计算出到每个点要经过的最短边数，构建出 BFS 树（breadth-first tree）。我们每次关注已访问和未访问顶点之间的边界（frontier）。使用一个队列来做。每次取出队首的顶点，然后把它的所有邻居加到队尾。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm.webp' | relative_url }}{% raw %}" alt="Graph Algorithm" width="623" height="288" loading="lazy" decoding="async">具体来说可以给每个顶点赋予一个颜色来表示状态：白色表示未访问，灰色表示已访问但还需要处理，黑色表示已访问且不需要处理了。每个顶点有属性 <span class="course-math" data-tex="v.colour,v.d,v.\pi" data-display="false"><code>v.colour,v.d,v.\pi</code></span>，这里 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 表示到 <span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 的距离， <span class="course-math" data-tex="\pi" data-display="false"><code>\pi</code></span> 表示 BFS 树上的 parent 节点。于是伪代码为：
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-1.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-1" width="363" height="451" loading="lazy" decoding="async">
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{BFS}{$G, s$}
+    \For{each vertex $u \in V \setminus \{s\}$}
+      \State $u.\mathit{colour} = \textsc{white}$
+      \State $u.d = \infty$
+      \State $u.\pi = \textsc{nil}$
+    \EndFor
+    \State $s.\mathit{colour} = \textsc{gray}$
+    \State $s.d = 0$
+    \State $s.\pi = \textsc{nil}$
+    \State $Q = \emptyset$
+    \State \Call{Enqueue}{$Q, s$}
+    \While{$Q \ne \emptyset$}
+      \State $u =$ \Call{Dequeue}{$Q$}
+      \For{each $v \in \mathit{Adj}[u]$}
+        \If{$v.\mathit{colour} == \textsc{white}$}
+          \State $v.\mathit{colour} = \textsc{gray}$
+          \State $v.d = u.d + 1$
+          \State $v.\pi = u$
+          \State \Call{Enqueue}{$Q, v$}
+        \EndIf
+      \EndFor
+      \State $u.\mathit{colour} = \textsc{black}$
+    \EndWhile
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
 运行时间：<span class="course-math" data-tex="O(n+m)" data-display="false"><code>O(n+m)</code></span>。第一部分的 for loop 是 <span class="course-math" data-tex="\Theta(V)" data-display="false"><code>\Theta(V)</code></span>。第二部分的 while loop，队列操作的次数是 <span class="course-math" data-tex="O(V)" data-display="false"><code>O(V)</code></span> 的（不是 Big-Theta，因为对于不连通的图，可能有一些顶点不入队），而遍历这些入队的顶点的邻接表需要 <span class="course-math" data-tex="O(V+E)" data-display="false"><code>O(V+E)</code></span>。
 我们说这个运行时间 linear in the input size。
 
-还可以输出最短路径。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-3.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-3" width="377" height="185" loading="lazy" decoding="async">
+还可以输出最短路径。
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{Print-Path}{$G, s, v$}
+    \If{$v == s$}
+      \State print $s$
+    \ElsIf{$v.\pi == \textsc{nil}$}
+      \State print “no path from” $s$ “to” $v$ “exists”
+    \Else
+      \State \Call{Print-Path}{$G, s, v.\pi$}
+      \State print $v$
+    \EndIf
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
 
 
 ### 正确性证明
@@ -79,7 +123,149 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 
 
 深度优先搜索（Depth-First Search）：总是往深处探索，直到卡住了就回溯。染色和 BFS 相同。再记录时间戳：<span class="course-math" data-tex="v.d,v.f" data-display="false"><code>v.d,v.f</code></span>，表示刚开始访问某个节点的时间和结束访问这个节点的时间。看伪代码就很容易理解了：
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-4.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-4" width="664" height="230" loading="lazy" decoding="async">
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{DFS}{$G$}
+    \For{each vertex $u \in V$}
+      \State $u.\mathit{colour} = \textsc{white}$
+      \State $u.\pi = \textsc{nil}$
+    \EndFor
+    \State $\mathit{time} = 0$
+    \For{each vertex $u \in V$}
+      \If{$u.\mathit{colour} == \textsc{white}$}
+        \State \Call{DFS-Visit}{$G, u$}
+      \EndIf
+    \EndFor
+  \EndProcedure
+  \Procedure{DFS-Visit}{$G, u$}
+    \State $\mathit{time} = \mathit{time} + 1$
+    \State $u.d = \mathit{time}$
+    \State $u.\mathit{colour} = \textsc{gray}$
+    \For{each $v \in \mathit{Adj}[u]$}
+      \If{$v.\mathit{colour} == \textsc{white}$}
+        \State $v.\pi = u$
+        \State \Call{DFS-Visit}{$G, v$}
+      \EndIf
+    \EndFor
+    \State $u.\mathit{colour} = \textsc{black}$
+    \State $\mathit{time} = \mathit{time} + 1$
+    \State $u.f = \mathit{time}$
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
 这会形成一个 DFS 树（森林）。
 运行时间：<span class="course-math" data-tex="\Theta(n+m)" data-display="false"><code>\Theta(n+m)</code></span>。
+
+**DFS 的性质：**
+
+**括号结构（Parenthesis structure）**
+- 如果在 DFS-Visit(<span class="course-math" data-tex="u" data-display="false"><code>u</code></span>) 进行时调用了 DFS-Visit(<span class="course-math" data-tex="v" data-display="false"><code>v</code></span>)，那么 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代，且有
+
+<span class="course-math course-math-display" data-tex="u.d&lt;v.d&lt;v.f&lt;u.f" data-display="true"><code>u.d&lt;v.d&lt;v.f&lt;u.f</code></span>
+- 如果 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 和 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 交换也成立。
+- 否则，<span class="course-math" data-tex="[u.d,u.f]" data-display="false"><code>[u.d,u.f]</code></span> 和 <span class="course-math" data-tex="[v.d,v.f]" data-display="false"><code>[v.d,v.f]</code></span> 无交，它们互不是后代。
+- 直观理解就是这相当于栈的入栈和出栈时间。
+
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-5.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-5" width="207" height="248" loading="lazy" decoding="async">
+**White-path theorem**
+- <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在 DFS 树中是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代 <span class="course-math" data-tex="\Leftrightarrow" data-display="false"><code>\Leftrightarrow</code></span> 在 <span class="course-math" data-tex="u.d" data-display="false"><code>u.d</code></span> 这个时刻，<span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 存在一个顶点都是白色的路径。
+- <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：如果 <span class="course-math" data-tex="u=v" data-display="false"><code>u=v</code></span>，那么显然成立，因为此时 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 是白色的，路径只包含这一个顶点。如果 <span class="course-math" data-tex="u\neq v" data-display="false"><code>u\neq v</code></span>，那么 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是真后代，<span class="course-math" data-tex="u.d&lt;v.d" data-display="false"><code>u.d&lt;v.d</code></span>，因此 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 此时是白色的。这对所有的 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代都成立，因此有一个白色的路径。
+- <span class="course-math" data-tex="\Leftarrow" data-display="false"><code>\Leftarrow</code></span>：反证法。如果有一个 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的白色的路径，假设 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是路径上**第一个不是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代的顶点**（如果不是，就考虑那个第一个顶点）。考虑路径上 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的前驱 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span>，那么 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代。于是 <span class="course-math" data-tex="w.f\leq u.f" data-display="false"><code>w.f\leq u.f</code></span>。<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 之后，<span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 结束之前被访问，所以 <span class="course-math" data-tex="u.d&lt;v.d&lt;w.f\leq u.f" data-display="false"><code>u.d&lt;v.d&lt;w.f\leq u.f</code></span>。 于是，括号结构给出，唯一的可能是 <span class="course-math" data-tex="u.d&lt;v.d&lt;v.f&lt;u.f" data-display="false"><code>u.d&lt;v.d&lt;v.f&lt;u.f</code></span>，也就是说 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代，矛盾。
+
+
+### 用 DFS 对边进行分类
+{: #section-5 }
+
+
+对于有向图：
+1. Tree edges：DFS 树里有的边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是白色的。
+2. Back edges：DFS 树中一个顶点指向它的祖先的边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是灰色的。
+3. Forward edges：DFS 树中一个顶点指向它的后代的非树边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是黑色的，且更晚被访问到： <span class="course-math" data-tex="u.d&lt;v.d" data-display="false"><code>u.d&lt;v.d</code></span>。
+4. Cross edges：其他边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是黑色的，且更早被访问到： <span class="course-math" data-tex="u.d&gt;v.d" data-display="false"><code>u.d&gt;v.d</code></span>。
+
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-6.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-6" width="376" height="279" loading="lazy" decoding="async">
+**定理：** 对于无向图，每条边要么是 tree edge，要么是 back edge。
+- 若 <span class="course-math" data-tex="\{ u,v \}" data-display="false"><code>\{ u,v \}</code></span> 是一个边，不失一般性，设 <span class="course-math" data-tex="u.d&lt;v.d" data-display="false"><code>u.d&lt;v.d</code></span>。
+- 那么 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 肯定比 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 结束得更早。
+- 如果这条边是从 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的方向发现的，那就变成树边。
+- 如果是反过来发现的，就是 back edge，因为 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 此时是灰色的（访问到但还没有结束）。
+
+
+### 用 DFS 判环
+{: #section-6 }
+
+
+可以用 DFS 判定一个图是否是无环图（Acyclic Graph）。
+定理：一个图有环（cycle），当且仅当 DFS 发现至少一个 back edge。
+- <span class="course-math" data-tex="\Leftarrow" data-display="false"><code>\Leftarrow</code></span>：若有 back edge <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span>，那么 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的祖先，于是图中有一个全由树边组成的 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的路径，加上 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 就形成了环。
+-  <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：有环，设 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是环中第一个被访问的顶点，且环上有边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span>，于是在时刻 <span class="course-math" data-tex="v.d" data-display="false"><code>v.d</code></span>，存在一个 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的白色路径。由 white-path theorem，<span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 是 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的后代，于是 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是一个 back edge。
+
+
+### 用 DFS 做拓扑排序
+{: #section-7 }
+
+
+对于一个有向无环图（Directed Acyclic Graph, DAG），拓扑排序（topological sort）是一个所有顶点的 linear ordering，使得对于所有边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span>，<span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 都出现在 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 之前。（如果把所有顶点水平排列，那么边都是从左指向右的）
+
+DFS 结束的顺序，反过来就是拓扑序：
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{Topological-Sort}{$G$}
+    \State call \Call{DFS}{$G$} to compute finishing times $v.f$ for each vertex $v$
+    \State as each vertex is finished, insert it onto the front of a linked list
+    \Return the linked list of vertices
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
+这需要证明：<span class="course-math" data-tex="v.f&lt;u.f" data-display="false"><code>v.f&lt;u.f</code></span> 对每一条边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span>。
+- 对于 DFS 中被发现的边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span>，当它被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 不会是灰色的，否则 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的祖先且 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是 back edge，这就不是一个有向无环图了。
+- 如果 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是白的，它就会变成 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代，于是根据括号性质，有 <span class="course-math" data-tex="v.f&lt;u.f" data-display="false"><code>v.f&lt;u.f</code></span>。
+- 如果 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是黑的，它就已经结束了，<span class="course-math" data-tex="v.f" data-display="false"><code>v.f</code></span> 在此刻之前就被设置了，而 <span class="course-math" data-tex="u.f" data-display="false"><code>u.f</code></span> 会在之后才被设置，所以 <span class="course-math" data-tex="v.f&lt;u.f" data-display="false"><code>v.f&lt;u.f</code></span>。
+
+
+### 用 DFS 求 SCCs
+{: #section-8 }
+
+
+（对于有向图）
+**强连通图（Strongly Connected Graph）**：任意两个顶点都可以互相到达。
+**强连通分量（Strongly connected components, SCCs）**：一些极大的顶点的子集，子集内部的顶点可以互相到达。
+
+很多有向图算法，会在 SCCs 上求解，再合并。
+
+注意到 <span class="course-math" data-tex="G ^{\top}" data-display="false"><code>G ^{\top}</code></span>（把所有边逆转）和 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 具有相同的 SCC。在 <span class="course-math" data-tex="\Theta(n+m)" data-display="false"><code>\Theta(n+m)</code></span> 的时间内就可以得到 <span class="course-math" data-tex="G ^{\top}" data-display="false"><code>G ^{\top}</code></span>。于是有这样一个 SCCs 算法：
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{Strongly-Connected-Components}{$G$}
+    \State call \Call{DFS}{$G$} to compute finishing times $v.f$ for each vertex $v$
+    \State compute $G^{\top}$
+    \State call \Call{DFS}{$G^{\top}$}, but in the main loop of DFS, consider the vertices in order of decreasing $u.f$ (as computed in line 1)
+    \State output the vertices of each tree in the depth-first forest formed in line 3 as a separate SCC
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
+也就是说，先跑一遍 DFS，再从结束时间 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 最大到最小的节点为顺序，在反图上再跑一遍，形成的 DFS 森林，每一棵树就是一个 SCC。
+
+**证明：**
+
+从左到右把第一遍产生的 DFS 树画出来：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-9.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-9" width="400" height="166" loading="lazy" decoding="async">
+树之间的边只能从右到左，否则在 DFS 的时候就会合并成同一个树。
+
+**找到第一个 SCC。**
+第二遍 DFS 从最后一棵树 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 的根 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 开始；找出的第一个 SCC，就是包含 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 的 SCC，记为 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span>。
+我们发现，<span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 就是 <span class="course-math" data-tex="G ^{\top}" data-display="false"><code>G ^{\top}</code></span> 中从 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 出发可以到达的所有顶点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的集合。
+这是因为，在 <span class="course-math" data-tex="G ^{\top}" data-display="false"><code>G ^{\top}</code></span> 中从 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 出发的 DFS 不会离开 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span>，因此 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 中，于是在 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 中，<span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 可以到达 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>。另一方面，由于 <span class="course-math" data-tex="G ^{\top}" data-display="false"><code>G ^{\top}</code></span> 中 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 到达 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，我们知道在 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 中 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 也可以到达 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>。也就是说， <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 与 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 相互连通。
+
+**删掉第一个 SCC。**
+<span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 是一个 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 的连通的部分，因此删掉它后，<span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 会剩下一些子树：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-10.png' | relative_url }}{% raw %}" alt="Graph Algorithm-10" width="347" height="275" loading="lazy" decoding="async">我们发现，剩下的部分，也就是 <span class="course-math" data-tex="T_{1},T_{2}, \dots, T_{l-1}" data-display="false"><code>T_{1},T_{2}, \dots, T_{l-1}</code></span> 加上那些剩下的子树，恰好是 <span class="course-math" data-tex="G-C" data-display="false"><code>G-C</code></span> 这个图的 DFS 森林，而且最重要的是：对 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 进行 DFS 的时间戳可以直接视为对 <span class="course-math" data-tex="G-C" data-display="false"><code>G-C</code></span> 进行 DFS 的时间戳（相对顺序不变）！于是可以不断重复这个过程找下一个 SCC。
+
+**通过对 SCC 个数的数学归纳法证明。**
+Base Case: 只有一个 SCC，那上面我们证明了它可以正确找到。
+I.H.: 假设算法对 <span class="course-math" data-tex="k-1" data-display="false"><code>k-1</code></span> 个 SCCs 的图正确。
+I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个 SCCs 的图，我们先找到它的第一个 SCC，记为 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span>，那么 <span class="course-math" data-tex="G-C" data-display="false"><code>G-C</code></span> 就是 <span class="course-math" data-tex="k-1" data-display="false"><code>k-1</code></span> 个 SCCs 的图，根据 I.H.，对 <span class="course-math" data-tex="G-C" data-display="false"><code>G-C</code></span> 使用这个算法可以正确地找到这些 SCCs！于是对 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个 SCCs 的图也正确。
 {% endraw %}

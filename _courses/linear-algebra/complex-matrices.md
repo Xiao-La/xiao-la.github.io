@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-05-15T17:06:00+08:00"
-updated_at: "2026-10-09T17:19:46+08:00"
+updated_at: "2026-12-09T17:17:14+08:00"
 reference: false
 order: 8
 layout: "course"
@@ -68,8 +68,8 @@ excerpt: "线性代数 · Complex Matrices - 复矩阵"
 
 **定理：实对称矩阵可以被对角化分解为 <span class="course-math" data-tex="A=Q\Lambda Q^{\top}" data-display="false"><code>A=Q\Lambda Q^{\top}</code></span> 的形式，其中 <span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 是一个正交矩阵（列为特征向量），<span class="course-math" data-tex="\Lambda" data-display="false"><code>\Lambda</code></span> 是一个对角矩阵。**
 - 实对称矩阵是埃尔米特矩阵，因此若特征值两两不同，可得特征向量两两垂直。再标准化一下就得到 <span class="course-math" data-tex="S=Q" data-display="false"><code>S=Q</code></span>，由于 <span class="course-math" data-tex="Q^{\top}Q=I" data-display="false"><code>Q^{\top}Q=I</code></span>，就得到上面的形式。
+
 **进一步的，实对称矩阵可以写成一维投影矩阵（投影到每个特征向量上）的线性组合。**
--
 <span class="course-math course-math-display" data-tex="A=Q\Lambda Q^{\top}=\begin{bmatrix}&#10;\boldsymbol{x}_{1} &amp; \dots &amp; \boldsymbol{x}_{n}&#10;\end{bmatrix} \begin{bmatrix}&#10;\lambda_{1} \\&#10; &amp; \ddots \\&#10; &amp;  &amp; \lambda_{n}&#10;\end{bmatrix}\begin{bmatrix}&#10;\boldsymbol{x}_{1}^{\top} \\&#10;\vdots\\&#10;\boldsymbol{x}_{n}^{\top}&#10;&#10;\end{bmatrix}&#10;=\sum\lambda_{i}\boldsymbol{x}_{i}\boldsymbol{x}_{i}^{\top}" data-display="true"><code>A=Q\Lambda Q^{\top}=\begin{bmatrix}&#10;\boldsymbol{x}_{1} &amp; \dots &amp; \boldsymbol{x}_{n}&#10;\end{bmatrix} \begin{bmatrix}&#10;\lambda_{1} \\&#10; &amp; \ddots \\&#10; &amp;  &amp; \lambda_{n}&#10;\end{bmatrix}\begin{bmatrix}&#10;\boldsymbol{x}_{1}^{\top} \\&#10;\vdots\\&#10;\boldsymbol{x}_{n}^{\top}&#10;&#10;\end{bmatrix}&#10;=\sum\lambda_{i}\boldsymbol{x}_{i}\boldsymbol{x}_{i}^{\top}</code></span>
 **推广：埃尔米特矩阵可以被对角化分解为**
 <span class="course-math course-math-display" data-tex="A=U\Lambda U^{\mathrm{H}}" data-display="true"><code>A=U\Lambda U^{\mathrm{H}}</code></span>
@@ -87,6 +87,7 @@ excerpt: "线性代数 · Complex Matrices - 复矩阵"
 
 **定理：每个 <span class="course-math" data-tex="U" data-display="false"><code>U</code></span> 的特征值都有 <span class="course-math" data-tex="\lvert \lambda\rvert =1" data-display="false"><code>\lvert \lambda\rvert =1</code></span>。**
 - <span class="course-math" data-tex="(U\boldsymbol{x})^{\mathrm{H}}(U\boldsymbol{x})=\boldsymbol{x}^{\mathrm{H}}\boldsymbol{x}=(\bar\lambda \boldsymbol{x}^{\mathrm{H}})(\lambda \boldsymbol{x})=\lvert \lambda\rvert ^{2}\boldsymbol{x}^{\mathrm{H}}\boldsymbol{x}\implies \lvert \lambda \rvert=1" data-display="false"><code>(U\boldsymbol{x})^{\mathrm{H}}(U\boldsymbol{x})=\boldsymbol{x}^{\mathrm{H}}\boldsymbol{x}=(\bar\lambda \boldsymbol{x}^{\mathrm{H}})(\lambda \boldsymbol{x})=\lvert \lambda\rvert ^{2}\boldsymbol{x}^{\mathrm{H}}\boldsymbol{x}\implies \lvert \lambda \rvert=1</code></span>
+
 例如：
 <span class="course-math course-math-display" data-tex="U=\begin{bmatrix}&#10;\cos\theta &amp; -\sin\theta \\&#10;\sin\theta &amp; \cos\theta&#10;\end{bmatrix}" data-display="true"><code>U=\begin{bmatrix}&#10;\cos\theta &amp; -\sin\theta \\&#10;\sin\theta &amp; \cos\theta&#10;\end{bmatrix}</code></span>
 则
@@ -145,7 +146,7 @@ excerpt: "线性代数 · Complex Matrices - 复矩阵"
 - <span class="course-math" data-tex="A\boldsymbol{x}=\lambda \boldsymbol{x}\implies B(M^{-1}\boldsymbol{x})=M^{-1}AMM^{-1}\boldsymbol{x}=M^{-1}A\boldsymbol{x}=\lambda(M^{-1}\boldsymbol{x})" data-display="false"><code>A\boldsymbol{x}=\lambda \boldsymbol{x}\implies B(M^{-1}\boldsymbol{x})=M^{-1}AMM^{-1}\boldsymbol{x}=M^{-1}A\boldsymbol{x}=\lambda(M^{-1}\boldsymbol{x})</code></span>。
 - 另一种解释：<span class="course-math" data-tex="\det(B-\lambda I)=\det(M^{-1}AM-\lambda I)=\det(M^{-1}(A-\lambda I)M)=\det(A-\lambda I)" data-display="false"><code>\det(B-\lambda I)=\det(M^{-1}AM-\lambda I)=\det(M^{-1}(A-\lambda I)M)=\det(A-\lambda I)</code></span>。
 
-相似矩阵的集合意义：<span class="course-math" data-tex="A\sim B" data-display="false"><code>A\sim B</code></span> 可以解释成它们代表相同的线性变换 <span class="course-math" data-tex="T:\mathbb{R}^n\to \mathbb{R}^n" data-display="false"><code>T:\mathbb{R}^n\to \mathbb{R}^n</code></span>，只是用不同的基 <span class="course-math" data-tex="V=\begin{bmatrix}\boldsymbol{v}_{1} &amp; \dots &amp; \boldsymbol{v}_{n} \end{bmatrix}" data-display="false"><code>V=\begin{bmatrix}\boldsymbol{v}_{1} &amp; \dots &amp; \boldsymbol{v}_{n} \end{bmatrix}</code></span> 和 <span class="course-math" data-tex="W=\begin{bmatrix}\boldsymbol{w}_{1} &amp; \dots &amp; \boldsymbol{w}_{n}\end{bmatrix}" data-display="false"><code>W=\begin{bmatrix}\boldsymbol{w}_{1} &amp; \dots &amp; \boldsymbol{w}_{n}\end{bmatrix}</code></span>，且有：
+相似矩阵的几何意义：<span class="course-math" data-tex="A\sim B" data-display="false"><code>A\sim B</code></span> 可以解释成它们代表相同的线性变换 <span class="course-math" data-tex="T:\mathbb{R}^n\to \mathbb{R}^n" data-display="false"><code>T:\mathbb{R}^n\to \mathbb{R}^n</code></span>，只是用不同的基 <span class="course-math" data-tex="V=\begin{bmatrix}\boldsymbol{v}_{1} &amp; \dots &amp; \boldsymbol{v}_{n} \end{bmatrix}" data-display="false"><code>V=\begin{bmatrix}\boldsymbol{v}_{1} &amp; \dots &amp; \boldsymbol{v}_{n} \end{bmatrix}</code></span> 和 <span class="course-math" data-tex="W=\begin{bmatrix}\boldsymbol{w}_{1} &amp; \dots &amp; \boldsymbol{w}_{n}\end{bmatrix}" data-display="false"><code>W=\begin{bmatrix}\boldsymbol{w}_{1} &amp; \dots &amp; \boldsymbol{w}_{n}\end{bmatrix}</code></span>，且有：
 <span class="course-math course-math-display" data-tex="W=VM" data-display="true"><code>W=VM</code></span>
 就有
 <span class="course-math course-math-display" data-tex="B=M^{-1}AM" data-display="true"><code>B=M^{-1}AM</code></span>
@@ -158,6 +159,7 @@ Schur Lemma：对任意复矩阵 <span class="course-math" data-tex="A" data-dis
 - 我们令 <span class="course-math" data-tex="\boldsymbol{x}_{1}=\frac{\boldsymbol{v}_{1}}{\lVert \boldsymbol{v}_{1} \rVert},t_{11}=\lambda_{1}" data-display="false"><code>\boldsymbol{x}_{1}=\frac{\boldsymbol{v}_{1}}{\lVert \boldsymbol{v}_{1} \rVert},t_{11}=\lambda_{1}</code></span>，则 <span class="course-math" data-tex="(1)" data-display="false"><code>(1)</code></span> 成立。
 - 存在 <span class="course-math" data-tex="\boldsymbol{x}_{2}\in \mathbb{C}^{2}" data-display="false"><code>\boldsymbol{x}_{2}\in \mathbb{C}^{2}</code></span>，使得 <span class="course-math" data-tex="\boldsymbol{x}_{1}\perp \boldsymbol{x}_{2}" data-display="false"><code>\boldsymbol{x}_{1}\perp \boldsymbol{x}_{2}</code></span>，<span class="course-math" data-tex="\lVert \boldsymbol{x}_{2} \rVert=1" data-display="false"><code>\lVert \boldsymbol{x}_{2} \rVert=1</code></span>，这里 <span class="course-math" data-tex="\boldsymbol{x}_{1},\boldsymbol{x}_{2}" data-display="false"><code>\boldsymbol{x}_{1},\boldsymbol{x}_{2}</code></span> 就是 <span class="course-math" data-tex="\mathbb{C}^{2}" data-display="false"><code>\mathbb{C}^{2}</code></span> 的一组基（用 Gram-Schmidt 正交化可以找到）, 那么存在 <span class="course-math" data-tex="t_{12},t_{22}\in \mathbb{C}" data-display="false"><code>t_{12},t_{22}\in \mathbb{C}</code></span>，使得 <span class="course-math" data-tex="A\boldsymbol{x}_{2}=t_{12}\boldsymbol{x}_{1}+t_{22}\boldsymbol{x}_{2}" data-display="false"><code>A\boldsymbol{x}_{2}=t_{12}\boldsymbol{x}_{1}+t_{22}\boldsymbol{x}_{2}</code></span>。这就得到了一个上三角矩阵 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>。
 - <span class="course-math" data-tex="n=3" data-display="false"><code>n=3</code></span> 的情况：同样有一个 <span class="course-math" data-tex="A\boldsymbol{x}_{1}=\lambda_{1}\boldsymbol{x}_{1}" data-display="false"><code>A\boldsymbol{x}_{1}=\lambda_{1}\boldsymbol{x}_{1}</code></span>，用 Gram-Schmidt 正交化方法，可以找到一组标准正交基 <span class="course-math" data-tex="\boldsymbol{x}_{1},\boldsymbol{x}_{2},\boldsymbol{x}_{3}\in \mathbb{C}^3" data-display="false"><code>\boldsymbol{x}_{1},\boldsymbol{x}_{2},\boldsymbol{x}_{3}\in \mathbb{C}^3</code></span>，那么有：
+
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;A\boldsymbol{x}_{1}=\lambda_{1}\boldsymbol{x}_{1}  \\&#10;A\boldsymbol{x}_{2}=a_{12}\boldsymbol{x}_{1}+a_{22}\boldsymbol{x}_{2}+a_{32}\boldsymbol{x}_{3}  \\&#10;A\boldsymbol{x}_{3}=a_{13}\boldsymbol{x}_{1}+a_{23}\boldsymbol{x}_{2}+a_{33}\boldsymbol{x}_{3}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;A\boldsymbol{x}_{1}=\lambda_{1}\boldsymbol{x}_{1}  \\&#10;A\boldsymbol{x}_{2}=a_{12}\boldsymbol{x}_{1}+a_{22}\boldsymbol{x}_{2}+a_{32}\boldsymbol{x}_{3}  \\&#10;A\boldsymbol{x}_{3}=a_{13}\boldsymbol{x}_{1}+a_{23}\boldsymbol{x}_{2}+a_{33}\boldsymbol{x}_{3}&#10;\end{aligned}</code></span>
 - 这里令 <span class="course-math" data-tex="U&#x27;=\begin{bmatrix}\boldsymbol{x}_{1} &amp; \boldsymbol{x}_{2} &amp; \boldsymbol{x}_{3}\end{bmatrix}" data-display="false"><code>U&#x27;=\begin{bmatrix}\boldsymbol{x}_{1} &amp; \boldsymbol{x}_{2} &amp; \boldsymbol{x}_{3}\end{bmatrix}</code></span> ，
 
@@ -200,6 +202,7 @@ Remark：若 <span class="course-math" data-tex="A" data-display="false"><code>A
 
 定义正规矩阵（Normal Matrices）：若 <span class="course-math" data-tex="AA^{\mathrm{H}}=A^{\mathrm{H}}A" data-display="false"><code>AA^{\mathrm{H}}=A^{\mathrm{H}}A</code></span>，则称 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 为正规的（Normal）。
 - Hermitian, Skew-Hermitian, Unitary 矩阵都是正规矩阵。
+
 Remark：
 - Hermitian 矩阵 <span class="course-math" data-tex="A^{\mathrm{H}}=A" data-display="false"><code>A^{\mathrm{H}}=A</code></span>，则 <span class="course-math" data-tex="\lambda=\bar{\lambda}" data-display="false"><code>\lambda=\bar{\lambda}</code></span>，则 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span> 为实数。
 - Skew Hermitian 矩阵 <span class="course-math" data-tex="A^{\mathrm{H}}=-A" data-display="false"><code>A^{\mathrm{H}}=-A</code></span>，则 <span class="course-math" data-tex="\lambda=-\bar{\lambda}" data-display="false"><code>\lambda=-\bar{\lambda}</code></span>，则 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span> 为纯虚数。
@@ -221,6 +224,7 @@ Remark：
 -   <span class="course-math course-math-display" data-tex="(J_{i}-\lambda_{i}I)\boldsymbol{x}=0\implies \boldsymbol{x}=c\begin{bmatrix}1 \\ 0 \\ \vdots \\ 0\end{bmatrix},\quad c\in\mathbb{C}" data-display="true"><code>(J_{i}-\lambda_{i}I)\boldsymbol{x}=0\implies \boldsymbol{x}=c\begin{bmatrix}1 \\ 0 \\ \vdots \\ 0\end{bmatrix},\quad c\in\mathbb{C}</code></span>
 
   。
+
 约当形可对角化当且仅当所有约当块的大小均为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。
 有相同的 Jordan Form 等价于相似。
 {% endraw %}

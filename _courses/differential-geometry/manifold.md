@@ -28,16 +28,20 @@ excerpt: "微分几何 · Manifold - 流形"
 **开子集（Open Subset）**：我们把集合 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 的**幂集** <span class="course-math" data-tex="\mathscr{P}" data-display="false"><code>\mathscr{P}</code></span> **划分为两部分**，一部分是 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 的开子集，剩下的部分为 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 的非开子集。
 这里开子集的那一部分，就是 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 的一个**拓扑（Topology）**，记作 <span class="course-math" data-tex="\mathscr{T}" data-display="false"><code>\mathscr{T}</code></span>。这个划分也要满足三个基本性质：
 - **空集与全集。** 
+
 <span class="course-math course-math-display" data-tex="\varnothing, X\in \mathscr{T}" data-display="true"><code>\varnothing, X\in \mathscr{T}</code></span>
 - **有限个开子集之交也是开子集。** 
+
 <span class="course-math course-math-display" data-tex="O_{i}\in \mathscr{T},i=1,2, \dots,n\to \bigcap _{i}O_{i}\in \mathscr{T}" data-display="true"><code>O_{i}\in \mathscr{T},i=1,2, \dots,n\to \bigcap _{i}O_{i}\in \mathscr{T}</code></span>
 - **任意个开子集之并也是开子集。**
+
 <span class="course-math course-math-display" data-tex="O_{\alpha}\in \mathscr{T},\forall \alpha\to \bigcup _{\alpha}O_{\alpha}\in \mathscr{T}" data-display="true"><code>O_{\alpha}\in \mathscr{T},\forall \alpha\to \bigcup _{\alpha}O_{\alpha}\in \mathscr{T}</code></span>
 一个集合配上它的一个拓扑，记为  <span class="course-math" data-tex="(X,\mathscr{T})" data-display="false"><code>(X,\mathscr{T})</code></span> ，就是一个**拓扑空间（Topological Space）**。
 一些特殊的拓扑空间：
 - **离散拓扑。**<span class="course-math" data-tex="(X,\mathscr{T}=\mathscr{P})" data-display="false"><code>(X,\mathscr{T}=\mathscr{P})</code></span>，开子集最多。
 - **凝聚拓扑。**<span class="course-math" data-tex="(X,\mathscr{T}=\{ \varnothing ,X\})" data-display="false"><code>(X,\mathscr{T}=\{ \varnothing ,X\})</code></span>，开子集最少。
 - 对 <span class="course-math" data-tex="X=\mathbb{R}^{n}" data-display="false"><code>X=\mathbb{R}^{n}</code></span>：先定义开球（Open Ball）：
+
 <span class="course-math course-math-display" data-tex="B(x_{0},r)=\{ x\in \mathbb{R}^{n}&#124; \lvert x-x_{0} \rvert&lt;r \}" data-display="true"><code>B(x_{0},r)=\{ x\in \mathbb{R}^{n}&#124; \lvert x-x_{0} \rvert&lt;r \}</code></span>
 - 其中 <span class="course-math" data-tex="\lvert x-x_{0} \rvert" data-display="false"><code>\lvert x-x_{0} \rvert</code></span> 表示 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 与 <span class="course-math" data-tex="x_{0}" data-display="false"><code>x_{0}</code></span> 之间的欧氏距离。
 - 那么可以定义 **通常拓扑** 为所有 **可表示为开球之并** 的子集，记作 <span class="course-math" data-tex="\mathscr{T}_{u}" data-display="false"><code>\mathscr{T}_{u}</code></span>。

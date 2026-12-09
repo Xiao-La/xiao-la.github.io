@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "updating"
 created_at: "2026-09-15T14:47:35+08:00"
-updated_at: "2026-12-04T14:26:56+08:00"
+updated_at: "2026-12-09T16:46:54+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -36,6 +36,7 @@ excerpt: "数字逻辑 · Boolean Algebra - 布尔代数"
 - 二进制变量组成的集合 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span>
 - 运算符集合：AND (<span class="course-math" data-tex="\cdot" data-display="false"><code>\cdot</code></span>), OR (+), NOT (')
 - 一些公理和定理
+
 公理和定理都保持对偶性（Duality）。
 - 把 <span class="course-math" data-tex="\cdot" data-display="false"><code>\cdot</code></span> 替换为 <span class="course-math" data-tex="+" data-display="false"><code>+</code></span>，同时把 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 替换为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>，等号仍然成立。
 
@@ -69,6 +70,7 @@ Note: 8’s Dual differs from traditional algebra: OR (+) distributes over AND (
 - Literal：一个变量或它的补。
 - Product Term：把 Literals 用 <span class="course-math" data-tex="\cdot" data-display="false"><code>\cdot</code></span> 连接。
 - Sum Term：把 Literals 用 <span class="course-math" data-tex="+" data-display="false"><code>+</code></span> 连接。
+
 每个布尔函数都有且只有一种真值表的表达方式，但有很多种代数表达方式，也就是多种逻辑门的实现方式。例如：
 - <span class="course-math" data-tex="F_{1}=x&#x27;y&#x27;z+x&#x27;yz+xy&#x27;, F_{2}=xy&#x27;+x&#x27;z" data-display="false"><code>F_{1}=x&#x27;y&#x27;z+x&#x27;yz+xy&#x27;, F_{2}=xy&#x27;+x&#x27;z</code></span>，这两个函数是等价的，具有相同的真值表。
 - <span class="course-math" data-tex="F_{2}" data-display="false"><code>F_{2}</code></span> 的 Literals 和 Terms 都更少，所以采用 <span class="course-math" data-tex="F_{2}" data-display="false"><code>F_{2}</code></span> 的电路更简洁更经济。
@@ -82,6 +84,7 @@ Note: 8’s Dual differs from traditional algebra: OR (+) distributes over AND (
   - 例如，对两个变量 <span class="course-math" data-tex="x,y" data-display="false"><code>x,y</code></span> ，最小项： <span class="course-math" data-tex="x&#x27;y&#x27;,x&#x27;y,xy&#x27;,xy(m_{0}\sim m_{3})" data-display="false"><code>x&#x27;y&#x27;,x&#x27;y,xy&#x27;,xy(m_{0}\sim m_{3})</code></span>。 
 - 最大项（Maxterm）：每个变量恰好出现一次（原变量或其补）的 OR 项。
   - 例如，对两个变量 <span class="course-math" data-tex="x,y" data-display="false"><code>x,y</code></span> ，最大项： <span class="course-math" data-tex="x+y,x+y&#x27;,x&#x27;+y,x&#x27;+y&#x27;(M_{0}\sim M_{3})" data-display="false"><code>x+y,x+y&#x27;,x&#x27;+y,x&#x27;+y&#x27;(M_{0}\sim M_{3})</code></span>。 
+
 这个编号就是对应变量的十进制值。另外有 <span class="course-math" data-tex="M_{i}=m_{i}&#x27;" data-display="false"><code>M_{i}=m_{i}&#x27;</code></span>。
 
 | <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> | <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> | <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> | Minterm Term | Minterm Designation | Maxterm Term | Maxterm Designation |
@@ -117,9 +120,12 @@ Standard Form（不唯一）
 例如这个函数 <span class="course-math" data-tex="F" data-display="false"><code>F</code></span> 可以写成：
 - Som：<span class="course-math" data-tex="F=m_{1}+m_{3}+m_{6}+m_{7}=\sum(1,3,6,7)" data-display="false"><code>F=m_{1}+m_{3}+m_{6}+m_{7}=\sum(1,3,6,7)</code></span>
 - Pom：<span class="course-math" data-tex="F=(x+y+z)(x+y&#x27;+z)(x&#x27;+y+z)(x&#x27;+y+z&#x27;)=M_{0}\cdot M_{2}\cdot M_{4}\cdot M_{5}=\prod(0,2,4,5)" data-display="false"><code>F=(x+y+z)(x+y&#x27;+z)(x&#x27;+y+z)(x&#x27;+y+z&#x27;)=M_{0}\cdot M_{2}\cdot M_{4}\cdot M_{5}=\prod(0,2,4,5)</code></span> 
+
 把一个布尔函数写成 Canonical Form（Expand）：把每一项都变成含所有 variable 的形式
 - 例： <span class="course-math" data-tex="F=A+B&#x27;C=A(B+B&#x27;)(C+C&#x27;)+(A+A&#x27;)B&#x27;C=\dots=\sum(1,4,5,6,7)" data-display="false"><code>F=A+B&#x27;C=A(B+B&#x27;)(C+C&#x27;)+(A+A&#x27;)B&#x27;C=\dots=\sum(1,4,5,6,7)</code></span>
-- 例：<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-4.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-4" width="462" height="213" loading="lazy" decoding="async">
+- 例：用分配律 <span class="course-math" data-tex="x+yz=(x+y)(x+z)" data-display="false"><code>x+yz=(x+y)(x+z)</code></span> 展开成 product of sums（也可以用两次德摩根律）：
+
+<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;F&amp;=xy+x&#x27;z \\&#10;&amp;=(xy+x&#x27;)(xy+z) \\&#10;&amp;=(x+x&#x27;)(y+x&#x27;)(x+z)(y+z) \\&#10;&amp;=(x&#x27;+y)(x+z)(y+z) \\&#10;&amp;=(x&#x27;+y+zz&#x27;)(x+z+yy&#x27;)(y+z+xx&#x27;) \\&#10;&amp;=(x&#x27;+y+z)(x&#x27;+y+z&#x27;)(x+y+z)(x+y&#x27;+z)(x+y+z)(x&#x27;+y+z) \\&#10;&amp;=(x+y+z)(x+y&#x27;+z)(x&#x27;+y+z)(x&#x27;+y+z&#x27;) \\&#10;&amp;=M_{0}M_{2}M_{4}M_{5}=\prod(0,2,4,5)&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;F&amp;=xy+x&#x27;z \\&#10;&amp;=(xy+x&#x27;)(xy+z) \\&#10;&amp;=(x+x&#x27;)(y+x&#x27;)(x+z)(y+z) \\&#10;&amp;=(x&#x27;+y)(x+z)(y+z) \\&#10;&amp;=(x&#x27;+y+zz&#x27;)(x+z+yy&#x27;)(y+z+xx&#x27;) \\&#10;&amp;=(x&#x27;+y+z)(x&#x27;+y+z&#x27;)(x+y+z)(x+y&#x27;+z)(x+y+z)(x&#x27;+y+z) \\&#10;&amp;=(x+y+z)(x+y&#x27;+z)(x&#x27;+y+z)(x&#x27;+y+z&#x27;) \\&#10;&amp;=M_{0}M_{2}M_{4}M_{5}=\prod(0,2,4,5)&#10;\end{aligned}</code></span>
 
 在所有 16 种二元布尔函数中，有 8 种是标准的逻辑门：
 
@@ -148,7 +154,10 @@ Standard Form（不唯一）
 三元：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-9.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-9" width="298" height="215" loading="lazy" decoding="async">
 注意这里 <span class="course-math" data-tex="BC" data-display="false"><code>BC</code></span> 按照 <span class="course-math" data-tex="00,01,11,10" data-display="false"><code>00,01,11,10</code></span> 的顺序（即格雷码），保证相邻的方格只变化一位。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-12.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-12" width="274" height="232" loading="lazy" decoding="async">
+例：化简 <span class="course-math" data-tex="F=A&#x27;C+A&#x27;B+AB&#x27;C+BC" data-display="false"><code>F=A&#x27;C+A&#x27;B+AB&#x27;C+BC</code></span>。先展开成 sum of minterms：
+<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;F&amp;=A&#x27;C(B+B&#x27;)+A&#x27;B(C+C&#x27;)+AB&#x27;C+(A+A&#x27;)BC \\&#10;&amp;=A&#x27;BC+A&#x27;B&#x27;C+A&#x27;BC&#x27;+AB&#x27;C+ABC \\&#10;&amp;=\sum(1,2,3,5,7)&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;F&amp;=A&#x27;C(B+B&#x27;)+A&#x27;B(C+C&#x27;)+AB&#x27;C+(A+A&#x27;)BC \\&#10;&amp;=A&#x27;BC+A&#x27;B&#x27;C+A&#x27;BC&#x27;+AB&#x27;C+ABC \\&#10;&amp;=\sum(1,2,3,5,7)&#10;\end{aligned}</code></span>
+画到卡诺图上圈起来，得到 <span class="course-math" data-tex="F=C+A&#x27;B" data-display="false"><code>F=C+A&#x27;B</code></span>：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-12-kmap.png' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-12-kmap" width="240" height="168" loading="lazy" decoding="async">
 有几个圈就对应几个 term，因此我们想要圈的数量越少越好（圈越大越好），重叠也越少越好。（圈住的方格数都是二的幂次）
 
 四元：
@@ -180,6 +189,7 @@ Essential prime implicant（EPI, 基本质蕴含）：当 Minterm 只被一个 P
 - 异或：
   - 一种方式：<span class="course-math" data-tex="F=AB&#x27;+A&#x27;B=((AB&#x27;+A&#x27;B)&#x27;)&#x27;=((A&#x27;+B)(A+B&#x27;))&#x27;=\dots" data-display="false"><code>F=AB&#x27;+A&#x27;B=((AB&#x27;+A&#x27;B)&#x27;)&#x27;=((A&#x27;+B)(A+B&#x27;))&#x27;=\dots</code></span>
   - 另一种方式：<span class="course-math" data-tex="F=AB&#x27;+A&#x27;B+AA&#x27;+BB&#x27;=\dots=((A(AB)&#x27;)&#x27;(B(AB)&#x27;)&#x27;)&#x27;" data-display="false"><code>F=AB&#x27;+A&#x27;B+AA&#x27;+BB&#x27;=\dots=((A(AB)&#x27;)&#x27;(B(AB)&#x27;)&#x27;)&#x27;</code></span>
+
 图示：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-15.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-15" width="291" height="396" loading="lazy" decoding="async">
 这里 NAND 可以写成 AND-Invert / Invert-OR；NOR 可以写成 OR-Invert / Invert-AND
@@ -187,6 +197,7 @@ Essential prime implicant（EPI, 基本质蕴含）：当 Minterm 只被一个 P
 例如，若想要用 NAND 实现 <span class="course-math" data-tex="F(A,B,C,D)=AB+CD" data-display="false"><code>F(A,B,C,D)=AB+CD</code></span>:
 - 代数推导：<span class="course-math" data-tex="F=(F&#x27;)&#x27;=((AB+CD)&#x27;)&#x27;=((AB)&#x27;(CD)&#x27;)&#x27;" data-display="false"><code>F=(F&#x27;)&#x27;=((AB+CD)&#x27;)&#x27;=((AB)&#x27;(CD)&#x27;)&#x27;</code></span>
 - 图像推导：加两个 inverter (画成 bubble)。
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-16.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-16" width="463" height="227" loading="lazy" decoding="async">再比如 <span class="course-math" data-tex="F(x,y,z)=\sum(1,2,3,4,5,7)" data-display="false"><code>F(x,y,z)=\sum(1,2,3,4,5,7)</code></span>：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-17.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-17" width="538" height="202" loading="lazy" decoding="async">
 总之先写成卡诺图简化的 sum of product 的形式，再做 bubble pushing 就不会错。复杂的情况，用 bubble pushing 会比代数容易，比如下面这个例子：
@@ -200,6 +211,7 @@ Essential prime implicant（EPI, 基本质蕴含）：当 Minterm 只被一个 P
 - 非门：<span class="course-math" data-tex="F=A&#x27;=(A+A)&#x27;" data-display="false"><code>F=A&#x27;=(A+A)&#x27;</code></span>。
 - 与门：<span class="course-math" data-tex="F=AB=((AB)&#x27;)&#x27;=(A&#x27;+B&#x27;)&#x27;=((A+A)&#x27;+(B+B)&#x27;)&#x27;" data-display="false"><code>F=AB=((AB)&#x27;)&#x27;=(A&#x27;+B&#x27;)&#x27;=((A+A)&#x27;+(B+B)&#x27;)&#x27;</code></span>
 - 或门：<span class="course-math" data-tex="F=A+B=((A+B)&#x27;)&#x27;=((A+B)&#x27;+(A+B)&#x27;)&#x27;" data-display="false"><code>F=A+B=((A+B)&#x27;)&#x27;=((A+B)&#x27;+(A+B)&#x27;)&#x27;</code></span>
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-19.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-19" width="224" height="220" loading="lazy" decoding="async">一般的实现步骤：先写成 product of sum 的形式，再做代数推导或 bubble pushing（OR 后面加 bubble，AND 前面加 bubble）。
 
 例子：
@@ -223,6 +235,20 @@ XOR / XNOR（Equivalence） 门。
 
 
 AND / NAND / OR / NOR 的两层结构一共有 16 种组合，其中下面这八种可以简并为一个运算。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-24.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-24" width="400" height="382" loading="lazy" decoding="async">而这八个不可以简并。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Boolean%20Algebra%20-%20%E5%B8%83%E5%B0%94%E4%BB%A3%E6%95%B0-25.webp' | relative_url }}{% raw %}" alt="Boolean Algebra - 布尔代数-25" width="589" height="262" loading="lazy" decoding="async">
+- AND-AND => AND
+- OR-OR => OR
+- AND-NAND => NAND
+- OR-NOR => NOR
+- NAND-NOR => AND
+- NOR-NAND => OR
+- NAND-OR => NAND
+- NOR-AND => NOR
+
+而这八个不可以简并。
+- AND-OR => standard sum-of-products
+- NAND-NAND => standard sum-of-products
+- OR-AND => standard product-of-sums
+- NOR-NOR => standard product-of-sums
+- NAND-AND / AND-NOR => AND-OR-INVERT (AOI)，即 sum-of-products 的 **complement**
+- OR-NAND / NOR-OR => OR-AND-INVERT (OAI)，即 product-of-sums 的 **complement**
 {% endraw %}

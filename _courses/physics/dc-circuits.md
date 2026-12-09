@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-04-01T21:34:20+08:00"
-updated_at: "2026-10-09T16:13:40+08:00"
+updated_at: "2026-12-09T17:14:08+08:00"
 reference: false
 order: 11
 layout: "course"
@@ -54,7 +54,7 @@ excerpt: "大学物理（上）/（下） · DC Circuits - 直流电路"
 或
 <span class="course-math course-math-display" data-tex="\alpha= \frac{1}{\rho_{0}} \frac{\Delta \rho}{\Delta T}" data-display="true"><code>\alpha= \frac{1}{\rho_{0}} \frac{\Delta \rho}{\Delta T}</code></span>
 <span class="course-math" data-tex="\alpha&gt;0" data-display="false"><code>\alpha&gt;0</code></span>：温度越高，电阻率越高；<span class="course-math" data-tex="\alpha &lt;0" data-display="false"><code>\alpha &lt;0</code></span>：温度越高，电阻率越低。
-超导材料：在 <span class="course-math" data-tex="T&lt;T_{0}" data-display="false"><code>T&lt;T_{0}</code></span> 下，电阻率变成了 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。
+超导材料：在 <span class="course-math" data-tex="T&lt;T_{c}" data-display="false"><code>T&lt;T_{c}</code></span> 下，电阻率变成了 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。
 可以用测电阻来测温度。
 金属中有
 <span class="course-math course-math-display" data-tex="\rho=\frac{E}{J}=\frac{\frac{ma}{e}}{nev_{d}}= \frac{m}{e^{2}n\tau}" data-display="true"><code>\rho=\frac{E}{J}=\frac{\frac{ma}{e}}{nev_{d}}= \frac{m}{e^{2}n\tau}</code></span>
@@ -84,6 +84,7 @@ excerpt: "大学物理（上）/（下） · DC Circuits - 直流电路"
 基尔霍夫定律（Kirchhoff's Rules）：
 - 基尔霍夫节点定则（Kirchhoff's Junction Rule）：对于电路中任意的节点，有 <span class="course-math" data-tex="\sum I=0" data-display="false"><code>\sum I=0</code></span>。
 - 基尔霍夫回路定则（Kirchhoff's Loop Rule）：对于电路中任意的回路，从某一个点经过一圈回到原点，有 <span class="course-math" data-tex="\sum V=0" data-display="false"><code>\sum V=0</code></span>。（例如，沿着电流方向经过电阻，电势减小；从电池的负极穿到正极，电势上升）。
+
 电流的方向可以随便假设，最后看算出来数值的正负来确定实际方向。
 
 

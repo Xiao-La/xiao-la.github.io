@@ -30,6 +30,7 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 - 将曲线 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 参数化为 <span class="course-math" data-tex="\mathbf{r}(t)" data-display="false"><code>\mathbf{r}(t)</code></span>。
 - 则 <span class="course-math" data-tex="\mathrm{d}s=\lvert \mathbf{v}(t)\rvert\,\mathrm{d}t" data-display="false"><code>\mathrm{d}s=\lvert \mathbf{v}(t)\rvert\,\mathrm{d}t</code></span>，其中 <span class="course-math" data-tex="\mathbf{v}(t)=\mathbf{r}&#x27;(t)" data-display="false"><code>\mathbf{v}(t)=\mathbf{r}&#x27;(t)</code></span>。
 - 最后变成计算一元积分 <span class="course-math" data-tex="\int f(\mathbf{r}(t))\lvert \mathbf{v}(t)\rvert\,\mathrm{d}t" data-display="false"><code>\int f(\mathbf{r}(t))\lvert \mathbf{v}(t)\rvert\,\mathrm{d}t</code></span>。
+
 用线积分可以计算线质量，转动惯量等。
 
 向量场（Vector Field）：一个函数，给空间一定区域内，每一点赋予一个矢量。
@@ -96,6 +97,7 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 曲面平滑（Smooth）的定义：
 1. 偏导向量 <span class="course-math" data-tex="\mathbf{r}_u = \frac{\partial \mathbf{r}}{\partial u}" data-display="false"><code>\mathbf{r}_u = \frac{\partial \mathbf{r}}{\partial u}</code></span> 和 <span class="course-math" data-tex="\mathbf{r}_v = \frac{\partial \mathbf{r}}{\partial v}" data-display="false"><code>\mathbf{r}_v = \frac{\partial \mathbf{r}}{\partial v}</code></span> 必须处处**连续 (Continuous)** 。
 2. 它们的叉乘（向量积）**<span class="course-math" data-tex="\mathbf{r}_u \times \mathbf{r}_v" data-display="false"><code>\mathbf{r}_u \times \mathbf{r}_v</code></span> 在区域内部绝不能为零向量 <span class="course-math" data-tex="\mathbf{0}" data-display="false"><code>\mathbf{0}</code></span>** 。
+
 在线积分中，弧长与参数的微小量的换算为 <span class="course-math" data-tex="\mathrm{d}s=\lvert \mathbf{r}&#x27;(t) \rvert\,\mathrm{d}t" data-display="false"><code>\mathrm{d}s=\lvert \mathbf{r}&#x27;(t) \rvert\,\mathrm{d}t</code></span>。在面积分中，考虑在两个参量上走一小步，形成的微小平行四边形面积为两个切向量的叉乘，故而面积与参数的微小量的换算为：
 <span class="course-math course-math-display" data-tex="\mathrm{d}\sigma=\lvert \mathbf{r}_{u}\times \mathbf{r}_{v} \rvert\,\mathrm{d}u\,\mathrm{d}v" data-display="true"><code>\mathrm{d}\sigma=\lvert \mathbf{r}_{u}\times \mathbf{r}_{v} \rvert\,\mathrm{d}u\,\mathrm{d}v</code></span>
 其中  <span class="course-math" data-tex="\mathbf{r}_{u},\mathbf{r}_{v}" data-display="false"><code>\mathbf{r}_{u},\mathbf{r}_{v}</code></span> 为 <span class="course-math" data-tex="\mathbf{r}" data-display="false"><code>\mathbf{r}</code></span> 对 <span class="course-math" data-tex="u,v" data-display="false"><code>u,v</code></span> 求偏导的结果。
@@ -139,6 +141,7 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
     1. **向外定向 (Outward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 处处指向几何体的**外部**（微积分和物理学默认的**正方向**）。
     2. **向内定向 (Inward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 处处指向几何体的**内部**。
 - **开放曲面 (Open Surfaces)** —— 如一个雷达锅盖、一个平坦圆盘。
+
 开放曲面按题目选定法向方向；对图形曲面 <span class="course-math" data-tex="z=f(x,y)" data-display="false"><code>z=f(x,y)</code></span>，可区分：
     1. **向上定向 (Upward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 的 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 轴分量（即 <span class="course-math" data-tex="\mathbf{k}" data-display="false"><code>\mathbf{k}</code></span> 分量）必须是**正数**。
     2. **向下定向 (Downward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 的 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 轴分量必须是**负数**。
@@ -152,9 +155,11 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 
 **斯托克斯定理（Stokes Theorem）：** 边界的环流量等于曲面上的旋度通量。
 - 定义在一个场 <span class="course-math" data-tex="\mathbf{F}" data-display="false"><code>\mathbf{F}</code></span> 中某点的旋度（Curl）为
+
 <span class="course-math course-math-display" data-tex="\nabla \times \mathbf{F}" data-display="true"><code>\nabla \times \mathbf{F}</code></span>
 - 其中 <span class="course-math" data-tex="\nabla=\langle \frac{ \partial  }{ \partial x },\frac{ \partial  }{ \partial y },\frac{ \partial  }{ \partial z }\rangle" data-display="false"><code>\nabla=\langle \frac{ \partial  }{ \partial x },\frac{ \partial  }{ \partial y },\frac{ \partial  }{ \partial z }\rangle</code></span> 为倒三角算符（Del Operator）。
 - 那么斯托克斯定理指出：
+
 <span class="course-math course-math-display" data-tex="\oint_{C}\mathbf{F}\cdot \mathrm{d}\mathbf{r}=\iint_{S}(\nabla \times \mathbf{F})\cdot \mathbf{n}\,\mathrm{d}\sigma" data-display="true"><code>\oint_{C}\mathbf{F}\cdot \mathrm{d}\mathbf{r}=\iint_{S}(\nabla \times \mathbf{F})\cdot \mathbf{n}\,\mathrm{d}\sigma</code></span>
 - 其中 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 是以闭合边界 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 为边界的**分段光滑曲面**，<span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 的方向与曲面法向量按右手定则相容。
 - 也就是说，以 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 为边界的曲面的旋度场的通量，等于这个边界上的环流量。
@@ -171,6 +176,7 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 根据右手螺旋定则，当曲面的法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 向上时：
 - **外边界（Outer boundary）**：必须是**逆时针（Counterclockwise）**方向。
 - **内边界（Hole boundary）**：必须是**顺时针（Clockwise）**方向。
+
 （保持曲面在左手边）
 
 定理：**光滑标量场的梯度场，其旋度必为零向量。**

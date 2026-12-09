@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-01-23T16:59:59+08:00"
-updated_at: "2026-10-09T17:19:46+08:00"
+updated_at: "2026-12-09T17:12:05+08:00"
 reference: false
 order: 5
 layout: "course"
@@ -31,7 +31,7 @@ excerpt: "线性代数 · Linear Transformation - 线性变换"
 上述关系通常可以用分块矩阵的形式简记为：
 <span class="course-math course-math-display" data-tex="T(\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2, \dots, \boldsymbol{\alpha}_n) = (\boldsymbol{\beta}_1, \boldsymbol{\beta}_2, \dots, \boldsymbol{\beta}_m) A" data-display="true"><code>T(\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2, \dots, \boldsymbol{\alpha}_n) = (\boldsymbol{\beta}_1, \boldsymbol{\beta}_2, \dots, \boldsymbol{\beta}_m) A</code></span>
 
-矩阵表示的意义：如果 <span class="course-math" data-tex="V" data-display="false"><code>V</code></span> 中的向量 <span class="course-math" data-tex="\boldsymbol{v}" data-display="false"><code>\boldsymbol{v}</code></span> 在基 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 下的坐标列向量为 <span class="course-math" data-tex="\boldsymbol{x} = (x_1, x_2, \dots, x_n)^{\top}" data-display="false"><code>\boldsymbol{x} = (x_1, x_2, \dots, x_n)^{\top}</code></span>；其像 <span class="course-math" data-tex="T(\boldsymbol{v})" data-display="false"><code>T(\boldsymbol{v})</code></span> 在 <span class="course-math" data-tex="W" data-display="false"><code>W</code></span> 的基 <span class="course-math" data-tex="\beta" data-display="false"><code>\beta</code></span> 下的坐标列向量为 <span class="course-math" data-tex="\boldsymbol{y} = (y_1, y_2, \dots, y_m)^{\top}" data-display="false"><code>\boldsymbol{y} = (y_1, y_2, \dots, y_m)^{\top}</code></span>。那么，抽象的线性变换 <span class="course-math" data-tex="T(\boldsymbol{v})" data-display="false"><code>T(\boldsymbol{v})</code></span> 等价于其坐标向的矩阵乘法 <span class="course-math" data-tex="\boldsymbol{y} = A\boldsymbol{x}" data-display="false"><code>\boldsymbol{y} = A\boldsymbol{x}</code></span>。
+矩阵表示的意义：如果 <span class="course-math" data-tex="V" data-display="false"><code>V</code></span> 中的向量 <span class="course-math" data-tex="\boldsymbol{v}" data-display="false"><code>\boldsymbol{v}</code></span> 在基 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 下的坐标列向量为 <span class="course-math" data-tex="\boldsymbol{x} = (x_1, x_2, \dots, x_n)^{\top}" data-display="false"><code>\boldsymbol{x} = (x_1, x_2, \dots, x_n)^{\top}</code></span>；其像 <span class="course-math" data-tex="T(\boldsymbol{v})" data-display="false"><code>T(\boldsymbol{v})</code></span> 在 <span class="course-math" data-tex="W" data-display="false"><code>W</code></span> 的基 <span class="course-math" data-tex="\beta" data-display="false"><code>\beta</code></span> 下的坐标列向量为 <span class="course-math" data-tex="\boldsymbol{y} = (y_1, y_2, \dots, y_m)^{\top}" data-display="false"><code>\boldsymbol{y} = (y_1, y_2, \dots, y_m)^{\top}</code></span>。那么，抽象的线性变换 <span class="course-math" data-tex="T(\boldsymbol{v})" data-display="false"><code>T(\boldsymbol{v})</code></span> 等价于其坐标向量的矩阵乘法 <span class="course-math" data-tex="\boldsymbol{y} = A\boldsymbol{x}" data-display="false"><code>\boldsymbol{y} = A\boldsymbol{x}</code></span>。
 
 
 

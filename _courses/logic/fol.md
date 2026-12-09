@@ -5,7 +5,7 @@ course_title: "数理逻辑导论"
 section: ""
 status: "completed"
 created_at: "2026-04-29T11:06:10+08:00"
-updated_at: "2026-11-13T19:45:00+08:00"
+updated_at: "2026-12-09T17:16:02+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -33,9 +33,11 @@ Constant（常量）：论域中确定的（Concrete）对象。
 Variable（变量）：确定的值的“占位符（Place Holders）”。
 Predicate （谓词）：论域单个对象的一种属性，或多个对象之间的一种关系。
 - 例如：用 <span class="course-math" data-tex="S(\text{andy})" data-display="false"><code>S(\text{andy})</code></span> 表示 Andy 是一个学生，这是一个一元谓词（Unary Predicate）。两个参数的谓词就是二元谓词（Binary Predicate），以此类推。
+
 Quantifiers（量词）：描述有多少对象使命题成立。
 - The universal quantifier <span class="course-math" data-tex="\forall" data-display="false"><code>\forall</code></span>（全称量词）。"for all", "every"
 - The existential quantifier <span class="course-math" data-tex="\exists" data-display="false"><code>\exists</code></span>（存在量词）。"there exists", "for some"
+
 Universal Proposition（全称命题）：<span class="course-math" data-tex="\forall x P(x)" data-display="false"><code>\forall x P(x)</code></span>。
 Existential Proposition（存在命题）：<span class="course-math" data-tex="\exists xP(x)" data-display="false"><code>\exists xP(x)</code></span>。
 这里 <span class="course-math" data-tex="P" data-display="false"><code>P</code></span> 是某种属性。
@@ -51,6 +53,7 @@ Non-logical symbols（非逻辑符号）：
 - Constant symbols（个体常元）：<span class="course-math" data-tex="c_{1},c_{2},c_{3},\dots" data-display="false"><code>c_{1},c_{2},c_{3},\dots</code></span>
 - Predicates（谓词/关系符号）：<span class="course-math" data-tex="P,Q,P_{1},P_{2},\dots,Q_{1}^1,Q_{1}^2" data-display="false"><code>P,Q,P_{1},P_{2},\dots,Q_{1}^1,Q_{1}^2</code></span>（这里上标表示参数个数）
 - Function Symbols（函词）：<span class="course-math" data-tex="f,g,h,f_{1},f_{2}^2,..,g_{1}^2,\dots" data-display="false"><code>f,g,h,f_{1},f_{2}^2,..,g_{1}^2,\dots</code></span>（这里上标表示参数个数）
+
 Logical symbols（逻辑符号）：
 - Quantifiers（量词）：<span class="course-math" data-tex="\forall, \exists" data-display="false"><code>\forall, \exists</code></span>
 - Variables（个体变元）：<span class="course-math" data-tex="x,y,z,x_{1},x_{2},\dots,y_{1},y_{2},\dots" data-display="false"><code>x,y,z,x_{1},x_{2},\dots,y_{1},y_{2},\dots</code></span>
@@ -67,6 +70,7 @@ Terms（项）是表示对象的语法表达式，其值由阐释与变量赋值
 - Constant symbols 和 Variables 都是 Term。
 - 若 <span class="course-math" data-tex="f^n" data-display="false"><code>f^n</code></span> 是一个 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 元函数且 <span class="course-math" data-tex="t_{1},t_{2},\dots,t_{n}" data-display="false"><code>t_{1},t_{2},\dots,t_{n}</code></span> 为 Term，则 <span class="course-math" data-tex="f^n(t_{1},t_{2},\dots,t_{n})" data-display="false"><code>f^n(t_{1},t_{2},\dots,t_{n})</code></span> 也是 Term。
 - 只有上述递归定义的结果才是 Term。
+
 <span class="course-math" data-tex="\text{Term}(\mathscr{L})" data-display="false"><code>\text{Term}(\mathscr{L})</code></span>
 
 ### 原子公式
@@ -76,6 +80,7 @@ Terms（项）是表示对象的语法表达式，其值由阐释与变量赋值
 Atomic Formula/Atom（原子公式）为施加在项上的 **Predicate**。严格定义为，它为以下两种形式之一：
 - <span class="course-math" data-tex="P(t_{1},\dots,t_{n})" data-display="false"><code>P(t_{1},\dots,t_{n})</code></span>，其中 <span class="course-math" data-tex="P" data-display="false"><code>P</code></span> 是一个 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 元 Predicate，而 <span class="course-math" data-tex="t_{i}\in\text{Term}(\mathscr{L})" data-display="false"><code>t_{i}\in\text{Term}(\mathscr{L})</code></span>.
 - <span class="course-math" data-tex="=(t_{1},t_{2})" data-display="false"><code>=(t_{1},t_{2})</code></span> （有时写作 <span class="course-math" data-tex="t_{1}=t_{2}" data-display="false"><code>t_{1}=t_{2}</code></span>），<span class="course-math" data-tex="t_{1},t_{2}\in\text{Term}(\mathscr{L})" data-display="false"><code>t_{1},t_{2}\in\text{Term}(\mathscr{L})</code></span>。
+
 <span class="course-math" data-tex="\text{Atom}(\mathscr{L})" data-display="false"><code>\text{Atom}(\mathscr{L})</code></span>
 
 
@@ -128,6 +133,7 @@ Scope（作用域）：在公式 <span class="course-math" data-tex="\forall x\a
 定义
 - Free Variables（自由变元）：不在量化变量 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的 scope 中的 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 就是自由变元。
 - Bound Variables（约束变元）：其他情况。
+
 另一种定义方式：解析树中，如果一个叶子节点 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 到根节点的路径中不存在 <span class="course-math" data-tex="\forall x" data-display="false"><code>\forall x</code></span> 或 <span class="course-math" data-tex="\exists x" data-display="false"><code>\exists x</code></span>，则它是一个自由变元。否则，为约束变元。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/FOL%20-%20%E4%B8%80%E9%98%B6%E9%80%BB%E8%BE%91-1.webp' | relative_url }}{% raw %}" alt="FOL - 一阶逻辑-1" width="288" height="342" loading="lazy" decoding="async">
 定义：没有自由变量的公式叫做 **Closed Formula / Sentence**（闭公式/句子）。闭公式的真值不依赖于变量赋值；开放公式在给定阐释和变量赋值后也可以决定真或假。
@@ -174,12 +180,14 @@ Define an interpretation <span class="course-math" data-tex="\mathcal{I}" data-d
 
 语义蕴含（Semantic Entailment）的定义：对于 FOL 中的公式组 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 和公式 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>，有 <span class="course-math" data-tex="\Sigma\vDash\alpha" data-display="false"><code>\Sigma\vDash\alpha</code></span> 当且仅当：
 - 对任意诠释 <span class="course-math" data-tex="\mathcal{I}" data-display="false"><code>\mathcal{I}</code></span> 和环境 <span class="course-math" data-tex="E" data-display="false"><code>E</code></span>，若 <span class="course-math" data-tex="\mathcal{I}\vDash_{E}\Sigma" data-display="false"><code>\mathcal{I}\vDash_{E}\Sigma</code></span> 则 <span class="course-math" data-tex="\mathcal{I}\vDash_{E}\alpha" data-display="false"><code>\mathcal{I}\vDash_{E}\alpha</code></span>。
+
 这里记号 <span class="course-math" data-tex="\vDash" data-display="false"><code>\vDash</code></span> 表示蕴含。
 
 在 FOL 中，一个公式 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 是：
-- 永真的（Valid）：<span class="course-math" data-tex="\mathcal{I}_{E}\vDash\alpha" data-display="false"><code>\mathcal{I}_{E}\vDash\alpha</code></span> 对任意 <span class="course-math" data-tex="\mathcal{I},E" data-display="false"><code>\mathcal{I},E</code></span>。类似与 PL 中的永真式（Tautology）
+- 永真的（Valid）：<span class="course-math" data-tex="\mathcal{I}\vDash_{E}\alpha" data-display="false"><code>\mathcal{I}\vDash_{E}\alpha</code></span> 对任意 <span class="course-math" data-tex="\mathcal{I},E" data-display="false"><code>\mathcal{I},E</code></span>。类似于 PL 中的永真式（Tautology）
 - 可满足的（Satisfiable）：存在一组诠释和环境满足 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>。
 - 不可满足的（Unsatisfiable）：不存在诠释和环境满足 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>。
+
 <span class="course-math" data-tex="\varnothing\vDash\alpha" data-display="false"><code>\varnothing\vDash\alpha</code></span> 表示 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 是正当的/永真式。
 例如：
 <span class="course-math course-math-display" data-tex="\exists y\forall x R(x,y)\to \forall x\exists yR(x,y)" data-display="true"><code>\exists y\forall x R(x,y)\to \forall x\exists yR(x,y)</code></span>
@@ -199,14 +207,18 @@ Define an interpretation <span class="course-math" data-tex="\mathcal{I}" data-d
 
 推理规则：
 - <span class="course-math" data-tex="\forall e" data-display="false"><code>\forall e</code></span>：
+
 <span class="course-math course-math-display" data-tex="\dfrac{\forall x\,\alpha}{\alpha[t/x]}" data-display="true"><code>\dfrac{\forall x\,\alpha}{\alpha[t/x]}</code></span>
 - <span class="course-math" data-tex="\exists i" data-display="false"><code>\exists i</code></span>：
+
 <span class="course-math course-math-display" data-tex="\dfrac{\alpha[t/x]}{\exists x\,\alpha}" data-display="true"><code>\dfrac{\alpha[t/x]}{\exists x\,\alpha}</code></span>
 - <span class="course-math" data-tex="\forall i" data-display="false"><code>\forall i</code></span>：
+
 <span class="course-math course-math-display" data-tex="\dfrac{&#10;\boxed{&#10;\begin{aligned}&#10;y\text{ fresh} \\&#10;\vdots \\&#10;\alpha [y/x]&#10;\end{aligned}}&#10;}{\forall x \, \alpha}" data-display="true"><code>\dfrac{&#10;\boxed{&#10;\begin{aligned}&#10;y\text{ fresh} \\&#10;\vdots \\&#10;\alpha [y/x]&#10;\end{aligned}}&#10;}{\forall x \, \alpha}</code></span>
 这里 fresh variable 不可以出现在 subproof 之外。最好不要出现在任何的 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 和 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 中。
 例如：<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/FOL%20-%20%E4%B8%80%E9%98%B6%E9%80%BB%E8%BE%91-4.webp' | relative_url }}{% raw %}" alt="FOL - 一阶逻辑-4" width="400" height="253" loading="lazy" decoding="async">
 - <span class="course-math" data-tex="\exists e" data-display="false"><code>\exists e</code></span>：
+
 <span class="course-math course-math-display" data-tex="\dfrac{(\exists x\,\alpha)_\,\boxed{\begin{aligned}&#10;\alpha[u / x], u\text{ fresh} \\&#10;\vdots \\&#10;\beta&#10;\end{aligned}} }{\beta}" data-display="true"><code>\dfrac{(\exists x\,\alpha)_\,\boxed{\begin{aligned}&#10;\alpha[u / x], u\text{ fresh} \\&#10;\vdots \\&#10;\beta&#10;\end{aligned}} }{\beta}</code></span>
 ND for FOL 是完备的（Complete）和可靠的（Sound）。
 

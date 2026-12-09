@@ -23,8 +23,10 @@ excerpt: "高等数学（上）/（下） · Multiple Integral - 多重积分"
 有时 <span class="course-math" data-tex="\mathrm{d}x\,\mathrm{d}y" data-display="false"><code>\mathrm{d}x\,\mathrm{d}y</code></span> 写成 <span class="course-math" data-tex="\mathrm{d}A" data-display="false"><code>\mathrm{d}A</code></span>。**当 <span class="course-math" data-tex="f\ge0" data-display="false"><code>f\ge0</code></span> 时，它的几何意义是曲面 <span class="course-math" data-tex="z=f(x,y)" data-display="false"><code>z=f(x,y)</code></span> 与 <span class="course-math" data-tex="xy" data-display="false"><code>xy</code></span> 平面间的体积；一般情况下是带符号的体积。**
 要计算二重积分，我们把它转化为累次积分（Iterated integral/Repeated integral），也就是切成横条或竖条计算面积，再把面积积分成体积。这种方法就是富比尼定理（Fubini's Theorem）：
 - 若 <span class="course-math" data-tex="f(x,y)" data-display="false"><code>f(x,y)</code></span> 在区域 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 内连续，若区域 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 用 <span class="course-math" data-tex="a\leq x\leq b, g_{1}(x)\leq y\leq g_{2}(x)" data-display="false"><code>a\leq x\leq b, g_{1}(x)\leq y\leq g_{2}(x)</code></span> 定义，且 <span class="course-math" data-tex="g_{1},g_{2}" data-display="false"><code>g_{1},g_{2}</code></span> 在 <span class="course-math" data-tex="\left[ a,b \right]" data-display="false"><code>\left[ a,b \right]</code></span> 上连续，则有
+
 <span class="course-math course-math-display" data-tex="\iint_{R}f(x,y)\,\mathrm{d}A=\int _{a}^b\int_{g_{1}(x)}^{g_{2}(x)}f(x,y)\,\mathrm{d}y\,\mathrm{d}x" data-display="true"><code>\iint_{R}f(x,y)\,\mathrm{d}A=\int _{a}^b\int_{g_{1}(x)}^{g_{2}(x)}f(x,y)\,\mathrm{d}y\,\mathrm{d}x</code></span>
 - 上面这种方法相当于竖切，横切也类似，就是先对 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 积分再对 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 积分。
+
 二重积分对数乘/加减是可交换顺序的；若一个函数在区域内恒大于另一个函数，则对它们做二重积分仍然更大；若把区域拆成两个不相交的区域，则积分可以拆成两个区域的积分相加。
 
 在极坐标中：

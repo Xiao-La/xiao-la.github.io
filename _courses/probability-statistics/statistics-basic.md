@@ -27,6 +27,7 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 - **总体（Population）：** 所有感兴趣的个体组成的集合。
 - **参数（Parameter）：** 总体的数值特征。
 - **样本（Sample）：** 总体的子集，用于对整体进行推断。
+
 如果我们知道总体的某个 **定量指标（Quantitative Index）** 服从某个特定的分布，但参数未知，那么可以通过样本推断出总体的参数，这个过程叫做**参数统计推断（Parametric Statistical Inference）**。
 假设 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 服从某个 CDF / PDF，其中参数 <span class="course-math" data-tex="\boldsymbol{\theta}" data-display="false"><code>\boldsymbol{\theta}</code></span> 未知，记作：
 <span class="course-math course-math-display" data-tex="X\sim F(x; \boldsymbol{\theta}) \text{ or } X\sim f(x;\boldsymbol{\theta})" data-display="true"><code>X\sim F(x; \boldsymbol{\theta}) \text{ or } X\sim f(x;\boldsymbol{\theta})</code></span>
@@ -36,6 +37,7 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 **简单随机抽样（simple random sampling）：** 用**完全随机**的方式选样本，使总体中**每个个体被选中的概率都相等**。也就是说，样本 <span class="course-math" data-tex="X_1,\dots,X_n" data-display="false"><code>X_1,\dots,X_n</code></span> 满足两点：
 1. **相互独立**（independent）：抽到谁不影响下一个抽到谁；
 2. **同分布**（identically distributed）：每个 <span class="course-math" data-tex="X_i" data-display="false"><code>X_i</code></span> 都和总体 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 的分布一样。
+
 合起来可以写成：
 <span class="course-math course-math-display" data-tex="X_1,\dots,X_n \overset{\text{i.i.d.}}{\sim} X" data-display="true"><code>X_1,\dots,X_n \overset{\text{i.i.d.}}{\sim} X</code></span>
 
@@ -50,15 +52,19 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 
 常见的统计量：
 - **样本均值（sample mean）：**
+
 <span class="course-math course-math-display" data-tex="\overline{X}= \frac{1}{n} \sum _{i=1}^{n}X_{i}" data-display="true"><code>\overline{X}= \frac{1}{n} \sum _{i=1}^{n}X_{i}</code></span>
 - **样本方差和标准差（sample variance / standard deviation）：**
+
 <span class="course-math course-math-display" data-tex="S^{2}= \frac{1}{n-1}\sum _{i=1}^{n}(X_{i}-\overline{X})^{2}= \frac{1}{n-1} \left( \sum _{i=1}^{n} X_{i}^{2} - n\overline{X}^{2} \right), \quad S=\sqrt{S^{2}}" data-display="true"><code>S^{2}= \frac{1}{n-1}\sum _{i=1}^{n}(X_{i}-\overline{X})^{2}= \frac{1}{n-1} \left( \sum _{i=1}^{n} X_{i}^{2} - n\overline{X}^{2} \right), \quad S=\sqrt{S^{2}}</code></span>
 - 这里除以 <span class="course-math" data-tex="n-1" data-display="false"><code>n-1</code></span>，直观上是因为，偏差满足 <span class="course-math" data-tex="\sum _{i=1}^{n}(X_{i}-\overline{X})=0" data-display="false"><code>\sum _{i=1}^{n}(X_{i}-\overline{X})=0</code></span>，自由度只有 <span class="course-math" data-tex="n-1" data-display="false"><code>n-1</code></span>。
 - **顺序统计量（Order Statistics）：** 把样本**从小到大排序**，得到
+
 <span class="course-math course-math-display" data-tex="X_{(1)}\le X_{(2)}\le\cdots\le X_{(n)}" data-display="true"><code>X_{(1)}\le X_{(2)}\le\cdots\le X_{(n)}</code></span>
 - 统计量 <span class="course-math" data-tex="X_{(1)}=\min\{X_1,\dots,X_n\}" data-display="false"><code>X_{(1)}=\min\{X_1,\dots,X_n\}</code></span>，是最小值；
 - 统计量 <span class="course-math" data-tex="X_{(n)}=\max\{X_1,\dots,X_n\}" data-display="false"><code>X_{(n)}=\max\{X_1,\dots,X_n\}</code></span>，是最大值。
 - **样本 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 分位数（sample <span class="course-math" data-tex="p" data-display="false"><code>p</code></span>-quantile）：** 一个数，样本中**至多 <span class="course-math" data-tex="100p\%" data-display="false"><code>100p\%</code></span> 的值比它小**，**至多 <span class="course-math" data-tex="100(1-p)\%" data-display="false"><code>100(1-p)\%</code></span> 的值比它大**。计算公式：
+
 <span class="course-math course-math-display" data-tex="Q_p=\begin{cases}X_{(\lfloor np+1\rfloor)}, &amp; np\ \text{不是整数}\\[4pt] \dfrac{X_{(np)}+X_{(np+1)}}{2}, &amp; np\ \text{是整数}\end{cases}" data-display="true"><code>Q_p=\begin{cases}X_{(\lfloor np+1\rfloor)}, &amp; np\ \text{不是整数}\\[4pt] \dfrac{X_{(np)}+X_{(np+1)}}{2}, &amp; np\ \text{是整数}\end{cases}</code></span>
 - **特殊的分位数**：
 
@@ -97,6 +103,7 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 <span class="course-math course-math-display" data-tex="E_{\boldsymbol\theta}\big(\hat\theta_j\big)=\theta_j," data-display="true"><code>E_{\boldsymbol\theta}\big(\hat\theta_j\big)=\theta_j,</code></span>
 则称 <span class="course-math" data-tex="\hat\theta_j" data-display="false"><code>\hat\theta_j</code></span> 为 <span class="course-math" data-tex="\theta_j" data-display="false"><code>\theta_j</code></span> 的**无偏估计量**（unbiased estimator），否则称为**有偏估计量**（biased estimator）。
 - <span class="course-math" data-tex="E_{\boldsymbol\theta}(\hat\theta_j)-\theta_j" data-display="false"><code>E_{\boldsymbol\theta}(\hat\theta_j)-\theta_j</code></span> 称为估计量的**偏差**（bias）；
+
 <span class="course-math course-math-display" data-tex="\text{bias}(\hat\theta)=E(\hat\theta)-\theta\ \begin{cases}&gt;0 &amp; \text{平均高估}\\ =0 &amp; \text{无偏}\\ &lt;0 &amp; \text{平均低估}\end{cases}" data-display="true"><code>\text{bias}(\hat\theta)=E(\hat\theta)-\theta\ \begin{cases}&gt;0 &amp; \text{平均高估}\\ =0 &amp; \text{无偏}\\ &lt;0 &amp; \text{平均低估}\end{cases}</code></span>
 - 若偏差不为 0，但当 <span class="course-math" data-tex="n\to\infty" data-display="false"><code>n\to\infty</code></span> 时收敛到 0，则称 <span class="course-math" data-tex="\hat\theta_j" data-display="false"><code>\hat\theta_j</code></span> 为 <span class="course-math" data-tex="\theta_j" data-display="false"><code>\theta_j</code></span> 的**渐近无偏估计量**（asymptotically unbiased estimator）。
 
@@ -142,6 +149,7 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 相合性和无偏性互相无法推出，反例：
 - 无偏但不相合：<span class="course-math" data-tex="\hat\theta=X_1" data-display="false"><code>\hat\theta=X_1</code></span> 估计 <span class="course-math" data-tex="\mu" data-display="false"><code>\mu</code></span>。<span class="course-math" data-tex="E(X_1)=\mu" data-display="false"><code>E(X_1)=\mu</code></span>，无偏。但 <span class="course-math" data-tex="P(&#124;X_1-\mu&#124;&gt;\varepsilon)" data-display="false"><code>P(&#124;X_1-\mu&#124;&gt;\varepsilon)</code></span> 是**一个和 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 无关的常数**，除非 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 是常数，否则不趋于 0。
 - 相合但不（渐近）无偏：设 <span class="course-math" data-tex="\theta=0" data-display="false"><code>\theta=0</code></span>，构造
+
 <span class="course-math course-math-display" data-tex="P(\hat\theta_n=0)=\frac{n-1}{n},\qquad P(\hat\theta_n=n)=\frac1n" data-display="true"><code>P(\hat\theta_n=0)=\frac{n-1}{n},\qquad P(\hat\theta_n=n)=\frac1n</code></span>
 - **相合**：对 <span class="course-math" data-tex="\varepsilon&gt;0" data-display="false"><code>\varepsilon&gt;0</code></span>，当 <span class="course-math" data-tex="n&gt;\varepsilon" data-display="false"><code>n&gt;\varepsilon</code></span> 时 <span class="course-math" data-tex="P(&#124;\hat\theta_n&#124;&gt;\varepsilon)=P(\hat\theta_n=n)=\frac1n\to0" data-display="false"><code>P(&#124;\hat\theta_n&#124;&gt;\varepsilon)=P(\hat\theta_n=n)=\frac1n\to0</code></span>。
 - **不无偏**：<span class="course-math" data-tex="E(\hat\theta_n)=0\cdot\frac{n-1}{n}+n\cdot\frac1n=1\ne0" data-display="false"><code>E(\hat\theta_n)=0\cdot\frac{n-1}{n}+n\cdot\frac1n=1\ne0</code></span>，偏差恒为 1，**连渐近无偏都不是**。
@@ -153,6 +161,7 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 <span class="course-math course-math-display" data-tex="P(&#124;X-\mu&#124;\ge k\sigma)\le\frac1{k^2}\qquad\text{或}\qquad P(&#124;X-\mu&#124;\ge k)\le\frac{\sigma^2}{k^2}" data-display="true"><code>P(&#124;X-\mu&#124;\ge k\sigma)\le\frac1{k^2}\qquad\text{或}\qquad P(&#124;X-\mu&#124;\ge k)\le\frac{\sigma^2}{k^2}</code></span>
 这里 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 的分布可以是任意的。取 <span class="course-math" data-tex="k=2,3" data-display="false"><code>k=2,3</code></span>，可知至少 <span class="course-math" data-tex="1-\frac14=75\%" data-display="false"><code>1-\frac14=75\%</code></span> 的取值落在均值 <span class="course-math" data-tex="\pm2\sigma" data-display="false"><code>\pm2\sigma</code></span> 以内，至少 <span class="course-math" data-tex="1-\frac19\approx88.89\%" data-display="false"><code>1-\frac19\approx88.89\%</code></span> 落在 <span class="course-math" data-tex="\pm3\sigma" data-display="false"><code>\pm3\sigma</code></span> 以内。
 - 切比雪夫不等式的证明：令 <span class="course-math" data-tex="D=\{ x:\lvert x-\mu \rvert \geq k \sigma \}" data-display="false"><code>D=\{ x:\lvert x-\mu \rvert \geq k \sigma \}</code></span>，在 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span> 上 <span class="course-math" data-tex="\frac{(x-\mu)^{2}}{(k \sigma) ^{2}}\geq1" data-display="false"><code>\frac{(x-\mu)^{2}}{(k \sigma) ^{2}}\geq1</code></span>，那么
+
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;P(\lvert X-\mu \rvert\geq k \sigma)=&amp; \int _{D} f(x)\,\mathrm{d}x \\&#10;\leq&amp; \int _{D} \frac{(x-\mu)^{2}}{k^{2} \sigma ^{2}}f(x)\,\mathrm{d}x \\&#10;\leq &amp; \int_{-\infty}^{\infty} \frac{(x-\mu)^{2}}{k^{2} \sigma ^{2}}f(x)\,\mathrm{d}x \\&#10;=&amp; \frac{1}{k^{2} \sigma ^{2}}  \int_{-\infty}^{\infty}  (x-\mu)^{2}f(x)\,\mathrm{d}x\\&#10;= &amp;\frac{1}{k^{2}\sigma ^{2}} \sigma ^{2} = \frac{1}{k^{2}}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;P(\lvert X-\mu \rvert\geq k \sigma)=&amp; \int _{D} f(x)\,\mathrm{d}x \\&#10;\leq&amp; \int _{D} \frac{(x-\mu)^{2}}{k^{2} \sigma ^{2}}f(x)\,\mathrm{d}x \\&#10;\leq &amp; \int_{-\infty}^{\infty} \frac{(x-\mu)^{2}}{k^{2} \sigma ^{2}}f(x)\,\mathrm{d}x \\&#10;=&amp; \frac{1}{k^{2} \sigma ^{2}}  \int_{-\infty}^{\infty}  (x-\mu)^{2}f(x)\,\mathrm{d}x\\&#10;= &amp;\frac{1}{k^{2}\sigma ^{2}} \sigma ^{2} = \frac{1}{k^{2}}&#10;\end{aligned}</code></span>
 有了切比雪夫不等式，就可以证明前面的那个充分条件：记偏差 <span class="course-math" data-tex="b_n=E(\hat\theta)-\theta\to0" data-display="false"><code>b_n=E(\hat\theta)-\theta\to0</code></span>。当 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 足够大时，<span class="course-math" data-tex="&#124;b_n&#124;&lt;\frac\varepsilon2" data-display="false"><code>&#124;b_n&#124;&lt;\frac\varepsilon2</code></span>。由三角不等式，
 <span class="course-math course-math-display" data-tex="&#124;\hat\theta-\theta&#124;\le&#124;\hat\theta-E\hat\theta&#124;+&#124;b_n&#124;," data-display="true"><code>&#124;\hat\theta-\theta&#124;\le&#124;\hat\theta-E\hat\theta&#124;+&#124;b_n&#124;,</code></span>
@@ -163,6 +172,7 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 **无论总体是什么分布**，只要 <span class="course-math" data-tex="\mu" data-display="false"><code>\mu</code></span> 和 <span class="course-math" data-tex="\sigma^2" data-display="false"><code>\sigma^2</code></span> 存在，<span class="course-math" data-tex="\hat\mu=\bar X" data-display="false"><code>\hat\mu=\bar X</code></span> 和 <span class="course-math" data-tex="\hat\sigma^2=S^2" data-display="false"><code>\hat\sigma^2=S^2</code></span> 分别是 <span class="course-math" data-tex="\mu" data-display="false"><code>\mu</code></span> 和 <span class="course-math" data-tex="\sigma^2" data-display="false"><code>\sigma^2</code></span> 的**相合估计量**。
 - 由弱大数定律，<span class="course-math" data-tex="\overline{X}\xrightarrow[]{P}\mu" data-display="false"><code>\overline{X}\xrightarrow[]{P}\mu</code></span>。
 - 对于 <span class="course-math" data-tex="S^{2}" data-display="false"><code>S^{2}</code></span>：
+
 <span class="course-math course-math-display" data-tex="S^2=\frac{1}{n-1}\Big(\sum X_i^2-n\bar X^2\Big)=\underbrace{\frac{n}{n-1}}_{\to1}\cdot\underbrace{\frac1n\sum X_i^2}_{\xrightarrow{P}E(X^2)}-\underbrace{\frac{n}{n-1}}_{\to1}\cdot\underbrace{\bar X^2}_{\xrightarrow{P}\mu^2}" data-display="true"><code>S^2=\frac{1}{n-1}\Big(\sum X_i^2-n\bar X^2\Big)=\underbrace{\frac{n}{n-1}}_{\to1}\cdot\underbrace{\frac1n\sum X_i^2}_{\xrightarrow{P}E(X^2)}-\underbrace{\frac{n}{n-1}}_{\to1}\cdot\underbrace{\bar X^2}_{\xrightarrow{P}\mu^2}</code></span>
 - 所以 <span class="course-math" data-tex="S^2\xrightarrow{P}E(X^2)-\mu^2=\text{Var}(X)=\sigma^2" data-display="false"><code>S^2\xrightarrow{P}E(X^2)-\mu^2=\text{Var}(X)=\sigma^2</code></span>。（这里用到了依概率收敛在连续函数下保持）
 
@@ -189,8 +199,10 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 
 矩估计，就是让总体矩等于样本矩，解方程，从而构造出每个参数的一个估计量，这个估计量是 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 阶矩的函数。步骤为：
 - **Step 1**：把总体矩写成参数的函数，并令其等于样本矩（**有 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个未知参数，就列 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个方程**，也可以使用中心矩来替代这里的原点矩列方程。如果某一阶的矩不包含参数，可以跳过，再往高阶列）：
+
 <span class="course-math course-math-display" data-tex="\begin{cases}\mu_1=h_1(\theta_1,\dots,\theta_k)=M_1\\ \quad\cdots\cdots\\ \mu_k=h_k(\theta_1,\dots,\theta_k)=M_k\end{cases}" data-display="true"><code>\begin{cases}\mu_1=h_1(\theta_1,\dots,\theta_k)=M_1\\ \quad\cdots\cdots\\ \mu_k=h_k(\theta_1,\dots,\theta_k)=M_k\end{cases}</code></span>
 - **Step 2**：解方程组，把参数反解成样本矩的函数：
+
 <span class="course-math course-math-display" data-tex="\theta_l=g_l(M_1,\dots,M_k),\quad l=1,\dots,k" data-display="true"><code>\theta_l=g_l(M_1,\dots,M_k),\quad l=1,\dots,k</code></span>
 - **Step 3**：<span class="course-math" data-tex="\hat\theta_l=g_l(M_1,\dots,M_k)=\tilde g_l(X_1,\dots,X_n)" data-display="false"><code>\hat\theta_l=g_l(M_1,\dots,M_k)=\tilde g_l(X_1,\dots,X_n)</code></span> 称为 <span class="course-math" data-tex="\theta_l" data-display="false"><code>\theta_l</code></span> 的**矩估计**（moment estimator）。
 
@@ -262,6 +274,7 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 - 于是标准化之后得到 <span class="course-math" data-tex="1-\alpha=P(\mu-c_2&lt;\bar X&lt;\mu+c_1)=P\Big(-\frac{\sqrt n c_2}{\sigma}&lt;Z&lt;\frac{\sqrt n c_1}{\sigma}\Big)" data-display="false"><code>1-\alpha=P(\mu-c_2&lt;\bar X&lt;\mu+c_1)=P\Big(-\frac{\sqrt n c_2}{\sigma}&lt;Z&lt;\frac{\sqrt n c_1}{\sigma}\Big)</code></span>。
 - 要让宽度 <span class="course-math" data-tex="c_{1}+c_{2}" data-display="false"><code>c_{1}+c_{2}</code></span> 最小，只需取 <span class="course-math" data-tex="c_{1}=c_{2}= z_{\alpha / 2} \frac{\sigma}{\sqrt{n}}" data-display="false"><code>c_{1}=c_{2}= z_{\alpha / 2} \frac{\sigma}{\sqrt{n}}</code></span>。
 - 这里 <span class="course-math" data-tex="z_{\alpha / 2}" data-display="false"><code>z_{\alpha / 2}</code></span> 为**上 <span class="course-math" data-tex="\alpha/2" data-display="false"><code>\alpha/2</code></span> 分位点**（upper <span class="course-math" data-tex="\alpha/2" data-display="false"><code>\alpha/2</code></span>-quantile），定义为 <span class="course-math" data-tex="P(Z&gt;z_{\alpha / 2}) = \frac{\alpha}{2}" data-display="false"><code>P(Z&gt;z_{\alpha / 2}) = \frac{\alpha}{2}</code></span>，其中 <span class="course-math" data-tex="Z\sim N(0,1)" data-display="false"><code>Z\sim N(0,1)</code></span>，这可以查表得到。（例如 <span class="course-math" data-tex="z_{0.025}" data-display="false"><code>z_{0.025}</code></span> 是 <span class="course-math" data-tex="N(0,1)" data-display="false"><code>N(0,1)</code></span> 的 97.5% 分位数）
+
 **结论：<span class="course-math" data-tex="\sigma^2" data-display="false"><code>\sigma^2</code></span> 已知时，<span class="course-math" data-tex="\mu" data-display="false"><code>\mu</code></span> 的 <span class="course-math" data-tex="100(1-\alpha)\%" data-display="false"><code>100(1-\alpha)\%</code></span> 置信区间为**
 <span class="course-math course-math-display" data-tex="\Big(\bar X-z_{\alpha/2}\frac{\sigma}{\sqrt n},\ \ \bar X+z_{\alpha/2}\frac{\sigma}{\sqrt n}\Big)" data-display="true"><code>\Big(\bar X-z_{\alpha/2}\frac{\sigma}{\sqrt n},\ \ \bar X+z_{\alpha/2}\frac{\sigma}{\sqrt n}\Big)</code></span>
 常简写为 <span class="course-math" data-tex="\bar X\pm z_{\alpha/2}\frac{\sigma}{\sqrt n}" data-display="false"><code>\bar X\pm z_{\alpha/2}\frac{\sigma}{\sqrt n}</code></span>。

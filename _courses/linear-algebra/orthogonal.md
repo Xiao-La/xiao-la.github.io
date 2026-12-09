@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-04-03T14:42:42+08:00"
-updated_at: "2026-10-09T17:19:46+08:00"
+updated_at: "2026-12-09T17:12:05+08:00"
 reference: false
 order: 6
 layout: "course"
@@ -32,7 +32,7 @@ excerpt: "线性代数 · Orthogonal - 正交"
 两个子空间 <span class="course-math" data-tex="V,W" data-display="false"><code>V,W</code></span> 彼此正交定义为 <span class="course-math" data-tex="\forall \boldsymbol{v}\in V, \boldsymbol{w}\in W" data-display="false"><code>\forall \boldsymbol{v}\in V, \boldsymbol{w}\in W</code></span>，有 <span class="course-math" data-tex="\boldsymbol{v}^{\top}\boldsymbol{w}=0" data-display="false"><code>\boldsymbol{v}^{\top}\boldsymbol{w}=0</code></span>。记作 <span class="course-math" data-tex="V \perp W" data-display="false"><code>V \perp W</code></span>。
 
 <span class="course-math" data-tex="C(A)\perp N(A^{\top})" data-display="false"><code>C(A)\perp N(A^{\top})</code></span>
-- 证明：<span class="course-math" data-tex="\boldsymbol{b} \in C(A) \implies \exists \boldsymbol{x},\text{s.t. }A\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>\boldsymbol{b} \in C(A) \implies \exists \boldsymbol{x},\text{s.t. }A\boldsymbol{x}=\boldsymbol{b}</code></span>；<span class="course-math" data-tex="\boldsymbol{y}\in N(A^{\top})\implies \boldsymbol{y}^{\top}A=0" data-display="false"><code>\boldsymbol{y}\in N(A^{\top})\implies \boldsymbol{y}^{\top}A=0</code></span>。从而 <span class="course-math" data-tex="\boldsymbol{y}^{\top}\boldsymbol{b}=\boldsymbol{y}^{\top}(A\boldsymbol{x})=(\boldsymbol{y}^{\top}A)\boldsymbol{x}=0" data-display="false"><code>\boldsymbol{y}^{\top}\boldsymbol{b}=\boldsymbol{y}^{\top}(A\boldsymbol{x})=(\boldsymbol{y}^{\top}A)\boldsymbol{x}=0</code></span>。从而 <span class="course-math" data-tex="\boldsymbol{y}^{\top}\perp \boldsymbol{b}" data-display="false"><code>\boldsymbol{y}^{\top}\perp \boldsymbol{b}</code></span>。
+- 证明：<span class="course-math" data-tex="\boldsymbol{b} \in C(A) \implies \exists \boldsymbol{x},\text{s.t. }A\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>\boldsymbol{b} \in C(A) \implies \exists \boldsymbol{x},\text{s.t. }A\boldsymbol{x}=\boldsymbol{b}</code></span>；<span class="course-math" data-tex="\boldsymbol{y}\in N(A^{\top})\implies \boldsymbol{y}^{\top}A=0" data-display="false"><code>\boldsymbol{y}\in N(A^{\top})\implies \boldsymbol{y}^{\top}A=0</code></span>。从而 <span class="course-math" data-tex="\boldsymbol{y}^{\top}\boldsymbol{b}=\boldsymbol{y}^{\top}(A\boldsymbol{x})=(\boldsymbol{y}^{\top}A)\boldsymbol{x}=0" data-display="false"><code>\boldsymbol{y}^{\top}\boldsymbol{b}=\boldsymbol{y}^{\top}(A\boldsymbol{x})=(\boldsymbol{y}^{\top}A)\boldsymbol{x}=0</code></span>。从而 <span class="course-math" data-tex="\boldsymbol{y}\perp \boldsymbol{b}" data-display="false"><code>\boldsymbol{y}\perp \boldsymbol{b}</code></span>。
 
 <span class="course-math" data-tex="C(A^{\top})\perp N(A)" data-display="false"><code>C(A^{\top})\perp N(A)</code></span>
 - 证明：<span class="course-math" data-tex="\boldsymbol{x}\in N(A)\implies A\boldsymbol{x}=0\implies \boldsymbol{x}^{\top}A^{\top}=0" data-display="false"><code>\boldsymbol{x}\in N(A)\implies A\boldsymbol{x}=0\implies \boldsymbol{x}^{\top}A^{\top}=0</code></span>，故 <span class="course-math" data-tex="\boldsymbol{x}\perp A^{\top}" data-display="false"><code>\boldsymbol{x}\perp A^{\top}</code></span>。
@@ -128,21 +128,26 @@ excerpt: "线性代数 · Orthogonal - 正交"
 
 正交基/正交矩阵的好处：
 - 坐标非常容易求出来。
+
 <span class="course-math course-math-display" data-tex="\boldsymbol{b}=\sum x_{i}\boldsymbol{q}_{i}" data-display="true"><code>\boldsymbol{b}=\sum x_{i}\boldsymbol{q}_{i}</code></span>
 <span class="course-math course-math-display" data-tex="\implies \boldsymbol{q}_{i}^{\top}\boldsymbol{b}=\boldsymbol{q}_{i}^{\top}\boldsymbol{q}_{i}x_{i}" data-display="true"><code>\implies \boldsymbol{q}_{i}^{\top}\boldsymbol{b}=\boldsymbol{q}_{i}^{\top}\boldsymbol{q}_{i}x_{i}</code></span>
 <span class="course-math course-math-display" data-tex="\implies x_{i}=\boldsymbol{q}_{i}^{\top}\boldsymbol{b}" data-display="true"><code>\implies x_{i}=\boldsymbol{q}_{i}^{\top}\boldsymbol{b}</code></span>
 - 逆非常容易求出来。
+
 <span class="course-math course-math-display" data-tex="Q=\begin{bmatrix}&#10;\boldsymbol{q}_{1} &amp; \boldsymbol{q}_{2} &amp; \dots &amp; \boldsymbol{q}_{n}&#10;\end{bmatrix}" data-display="true"><code>Q=\begin{bmatrix}&#10;\boldsymbol{q}_{1} &amp; \boldsymbol{q}_{2} &amp; \dots &amp; \boldsymbol{q}_{n}&#10;\end{bmatrix}</code></span>
 <span class="course-math course-math-display" data-tex="\implies Q^{-1}=Q^{\top}" data-display="true"><code>\implies Q^{-1}=Q^{\top}</code></span>
 <span class="course-math course-math-display" data-tex="Q\boldsymbol{x}=\boldsymbol{b}\implies \boldsymbol{x}=Q^{\top}\boldsymbol{b}=\begin{bmatrix}&#10;\boldsymbol{q}_{1}^{\top}\boldsymbol{b} \\&#10;\dots \\&#10;\boldsymbol{q}_{n}^{\top}\boldsymbol{b}&#10;\end{bmatrix}" data-display="true"><code>Q\boldsymbol{x}=\boldsymbol{b}\implies \boldsymbol{x}=Q^{\top}\boldsymbol{b}=\begin{bmatrix}&#10;\boldsymbol{q}_{1}^{\top}\boldsymbol{b} \\&#10;\dots \\&#10;\boldsymbol{q}_{n}^{\top}\boldsymbol{b}&#10;\end{bmatrix}</code></span>
 - 任意向量分解到基上都相当于投影上去。
+
 <span class="course-math course-math-display" data-tex="\boldsymbol{b}=\sum (\boldsymbol{q}_{i}^{\top}\boldsymbol{b})\boldsymbol{q}_{i}" data-display="true"><code>\boldsymbol{b}=\sum (\boldsymbol{q}_{i}^{\top}\boldsymbol{b})\boldsymbol{q}_{i}</code></span>
 - 长度很好求。
+
 <span class="course-math course-math-display" data-tex="\lVert \boldsymbol{b} \rVert = \sqrt{ \sum (\boldsymbol{q}_{i}^{\top}\boldsymbol{b})^{2} }" data-display="true"><code>\lVert \boldsymbol{b} \rVert = \sqrt{ \sum (\boldsymbol{q}_{i}^{\top}\boldsymbol{b})^{2} }</code></span>
 
 - <span class="course-math" data-tex="Q^{\top}" data-display="false"><code>Q^{\top}</code></span> 也是一个正交矩阵，也就是说行也是正交的
+
 <span class="course-math course-math-display" data-tex="(Q^{\top})^{\top}Q^{\top}=(QQ^{\top})^{\top}=I" data-display="true"><code>(Q^{\top})^{\top}Q^{\top}=(QQ^{\top})^{\top}=I</code></span>
-- 【*注意这里的 <span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 代表不一定为方阵，但列正交的情况* 】若要求 <span class="course-math" data-tex="Q\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>Q\boldsymbol{x}=\boldsymbol{b}</code></span> 的最小平方解，则 <span class="course-math" data-tex="\hat{\boldsymbol{x}}=(Q^{\top}Q)Q^{\top}\boldsymbol{b}=Q^{\top}\boldsymbol{b}" data-display="false"><code>\hat{\boldsymbol{x}}=(Q^{\top}Q)Q^{\top}\boldsymbol{b}=Q^{\top}\boldsymbol{b}</code></span>，则投影 <span class="course-math" data-tex="\boldsymbol{p}=Q\hat{\boldsymbol{x}}=QQ^{\top}\boldsymbol{b}=\sum (\boldsymbol{q}_{i}^{\top}\boldsymbol{b})\boldsymbol{q}_{i}" data-display="false"><code>\boldsymbol{p}=Q\hat{\boldsymbol{x}}=QQ^{\top}\boldsymbol{b}=\sum (\boldsymbol{q}_{i}^{\top}\boldsymbol{b})\boldsymbol{q}_{i}</code></span>，也就是说，投影到 <span class="course-math" data-tex="C(Q)" data-display="false"><code>C(Q)</code></span> 相当于投影到 <span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 的列向量上再相加。
+- 【*注意这里的 <span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 代表不一定为方阵，但列正交的情况* 】若要求 <span class="course-math" data-tex="Q\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>Q\boldsymbol{x}=\boldsymbol{b}</code></span> 的最小平方解，则 <span class="course-math" data-tex="\hat{\boldsymbol{x}}=(Q^{\top}Q)^{-1}Q^{\top}\boldsymbol{b}=Q^{\top}\boldsymbol{b}" data-display="false"><code>\hat{\boldsymbol{x}}=(Q^{\top}Q)^{-1}Q^{\top}\boldsymbol{b}=Q^{\top}\boldsymbol{b}</code></span>，则投影 <span class="course-math" data-tex="\boldsymbol{p}=Q\hat{\boldsymbol{x}}=QQ^{\top}\boldsymbol{b}=\sum (\boldsymbol{q}_{i}^{\top}\boldsymbol{b})\boldsymbol{q}_{i}" data-display="false"><code>\boldsymbol{p}=Q\hat{\boldsymbol{x}}=QQ^{\top}\boldsymbol{b}=\sum (\boldsymbol{q}_{i}^{\top}\boldsymbol{b})\boldsymbol{q}_{i}</code></span>，也就是说，投影到 <span class="course-math" data-tex="C(Q)" data-display="false"><code>C(Q)</code></span> 相当于投影到 <span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 的列向量上再相加。
 - 投影到 <span class="course-math" data-tex="C(Q)" data-display="false"><code>C(Q)</code></span> 上的投影矩阵为 <span class="course-math" data-tex="P=Q(Q^{\top}Q)^{-1}Q^{\top}=QQ^{\top}" data-display="false"><code>P=Q(Q^{\top}Q)^{-1}Q^{\top}=QQ^{\top}</code></span>。
 
 
@@ -156,6 +161,7 @@ Householder 变换：将某个向量 <span class="course-math" data-tex="\boldsy
 - 对合性：<span class="course-math" data-tex="H^{2}=I" data-display="false"><code>H^{2}=I</code></span>
 - 正交性：<span class="course-math" data-tex="H^{\top}H=I" data-display="false"><code>H^{\top}H=I</code></span>
 - 对称性：<span class="course-math" data-tex="H=H^{\top}" data-display="false"><code>H=H^{\top}</code></span>
+
 Householder 变换的意义在于，作为一个反射变换，它可以将向量的某些元素置零而保持长度不变。
 - 例题：要找某个对称矩阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 使得 <span class="course-math" data-tex="A^{2}=I" data-display="false"><code>A^{2}=I</code></span> 且其第一列为某单位向量 <span class="course-math" data-tex="\boldsymbol{u}" data-display="false"><code>\boldsymbol{u}</code></span>。
 - 若 <span class="course-math" data-tex="\boldsymbol{u}=\boldsymbol{e}_1" data-display="false"><code>\boldsymbol{u}=\boldsymbol{e}_1</code></span>，可取 <span class="course-math" data-tex="A=I" data-display="false"><code>A=I</code></span>；否则令 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 为一个 Householder 矩阵，由题意得 <span class="course-math" data-tex="A\boldsymbol{e}_{1}=\boldsymbol{u}" data-display="false"><code>A\boldsymbol{e}_{1}=\boldsymbol{u}</code></span>，也就是说 <span class="course-math" data-tex="\boldsymbol{e}_{1}" data-display="false"><code>\boldsymbol{e}_{1}</code></span> 与 <span class="course-math" data-tex="\boldsymbol{u}" data-display="false"><code>\boldsymbol{u}</code></span> 关于 Householder 变换的超平面对称，那么可以取法向量 <span class="course-math" data-tex="\boldsymbol{v}=\boldsymbol{e}_{1}-\boldsymbol{u}" data-display="false"><code>\boldsymbol{v}=\boldsymbol{e}_{1}-\boldsymbol{u}</code></span>。从而得到矩阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>。
@@ -210,6 +216,7 @@ Householder 变换的意义在于，作为一个反射变换，它可以将向�
 - 这里 <span class="course-math" data-tex="\boldsymbol{v}_{2}" data-display="false"><code>\boldsymbol{v}_{2}</code></span> 在 <span class="course-math" data-tex="\{ 1,t \}" data-display="false"><code>\{ 1,t \}</code></span> 张成的平面内，故这个长度最小，需要 <span class="course-math" data-tex="\boldsymbol{v}_{2}" data-display="false"><code>\boldsymbol{v}_{2}</code></span> 为 <span class="course-math" data-tex="\boldsymbol{v}_{1}" data-display="false"><code>\boldsymbol{v}_{1}</code></span> 在这个平面上的投影。
 - 用 Gram-Schmidt 正交化可以找到一组正交基 <span class="course-math" data-tex="\boldsymbol{a}_{1}=  1, \boldsymbol{a}_{2}=t-\frac{1}{2}" data-display="false"><code>\boldsymbol{a}_{1}=  1, \boldsymbol{a}_{2}=t-\frac{1}{2}</code></span> 。
 - 于是这个投影就是  
+
 <span class="course-math course-math-display" data-tex="\frac{\left\langle  \boldsymbol{a}_{1}, \boldsymbol{v}_1 \right\rangle  }{\left\langle  \boldsymbol{a}_{1}, \boldsymbol{a}_{1} \right\rangle  } \boldsymbol{a}_{1}+ \frac{\left\langle  \boldsymbol{a}_{2},\boldsymbol{v}_1 \right\rangle  }{\left\langle  \boldsymbol{a}_{2},\boldsymbol{a}_{2} \right\rangle  } \boldsymbol{a}_{2}" data-display="true"><code>\frac{\left\langle  \boldsymbol{a}_{1}, \boldsymbol{v}_1 \right\rangle  }{\left\langle  \boldsymbol{a}_{1}, \boldsymbol{a}_{1} \right\rangle  } \boldsymbol{a}_{1}+ \frac{\left\langle  \boldsymbol{a}_{2},\boldsymbol{v}_1 \right\rangle  }{\left\langle  \boldsymbol{a}_{2},\boldsymbol{a}_{2} \right\rangle  } \boldsymbol{a}_{2}</code></span>
 - 这也就是要找的直线。
 {% endraw %}

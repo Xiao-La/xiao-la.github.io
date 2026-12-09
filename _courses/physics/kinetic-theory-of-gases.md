@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "上"
 status: "completed"
 created_at: "2025-12-20T17:42:17+08:00"
-updated_at: "2026-11-13T20:14:57+08:00"
+updated_at: "2026-12-09T17:14:08+08:00"
 reference: false
 order: 9
 layout: "course"
@@ -75,7 +75,7 @@ excerpt: "大学物理（上）/（下） · Kinetic Theory of Gases - 气体动
   <span class="course-math course-math-display" data-tex="Q=nC_{v} \Delta T" data-display="true"><code>Q=nC_{v} \Delta T</code></span>
 由于 <span class="course-math" data-tex="W=0" data-display="false"><code>W=0</code></span>，有
 
-<span class="course-math course-math-display" data-tex="\Delta E_{\mathrm{int}}=Q+W=Q=nC_{v}\Delta T" data-display="true"><code>\Delta E_{\mathrm{int}}=Q+W=Q=nC_{v}\Delta T</code></span>
+<span class="course-math course-math-display" data-tex="\Delta E_{\mathrm{int}}=Q-W=Q=nC_{v}\Delta T" data-display="true"><code>\Delta E_{\mathrm{int}}=Q-W=Q=nC_{v}\Delta T</code></span>
 若摩尔定容热容 <span class="course-math" data-tex="C_v" data-display="false"><code>C_v</code></span> 为常数，内能可写为
 <span class="course-math course-math-display" data-tex="E_{\mathrm{int}}=nC_{v}T" data-display="true"><code>E_{\mathrm{int}}=nC_{v}T</code></span>
 可以看出，理想气体的内能只与温度有关，是一个状态函数而不是路径函数。

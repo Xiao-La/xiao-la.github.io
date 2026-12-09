@@ -5,7 +5,7 @@ course_title: "高等数学（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-02-27T10:23:55+08:00"
-updated_at: "2026-10-13T12:13:22+08:00"
+updated_at: "2026-12-09T17:13:02+08:00"
 reference: false
 order: 8
 layout: "course"
@@ -92,6 +92,7 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 
 线性性质：
 - 若级数 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 和 <span class="course-math" data-tex="\sum b_{n}" data-display="false"><code>\sum b_{n}</code></span> 都收敛，则它们的线性运算可以和求和符号交换位置：
+
 <span class="course-math course-math-display" data-tex="\sum(a_{n}+kb_{n})=\sum a_{n}+k\sum b_{n}" data-display="true"><code>\sum(a_{n}+kb_{n})=\sum a_{n}+k\sum b_{n}</code></span>
 - 若级数 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 发散，且 <span class="course-math" data-tex="k\ne0" data-display="false"><code>k\ne0</code></span>，则 <span class="course-math" data-tex="\sum ka_{n}" data-display="false"><code>\sum ka_{n}</code></span> 也发散。
 - 若级数 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 发散，级数 <span class="course-math" data-tex="\sum b_{n}" data-display="false"><code>\sum b_{n}</code></span> 收敛，则级数 <span class="course-math" data-tex="\sum (a_{n}+b_{n})" data-display="false"><code>\sum (a_{n}+b_{n})</code></span> 发散。
@@ -106,7 +107,7 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 在积分判别法中，余项的上下界：
 <span class="course-math course-math-display" data-tex="\int^{\infty}_{n+1} f(x)\,\mathrm{d}x\leq R_{n}\leq \int^{\infty}_{n} f(x)\,\mathrm{d}x" data-display="true"><code>\int^{\infty}_{n+1} f(x)\,\mathrm{d}x\leq R_{n}\leq \int^{\infty}_{n} f(x)\,\mathrm{d}x</code></span>
 
-**比较判别法（The Comparison Test）**：若级数 <span class="course-math" data-tex="\sum a_{n}, \sum b_{n}, \sum c_{n}" data-display="false"><code>\sum a_{n}, \sum b_{n}, \sum c_{n}</code></span> 都的各项都非负，且有：
+**比较判别法（The Comparison Test）**：若级数 <span class="course-math" data-tex="\sum a_{n}, \sum b_{n}, \sum c_{n}" data-display="false"><code>\sum a_{n}, \sum b_{n}, \sum c_{n}</code></span> 的各项都非负，且有：
 <span class="course-math course-math-display" data-tex="\exists N, s.t. a_{n}\leq b_{n}\leq c_{n} \forall n&gt;N" data-display="true"><code>\exists N, s.t. a_{n}\leq b_{n}\leq c_{n} \forall n&gt;N</code></span>
 则：
 - 若 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 发散，则 <span class="course-math" data-tex="\sum b_{n}" data-display="false"><code>\sum b_{n}</code></span> 发散。
@@ -122,11 +123,13 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 **比值判别法（The Ratio Test）：** 若对 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span>，有 <span class="course-math" data-tex="\lim_{ n \to \infty } \left\lvert \frac{a_{n+1}}{a_{n}}\right\rvert =\rho" data-display="false"><code>\lim_{ n \to \infty } \left\lvert \frac{a_{n+1}}{a_{n}}\right\rvert =\rho</code></span>：
 - 若 <span class="course-math" data-tex="\rho &gt;1" data-display="false"><code>\rho &gt;1</code></span>，则 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 发散。
 - 若 <span class="course-math" data-tex="\rho &lt;1" data-display="false"><code>\rho &lt;1</code></span>，则 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 绝对收敛。
+
 （<span class="course-math" data-tex="\rho=1" data-display="false"><code>\rho=1</code></span> 情形不定）
 
 **根值判别法（The Root Test）：** 若对 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span>，有 <span class="course-math" data-tex="\lim_{ n \to \infty }\sqrt[n]{ \lvert a_{n}\rvert  }=\rho" data-display="false"><code>\lim_{ n \to \infty }\sqrt[n]{ \lvert a_{n}\rvert  }=\rho</code></span>：
 - 若 <span class="course-math" data-tex="\rho &gt;1" data-display="false"><code>\rho &gt;1</code></span>，则 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 发散。
 - 若 <span class="course-math" data-tex="\rho&lt;1" data-display="false"><code>\rho&lt;1</code></span>，则 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 绝对收敛。
+
 （<span class="course-math" data-tex="\rho=1" data-display="false"><code>\rho=1</code></span> 情形不定）
 
 **交错级数判别法（The Alternating Series Test）：**  <span class="course-math" data-tex="\sum (-1)^{n+1}u_{n}" data-display="false"><code>\sum (-1)^{n+1}u_{n}</code></span> 收敛当：
@@ -138,7 +141,7 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 -  <span class="course-math" data-tex="\lvert s_{n}-L\rvert \le u_{n+1}" data-display="false"><code>\lvert s_{n}-L\rvert \le u_{n+1}</code></span>。
 - <span class="course-math" data-tex="\text{sgn}(L-s_{n})=\text{sgn}(a_{n+1})=(-1)^{n}" data-display="false"><code>\text{sgn}(L-s_{n})=\text{sgn}(a_{n+1})=(-1)^{n}</code></span>（余项非零时）。
 
-**绝对收敛数列重排定理（The Rearrangement Theorem for Absolutely Convergent Series）：** 若 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 绝对收敛，且 <span class="course-math" data-tex="b_{n}" data-display="false"><code>b_{n}</code></span> 是 <span class="course-math" data-tex="a_{n}" data-display="false"><code>a_{n}</code></span> 的任意重排，则 <span class="course-math" data-tex="\sum a_{n}=\sum b_{n}" data-display="false"><code>\sum a_{n}=\sum b_{n}</code></span>。
+**绝对收敛级数重排定理（The Rearrangement Theorem for Absolutely Convergent Series）：** 若 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 绝对收敛，且 <span class="course-math" data-tex="b_{n}" data-display="false"><code>b_{n}</code></span> 是 <span class="course-math" data-tex="a_{n}" data-display="false"><code>a_{n}</code></span> 的任意重排，则 <span class="course-math" data-tex="\sum a_{n}=\sum b_{n}" data-display="false"><code>\sum a_{n}=\sum b_{n}</code></span>。
 >  若 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 条件收敛，则它重排之后极限与原来不一定相同。
 
 
@@ -150,6 +153,7 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 **幂级数收敛定理（The Convergence Theorem for Power Series）：** 对级数 <span class="course-math" data-tex="\sum c_{n}x^n" data-display="false"><code>\sum c_{n}x^n</code></span>：
 - 若它在 <span class="course-math" data-tex="x=c" data-display="false"><code>x=c</code></span> 处收敛，则它在 <span class="course-math" data-tex="\lvert x\rvert &lt;\lvert c\rvert" data-display="false"><code>\lvert x\rvert &lt;\lvert c\rvert</code></span> 绝对收敛。
 - 若它在 <span class="course-math" data-tex="x=d" data-display="false"><code>x=d</code></span> 处发散，则它在 <span class="course-math" data-tex="\lvert x\rvert &gt;\lvert d\rvert" data-display="false"><code>\lvert x\rvert &gt;\lvert d\rvert</code></span> 发散。
+
 >  推论：对幂级数 <span class="course-math" data-tex="\sum c_{n}(x-a)^n" data-display="false"><code>\sum c_{n}(x-a)^n</code></span>，它必属于以下三种：
 >  - <span class="course-math" data-tex="\exists R&gt;0" data-display="false"><code>\exists R&gt;0</code></span>，该幂级数在 <span class="course-math" data-tex="\lvert x-a\rvert &lt;R" data-display="false"><code>\lvert x-a\rvert &lt;R</code></span> 绝对收敛，在 <span class="course-math" data-tex="\lvert x-a\rvert &gt; R" data-display="false"><code>\lvert x-a\rvert &gt; R</code></span> 发散。
 >  - <span class="course-math" data-tex="R=0" data-display="false"><code>R=0</code></span>。

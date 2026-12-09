@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-03-11T17:54:23+08:00"
-updated_at: "2026-10-09T17:19:46+08:00"
+updated_at: "2026-12-09T17:12:05+08:00"
 reference: false
 order: 4
 layout: "course"
@@ -26,6 +26,7 @@ excerpt: "线性代数 · Vector Space - 向量空间"
 - <span class="course-math" data-tex="(c_{1}c_{2})\boldsymbol{x}=c_{1}(c_{2}\boldsymbol{x})" data-display="false"><code>(c_{1}c_{2})\boldsymbol{x}=c_{1}(c_{2}\boldsymbol{x})</code></span>
 - <span class="course-math" data-tex="c(\boldsymbol{x}+\boldsymbol{y})=c\boldsymbol{x}+c\boldsymbol{y}" data-display="false"><code>c(\boldsymbol{x}+\boldsymbol{y})=c\boldsymbol{x}+c\boldsymbol{y}</code></span>
 - <span class="course-math" data-tex="(c_{1}+c_{2})\boldsymbol{x}=c_{1}\boldsymbol{x}+c_{2}\boldsymbol{x}" data-display="false"><code>(c_{1}+c_{2})\boldsymbol{x}=c_{1}\boldsymbol{x}+c_{2}\boldsymbol{x}</code></span>
+
 注意这里的向量可以不止是一列数字，也可以是矩阵，也可以是函数，只要能做线性组合就好。
 
 定义 **向量空间（Vector Space）** <span class="course-math" data-tex="V" data-display="false"><code>V</code></span> 为一个向量的集合，其中定义了向量的加法运算与数乘运算，且这些运算满足以上 8 条性质。
@@ -40,6 +41,7 @@ excerpt: "线性代数 · Vector Space - 向量空间"
 定义 **子空间（Subspace）** 为一个向量空间 <span class="course-math" data-tex="V" data-display="false"><code>V</code></span> 的非空子集 <span class="course-math" data-tex="W" data-display="false"><code>W</code></span>，且满足：
 - 加法封闭性：若 <span class="course-math" data-tex="\boldsymbol{x},\boldsymbol{y}\in W" data-display="false"><code>\boldsymbol{x},\boldsymbol{y}\in W</code></span>，则 <span class="course-math" data-tex="\boldsymbol{x}+\boldsymbol{y}\in W" data-display="false"><code>\boldsymbol{x}+\boldsymbol{y}\in W</code></span>。
 - 数乘封闭性：若 <span class="course-math" data-tex="\boldsymbol{x} \in W, c\in \mathbb{R}" data-display="false"><code>\boldsymbol{x} \in W, c\in \mathbb{R}</code></span>，则 <span class="course-math" data-tex="c \boldsymbol{x}\in W" data-display="false"><code>c \boldsymbol{x}\in W</code></span>
+
 例如，对空间 <span class="course-math" data-tex="\mathbb{R}^{3}" data-display="false"><code>\mathbb{R}^{3}</code></span>，可能的子空间为零空间，通过原点的直线，通过原点的面，以及它本身。
 
 
@@ -50,14 +52,16 @@ excerpt: "线性代数 · Vector Space - 向量空间"
 对于一个 <span class="course-math" data-tex="m\times n" data-display="false"><code>m\times n</code></span> 矩阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>，它的：
 
 - **列空间（Column Space）：** 所有列向量的线性组合，记作 <span class="course-math" data-tex="C(A)" data-display="false"><code>C(A)</code></span>，为一个 <span class="course-math" data-tex="\mathbb{R}^m" data-display="false"><code>\mathbb{R}^m</code></span> 的子空间。
+
 >  推论：<span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{b}</code></span> 是相容的当且仅当 <span class="course-math" data-tex="\boldsymbol{b}\in C(A)" data-display="false"><code>\boldsymbol{b}\in C(A)</code></span>；若 <span class="course-math" data-tex="A\in M_{n\times n}" data-display="false"><code>A\in M_{n\times n}</code></span> 非奇异，则 <span class="course-math" data-tex="C(A)=\mathbb{R}^n" data-display="false"><code>C(A)=\mathbb{R}^n</code></span>。
 >  <span class="course-math" data-tex="\boldsymbol{b} \in C(A)\implies \exists \boldsymbol{c}\in \mathbb{R}^n,\text{s.t.} A\boldsymbol{c}=\boldsymbol{b}" data-display="false"><code>\boldsymbol{b} \in C(A)\implies \exists \boldsymbol{c}\in \mathbb{R}^n,\text{s.t.} A\boldsymbol{c}=\boldsymbol{b}</code></span>
 
 - **零空间/核空间（Nullspace/Kernel）：** 所有使得 <span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{0}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{0}</code></span> 的向量 <span class="course-math" data-tex="\boldsymbol{x}" data-display="false"><code>\boldsymbol{x}</code></span>，记作 <span class="course-math" data-tex="N(A)" data-display="false"><code>N(A)</code></span>，为一个 <span class="course-math" data-tex="\mathbb{R}^n" data-display="false"><code>\mathbb{R}^n</code></span> 的子空间。
+
 >  推论：若 <span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{b}</code></span> 有特解 <span class="course-math" data-tex="\boldsymbol{x}_{0}" data-display="false"><code>\boldsymbol{x}_{0}</code></span>，则所有的解可以写成 <span class="course-math" data-tex="\boldsymbol{x}=\boldsymbol{x}_{0}+\boldsymbol{x}_{n}" data-display="false"><code>\boldsymbol{x}=\boldsymbol{x}_{0}+\boldsymbol{x}_{n}</code></span>，其中 <span class="course-math" data-tex="\boldsymbol{x}_{n} \in N(A)" data-display="false"><code>\boldsymbol{x}_{n} \in N(A)</code></span>。
 
 - **行空间（Row Space）**：<span class="course-math" data-tex="C(A^{\top}) \subseteq \mathbb{R}^n" data-display="false"><code>C(A^{\top}) \subseteq \mathbb{R}^n</code></span>
-- **左零空间（Left Nullspace）：** ****<span class="course-math" data-tex="N(A^{\top})\subseteq \mathbb{R}^m" data-display="false"><code>N(A^{\top})\subseteq \mathbb{R}^m</code></span>
+- **左零空间（Left Nullspace）：** <span class="course-math" data-tex="N(A^{\top})\subseteq \mathbb{R}^m" data-display="false"><code>N(A^{\top})\subseteq \mathbb{R}^m</code></span>
 
 
 
@@ -70,6 +74,7 @@ excerpt: "线性代数 · Vector Space - 向量空间"
 空间 <span class="course-math" data-tex="V" data-display="false"><code>V</code></span>  的基（Basis）：
 - 一组线性无关的向量 <span class="course-math" data-tex="\boldsymbol{v}_{1},\boldsymbol{v}_{2},\dots,\boldsymbol{v}_{n}" data-display="false"><code>\boldsymbol{v}_{1},\boldsymbol{v}_{2},\dots,\boldsymbol{v}_{n}</code></span> 。
 - <span class="course-math" data-tex="V" data-display="false"><code>V</code></span> 为这些向量张成的空间。
+
 这里 <span class="course-math" data-tex="n=\dim V" data-display="false"><code>n=\dim V</code></span>。
 记得验证空间非空。
 
@@ -89,6 +94,7 @@ excerpt: "线性代数 · Vector Space - 向量空间"
 - 将 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 化为阶梯型矩阵 <span class="course-math" data-tex="U" data-display="false"><code>U</code></span>，则 <span class="course-math" data-tex="U" data-display="false"><code>U</code></span> 的一组列线性无关等价于对应的 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的列是线性无关的。
 - <span class="course-math" data-tex="C(U)" data-display="false"><code>C(U)</code></span> 的一组基是其 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 个包含主元的列（这与 <span class="course-math" data-tex="C(A)" data-display="false"><code>C(A)</code></span> 不同，需要回去找 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的列）。
 - <span class="course-math" data-tex="\dim C(A)=r=\operatorname{rank}(A)" data-display="false"><code>\dim C(A)=r=\operatorname{rank}(A)</code></span>。
+
 **找 <span class="course-math" data-tex="N(A)" data-display="false"><code>N(A)</code></span> 的基：**
 - 找 <span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{0}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{0}</code></span> 的特解，也就是说化成行最简型 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 后得到 <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> 个自由变量，将其中一个设为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>，其他设为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 得到一个特解，总共得到 <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> 个特解。这些特解就是基。
 - <span class="course-math" data-tex="\dim N(A)=n-r" data-display="false"><code>\dim N(A)=n-r</code></span>，也称为零化度（Nullity）。
@@ -98,6 +104,7 @@ excerpt: "线性代数 · Vector Space - 向量空间"
 **找 <span class="course-math" data-tex="C(A^{\top})" data-display="false"><code>C(A^{\top})</code></span> 的基：**
 -  行变换不影响行空间，因此 <span class="course-math" data-tex="C(A^{\top})=C(U^{\top})" data-display="false"><code>C(A^{\top})=C(U^{\top})</code></span>。
 -  <span class="course-math" data-tex="\dim C(A^{\top})=r=\operatorname{rank}(A^{\top})" data-display="false"><code>\dim C(A^{\top})=r=\operatorname{rank}(A^{\top})</code></span>。
+
 **找 <span class="course-math" data-tex="N(A^{\top})" data-display="false"><code>N(A^{\top})</code></span> 的基：**
 - 设 <span class="course-math" data-tex="A=LU" data-display="false"><code>A=LU</code></span>，则 <span class="course-math" data-tex="L^{-1}" data-display="false"><code>L^{-1}</code></span> 的最后 <span class="course-math" data-tex="m-r" data-display="false"><code>m-r</code></span> 行构成 <span class="course-math" data-tex="N(A^{\top})" data-display="false"><code>N(A^{\top})</code></span> 的基。
 - <span class="course-math" data-tex="\dim N(A^{\top})=m-r" data-display="false"><code>\dim N(A^{\top})=m-r</code></span>。

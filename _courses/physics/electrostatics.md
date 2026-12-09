@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-02-27T16:45:43+08:00"
-updated_at: "2026-10-13T11:49:54+08:00"
+updated_at: "2026-12-09T17:14:08+08:00"
 reference: false
 order: 10
 layout: "course"
@@ -74,6 +74,7 @@ excerpt: "大学物理（上）/（下） · Electrostatics - 静电学"
 则可以推出：
 - 当 <span class="course-math" data-tex="y\gg d" data-display="false"><code>y\gg d</code></span> 时， <span class="course-math" data-tex="E(y)= \frac{\mathbf{p}}{2\pi \varepsilon_{0}y^3}" data-display="false"><code>E(y)= \frac{\mathbf{p}}{2\pi \varepsilon_{0}y^3}</code></span>。
 - 当 <span class="course-math" data-tex="x\gg d" data-display="false"><code>x\gg d</code></span> 时，<span class="course-math" data-tex="\mathbf{E}(x)=- \frac{\mathbf{p}}{4\pi \varepsilon_{0}x^3}" data-display="false"><code>\mathbf{E}(x)=- \frac{\mathbf{p}}{4\pi \varepsilon_{0}x^3}</code></span>。
+
 并且有 <span class="course-math" data-tex="\boldsymbol{\tau}=\mathbf{p}\times \mathbf{E}" data-display="false"><code>\boldsymbol{\tau}=\mathbf{p}\times \mathbf{E}</code></span>，<span class="course-math" data-tex="U=-W=-\int \tau\,\mathrm{d}\theta=-\mathbf{p}\cdot \mathbf{E}" data-display="false"><code>U=-W=-\int \tau\,\mathrm{d}\theta=-\mathbf{p}\cdot \mathbf{E}</code></span>。
 微波炉的原理就是水分子作为电偶极子会在电场中旋转产生动能。
 
@@ -125,6 +126,7 @@ excerpt: "大学物理（上）/（下） · Electrostatics - 静电学"
 那么求电势的两种方法：
 - 若电场不好求，用叠加原理： <span class="course-math course-math-display" data-tex="V=\int\,\mathrm{d}V=\frac{1}{4\pi\varepsilon_{0}} \int \frac{\mathrm{d}q}{r}" data-display="true"><code>V=\int\,\mathrm{d}V=\frac{1}{4\pi\varepsilon_{0}} \int \frac{\mathrm{d}q}{r}</code></span>
 - 若电场好求，用定义：<span class="course-math course-math-display" data-tex="V=-\int_{\infty}^f  \mathbf{E} \cdot \mathrm{d}\mathbf{s}" data-display="true"><code>V=-\int_{\infty}^f  \mathbf{E} \cdot \mathrm{d}\mathbf{s}</code></span>
+
 电势相等的点组成**等势面（Equipotential surface）**，等势面与电场线垂直。
 由于金属内部电场为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，金属都是**等势体**。
 
@@ -138,7 +140,7 @@ excerpt: "大学物理（上）/（下） · Electrostatics - 静电学"
 
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Electrostatics%20-%20%E9%9D%99%E7%94%B5%E5%AD%A6-2.webp' | relative_url }}{% raw %}" alt="Electrostatics - 静电学-2" width="204" height="263" loading="lazy" decoding="async">
-<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;V&amp;=V_{(+)}+V_{(-)}=k\left( \frac{q}{r_{(+)}}-\frac{q}{r_{(-)}} \right) \\&#10;&amp;=kq \frac{r_{(-)}-r_{(+)}}{r_{(+)}r_{{(-)}}}\\&#10;&amp;\xlongequal{r\gg d} kq \frac{\mathrm{d}\cos\theta}{r^{2}}\\&#10;&amp;= \frac{1}{4\pi\varepsilon_{0}} \frac{p\cos\theta}{r^{2}}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;V&amp;=V_{(+)}+V_{(-)}=k\left( \frac{q}{r_{(+)}}-\frac{q}{r_{(-)}} \right) \\&#10;&amp;=kq \frac{r_{(-)}-r_{(+)}}{r_{(+)}r_{{(-)}}}\\&#10;&amp;\xlongequal{r\gg d} kq \frac{\mathrm{d}\cos\theta}{r^{2}}\\&#10;&amp;= \frac{1}{4\pi\varepsilon_{0}} \frac{p\cos\theta}{r^{2}}&#10;\end{aligned}</code></span>
+<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;V&amp;=V_{(+)}+V_{(-)}=k\left( \frac{q}{r_{(+)}}-\frac{q}{r_{(-)}} \right) \\&#10;&amp;=kq \frac{r_{(-)}-r_{(+)}}{r_{(+)}r_{{(-)}}}\\&#10;&amp;\xlongequal{r\gg d} kq \frac{d\cos\theta}{r^{2}}\\&#10;&amp;= \frac{1}{4\pi\varepsilon_{0}} \frac{p\cos\theta}{r^{2}}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;V&amp;=V_{(+)}+V_{(-)}=k\left( \frac{q}{r_{(+)}}-\frac{q}{r_{(-)}} \right) \\&#10;&amp;=kq \frac{r_{(-)}-r_{(+)}}{r_{(+)}r_{{(-)}}}\\&#10;&amp;\xlongequal{r\gg d} kq \frac{d\cos\theta}{r^{2}}\\&#10;&amp;= \frac{1}{4\pi\varepsilon_{0}} \frac{p\cos\theta}{r^{2}}&#10;\end{aligned}</code></span>
 
 ## 电容器（Capacitor）
 {: #section-7 }

@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "updating"
 created_at: "2026-09-08T13:58:29+08:00"
-updated_at: "2026-11-13T20:14:57+08:00"
+updated_at: "2026-12-09T17:12:05+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -25,13 +25,15 @@ excerpt: "数字逻辑 · Number Systems - 数字系统"
 信号（Signal）：可表示和用于传递信息。
 - 模拟信号（Analog signals）：有各种幅值和频率，连续的
 - 数字信号（Digital signals）：二进制的，离散的
+
 比特（Bit）：二进制位，电路中由电压的高低决定。
 - 1：HIGH (TRUE)
 - 0: LOW (FALSE)
+
 编码（Codes）：比特的组合。
 数字系统（Digital Systems）：处理数字信号或数据的系统。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Number%20Systems.webp' | relative_url }}{% raw %}" alt="Number Systems" width="407" height="195" loading="lazy" decoding="async">
-Physical Layer -> transistor -> logic gate -> mircroarchitecture -> system
+Physical Layer -> transistor -> logic gate -> microarchitecture -> system
 
 
 ## 数字系统
@@ -172,6 +174,7 @@ Answer：<span class="course-math" data-tex="(0.625)_{10}=(0.a_{-1}a_{-2}a_{-3})
 - 二进制的次高位：由**二进制的最高位和格雷码的次高位**异或得到。
 - 以此类推。
 - <span class="course-math" data-tex="B_{n}=G_{n}, B_ {{i-1}} =B_{i}\oplus G_{i-1}" data-display="false"><code>B_{n}=G_{n}, B_ {{i-1}} =B_{i}\oplus G_{i-1}</code></span>
+
 二进制转格雷码：
 - 把二进制的最高位作为格雷码的最高位
 - 格雷码的次高位：由**二进制的最高位和二进制的次高位**异或得到。
@@ -206,7 +209,7 @@ Error-Detecting Code：
 
 
 为了表示 <span class="course-math" data-tex="0110_{2}" data-display="false"><code>0110_{2}</code></span> （<span class="course-math" data-tex="6_{10}" data-display="false"><code>6_{10}</code></span>）的相反数：
-原码（Signed Magnitude）：符号位+符值： <span class="course-math" data-tex="1&#124;110" data-display="false"><code>1&#124;110</code></span>，第一位表示符号为负，剩下不变。
+原码（Signed Magnitude）：符号位+数值： <span class="course-math" data-tex="1&#124;110" data-display="false"><code>1&#124;110</code></span>，第一位表示符号为负，剩下不变。
 反码（1's complement / Diminished radix complement）：<span class="course-math" data-tex="1001" data-display="false"><code>1001</code></span>  按位取反。
 补码（2's complement / Radix Complement）： <span class="course-math" data-tex="1010" data-display="false"><code>1010</code></span>，按位取反再加一。
 

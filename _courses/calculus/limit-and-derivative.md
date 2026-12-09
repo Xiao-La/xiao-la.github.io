@@ -101,6 +101,7 @@ Concave Up 和 Concave Down：<span class="course-math" data-tex="f&#x27;&#x27;(
 	<span class="course-math" data-tex="f(x)" data-display="false"><code>f(x)</code></span> 连续且处处可导，但 <span class="course-math" data-tex="f&#x27;(x)" data-display="false"><code>f&#x27;(x)</code></span> 在 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 处不连续，因为 <span class="course-math" data-tex="\lim_{ x \to 0 }f&#x27;(x)" data-display="false"><code>\lim_{ x \to 0 }f&#x27;(x)</code></span> 不存在。
 	这个函数在 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 附近震荡非常强烈，例如可构造 <span class="course-math" data-tex="g(x)=2f(x)+x" data-display="false"><code>g(x)=2f(x)+x</code></span> 让 <span class="course-math" data-tex="g&#x27;(x)" data-display="false"><code>g&#x27;(x)</code></span> 在 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 附近符号频繁变化。
 	另外，它在  <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>  处没有二阶导，<span class="course-math" data-tex="(0,0)" data-display="false"><code>(0,0)</code></span> 也不是它的拐点。
+
 2.
 
    <span class="course-math course-math-display" data-tex="f(x)=\begin{cases}1 &amp; x\neq 0 \\ 0 &amp; x=0\end{cases}" data-display="true"><code>f(x)=\begin{cases}1 &amp; x\neq 0 \\ 0 &amp; x=0\end{cases}</code></span>

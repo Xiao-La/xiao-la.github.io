@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-11-25T20:35:00+08:00"
-updated_at: "2026-12-08T11:53:49+08:00"
+updated_at: "2026-12-09T16:44:09+08:00"
 reference: false
 order: 10
 layout: "course"
@@ -97,9 +97,37 @@ Hall's marriage theorem（Philip Hall, 1935）（教材 P.659–661）
 {: #section-2 }
 
 
-**邻接表（Adjacency list）：** 存每个顶点的邻居。适合稀疏图，有向图。不好表示重边。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-7.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-7" width="314" height="143" loading="lazy" decoding="async"><img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-8.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-8" width="308" height="123" loading="lazy" decoding="async">**邻接矩阵（Adjacency Matrices）：** 有边 <span class="course-math" data-tex="(i,j)" data-display="false"><code>(i,j)</code></span> 则 <span class="course-math" data-tex="a_{ij}=1" data-display="false"><code>a_{ij}=1</code></span>，否则为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。若有重边可以用对应位置的数字表示重边的条数。矩阵的大小为 <span class="course-math" data-tex="n^{2}" data-display="false"><code>n^{2}</code></span>。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-9.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-9" width="257" height="128" loading="lazy" decoding="async"><img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-10.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-10" width="297" height="121" loading="lazy" decoding="async">**关联矩阵（Incidence matrices）** 有边 <span class="course-math" data-tex="e_{j}" data-display="false"><code>e_{j}</code></span> 关联 <span class="course-math" data-tex="v_{i}" data-display="false"><code>v_{i}</code></span> 则 <span class="course-math" data-tex="m_{ij}=1" data-display="false"><code>m_{ij}=1</code></span>，否则为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。矩阵大小为 <span class="course-math" data-tex="n\cdot m" data-display="false"><code>n\cdot m</code></span>。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-11.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-11" width="346" height="108" loading="lazy" decoding="async"><img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-12.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-12" width="363" height="105" loading="lazy" decoding="async">
+**邻接表（Adjacency list）：** 存每个顶点的邻居。适合稀疏图，有向图。不好表示重边。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-7-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-7-graph" width="169" height="147" loading="lazy" decoding="async">
+
+| Vertex | Adjacent Vertices |
+| --- | --- |
+| <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> | <span class="course-math" data-tex="b,c,e" data-display="false"><code>b,c,e</code></span> |
+| <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> | <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> |
+| <span class="course-math" data-tex="c" data-display="false"><code>c</code></span> | <span class="course-math" data-tex="a,d,e" data-display="false"><code>a,d,e</code></span> |
+| <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> | <span class="course-math" data-tex="c,e" data-display="false"><code>c,e</code></span> |
+| <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> | <span class="course-math" data-tex="a,c,d" data-display="false"><code>a,c,d</code></span> |
+
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-8-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-8-graph" width="202" height="170" loading="lazy" decoding="async">
+
+| Initial Vertex | Terminal Vertices |
+| --- | --- |
+| <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> | <span class="course-math" data-tex="b,c,d,e" data-display="false"><code>b,c,d,e</code></span> |
+| <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> | <span class="course-math" data-tex="b,d" data-display="false"><code>b,d</code></span> |
+| <span class="course-math" data-tex="c" data-display="false"><code>c</code></span> | <span class="course-math" data-tex="a,c,e" data-display="false"><code>a,c,e</code></span> |
+| <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> |  |
+| <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> | <span class="course-math" data-tex="b,c,d" data-display="false"><code>b,c,d</code></span> |
+
+**邻接矩阵（Adjacency Matrices）：** 有边 <span class="course-math" data-tex="(i,j)" data-display="false"><code>(i,j)</code></span> 则 <span class="course-math" data-tex="a_{ij}=1" data-display="false"><code>a_{ij}=1</code></span>，否则为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。若有重边可以用对应位置的数字表示重边的条数。矩阵的大小为 <span class="course-math" data-tex="n^{2}" data-display="false"><code>n^{2}</code></span>。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-9-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-9-graph" width="110" height="132" loading="lazy" decoding="async">
+<span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;0 &amp; 1 &amp; 1 &amp; 1 \\&#10;1 &amp; 0 &amp; 1 &amp; 0 \\&#10;1 &amp; 1 &amp; 0 &amp; 0 \\&#10;1 &amp; 0 &amp; 0 &amp; 0&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;0 &amp; 1 &amp; 1 &amp; 1 \\&#10;1 &amp; 0 &amp; 1 &amp; 0 \\&#10;1 &amp; 1 &amp; 0 &amp; 0 \\&#10;1 &amp; 0 &amp; 0 &amp; 0&#10;\end{bmatrix}</code></span>
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-10-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-10-graph" width="162" height="154" loading="lazy" decoding="async">
+<span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;0 &amp; 3 &amp; 0 &amp; 2 \\&#10;3 &amp; 0 &amp; 1 &amp; 1 \\&#10;0 &amp; 1 &amp; 1 &amp; 2 \\&#10;2 &amp; 1 &amp; 2 &amp; 0&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;0 &amp; 3 &amp; 0 &amp; 2 \\&#10;3 &amp; 0 &amp; 1 &amp; 1 \\&#10;0 &amp; 1 &amp; 1 &amp; 2 \\&#10;2 &amp; 1 &amp; 2 &amp; 0&#10;\end{bmatrix}</code></span>
+**关联矩阵（Incidence matrices）** 有边 <span class="course-math" data-tex="e_{j}" data-display="false"><code>e_{j}</code></span> 关联 <span class="course-math" data-tex="v_{i}" data-display="false"><code>v_{i}</code></span> 则 <span class="course-math" data-tex="m_{ij}=1" data-display="false"><code>m_{ij}=1</code></span>，否则为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。矩阵大小为 <span class="course-math" data-tex="n\cdot m" data-display="false"><code>n\cdot m</code></span>。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-11-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-11-graph" width="265" height="170" loading="lazy" decoding="async">
+<span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 1 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 \\&#10;1 &amp; 0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 1 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 \\&#10;1 &amp; 0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0&#10;\end{bmatrix}</code></span>
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-12-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-12-graph" width="261" height="169" loading="lazy" decoding="async">
+<span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;1 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 1 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;1 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 1 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0&#10;\end{bmatrix}</code></span>
 
 ## 路径与连通性
 {: #section-3 }
@@ -131,6 +159,7 @@ Cut Edges：删掉之后图就不连通的边。
 - degree sequence
 - 特定长度的 path / circuit 的存在性和数量
 - ...
+
 如果这些量不同，那么不可能同构。
 如果这些不变量一样，可以尝试通过路径 / degree sequence 来构建双射。
 图同构的判定问题是困难的，目前不清楚是不是 NPC，不过主流观点认为不是。
@@ -148,7 +177,23 @@ Cut Edges：删掉之后图就不连通的边。
 
 有欧拉回路 <span class="course-math" data-tex="\Leftrightarrow" data-display="false"><code>\Leftrightarrow</code></span> 图连通，每个顶点的度数都是偶数。
 - <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：回路每经过一个顶点，都会给这个顶点贡献度数 2；由于起点和终点一样，也会给这个顶点贡献度数 2。
-- <span class="course-math" data-tex="\Leftarrow" data-display="false"><code>\Leftarrow</code></span>：若满足条件，有这样一个找欧拉回路的算法：<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-13.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-13" width="522" height="208" loading="lazy" decoding="async">
+- <span class="course-math" data-tex="\Leftarrow" data-display="false"><code>\Leftarrow</code></span>：若满足条件，有这样一个找欧拉回路的算法：
+
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{Euler}{$G$: connected multigraph with all vertices of even degree}
+    \State $\mathit{circuit} :=$ a circuit in $G$ beginning at an arbitrarily chosen vertex with edges successively added to form a path that returns to this vertex
+    \State $H :=$ $G$ with the edges of this circuit removed
+    \While{$H$ has edges}
+      \State $\mathit{subcircuit} :=$ a circuit in $H$ beginning at a vertex in $H$ that also is an endpoint of an edge in $\mathit{circuit}$
+      \State $H :=$ $H$ with edges of $\mathit{subcircuit}$ and all isolated vertices removed
+      \State $\mathit{circuit} :=$ $\mathit{circuit}$ with $\mathit{subcircuit}$ inserted at the appropriate vertex
+    \EndWhile
+    \Return $\mathit{circuit}$ \Comment{$\mathit{circuit}$ is an Euler circuit}
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
 有欧拉路径 <span class="course-math" data-tex="\Leftrightarrow" data-display="false"><code>\Leftrightarrow</code></span> 图连通，有且仅有两个顶点的度数是奇数。
 - <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：路径每经过一个中间顶点，都会给这个顶点贡献度数 2；起点和终点各额外贡献 1。
 - <span class="course-math" data-tex="\Leftarrow" data-display="false"><code>\Leftarrow</code></span>：和上面的算法类似。
@@ -167,6 +212,7 @@ Cut Edges：删掉之后图就不连通的边。
 一些充分条件（条件太强了，没那么好用）：
 - **Dirac's Theorem：** 如果 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 是一个 <span class="course-math" data-tex="n\geq3" data-display="false"><code>n\geq3</code></span> 个顶点的简单图，每个顶点的度数 <span class="course-math" data-tex="\geq n / 2" data-display="false"><code>\geq n / 2</code></span>，那么 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 有哈密顿回路。
 - **Ore's Theorem：** <span class="course-math" data-tex="\mathrm{deg}(u)+\mathrm{deg}(v)\geq n" data-display="false"><code>\mathrm{deg}(u)+\mathrm{deg}(v)\geq n</code></span> 对于每一对不相邻的顶点。
+
 哈密顿路径的存在性是 NPC 问题。
 
 习题：证明 <span class="course-math" data-tex="Q_{n}(n\geq2)" data-display="false"><code>Q_{n}(n\geq2)</code></span> 有哈密顿回路。
@@ -185,9 +231,11 @@ TSP（判定性版本是 NPC 的）
 单源最短路（The Single-Source Shortest Paths, SSSP），对于非负权重的边，有 Dijkstra's Algorithm：
 - 令 <span class="course-math" data-tex="d(v_{0})=0" data-display="false"><code>d(v_{0})=0</code></span>（起点），其他的 <span class="course-math" data-tex="d(v)=\infty" data-display="false"><code>d(v)=\infty</code></span>，令 <span class="course-math" data-tex="S=\varnothing" data-display="false"><code>S=\varnothing</code></span>。
 - 不断引入不在 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中且 <span class="course-math" data-tex="d(v)" data-display="false"><code>d(v)</code></span> 最小的新的节点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，用它来更新所有相邻的顶点 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span>：<span class="course-math" data-tex="d(u)\leftarrow \min \{ d(u),d(v)+\alpha(u,v) \}" data-display="false"><code>d(u)\leftarrow \min \{ d(u),d(v)+\alpha(u,v) \}</code></span>，再把 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 加进 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中，直到 <span class="course-math" data-tex="S=V" data-display="false"><code>S=V</code></span>。
+
 复杂度：
 - 用数组每次找最小的 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，需要 <span class="course-math" data-tex="O(n^{2})" data-display="false"><code>O(n^{2})</code></span>。
 - 斐波那契堆优化，需要 <span class="course-math" data-tex="O(m+n\log n)" data-display="false"><code>O(m+n\log n)</code></span>。
+
 对于有负权重的边的图，有 Bellman-Ford algorithm <span class="course-math" data-tex="O(nm)" data-display="false"><code>O(nm)</code></span>。
 
 单源最短路，2025 Duan Ran 等人改进到 <span class="course-math" data-tex="O(m\log ^{2 / 3}n)" data-display="false"><code>O(m\log ^{2 / 3}n)</code></span>。
@@ -226,6 +274,7 @@ TSP（判定性版本是 NPC 的）
 - 欧拉公式得到 <span class="course-math" data-tex="r=e-v+2" data-display="false"><code>r=e-v+2</code></span>。
 - 这几个式子推出 <span class="course-math" data-tex="\frac{1}{p}+ \frac{1}{q}= \frac{1}{2}+\frac{1}{e}" data-display="false"><code>\frac{1}{p}+ \frac{1}{q}= \frac{1}{2}+\frac{1}{e}</code></span>。
 - 这里 <span class="course-math" data-tex="p,q\geq3" data-display="false"><code>p,q\geq3</code></span> 为正整数，要让 <span class="course-math" data-tex="\frac{1}{p}+\frac{1}{q}&gt; \frac{1}{2}" data-display="false"><code>\frac{1}{p}+\frac{1}{q}&gt; \frac{1}{2}</code></span>，<span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 和 <span class="course-math" data-tex="q" data-display="false"><code>q</code></span> 的取值就只有 <span class="course-math" data-tex="(3,3),(3,4),(4,3),(3,5),(5,3)" data-display="false"><code>(3,3),(3,4),(4,3),(3,5),(5,3)</code></span> 这五组，对应五种正多面体。
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-14.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-14" width="466" height="130" loading="lazy" decoding="async">凸多面体可以做平面嵌入，也就是说，选定一个面无限扩大，让其他顶点向上面做投影。所以它们是平面图，适用于欧拉公式。
 
 **Kuratowski's Theorem：** 一个图是非平面图，**当且仅当**它有一个同胚于 <span class="course-math" data-tex="K_{3,3}" data-display="false"><code>K_{3,3}</code></span> 或 <span class="course-math" data-tex="K_{5}" data-display="false"><code>K_{5}</code></span> 的子图。

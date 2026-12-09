@@ -5,7 +5,7 @@ course_title: "大学化学"
 section: ""
 status: "completed"
 created_at: "2025-11-04T10:04:38+08:00"
-updated_at: "2026-10-13T11:49:54+08:00"
+updated_at: "2026-12-09T17:16:02+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -175,6 +175,7 @@ excerpt: "大学化学 · 大化 Midterm Review"
 - Hund's Rule
 - Aufbau principle
 - Condensed Electron Configuration
+
 Exception <span class="course-math" data-tex="\ce{[Ar] 3d^5 4s^1, [Ar] 3d^10 4s^1}" data-display="false"><code>\ce{[Ar] 3d^5 4s^1, [Ar] 3d^10 4s^1}</code></span>
 
 
@@ -200,8 +201,8 @@ Exception <span class="course-math" data-tex="\ce{[Ar] 3d^5 4s^1, [Ar] 3d^10 4s^
 
 **Metals, nonmetals and metalloids**
 - Metals: lustrous, malleable;  oxides tend to be basic
-- Nonmentals: dull; gain electron
-- Metals and nonmentals tend to form ionic compound
+- Nonmetals: dull; gain electron
+- Metals and nonmetals tend to form ionic compound
 
 **Groups**
 - Alkali metals, Alkaline earth metals, Boron group, Carbon group, Nitrogen group, Chalcogens, Halogens, noble gases
@@ -292,5 +293,6 @@ Exception <span class="course-math" data-tex="\ce{[Ar] 3d^5 4s^1, [Ar] 3d^10 4s^
 - LUMO : lowest unoccupied molecular orbital
 - Paramagnetism: have unpaired electrons
 - Diamagnetism: no unpaired electrons
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Chemistry-Midterm-Review-1.webp' | relative_url }}{% raw %}" alt="Chemistry-Midterm-Review-1" width="400" height="205" loading="lazy" decoding="async">
 {% endraw %}

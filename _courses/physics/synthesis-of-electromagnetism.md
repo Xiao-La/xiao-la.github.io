@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-04-28T15:01:35+08:00"
-updated_at: "2026-10-13T11:49:54+08:00"
+updated_at: "2026-12-09T17:14:08+08:00"
 reference: false
 order: 13
 layout: "course"
@@ -25,7 +25,7 @@ excerpt: "大学物理（上）/（下） · Synthesis of Electromagnetism - 电
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Electromagnetism%20-%20%E7%94%B5%E7%A3%81%E5%AD%A6%E7%BB%BC%E5%90%88.webp' | relative_url }}{% raw %}" alt="Electromagnetism - 电磁学综合" width="571" height="151" loading="lazy" decoding="async">
 能量守恒：
 <span class="course-math course-math-display" data-tex="\frac{Q^{2}}{2C}+ \frac{1}{2}Li^{2}=U" data-display="true"><code>\frac{Q^{2}}{2C}+ \frac{1}{2}Li^{2}=U</code></span>
-这是一个关于 <span class="course-math" data-tex="q" data-display="false"><code>q</code></span> 的二阶微分方程（假定电流流进正极板，才有 <span class="course-math" data-tex="i=\frac{\mathrm{d}Q}{\mathrm{d}t}" data-display="false"><code>i=\frac{\mathrm{d}Q}{\mathrm{d}t}</code></span>），类似与弹簧振子。那么有
+这是一个关于 <span class="course-math" data-tex="q" data-display="false"><code>q</code></span> 的二阶微分方程（假定电流流进正极板，才有 <span class="course-math" data-tex="i=\frac{\mathrm{d}Q}{\mathrm{d}t}" data-display="false"><code>i=\frac{\mathrm{d}Q}{\mathrm{d}t}</code></span>），类似于弹簧振子。那么有
 <span class="course-math course-math-display" data-tex="q=Q\cos(\omega t+\phi)" data-display="true"><code>q=Q\cos(\omega t+\phi)</code></span>
 这里 <span class="course-math" data-tex="\omega= \frac{1}{\sqrt{ LC }}" data-display="false"><code>\omega= \frac{1}{\sqrt{ LC }}</code></span>。
 
@@ -121,6 +121,7 @@ excerpt: "大学物理（上）/（下） · Synthesis of Electromagnetism - 电
 
 *   **方向：** <span class="course-math" data-tex="\mathbf{S}" data-display="false"><code>\mathbf{S}</code></span> 的方向由 <span class="course-math" data-tex="\mathbf{E} \times \mathbf{B}" data-display="false"><code>\mathbf{E} \times \mathbf{B}</code></span> 决定，这意味着能量是沿着波的传播方向流动的。
 *   **大小推导：** 因为 <span class="course-math" data-tex="\mathbf{E}" data-display="false"><code>\mathbf{E}</code></span> 和 <span class="course-math" data-tex="\mathbf{B}" data-display="false"><code>\mathbf{B}</code></span> 相互垂直，所以叉乘的大小直接等于乘积 <span class="course-math" data-tex="EB" data-display="false"><code>EB</code></span>。再利用真空中电场和磁场的幅值关系 <span class="course-math" data-tex="E = cB" data-display="false"><code>E = cB</code></span>，可以推导出 <span class="course-math" data-tex="\mathbf{S}" data-display="false"><code>\mathbf{S}</code></span> 大小的多种等效表达形式。光学中常用只含 <span class="course-math" data-tex="E" data-display="false"><code>E</code></span> 的形式。
+
 <span class="course-math course-math-display" data-tex="S = \frac{1}{\mu_0} EB = \frac{1}{c\mu_0} E^2 = \frac{c}{\mu_0} B^2" data-display="true"><code>S = \frac{1}{\mu_0} EB = \frac{1}{c\mu_0} E^2 = \frac{c}{\mu_0} B^2</code></span>
 *   **物理意义：** 量纲为 **功率/面积 (<span class="course-math" data-tex="\mathrm{W}/\mathrm{m}^{2}" data-display="false"><code>\mathrm{W}/\mathrm{m}^{2}</code></span>)**。它表示单位时间内，垂直穿过单位面积的电磁能量。
 
@@ -169,6 +170,7 @@ excerpt: "大学物理（上）/（下） · Synthesis of Electromagnetism - 电
 压强定义为单位面积上的力 (<span class="course-math" data-tex="p = \frac{F}{A}" data-display="false"><code>p = \frac{F}{A}</code></span>)，即：
 *   完全吸收：<span class="course-math course-math-display" data-tex="p = \frac{I}{c}" data-display="true"><code>p = \frac{I}{c}</code></span>
 *   完全反射：<span class="course-math course-math-display" data-tex="p = \frac{2I}{c}" data-display="true"><code>p = \frac{2I}{c}</code></span>
+
 通过单位（量纲）理解辐射压本质的直观对应关系：
 <span class="course-math course-math-display" data-tex="\frac{I}{c} = \frac{S_{\mathrm{avg}}}{c} = \frac{\text{energy}/(\mathrm{m}^{2}\,\mathrm{s})}{c}" data-display="true"><code>\frac{I}{c} = \frac{S_{\mathrm{avg}}}{c} = \frac{\text{energy}/(\mathrm{m}^{2}\,\mathrm{s})}{c}</code></span>
 由于 **<span class="course-math" data-tex="\text{energy} / c = \text{momentum}" data-display="false"><code>\text{energy} / c = \text{momentum}</code></span> (能量/光速 = 动量)**，上式可理解为：
@@ -189,6 +191,7 @@ excerpt: "大学物理（上）/（下） · Synthesis of Electromagnetism - 电
 *   **原理：** 当强度为 <span class="course-math" data-tex="I_0" data-display="false"><code>I_0</code></span> 的非偏振光穿过偏振片时，只有平行于偏振轴的电场分量通过。
 *   **强度变化：** 透射光变为线偏振光，强度减半：
     <span class="course-math course-math-display" data-tex="I_1 = \frac{1}{2} I_0" data-display="true"><code>I_1 = \frac{1}{2} I_0</code></span>
+
 **2. 检偏：马吕斯定律 (Malus's Law)**
 *   **原理：** 当振幅为 <span class="course-math" data-tex="E" data-display="false"><code>E</code></span>、强度为 <span class="course-math" data-tex="I_1" data-display="false"><code>I_1</code></span> 的线偏振光穿过偏振片时，设振动面与偏振片透光轴夹角为 <span class="course-math" data-tex="\phi" data-display="false"><code>\phi</code></span>。透射光的电场变为 <span class="course-math" data-tex="E_{\parallel} = E \cos\phi" data-display="false"><code>E_{\parallel} = E \cos\phi</code></span>。
 *   **光强公式：** 由于光强 <span class="course-math" data-tex="I \propto E^2" data-display="false"><code>I \propto E^2</code></span>，透射光强度 <span class="course-math" data-tex="I_2" data-display="false"><code>I_2</code></span> 满足**马吕斯定律**：

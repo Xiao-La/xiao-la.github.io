@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-05-25T17:29:01+08:00"
-updated_at: "2026-10-09T17:19:46+08:00"
+updated_at: "2026-12-09T17:12:05+08:00"
 reference: false
 order: 9
 layout: "course"
@@ -79,7 +79,7 @@ excerpt: "线性代数 · Positive Definite Matrices - 正定矩阵"
 当然，根据定义，也可以去直接把二次多项式给 Complete the square 来判断。
 这里你会发现，若 <span class="course-math" data-tex="A=LDU" data-display="false"><code>A=LDU</code></span>，则 <span class="course-math" data-tex="\boldsymbol{x}^{\top}A\boldsymbol{x}=\sum d_{i}y_{i}^{2}" data-display="false"><code>\boldsymbol{x}^{\top}A\boldsymbol{x}=\sum d_{i}y_{i}^{2}</code></span>，这里 <span class="course-math" data-tex="\boldsymbol{y}=L^{\top}\boldsymbol{x}" data-display="false"><code>\boldsymbol{y}=L^{\top}\boldsymbol{x}</code></span>，<span class="course-math" data-tex="y_i" data-display="false"><code>y_i</code></span> 为 <span class="course-math" data-tex="\boldsymbol{y}" data-display="false"><code>\boldsymbol{y}</code></span> 的第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 个分量，且 <span class="course-math" data-tex="d_{i}" data-display="false"><code>d_{i}</code></span> 为第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 个主元。这就是配方之后的结果！所以配方和高斯消元的过程其实是对应的。
 
-将一个对称矩阵称为半正定的（Semipositive Definite），若
+将一个对称矩阵称为半正定的（Positive Semidefinite），若
 <span class="course-math course-math-display" data-tex="\boldsymbol{x}^{\top}A\boldsymbol{x}\geq 0\forall \boldsymbol{x}" data-display="true"><code>\boldsymbol{x}^{\top}A\boldsymbol{x}\geq 0\forall \boldsymbol{x}</code></span>
 记作 <span class="course-math" data-tex="A\geq 0" data-display="false"><code>A\geq 0</code></span>。
 半负定： <span class="course-math" data-tex="\boldsymbol{x}^{\top}A\boldsymbol{x}\leq 0 \forall \boldsymbol{x}" data-display="false"><code>\boldsymbol{x}^{\top}A\boldsymbol{x}\leq 0 \forall \boldsymbol{x}</code></span>。记作 <span class="course-math" data-tex="A\leq 0" data-display="false"><code>A\leq 0</code></span>。
@@ -97,6 +97,7 @@ TFAE:
 这个事实的证明：
 - 左推右： <span class="course-math" data-tex="\forall \boldsymbol{x}\neq 0, \boldsymbol{x}^{\top}(A+\varepsilon I)\boldsymbol{x}=\boldsymbol{x}^{\top}A\boldsymbol{x}+\varepsilon \boldsymbol{x}^{\top}\boldsymbol{x}&gt;0" data-display="false"><code>\forall \boldsymbol{x}\neq 0, \boldsymbol{x}^{\top}(A+\varepsilon I)\boldsymbol{x}=\boldsymbol{x}^{\top}A\boldsymbol{x}+\varepsilon \boldsymbol{x}^{\top}\boldsymbol{x}&gt;0</code></span>。
 - 右推左：<span class="course-math" data-tex="\boldsymbol{x}^{\top}A\boldsymbol{x}=\lim_{ \varepsilon \to 0 } \boldsymbol{x}^{\top}(A+\varepsilon I)\boldsymbol{x}\geq 0" data-display="false"><code>\boldsymbol{x}^{\top}A\boldsymbol{x}=\lim_{ \varepsilon \to 0 } \boldsymbol{x}^{\top}(A+\varepsilon I)\boldsymbol{x}\geq 0</code></span>。
+
 例如要证明 <span class="course-math" data-tex="A\geq 0\implies\lambda_{i}\geq 0" data-display="false"><code>A\geq 0\implies\lambda_{i}\geq 0</code></span> ：<span class="course-math" data-tex="A\geq 0 \implies A+\varepsilon I &gt; 0 \implies \lambda_{i}+\varepsilon &gt; 0 \implies\lambda_{i}\geq 0" data-display="false"><code>A\geq 0 \implies A+\varepsilon I &gt; 0 \implies \lambda_{i}+\varepsilon &gt; 0 \implies\lambda_{i}\geq 0</code></span>。
 
 
@@ -119,8 +120,10 @@ TFAE:
 - 把正特征值的数量称为正惯性指数（Positive index of inertia），记作 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span>。
 - 把负特征值的数量称为负惯性指数（Negative index of inertia），记作 <span class="course-math" data-tex="q" data-display="false"><code>q</code></span>。
 - 这里 <span class="course-math" data-tex="p+q=\operatorname{rank}(A)" data-display="false"><code>p+q=\operatorname{rank}(A)</code></span>。<span class="course-math" data-tex="p-q" data-display="false"><code>p-q</code></span> 称为符号差（Signature）。
+
 该定律也可以表述成：
 - 设 <span class="course-math" data-tex="f(x_{1}\dots x_{n})=\boldsymbol{x}^{\top}A\boldsymbol{x}" data-display="false"><code>f(x_{1}\dots x_{n})=\boldsymbol{x}^{\top}A\boldsymbol{x}</code></span> 为秩为 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 的 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 元二次型。存在一个线性变量替换 <span class="course-math" data-tex="\boldsymbol{x}=C\boldsymbol{y}" data-display="false"><code>\boldsymbol{x}=C\boldsymbol{y}</code></span> 使得 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 变为
+
 <span class="course-math course-math-display" data-tex="g(y_{1}\dots y_{n})=y_{1}^{2}+y_{2}^{2}+\dots+y_{p}^{2}-y_{{p+1}}^{2}-\dots-y_{r}^{2}" data-display="true"><code>g(y_{1}\dots y_{n})=y_{1}^{2}+y_{2}^{2}+\dots+y_{p}^{2}-y_{{p+1}}^{2}-\dots-y_{r}^{2}</code></span>
 - 上述二次型被称为 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 的规范型，其由 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 唯一决定。
 
@@ -138,19 +141,26 @@ TFAE:
 对于 <span class="course-math" data-tex="n=3" data-display="false"><code>n=3</code></span> 的情况，这就可以用来判定三维空间中的二次曲面了：
 <span class="course-math course-math-display" data-tex="\boldsymbol{x}^{\top}A\boldsymbol{x}=\lambda_{1}y_{1}^{2}+\lambda_{2}y_{2}^{2}+\lambda_{3}y_{3}^{2}=1" data-display="true"><code>\boldsymbol{x}^{\top}A\boldsymbol{x}=\lambda_{1}y_{1}^{2}+\lambda_{2}y_{2}^{2}+\lambda_{3}y_{3}^{2}=1</code></span>
 - 若特征值全为正，如 <span class="course-math" data-tex="\lambda_{1},\lambda_{2},\lambda_{3}&gt;0" data-display="false"><code>\lambda_{1},\lambda_{2},\lambda_{3}&gt;0</code></span>，则为椭球面（Ellipsoid）。
+
 <span class="course-math course-math-display" data-tex="x^{2}+y^{2}+z^{2}=1" data-display="true"><code>x^{2}+y^{2}+z^{2}=1</code></span>
 - 若特征值两正一负，如 <span class="course-math" data-tex="\lambda_{1},\lambda_{2}&gt;0,\lambda_{3}&lt;0" data-display="false"><code>\lambda_{1},\lambda_{2}&gt;0,\lambda_{3}&lt;0</code></span>，则为单叶双曲面（Hyperboloid of One Sheet）。
+
 <span class="course-math course-math-display" data-tex="x^{2}+y^{2}-z^{2}= 1" data-display="true"><code>x^{2}+y^{2}-z^{2}= 1</code></span>
-- 若特征值一正两负，如 <span class="course-math" data-tex="\lambda_{1}&gt;0,\lambda_{2},\lambda_{3}&lt;0" data-display="false"><code>\lambda_{1}&gt;0,\lambda_{2},\lambda_{3}&lt;0</code></span>，则为双叶双曲面 （Hyperboloid of Two Sheet）。
+- 若特征值一正两负，如 <span class="course-math" data-tex="\lambda_{1}&gt;0,\lambda_{2},\lambda_{3}&lt;0" data-display="false"><code>\lambda_{1}&gt;0,\lambda_{2},\lambda_{3}&lt;0</code></span>，则为双叶双曲面 （Hyperboloid of Two Sheets）。
+
 <span class="course-math course-math-display" data-tex="x^{2}-y^{2}-z^{2}=1" data-display="true"><code>x^{2}-y^{2}-z^{2}=1</code></span>
 - 若特征值全为负，如 <span class="course-math" data-tex="\lambda_{1},\lambda_{2},\lambda_{3}&lt;0" data-display="false"><code>\lambda_{1},\lambda_{2},\lambda_{3}&lt;0</code></span>，则为空集。
+
 退化状态：
 - 若特征值两正一零，如 <span class="course-math" data-tex="\lambda_{1},\lambda_{2}&gt;0, \lambda_{3}=0" data-display="false"><code>\lambda_{1},\lambda_{2}&gt;0, \lambda_{3}=0</code></span>，则为椭圆柱面（Elliptic Cylinder）。
+
 <span class="course-math course-math-display" data-tex="x^{2}+y^{2}=1" data-display="true"><code>x^{2}+y^{2}=1</code></span>
 - 若特征值一正一负一零，如 <span class="course-math" data-tex="\lambda_{1}&gt;0,\lambda_{2}&lt;0,\lambda_{3}=0" data-display="false"><code>\lambda_{1}&gt;0,\lambda_{2}&lt;0,\lambda_{3}=0</code></span>，则为双曲柱面（Hyperbolic Cylinder）。
+
 <span class="course-math course-math-display" data-tex="x^{2}-y^{2}=1" data-display="true"><code>x^{2}-y^{2}=1</code></span>
 - 若特征值两负一零，如 <span class="course-math" data-tex="\lambda_{1},\lambda_{2}&lt;0,\lambda_{3}=0" data-display="false"><code>\lambda_{1},\lambda_{2}&lt;0,\lambda_{3}=0</code></span>，则为空集。
 - 若特征值一正两零，如 <span class="course-math" data-tex="\lambda_{1}&gt;0,\lambda_{2},\lambda_{3}=0" data-display="false"><code>\lambda_{1}&gt;0,\lambda_{2},\lambda_{3}=0</code></span>，则为两个平行平面（Two  Parallel Planes）。
+
 <span class="course-math course-math-display" data-tex="x^{2}=1" data-display="true"><code>x^{2}=1</code></span>
 - 若特征值一负两零，如 <span class="course-math" data-tex="\lambda_{1}&lt;0,\lambda_{2},\lambda_{3}=0" data-display="false"><code>\lambda_{1}&lt;0,\lambda_{2},\lambda_{3}=0</code></span>，则为空集。
 - 若特征值全为零，<span class="course-math" data-tex="\lambda_{1},\lambda_{2},\lambda_{3}=0" data-display="false"><code>\lambda_{1},\lambda_{2},\lambda_{3}=0</code></span>，则为空集。
@@ -159,6 +169,7 @@ TFAE:
 - 直接解特征方程。
 - 利用韦达定理判断 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span> 的正负。
 - 换元，配方转换为规范型。
+
 *拉格朗日配方法：若至少一个平方项，那就直接对该平方项进行配方，迭代即可。若没有平方项，则挑一个交叉项 <span class="course-math" data-tex="x_{1}x_{2}" data-display="false"><code>x_{1}x_{2}</code></span>，令 <span class="course-math" data-tex="x_{1}=y_{1}+y_{2},x_{2}=y_{1}-y_{2}" data-display="false"><code>x_{1}=y_{1}+y_{2},x_{2}=y_{1}-y_{2}</code></span>，这就用平方差公式创造出了平方项。*
 
 ## 奇异值分解（Singular Value Decomposition, SVD）
@@ -172,10 +183,13 @@ TFAE:
 - <span class="course-math" data-tex="U" data-display="false"><code>U</code></span> 是 <span class="course-math" data-tex="m\times m" data-display="false"><code>m\times m</code></span> 的一个正交矩阵。它是 <span class="course-math" data-tex="AA^{\top}" data-display="false"><code>AA^{\top}</code></span> 的特征向量构成的。
 - <span class="course-math" data-tex="V" data-display="false"><code>V</code></span> 是 <span class="course-math" data-tex="n\times n" data-display="false"><code>n\times n</code></span> 的一个正交矩阵。它是 <span class="course-math" data-tex="A^{\top}A" data-display="false"><code>A^{\top}A</code></span> 的特征向量构成的。
 - <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 是一个 <span class="course-math" data-tex="m\times n" data-display="false"><code>m\times n</code></span> 的对角矩阵，它可以写成分块矩阵
+
 <span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;\Sigma_{1} &amp; 0 \\&#10;0  &amp;0&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;\Sigma_{1} &amp; 0 \\&#10;0  &amp;0&#10;\end{bmatrix}</code></span>
 - 其中
+
 <span class="course-math course-math-display" data-tex="\Sigma_{1}= \begin{bmatrix}&#10;\sigma_{1} \\&#10; &amp; \ddots \\&#10; &amp;  &amp; \sigma_{r}&#10;\end{bmatrix}" data-display="true"><code>\Sigma_{1}= \begin{bmatrix}&#10;\sigma_{1} \\&#10; &amp; \ddots \\&#10; &amp;  &amp; \sigma_{r}&#10;\end{bmatrix}</code></span>
 - 其中 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 为 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的秩，这里 <span class="course-math" data-tex="\sigma_{i}" data-display="false"><code>\sigma_{i}</code></span> 称为奇异值（Singular Value）。
+
 **定义 ：** <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的奇异值 <span class="course-math" data-tex="\sigma_{i}=\sqrt{ \lambda_{i} }=\sqrt{ \mu_{i} }" data-display="false"><code>\sigma_{i}=\sqrt{ \lambda_{i} }=\sqrt{ \mu_{i} }</code></span> ，其中 <span class="course-math" data-tex="\lambda_{i},\mu_{i}" data-display="false"><code>\lambda_{i},\mu_{i}</code></span> 是 <span class="course-math" data-tex="AA^{\top}" data-display="false"><code>AA^{\top}</code></span> 和 <span class="course-math" data-tex="A^{\top}A" data-display="false"><code>A^{\top}A</code></span> 的非零特征值（<span class="course-math" data-tex="i=1,2,\dots,\operatorname{rank}(A)" data-display="false"><code>i=1,2,\dots,\operatorname{rank}(A)</code></span>）。
 
 （可以这么定义是因为，<span class="course-math" data-tex="AA^{\top}" data-display="false"><code>AA^{\top}</code></span> 和 <span class="course-math" data-tex="A^{\top}A" data-display="false"><code>A^{\top}A</code></span> 都是半正定矩阵，特征值都大于等于零，而且它们的秩都和 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 相同，且它们的非零特征值也相等。验证一下：这里
@@ -197,8 +211,10 @@ TFAE:
 <span class="course-math course-math-display" data-tex="A\boldsymbol{v}_{j}=\sigma_{j}\boldsymbol{u}_{j}, j=1,\dots,r" data-display="true"><code>A\boldsymbol{v}_{j}=\sigma_{j}\boldsymbol{u}_{j}, j=1,\dots,r</code></span>
 这个从上面的分块矩阵可以看出来。（存在性证明：
 - 若 <span class="course-math" data-tex="\boldsymbol{v}_{j}" data-display="false"><code>\boldsymbol{v}_{j}</code></span> 是 <span class="course-math" data-tex="A^{\top}A" data-display="false"><code>A^{\top}A</code></span> 的一个单位特征向量，对应特征值 <span class="course-math" data-tex="\sigma_{j}^{2}" data-display="false"><code>\sigma_{j}^{2}</code></span>，则 <span class="course-math" data-tex="A^{\top}A\boldsymbol{v}_{j}=\sigma_{j}^{2}\boldsymbol{v}_{j}" data-display="false"><code>A^{\top}A\boldsymbol{v}_{j}=\sigma_{j}^{2}\boldsymbol{v}_{j}</code></span>，进而 <span class="course-math" data-tex="AA^{\top}A\boldsymbol{v}_{j}=\sigma_{j}^{2}A\boldsymbol{v}_{j}" data-display="false"><code>AA^{\top}A\boldsymbol{v}_{j}=\sigma_{j}^{2}A\boldsymbol{v}_{j}</code></span>，也就是 <span class="course-math" data-tex="A\boldsymbol{v}_{j}" data-display="false"><code>A\boldsymbol{v}_{j}</code></span> 是 <span class="course-math" data-tex="AA^{\top}" data-display="false"><code>AA^{\top}</code></span> 的一个特征向量，对应特征值 <span class="course-math" data-tex="\sigma_{j}^{2}" data-display="false"><code>\sigma_{j}^{2}</code></span>。而且
+
 <span class="course-math course-math-display" data-tex="\lVert A\boldsymbol{v}_{j} \rVert^{2}=\boldsymbol{v}_{j}^{\top}A^{\top}A\boldsymbol{v}_{j}=\boldsymbol{v}_{j}^{\top}\sigma_{j}^{2} \boldsymbol{v}_{j}=\sigma_{j}^{2}" data-display="true"><code>\lVert A\boldsymbol{v}_{j} \rVert^{2}=\boldsymbol{v}_{j}^{\top}A^{\top}A\boldsymbol{v}_{j}=\boldsymbol{v}_{j}^{\top}\sigma_{j}^{2} \boldsymbol{v}_{j}=\sigma_{j}^{2}</code></span>
 - 那么 <span class="course-math" data-tex="A\boldsymbol{v}_{j} / \sigma_{j}=\boldsymbol{u}_{j}" data-display="false"><code>A\boldsymbol{v}_{j} / \sigma_{j}=\boldsymbol{u}_{j}</code></span> 就是 <span class="course-math" data-tex="AA^{\top}" data-display="false"><code>AA^{\top}</code></span> 的一个单位特征向量，得证。）
+
 那么就应该先求出 <span class="course-math" data-tex="A^{\top}A" data-display="false"><code>A^{\top}A</code></span> 的 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 个非零特征值对应的向量和 <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> 个 <span class="course-math" data-tex="A^{\top}A" data-display="false"><code>A^{\top}A</code></span> 的零空间的向量，来构造 <span class="course-math" data-tex="V" data-display="false"><code>V</code></span>，再利用关系 <span class="course-math" data-tex="\boldsymbol{u}_{j}= A\boldsymbol{v}_{j} / \sigma_{j}" data-display="false"><code>\boldsymbol{u}_{j}= A\boldsymbol{v}_{j} / \sigma_{j}</code></span> 来得到前 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 个构造 <span class="course-math" data-tex="\boldsymbol{u}_{j}" data-display="false"><code>\boldsymbol{u}_{j}</code></span>。剩下的 <span class="course-math" data-tex="m-r" data-display="false"><code>m-r</code></span> 个 <span class="course-math" data-tex="\boldsymbol{u}_{j}" data-display="false"><code>\boldsymbol{u}_{j}</code></span> 需要去求 <span class="course-math" data-tex="N(A^{\top})" data-display="false"><code>N(A^{\top})</code></span> 然后再做正交化得到。
 
 
@@ -221,7 +237,7 @@ TFAE:
 
 极分解（Polar Decomposition）：任何实方阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 可以分解成 <span class="course-math" data-tex="A=QS" data-display="false"><code>A=QS</code></span>，其中 <span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 是正交矩阵，<span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 是对称的半正定的矩阵。
 （<span class="course-math" data-tex="A=U\Sigma V^{\top}=(UV^{\top})(V\Sigma V^{\top})=QS" data-display="false"><code>A=U\Sigma V^{\top}=(UV^{\top})(V\Sigma V^{\top})=QS</code></span>）
-类比 <span class="course-math" data-tex="z=re^{i\theta}" data-display="false"><code>z=re^{i\theta}</code></span>。这里 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 类似于  <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>，<span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 类似与 <span class="course-math" data-tex="e^{i\theta}" data-display="false"><code>e^{i\theta}</code></span>。
+类比 <span class="course-math" data-tex="z=re^{i\theta}" data-display="false"><code>z=re^{i\theta}</code></span>。这里 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 类似于  <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>，<span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 类似于 <span class="course-math" data-tex="e^{i\theta}" data-display="false"><code>e^{i\theta}</code></span>。
 
 有效秩（Effective Rank）：直接对 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 做 SVD，并按照相对于最大奇异值的容差判断数值秩。形成 <span class="course-math" data-tex="A^{\top}A" data-display="false"><code>A^{\top}A</code></span> 会平方条件数，使较小奇异值更难准确分辨。
 
@@ -234,6 +250,7 @@ TFAE:
 - 一般情况下，由于 <span class="course-math" data-tex="\hat{\boldsymbol{x}}=x_{r}+x_{n}" data-display="false"><code>\hat{\boldsymbol{x}}=x_{r}+x_{n}</code></span>，那么由于零空间和行空间正交，有 <span class="course-math" data-tex="\lVert \hat{\boldsymbol{x}} \rVert^{2}=\lVert x_{r} \rVert^{2}+\lVert x_{n} \rVert ^{2}" data-display="false"><code>\lVert \hat{\boldsymbol{x}} \rVert^{2}=\lVert x_{r} \rVert^{2}+\lVert x_{n} \rVert ^{2}</code></span>，取 <span class="course-math" data-tex="x_{n}=0" data-display="false"><code>x_{n}=0</code></span>，则得到了最优解，**所以最优解是行空间中的。** （可以解 Normal Equation 然后选行空间中的）
 - <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Positive%20Definite%20Matrices%20-%20%E6%AD%A3%E5%AE%9A%E7%9F%A9%E9%98%B5.webp' | relative_url }}{% raw %}" alt="Positive Definite Matrices - 正定矩阵" width="400" height="206" loading="lazy" decoding="async">
 - 一般情况下，伪逆有公式
+
 <span class="course-math course-math-display" data-tex="A^{+}=V\Sigma^+ U^{\top}" data-display="true"><code>A^{+}=V\Sigma^+ U^{\top}</code></span>
 - 证明：<span class="course-math" data-tex="\lVert A\boldsymbol{x}-\boldsymbol{b} \rVert=\lVert U\Sigma V^{\top}\boldsymbol{x}-\boldsymbol{b} \rVert=\lVert \Sigma V^{\top}\boldsymbol{x}-U^{\top}\boldsymbol{b} \rVert" data-display="false"><code>\lVert A\boldsymbol{x}-\boldsymbol{b} \rVert=\lVert U\Sigma V^{\top}\boldsymbol{x}-\boldsymbol{b} \rVert=\lVert \Sigma V^{\top}\boldsymbol{x}-U^{\top}\boldsymbol{b} \rVert</code></span>。
 - 令 <span class="course-math" data-tex="\boldsymbol{y}=V^{\top}\boldsymbol{x}=V^{-1}\boldsymbol{x}" data-display="false"><code>\boldsymbol{y}=V^{\top}\boldsymbol{x}=V^{-1}\boldsymbol{x}</code></span>。只需最小化 <span class="course-math" data-tex="\lVert \Sigma \boldsymbol{y}-U^{\top}\boldsymbol{b} \rVert" data-display="false"><code>\lVert \Sigma \boldsymbol{y}-U^{\top}\boldsymbol{b} \rVert</code></span>。

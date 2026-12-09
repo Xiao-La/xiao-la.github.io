@@ -40,6 +40,7 @@ CODE = re.compile(r"(`+)([^`\n]*?)\1")
 MATH = re.compile(r"(?<!\\)\$\$([\s\S]*?)(?<!\\)\$\$|(?<![\\$])\$(?!\$)([^\n$]*?)(?<!\\)\$(?!\$)")
 WIKI = re.compile(r"(!?)\[\[([^\n]+?)\]\]")
 HEADING = re.compile(r'^#{1,6}[ \t]+.+$', re.M)
+LIST_ITEM = re.compile(r'^[ \t]*(?:[-*+]|\d+[.)])[ \t]+')
 PSEUDOCODE_PLUGIN = Path('.obsidian/plugins/pseudocode-suite')
 PSEUDOCODE_BUNDLE = 'assets/vendor/pseudocode-suite/pseudocode-suite.js'
 
@@ -97,6 +98,30 @@ def order_course_notes(course):
     notes.sort(key=key)
     for index, note in enumerate(notes, 1):
         note['order'] = index
+
+
+def end_lazy_lists(text):
+    """End lists where Obsidian ends them.
+
+    Obsidian starts a new block at an unindented line after a list item;
+    kramdown treats it as a lazy continuation and indents it into the item.
+    """
+    output, in_list = [], False
+    for line in text.split('\n'):
+        if LIST_ITEM.match(line):
+            number = re.match(r'(\d+)[.)]', line)
+            if not in_list and number and int(number[1]) > 1:
+                # A list split by such a line keeps Obsidian's numbering.
+                if output and output[-1].strip():
+                    output.append('')
+                output.append(f'{{: start="{int(number[1])}"}}')
+            in_list = True
+        elif line.strip() and not line[0].isspace():
+            if in_list and output and output[-1].strip():
+                output.append('')
+            in_list = False
+        output.append(line)
+    return '\n'.join(output)
 
 
 def normalize_tables(text):
@@ -509,6 +534,7 @@ class Exporter:
             return f'{image}[{label}]({self.url_token(url)})'
 
         text = re.sub(r'(!?)\[([^\]\n]+)\]\(([^\s)]+)\)', markdown_link, text)
+        text = end_lazy_lists(text)
         text, tables = normalize_tables(text)
         self.stats['tables'] += tables
         # Restore protected blocks once, without recursively transforming code.

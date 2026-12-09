@@ -59,6 +59,7 @@ CDF 是不降的而且是右连续的。
 - <span class="course-math" data-tex="\mathrm{E}(aX+b)=a\mathrm{E}(X)+b" data-display="false"><code>\mathrm{E}(aX+b)=a\mathrm{E}(X)+b</code></span>
 - <span class="course-math" data-tex="\mathrm{E}(X+Y)=\mathrm{E}(X)+\mathrm{E}(Y)" data-display="false"><code>\mathrm{E}(X+Y)=\mathrm{E}(X)+\mathrm{E}(Y)</code></span>
 - <span class="course-math" data-tex="\mathrm{E}(g_{1}(X)+g_{2}(X))=\mathrm{E}(g_{1}(X))+\mathrm{E}(g_{2}(X))" data-display="false"><code>\mathrm{E}(g_{1}(X)+g_{2}(X))=\mathrm{E}(g_{1}(X))+\mathrm{E}(g_{2}(X))</code></span>
+
 随机变量的 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 阶原点矩（<span class="course-math" data-tex="k" data-display="false"><code>k</code></span> -th Raw Moment）：<span class="course-math" data-tex="\mathrm{E}(X^k)" data-display="false"><code>\mathrm{E}(X^k)</code></span>
 如果是连续随机变量，就定义为积分：
 <span class="course-math course-math-display" data-tex="\mathrm{E}(X)=\int_{-\infty}^{\infty}xf(x)\,\mathrm{d}x" data-display="true"><code>\mathrm{E}(X)=\int_{-\infty}^{\infty}xf(x)\,\mathrm{d}x</code></span>
@@ -93,10 +94,13 @@ CDF 是不降的而且是右连续的。
 
 **连续到连续。** <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 连续， <span class="course-math" data-tex="Y=g(X)" data-display="false"><code>Y=g(X)</code></span> 连续，PDF 分别为 <span class="course-math" data-tex="f_X,f_Y" data-display="false"><code>f_X,f_Y</code></span> ，那么：
 - 若 <span class="course-math" data-tex="g(x)" data-display="false"><code>g(x)</code></span> 满足：在 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 的支撑集上严格单调，且有连续可导的反函数 <span class="course-math" data-tex="h(y)=g^{-1}(y)" data-display="false"><code>h(y)=g^{-1}(y)</code></span>，那么
+
 <span class="course-math course-math-display" data-tex="f_{Y}(y)=\begin{cases}&#10;\lvert h&#x27;(y) \rvert \cdot f_{X}(h(y)) &amp; \text{where } h(y) \text{ is defined}  \\&#10;0 &amp; \text{otherwise} &#10;\end{cases}" data-display="true"><code>f_{Y}(y)=\begin{cases}&#10;\lvert h&#x27;(y) \rvert \cdot f_{X}(h(y)) &amp; \text{where } h(y) \text{ is defined}  \\&#10;0 &amp; \text{otherwise} &#10;\end{cases}</code></span>
 - 证明：考虑 CDF。那么
+
 <span class="course-math course-math-display" data-tex="F_{Y}(y)=P(Y\leq{}y)=P(g(X)\leq{}y)" data-display="true"><code>F_{Y}(y)=P(Y\leq{}y)=P(g(X)\leq{}y)</code></span>
 - 若 <span class="course-math" data-tex="g(x)" data-display="false"><code>g(x)</code></span> 严格单调增，那么有
+
 <span class="course-math course-math-display" data-tex="F_{Y}(y)=P(X\leq{}g^{-1}(y))=F_{X}(h(y))\implies{}f_{Y}(y)=F_{Y}&#x27;(y)=h&#x27;(y)f_{X}(h(y))" data-display="true"><code>F_{Y}(y)=P(X\leq{}g^{-1}(y))=F_{X}(h(y))\implies{}f_{Y}(y)=F_{Y}&#x27;(y)=h&#x27;(y)f_{X}(h(y))</code></span>
 - 若严格单调减，也类似，可以得到 <span class="course-math" data-tex="f_{Y}(y)=-h&#x27;(y)f_{X}(h(y))" data-display="false"><code>f_{Y}(y)=-h&#x27;(y)f_{X}(h(y))</code></span>。
 - 统一起来就得到上面的结果。
@@ -104,9 +108,11 @@ CDF 是不降的而且是右连续的。
 结论（<span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 套上自己的 CDF 后，服从均匀分布；均匀分布套上 CDF 的反函数，就服从这个 CDF）：
 - 若 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 的 CDF 是连续的，且存在反函数 <span class="course-math" data-tex="F^{-1}(x)" data-display="false"><code>F^{-1}(x)</code></span>。定义 <span class="course-math" data-tex="Y=F(X)" data-display="false"><code>Y=F(X)</code></span>，则 <span class="course-math" data-tex="Y\sim \mathrm{Uniform}(0,1)" data-display="false"><code>Y\sim \mathrm{Uniform}(0,1)</code></span>。
 - 反过来，若 <span class="course-math" data-tex="F(x)" data-display="false"><code>F(x)</code></span> 是某个随机变量的 CDF，且存在反函数 <span class="course-math" data-tex="F^{-1}(x)" data-display="false"><code>F^{-1}(x)</code></span>，令 <span class="course-math" data-tex="U\sim \mathrm{Uniform(0,1)}" data-display="false"><code>U\sim \mathrm{Uniform(0,1)}</code></span>，那么定义 <span class="course-math" data-tex="X=F^{-1}(U)" data-display="false"><code>X=F^{-1}(U)</code></span>，有 <span class="course-math" data-tex="X\sim F(x)" data-display="false"><code>X\sim F(x)</code></span>，也就是说 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 的 CDF 就是 <span class="course-math" data-tex="F(x)" data-display="false"><code>F(x)</code></span>。
+
 证明：
 - <span class="course-math" data-tex="Y=F(X)" data-display="false"><code>Y=F(X)</code></span>，这里 <span class="course-math" data-tex="F" data-display="false"><code>F</code></span> 是连续且不减的。那么 <span class="course-math" data-tex="F_{Y}(y)=P(Y\leq{}y)=P(F(X)\leq{}y)=P(X\leq{}F^{-1}(y))=F(F^{-1}(y))=y" data-display="false"><code>F_{Y}(y)=P(Y\leq{}y)=P(F(X)\leq{}y)=P(X\leq{}F^{-1}(y))=F(F^{-1}(y))=y</code></span>。那么 <span class="course-math" data-tex="f_Y(y)=F&#x27;_{Y}(y)=1" data-display="false"><code>f_Y(y)=F&#x27;_{Y}(y)=1</code></span>。
 - 反过来，按照 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 的定义，<span class="course-math" data-tex="F_X(x)=P(X\leq{}x)=P(F^{-1}(U)\leq{}x)=P(U\leq{} F(x))=F(x)" data-display="false"><code>F_X(x)=P(X\leq{}x)=P(F^{-1}(U)\leq{}x)=P(U\leq{} F(x))=F(x)</code></span>。
+
 第二个结论用来做 **逆变换采样（Inverse Transform Sampling）**，用于从均匀分布上的随机数，来生成服从某个分布的随机数。
 
 

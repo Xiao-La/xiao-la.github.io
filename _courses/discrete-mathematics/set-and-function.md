@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-09-03T17:09:42+08:00"
-updated_at: "2026-12-08T11:55:32+08:00"
+updated_at: "2026-12-09T17:09:28+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -44,7 +44,8 @@ excerpt: "离散数学 · Set and Function - 集合与函数"
 定义可数集（Countable Set）：有限集，或与 <span class="course-math" data-tex="\mathbb{Z}^{+}" data-display="false"><code>\mathbb{Z}^{+}</code></span> 等势。否则是不可数（Uncountable）。
 - 要证明可数，只需说明用一个序列可以把这个集合列尽。
 - <span class="course-math" data-tex="\mathbb{Z}" data-display="false"><code>\mathbb{Z}</code></span> 可数。可以列一个序列 <span class="course-math" data-tex="0,1,-1,2,-2,\dots" data-display="false"><code>0,1,-1,2,-2,\dots</code></span>
-- <span class="course-math" data-tex="\mathbb{Q}^{+}" data-display="false"><code>\mathbb{Q}^{+}</code></span> 可数。可以按这个来列举（依次去列 <span class="course-math" data-tex="p+q=2" data-display="false"><code>p+q=2</code></span> ，<span class="course-math" data-tex="p+q=3" data-display="false"><code>p+q=3</code></span> ... 的 <span class="course-math" data-tex="p / q" data-display="false"><code>p / q</code></span>，再加一个 filter 要求 <span class="course-math" data-tex="p,q" data-display="false"><code>p,q</code></span> 不可约）：
+- <span class="course-math" data-tex="\mathbb{Q}^{+}" data-display="false"><code>\mathbb{Q}^{+}</code></span> 可数。可以按这个来列举（依次去列 <span class="course-math" data-tex="p+q=2" data-display="false"><code>p+q=2</code></span> ，<span class="course-math" data-tex="p+q=3" data-display="false"><code>p+q=3</code></span> ... 的 <span class="course-math" data-tex="p / q" data-display="false"><code>p / q</code></span>，再加一个 filter 要求 <span class="course-math" data-tex="p,q" data-display="false"><code>p,q</code></span> 互素）：
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Set%20and%20Function%20-%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%87%BD%E6%95%B0.webp' | relative_url }}{% raw %}" alt="Set and Function - 集合与函数" width="173" height="168" loading="lazy" decoding="async">
 - 若 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 可数，则 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 的任意子集都可数。（加一个 filter 去掉不在子集里的，形成新的序列）
 - 非空有限字母表 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 上的有限字符串集 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 是可数无穷的。先按长度、再在同一长度内按字典序枚举即可。
@@ -52,6 +53,7 @@ excerpt: "离散数学 · Set and Function - 集合与函数"
 
 不可数集
 -  <span class="course-math" data-tex="\mathbb{R}" data-display="false"><code>\mathbb{R}</code></span> 不可数。假设 <span class="course-math" data-tex="\mathbb{R}" data-display="false"><code>\mathbb{R}</code></span> 可数，那么它的子集 <span class="course-math" data-tex="[0,1]" data-display="false"><code>[0,1]</code></span> 也是可数的。那么其中的所有数可以列为
+
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;r_{1}=0.d_{11}d_{12}d_{13}\dots \\&#10;r_{2}=0.d_{21}d_{22}d_{23}\dots \\&#10;r_{3}=0.d_{31}d_{32}d_{33}\dots \\&#10;\dots\dots&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;r_{1}=0.d_{11}d_{12}d_{13}\dots \\&#10;r_{2}=0.d_{21}d_{22}d_{23}\dots \\&#10;r_{3}=0.d_{31}d_{32}d_{33}\dots \\&#10;\dots\dots&#10;\end{aligned}</code></span>
 - 那么可以构造这样一个小数 <span class="course-math" data-tex="r=0.d_{1}d_{2}d_{3}\dots" data-display="false"><code>r=0.d_{1}d_{2}d_{3}\dots</code></span>，令 <span class="course-math" data-tex="d_{i}=2" data-display="false"><code>d_{i}=2</code></span> 若 <span class="course-math" data-tex="d_{ii}\neq{2}" data-display="false"><code>d_{ii}\neq{2}</code></span>，令 <span class="course-math" data-tex="d_{i}=3" data-display="false"><code>d_{i}=3</code></span> 若 <span class="course-math" data-tex="d_{ii}=2" data-display="false"><code>d_{ii}=2</code></span>。那么 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 与上面列的任何一个小数都至少有一位不同，所以它没有被列在这个表里。这就造成了矛盾。因此 <span class="course-math" data-tex="\mathbb{R}" data-display="false"><code>\mathbb{R}</code></span> 不可数。这就是 Cantor Diagonalization Argument.
 - <span class="course-math" data-tex="\mathcal{P}(\mathbb{N})" data-display="false"><code>\mathcal{P}(\mathbb{N})</code></span> 不可数。假设它可数，由于 <span class="course-math" data-tex="\mathbb{N}" data-display="false"><code>\mathbb{N}</code></span> 的每个子集可以用一串唯一的比特串（bit string）表示（若 <span class="course-math" data-tex="j\in S" data-display="false"><code>j\in S</code></span> 则 <span class="course-math" data-tex="b_{j}=1" data-display="false"><code>b_{j}=1</code></span>）。那么可以用 Cantor Diagonalization Argument 构造出一个尚未列出的比特串（也就是尚未列出的子集）。
@@ -63,6 +65,7 @@ excerpt: "离散数学 · Set and Function - 集合与函数"
 定义幂集（Power set）<span class="course-math" data-tex="\mathcal{P}(S)" data-display="false"><code>\mathcal{P}(S)</code></span>：所有 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 的子集组成的集合。
 - <span class="course-math" data-tex="\mathcal{P}(\varnothing)=\{ \varnothing \}" data-display="false"><code>\mathcal{P}(\varnothing)=\{ \varnothing \}</code></span>
 - <span class="course-math" data-tex="\mathcal{P}(\{ 1,2 \})=\{ \varnothing, \{ 1 \},\{ 2 \},\{ 1,2 \} \}" data-display="false"><code>\mathcal{P}(\{ 1,2 \})=\{ \varnothing, \{ 1 \},\{ 2 \},\{ 1,2 \} \}</code></span>
+
 对于有限集 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span>，有 <span class="course-math" data-tex="\lvert \mathcal{P}(S) \rvert=2^{\lvert S \rvert}" data-display="false"><code>\lvert \mathcal{P}(S) \rvert=2^{\lvert S \rvert}</code></span>。
 
 定义元组（tuple）：一些有序的对象放在一起。
@@ -102,12 +105,14 @@ excerpt: "离散数学 · Set and Function - 集合与函数"
 
 - 也可以通过证明对应的逻辑表达式 <span class="course-math" data-tex="\forall x (x\in \text{LHS}\leftrightarrow x\in \text{RHS})" data-display="false"><code>\forall x (x\in \text{LHS}\leftrightarrow x\in \text{RHS})</code></span>
 - 也可以结合 Set builder 和逻辑等价律。
+
 计算机中若全集确定且有限，可以通过一个比特串表示集合。
 
 罗素悖论（第三次数学危机）：
 <span class="course-math course-math-display" data-tex="S=\{ x\mid x\not\in x \}" data-display="true"><code>S=\{ x\mid x\not\in x \}</code></span>
 - 若 <span class="course-math" data-tex="S\in S" data-display="false"><code>S\in S</code></span>，可以推出 <span class="course-math" data-tex="S\not\in S" data-display="false"><code>S\not\in S</code></span>。
 - 若 <span class="course-math" data-tex="S\not\in S" data-display="false"><code>S\not\in S</code></span>，可以推出 <span class="course-math" data-tex="S\in S" data-display="false"><code>S\in S</code></span>。
+
 需要一个公理化的集合论。
 
 康托定理（Cantor Theorem）：
@@ -187,10 +192,12 @@ excerpt: "离散数学 · Set and Function - 集合与函数"
 
 <span class="course-math" data-tex="\sum_{j=m}^n a_{j}=a_{m}+a_{m+1}+\dots+a_{n}" data-display="false"><code>\sum_{j=m}^n a_{j}=a_{m}+a_{m+1}+\dots+a_{n}</code></span>. 其中 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 是 Lower Limit，<span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 是 Upper Limit。
 - 和式具有线性性（Linearity）：
+
 <span class="course-math course-math-display" data-tex="\sum_{j}(ax_{j}+by_{j})=a\sum_{j}x_{j}+b\sum_{j} y_{j}" data-display="true"><code>\sum_{j}(ax_{j}+by_{j})=a\sum_{j}x_{j}+b\sum_{j} y_{j}</code></span>
 <span class="course-math course-math-display" data-tex="\sum _{i} \sum_{j}a_{i}b_{j}=\sum_{i}a_{i}\sum_{j}b_{j}" data-display="true"><code>\sum _{i} \sum_{j}a_{i}b_{j}=\sum_{i}a_{i}\sum_{j}b_{j}</code></span>
 一些有用的和式：
 - 等比级数的和
+
 <span class="course-math course-math-display" data-tex="\sum_{j=0}^{n}ar^{j}= a \frac{r^{n+1}-1}{r-1}" data-display="true"><code>\sum_{j=0}^{n}ar^{j}= a \frac{r^{n+1}-1}{r-1}</code></span>
 对 <span class="course-math" data-tex="k^{1/2/3}" data-display="false"><code>k^{1/2/3}</code></span> 求和：
  <span class="course-math course-math-display" data-tex="\sum_{k=1}^{n}k= \frac{n(n+1)}{2}" data-display="true"><code>\sum_{k=1}^{n}k= \frac{n(n+1)}{2}</code></span>
@@ -204,6 +211,7 @@ excerpt: "离散数学 · Set and Function - 集合与函数"
 ）
 （无穷序列）
 - 对 <span class="course-math" data-tex="\lvert x \rvert&lt;1" data-display="false"><code>\lvert x \rvert&lt;1</code></span>，有
+
 <span class="course-math course-math-display" data-tex="\sum_{k=0}^{\infty}x^{k}=\lim_{ n \to \infty } \sum_{k=0}^{n} x^{k}= \frac{1}{1-x}" data-display="true"><code>\sum_{k=0}^{\infty}x^{k}=\lim_{ n \to \infty } \sum_{k=0}^{n} x^{k}= \frac{1}{1-x}</code></span>
 <span class="course-math course-math-display" data-tex="\sum_{k=0}^{\infty}kx^{k-1}= \frac{1}{(1-x)^{2}}" data-display="true"><code>\sum_{k=0}^{\infty}kx^{k-1}= \frac{1}{(1-x)^{2}}</code></span>
 （第二个式子可以用求导或**错位相减**的方法求得）

@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-05-09T15:54:47+08:00"
-updated_at: "2026-10-13T12:13:22+08:00"
+updated_at: "2026-12-09T17:14:08+08:00"
 reference: false
 order: 14
 layout: "course"
@@ -92,18 +92,19 @@ excerpt: "大学物理（上）/（下） · Optics - 光学"
     *   **亮条纹 (Constructive)：** 波前同相到达，相互加强。条件是光程差 <span class="course-math" data-tex="\delta = m\lambda" data-display="false"><code>\delta = m\lambda</code></span>。
     *   **暗条纹 (Destructive)：** 波前反相到达，相互抵消。条件是光程差 <span class="course-math" data-tex="\delta = (m + \frac{1}{2})\lambda" data-display="false"><code>\delta = (m + \frac{1}{2})\lambda</code></span>。
 *   **关键尺寸量级考点：** 缝宽及波长通常在微米 (<span class="course-math" data-tex="\mu\mathrm{m}" data-display="false"><code>\mu\mathrm{m}</code></span>) 级，缝间距数十到上百微米，而屏幕距离通常在米 (<span class="course-math" data-tex="\mathrm{m}" data-display="false"><code>\mathrm{m}</code></span>) 级。（满足远场近似条件）。
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Optics%20-%20%E5%85%89%E5%AD%A6-1.webp' | relative_url }}{% raw %}" alt="Optics - 光学-1" width="531" height="260" loading="lazy" decoding="async">
 
 **路径差公式的几何推导 (关键前提: <span class="course-math" data-tex="D \gg d" data-display="false"><code>D \gg d</code></span>)**
 当屏幕很远时，两束光线近似平行。
 由缝距 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 与出射角 <span class="course-math" data-tex="\theta" data-display="false"><code>\theta</code></span> 构成的直角三角形得出几何路径差：
-<span class="course-math course-math-display" data-tex="\Delta L = \mathrm{d} \sin\theta" data-display="true"><code>\Delta L = \mathrm{d} \sin\theta</code></span>
+<span class="course-math course-math-display" data-tex="\Delta L = d \sin\theta" data-display="true"><code>\Delta L = d \sin\theta</code></span>
 
 *   **第 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 级明纹 (Bright):**
-    <span class="course-math course-math-display" data-tex="\mathrm{d} \sin\theta = m\lambda \quad (m = 0, 1, 2, \dots)" data-display="true"><code>\mathrm{d} \sin\theta = m\lambda \quad (m = 0, 1, 2, \dots)</code></span>
+    <span class="course-math course-math-display" data-tex="d \sin\theta = m\lambda \quad (m = 0, 1, 2, \dots)" data-display="true"><code>d \sin\theta = m\lambda \quad (m = 0, 1, 2, \dots)</code></span>
     *(求角度: <span class="course-math" data-tex="\theta = \arcsin(\frac{m\lambda}{d})" data-display="false"><code>\theta = \arcsin(\frac{m\lambda}{d})</code></span>) *
 *   **第 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 级暗纹 (Dark):**
-    <span class="course-math course-math-display" data-tex="\mathrm{d} \sin\theta = (m + \frac{1}{2})\lambda \quad (m = 0, 1, 2, \dots)" data-display="true"><code>\mathrm{d} \sin\theta = (m + \frac{1}{2})\lambda \quad (m = 0, 1, 2, \dots)</code></span>
+    <span class="course-math course-math-display" data-tex="d \sin\theta = (m + \frac{1}{2})\lambda \quad (m = 0, 1, 2, \dots)" data-display="true"><code>d \sin\theta = (m + \frac{1}{2})\lambda \quad (m = 0, 1, 2, \dots)</code></span>
     *(注意：<span class="course-math" data-tex="m=1" data-display="false"><code>m=1</code></span> 是第二暗纹，因为它从 <span class="course-math" data-tex="m=0" data-display="false"><code>m=0</code></span> 的第一暗纹开始算)*
 
 小角度近似：<span class="course-math" data-tex="\sin\theta =\tan\theta=\frac{y}{D}" data-display="false"><code>\sin\theta =\tan\theta=\frac{y}{D}</code></span>
@@ -116,7 +117,7 @@ excerpt: "大学物理（上）/（下） · Optics - 光学"
     <span class="course-math course-math-display" data-tex="I = 4I_0 \cos^2\left(\frac{\phi}{2}\right)" data-display="true"><code>I = 4I_0 \cos^2\left(\frac{\phi}{2}\right)</code></span>
     *(其中 <span class="course-math" data-tex="I_0" data-display="false"><code>I_0</code></span> 是单缝的光强，最大光强为 <span class="course-math" data-tex="4I_0" data-display="false"><code>4I_0</code></span>)*
 *   **从屏幕几何角度 <span class="course-math" data-tex="\theta" data-display="false"><code>\theta</code></span> 计算相位差 <span class="course-math" data-tex="\phi" data-display="false"><code>\phi</code></span>：**
-    <span class="course-math course-math-display" data-tex="\phi = \frac{2\pi}{\lambda} (\mathrm{d} \sin\theta)" data-display="true"><code>\phi = \frac{2\pi}{\lambda} (\mathrm{d} \sin\theta)</code></span>
+    <span class="course-math course-math-display" data-tex="\phi = \frac{2\pi}{\lambda} (d \sin\theta)" data-display="true"><code>\phi = \frac{2\pi}{\lambda} (d \sin\theta)</code></span>
 
 
 ### 薄膜干涉
@@ -164,10 +165,11 @@ excerpt: "大学物理（上）/（下） · Optics - 光学"
 *   **上下边缘光束的光程差：** <span class="course-math" data-tex="\Delta L = a \sin\theta" data-display="false"><code>\Delta L = a \sin\theta</code></span>
 *   **上下边缘光束的相位差：** <span class="course-math" data-tex="\beta = \frac{2\pi}{\lambda} a \sin\theta" data-display="false"><code>\beta = \frac{2\pi}{\lambda} a \sin\theta</code></span>
 *   **常用无量纲参数：** <span class="course-math" data-tex="\alpha = \frac{\beta}{2} = \frac{\pi a \sin\theta}{\lambda}" data-display="false"><code>\alpha = \frac{\beta}{2} = \frac{\pi a \sin\theta}{\lambda}</code></span>
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Optics%20-%20%E5%85%89%E5%AD%A6-6.webp' | relative_url }}{% raw %}" alt="Optics - 光学-6" width="389" height="280" loading="lazy" decoding="async">
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Optics%20-%20%E5%85%89%E5%AD%A6-5.webp' | relative_url }}{% raw %}" alt="Optics - 光学-5" width="660" height="415" loading="lazy" decoding="async">
 
-**易错：** 单缝衍射的 <span class="course-math" data-tex="a \sin\theta = m\lambda" data-display="false"><code>a \sin\theta = m\lambda</code></span> 算出的是**暗纹**！（双缝干涉中 <span class="course-math" data-tex="\mathrm{d} \sin\theta = m\lambda" data-display="false"><code>\mathrm{d} \sin\theta = m\lambda</code></span> 算出的是亮纹）。
+**易错：** 单缝衍射的 <span class="course-math" data-tex="a \sin\theta = m\lambda" data-display="false"><code>a \sin\theta = m\lambda</code></span> 算出的是**暗纹**！（双缝干涉中 <span class="course-math" data-tex="d \sin\theta = m\lambda" data-display="false"><code>d \sin\theta = m\lambda</code></span> 算出的是亮纹）。
 *   **公式：** <span class="course-math course-math-display" data-tex="\sin\theta = \frac{m\lambda}{a}" data-display="true"><code>\sin\theta = \frac{m\lambda}{a}</code></span>
 *   **取值要求：** <span class="course-math" data-tex="m = \pm 1, \pm 2, \pm 3, \dots" data-display="false"><code>m = \pm 1, \pm 2, \pm 3, \dots</code></span> **(绝对没有 <span class="course-math" data-tex="m=0" data-display="false"><code>m=0</code></span>)**。
 *   **中央明纹特点：** 位于由 <span class="course-math" data-tex="m=-1" data-display="false"><code>m=-1</code></span> 和 <span class="course-math" data-tex="m=+1" data-display="false"><code>m=+1</code></span> 两个暗纹夹住的区域内，比其他任何旁瓣都要宽一倍，且亮度极高。
@@ -192,11 +194,11 @@ excerpt: "大学物理（上）/（下） · Optics - 光学"
 *   **核心图像概念：** 真实的双缝图案本质上是 **“干涉纹被包在衍射轮廓之中”**。
 *   **总光强组合公式：**
     <span class="course-math course-math-display" data-tex="I(\theta) = I_m \cdot \underbrace{(\cos^2 \beta)}_{\text{理想双缝干涉}} \cdot \underbrace{\left(\frac{\sin\alpha}{\alpha}\right)^2}_{\text{单缝衍射 (包络线)}}" data-display="true"><code>I(\theta) = I_m \cdot \underbrace{(\cos^2 \beta)}_{\text{理想双缝干涉}} \cdot \underbrace{\left(\frac{\sin\alpha}{\alpha}\right)^2}_{\text{单缝衍射 (包络线)}}</code></span>
-    *   <span class="course-math" data-tex="\beta = \frac{\pi\,\mathrm{d} \sin\theta}{\lambda}" data-display="false"><code>\beta = \frac{\pi\,\mathrm{d} \sin\theta}{\lambda}</code></span> （其中 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 为双缝间距）
+    *   <span class="course-math" data-tex="\beta = \frac{\pi d \sin\theta}{\lambda}" data-display="false"><code>\beta = \frac{\pi d \sin\theta}{\lambda}</code></span> （其中 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 为双缝间距）
     *   <span class="course-math" data-tex="\alpha = \frac{\pi a \sin\theta}{\lambda}" data-display="false"><code>\alpha = \frac{\pi a \sin\theta}{\lambda}</code></span> （其中 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> 为单缝宽度）
 *   缺级现象分析
     当本该出现**干涉极大值**的地方，碰巧是**单缝衍射的极小值（暗纹=光强归零）** 时，该级干涉明纹将消失不显示。
-    *   干涉明纹条件：<span class="course-math" data-tex="\mathrm{d} \sin\theta = m_i \lambda" data-display="false"><code>\mathrm{d} \sin\theta = m_i \lambda</code></span>
+    *   干涉明纹条件：<span class="course-math" data-tex="d \sin\theta = m_i \lambda" data-display="false"><code>d \sin\theta = m_i \lambda</code></span>
     *   衍射暗纹条件：<span class="course-math" data-tex="a \sin\theta = m_d \lambda" data-display="false"><code>a \sin\theta = m_d \lambda</code></span>
     *   **缺级条件公式：** 联立二者消去 <span class="course-math" data-tex="\sin\theta/\lambda" data-display="false"><code>\sin\theta/\lambda</code></span>，得到关系式：
         <span class="course-math course-math-display" data-tex="m_i = \frac{d}{a} m_d  \quad (m_d = 1, 2, 3 \dots)" data-display="true"><code>m_i = \frac{d}{a} m_d  \quad (m_d = 1, 2, 3 \dots)</code></span>

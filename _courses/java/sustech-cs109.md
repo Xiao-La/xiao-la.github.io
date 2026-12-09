@@ -5,7 +5,7 @@ course_title: "计算机程序设计基础/JavaA"
 section: ""
 status: "completed"
 created_at: "2025-12-22T14:23:58+08:00"
-updated_at: "2026-11-13T19:45:00+08:00"
+updated_at: "2026-12-09T17:16:02+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -53,6 +53,7 @@ JDK：Java Development Kit = JRE + 开发工具
 
 
 - 基础数据类型（Primitive Data Type），共有八种：
+
   ```java
   byte(8 bits), short(16 bits), int(32 bits), long(64 bits)  // Integral Type
   float(32 bits), double(64 bits) // Floating-Point Type
@@ -226,7 +227,7 @@ System.out.println("he".compareTo("hello")); // -3 (2 - 5)
 // 字符串的 compareTo 方法：找到第一个不同的字符，返回它们的 Unicode 编码差值。特别地， 如果一个字符串是另一个字符串的前缀，那么返回它们长度的差值。
 
 boolean r1 = "hello".startsWith("he"); // true
-boolean r2 = "hello".endsWith("lo"); // ture
+boolean r2 = "hello".endsWith("lo"); // true
 boolean r3 = "hello".startsWith("ell", 1); // true
 
 String s = "abcdcba";
@@ -374,7 +375,7 @@ Collections.reverse(list);
 
 子类不继承超类的 `private` 成员，但对象仍保留超类的私有状态。
 子类可以通过 `super` 关键字调用（invoke）超类的构造方法。
-没有标识符（no modifier）相当于 `package-private`。
+没有修饰符（no modifier）相当于 `package-private`。
 使用  `extends` 关键字继承。
 
 重写（Overriding）比如
@@ -423,6 +424,7 @@ Child.staticMethod(); // 输出 "Child static"
 
 使用多态时，如果子类和父类有同名的方法，那么调用的是子类还是父类的方法，取决于绑定的模式：
 - 动态绑定 (Dynamic Binding)：方法调用基于运行时的实际类型，而不是变量的声明类型。
+
 ```java
 Animal animal;
 animal = new Fish(); // 隐式转换（Implicit Casting）
@@ -434,6 +436,7 @@ if (animal instanceof Fish) {
 }
 ```
 - 静态绑定（Static Binding）：`static` 方法按编译时类型选择，不能动态重写；`private` 方法不被继承，`final` 方法不可重写。可重写的实例方法按运行时对象类型动态绑定。
+
 ```java
 // 考虑上面写的 Parent 和 Child 类，虽然子类隐藏了父类的 staticMethod 方法，但由于静态绑定，还是会调用父类的静态方法
 Parent p = new Child();
@@ -448,6 +451,7 @@ p.staticMethod(); // 输出 "Parent static"
 `abstract` 关键字：
 - 修饰类，让它变成抽象类。包含抽象方法的类必须声明为抽象类。抽象类也可以不包含抽象方法，可以包含具体方法，也可以包含构造方法（但不能直接调用，只能被子类间接调用）。
 - 修饰方法，规定方法必须被（不抽象的）子类实现。显然抽象方法不能是 `static` 或 `final` 的。
+
   ```java
   public abstract class Animal {
   	public abstract void move();

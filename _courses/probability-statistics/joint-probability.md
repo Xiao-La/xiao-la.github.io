@@ -5,7 +5,7 @@ course_title: "概率与统计"
 section: ""
 status: "updating"
 created_at: "2026-10-10T16:52:41+08:00"
-updated_at: "2026-11-07T20:24:04+08:00"
+updated_at: "2026-12-09T17:13:02+08:00"
 reference: false
 order: 4
 layout: "course"
@@ -118,6 +118,7 @@ excerpt: "概率与统计 · Joint Probability - 联合概率"
 - <span class="course-math" data-tex="\operatorname{Cov}(X, c)=0" data-display="false"><code>\operatorname{Cov}(X, c)=0</code></span>，其中 <span class="course-math" data-tex="c" data-display="false"><code>c</code></span> 为常数
 - <span class="course-math" data-tex="\operatorname{Cov}(aX, bY)=ab\operatorname{Cov}(X, Y)" data-display="false"><code>\operatorname{Cov}(aX, bY)=ab\operatorname{Cov}(X, Y)</code></span>
 - <span class="course-math" data-tex="\operatorname{Cov}(X_{1}+X_{2}, Y)=\operatorname{Cov}(X_{1}, Y)+\operatorname{Cov}(X_{2}, Y)" data-display="false"><code>\operatorname{Cov}(X_{1}+X_{2}, Y)=\operatorname{Cov}(X_{1}, Y)+\operatorname{Cov}(X_{2}, Y)</code></span>
+
 Bilinear Property:
 <span class="course-math course-math-display" data-tex="\operatorname{Cov}\left( \sum_i a_{i}X_{i},  \sum_j b_{j}Y_{j}\right)=\sum_i \sum_j a_{i} b_{j}\operatorname{Cov}(X_{i},Y_{j} )" data-display="true"><code>\operatorname{Cov}\left( \sum_i a_{i}X_{i},  \sum_j b_{j}Y_{j}\right)=\sum_i \sum_j a_{i} b_{j}\operatorname{Cov}(X_{i},Y_{j} )</code></span>
 
@@ -177,7 +178,7 @@ Bilinear Property:
 <span class="course-math course-math-display" data-tex="f_{Z}(z)= \begin{cases}&#10;\frac{\lambda ^{r}}{(r-1)!}z^{r-1}e^{-\lambda z} &amp; z&gt;0 \\&#10;0 &amp; \text{otherwise} &#10;\end{cases}" data-display="true"><code>f_{Z}(z)= \begin{cases}&#10;\frac{\lambda ^{r}}{(r-1)!}z^{r-1}e^{-\lambda z} &amp; z&gt;0 \\&#10;0 &amp; \text{otherwise} &#10;\end{cases}</code></span>
 这个分布就叫伽马分布（Gamma distribution），记作 <span class="course-math" data-tex="\mathrm{Gamma}(r,\lambda)" data-display="false"><code>\mathrm{Gamma}(r,\lambda)</code></span>.
 
-再比如，若 <span class="course-math" data-tex="X_{1},X_{2}, \dots, X_{n}" data-display="false"><code>X_{1},X_{2}, \dots, X_{n}</code></span> 满足 <span class="course-math" data-tex="X_{i}\sim N(\mu _{i}, \sigma _{i}^{2})" data-display="false"><code>X_{i}\sim N(\mu _{i}, \sigma _{i}^{2})</code></span>，那么
+再比如，若 <span class="course-math" data-tex="X_{1},X_{2}, \dots, X_{n}" data-display="false"><code>X_{1},X_{2}, \dots, X_{n}</code></span> 相互独立，且满足 <span class="course-math" data-tex="X_{i}\sim N(\mu _{i}, \sigma _{i}^{2})" data-display="false"><code>X_{i}\sim N(\mu _{i}, \sigma _{i}^{2})</code></span>，那么
 <span class="course-math course-math-display" data-tex="\sum _{i=1}^{n}a_{i}X_{i}\sim N\left( \sum _{i=1} ^{n}a_{i}\mu _{i}, \sum _{i=1}^{n} a_{i}^{2} \sigma _{i}^{2}\right)" data-display="true"><code>\sum _{i=1}^{n}a_{i}X_{i}\sim N\left( \sum _{i=1} ^{n}a_{i}\mu _{i}, \sum _{i=1}^{n} a_{i}^{2} \sigma _{i}^{2}\right)</code></span>
 也就是说，独立的正态分布随机变量的线性组合也服从正态分布。
 
@@ -235,7 +236,7 @@ Bilinear Property:
 特别地，若 <span class="course-math" data-tex="\mu _{X}=\mu _{Y}=0,\sigma _{X}=\sigma _{Y}=1,\rho=0" data-display="false"><code>\mu _{X}=\mu _{Y}=0,\sigma _{X}=\sigma _{Y}=1,\rho=0</code></span>，那么称为**标准二元正态分布**：
 <span class="course-math course-math-display" data-tex="N(\boldsymbol{0},\boldsymbol{I})" data-display="true"><code>N(\boldsymbol{0},\boldsymbol{I})</code></span>
 
-**性质 1：** 若 <span class="course-math" data-tex="\begin{bmatrix}X_{1} \\  X_{2}\end{bmatrix}\sim N(\boldsymbol{\mu},\boldsymbol{\Sigma})" data-display="false"><code>\begin{bmatrix}X_{1} \\  X_{2}\end{bmatrix}\sim N(\boldsymbol{\mu},\boldsymbol{\Sigma})</code></span>，那么 <span class="course-math" data-tex="X\sim N(\mu _{X},\sigma _{X}^{2}),Y\sim N(\mu _{Y},\sigma _{Y}^{2})" data-display="false"><code>X\sim N(\mu _{X},\sigma _{X}^{2}),Y\sim N(\mu _{Y},\sigma _{Y}^{2})</code></span>，且 <span class="course-math" data-tex="\rho _{XY}=\rho" data-display="false"><code>\rho _{XY}=\rho</code></span>。
+**性质 1：** 若 <span class="course-math" data-tex="\begin{bmatrix}X \\  Y\end{bmatrix}\sim N(\boldsymbol{\mu},\boldsymbol{\Sigma})" data-display="false"><code>\begin{bmatrix}X \\  Y\end{bmatrix}\sim N(\boldsymbol{\mu},\boldsymbol{\Sigma})</code></span>，那么 <span class="course-math" data-tex="X\sim N(\mu _{X},\sigma _{X}^{2}),Y\sim N(\mu _{Y},\sigma _{Y}^{2})" data-display="false"><code>X\sim N(\mu _{X},\sigma _{X}^{2}),Y\sim N(\mu _{Y},\sigma _{Y}^{2})</code></span>，且 <span class="course-math" data-tex="\rho _{XY}=\rho" data-display="false"><code>\rho _{XY}=\rho</code></span>。
 
 **性质 2：** 对于二元正态分布，若 <span class="course-math" data-tex="X,Y" data-display="false"><code>X,Y</code></span> 不相关，那么 <span class="course-math" data-tex="X,Y" data-display="false"><code>X,Y</code></span> 相互独立。(多元正态分布中，变量之间只存在线性关系)
 - 注意，这个“相关推独立”需要 <span class="course-math" data-tex="(X,Y)" data-display="false"><code>(X,Y)</code></span> 服从**二元正态分布**。如果 <span class="course-math" data-tex="X,Y" data-display="false"><code>X,Y</code></span> 只是各自服从正态，不会有这个结论。

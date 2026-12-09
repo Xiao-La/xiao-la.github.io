@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-01-18T18:16:22+08:00"
-updated_at: "2026-10-09T17:19:46+08:00"
+updated_at: "2026-12-09T17:12:05+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -22,12 +22,13 @@ excerpt: "线性代数 · Determinant - 行列式"
 {: #section-1 }
 
 
-二位和三维上，几何上，行列式是一个有向的面积或体积。
+二维和三维上，几何上，行列式是一个有向的面积或体积。
 
 若要定义高维的体积 <span class="course-math" data-tex="\det (A)" data-display="false"><code>\det (A)</code></span>，它需要满足这些特性：
 - <span class="course-math" data-tex="\det (I)=1" data-display="false"><code>\det (I)=1</code></span>。
 - 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 有两行相同，则 <span class="course-math" data-tex="\det(A)=0" data-display="false"><code>\det(A)=0</code></span>。
 - <span class="course-math" data-tex="\det(A)" data-display="false"><code>\det(A)</code></span> 线性地依赖于每一行：
+
 <span class="course-math course-math-display" data-tex="B=\begin{bmatrix}&#10;\boldsymbol{v}_{1} \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, C=\begin{bmatrix}&#10;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, A=\begin{bmatrix}&#10;c_{1}\boldsymbol{v}_{1}+c_{1}&#x27;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}\implies \det (A)=c_{1}\det(B)+c_{1}&#x27;\det(C)" data-display="true"><code>B=\begin{bmatrix}&#10;\boldsymbol{v}_{1} \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, C=\begin{bmatrix}&#10;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, A=\begin{bmatrix}&#10;c_{1}\boldsymbol{v}_{1}+c_{1}&#x27;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}\implies \det (A)=c_{1}\det(B)+c_{1}&#x27;\det(C)</code></span>
 
 
@@ -52,7 +53,8 @@ excerpt: "线性代数 · Determinant - 行列式"
 > 	 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 奇异，则 <span class="course-math" data-tex="U" data-display="false"><code>U</code></span> 对角元素中有 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，故 <span class="course-math" data-tex="\det(A)=0" data-display="false"><code>\det(A)=0</code></span>。
 > 	 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 可逆，则 <span class="course-math" data-tex="U" data-display="false"><code>U</code></span> 对角元素都非 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，则 <span class="course-math" data-tex="\det(A)\neq 0" data-display="false"><code>\det(A)\neq 0</code></span>。
 
-  - <span class="course-math" data-tex="\det(AB)=\det(A)\det(B)" data-display="false"><code>\det(AB)=\det(A)\det(B)</code></span>。特别的，若 <span class="course-math" data-tex="B=A^{-1}" data-display="false"><code>B=A^{-1}</code></span>，则有 <span class="course-math" data-tex="\det(A)\det(A^{-1})=1" data-display="false"><code>\det(A)\det(A^{-1})=1</code></span>。
+- <span class="course-math" data-tex="\det(AB)=\det(A)\det(B)" data-display="false"><code>\det(AB)=\det(A)\det(B)</code></span>。特别的，若 <span class="course-math" data-tex="B=A^{-1}" data-display="false"><code>B=A^{-1}</code></span>，则有 <span class="course-math" data-tex="\det(A)\det(A^{-1})=1" data-display="false"><code>\det(A)\det(A^{-1})=1</code></span>。
+
 >  证明：
 > 	 若 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 奇异，也就是说 <span class="course-math" data-tex="\det(B)=0" data-display="false"><code>\det(B)=0</code></span>，则 <span class="course-math" data-tex="\operatorname{rank}(AB)\leq\operatorname{rank}(B)&lt;n" data-display="false"><code>\operatorname{rank}(AB)\leq\operatorname{rank}(B)&lt;n</code></span>，故 <span class="course-math" data-tex="AB" data-display="false"><code>AB</code></span> 也奇异，故 <span class="course-math" data-tex="\det(AB)=0" data-display="false"><code>\det(AB)=0</code></span>，得证。
 > 	 若 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 可逆，也就是说 <span class="course-math" data-tex="\det(B)\neq 0" data-display="false"><code>\det(B)\neq 0</code></span>，只需要证明 <span class="course-math" data-tex="\frac{\det(AB)}{\det(B)}=\det(A)" data-display="false"><code>\frac{\det(AB)}{\det(B)}=\det(A)</code></span>。
@@ -65,6 +67,7 @@ excerpt: "线性代数 · Determinant - 行列式"
 
 
 - <span class="course-math" data-tex="\det (A)=\det(A^{\top})" data-display="false"><code>\det (A)=\det(A^{\top})</code></span>
+
 >  证明：
 > 	 <span class="course-math" data-tex="\forall A,\exists P,L,U,s.t. PA=LU" data-display="false"><code>\forall A,\exists P,L,U,s.t. PA=LU</code></span>。
 > 	 那么 <span class="course-math" data-tex="\det(P)\det(A)=\det(L)\det(U)" data-display="false"><code>\det(P)\det(A)=\det(L)\det(U)</code></span>。

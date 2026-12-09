@@ -5,7 +5,7 @@ course_title: "概率与统计"
 section: ""
 status: "updating"
 created_at: "2026-07-25T14:57:40+08:00"
-updated_at: "2026-10-13T14:04:27+08:00"
+updated_at: "2026-12-09T17:13:02+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -66,6 +66,7 @@ excerpt: "概率与统计 · Probability Distributions - 概率分布"
 - 在一个特定的时空范围内。
 - 事件的发生的频率是均匀的（发生的平均次数和时间区间长度成正比）。
 - 事件发生之间是独立的。
+
 例如，统计一百年内，每年在某个十字路口发生车祸的次数。
 有：
 - <span class="course-math" data-tex="\mathrm{E}(X)=\lambda" data-display="false"><code>\mathrm{E}(X)=\lambda</code></span>
@@ -81,7 +82,7 @@ excerpt: "概率与统计 · Probability Distributions - 概率分布"
 
 
 **超几何分布（Hypergeometric）：** <span class="course-math" data-tex="X\sim h(n,N,M)" data-display="false"><code>X\sim h(n,N,M)</code></span>。从含 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 个成功元素的 <span class="course-math" data-tex="N" data-display="false"><code>N</code></span> 个元素中，不放回抽取 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个，<span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 为抽到的成功元素数；<span class="course-math" data-tex="\max(0,n-(N-M))\leq k\leq\min(n,M)" data-display="false"><code>\max(0,n-(N-M))\leq k\leq\min(n,M)</code></span>。
-<span class="course-math course-math-display" data-tex="P(X=k)= \frac{\binom{M}{k}\binom{N-M}{n-k}}{\binom{M}{n}}" data-display="true"><code>P(X=k)= \frac{\binom{M}{k}\binom{N-M}{n-k}}{\binom{M}{n}}</code></span>
+<span class="course-math course-math-display" data-tex="P(X=k)= \frac{\binom{M}{k}\binom{N-M}{n-k}}{\binom{N}{n}}" data-display="true"><code>P(X=k)= \frac{\binom{M}{k}\binom{N-M}{n-k}}{\binom{N}{n}}</code></span>
 **负二项分布（Negative binomial）** <span class="course-math" data-tex="X\sim\text{Nb}(r,p)" data-display="false"><code>X\sim\text{Nb}(r,p)</code></span>。<span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 表示直到第 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 次成功所需的总试验次数，<span class="course-math" data-tex="k=r,r+1,\dots" data-display="false"><code>k=r,r+1,\dots</code></span>。
 <span class="course-math course-math-display" data-tex="P(X=k)= \binom{k-1}{r-1} p^{r} \times (1-p)^{k-r}" data-display="true"><code>P(X=k)= \binom{k-1}{r-1} p^{r} \times (1-p)^{k-r}</code></span>
 
@@ -119,8 +120,10 @@ CDF：
 - 指数分布可以描述齐次泊松过程中相邻事件之间的等待时间。
 - 泊松过程（Poisson Process）：事件以恒定的平均速率 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span> 随机发生，不相交时间区间的计数相互独立；长度为 <span class="course-math" data-tex="t" data-display="false"><code>t</code></span> 的区间内计数服从 <span class="course-math" data-tex="\text{Poisson}(\lambda t)" data-display="false"><code>\text{Poisson}(\lambda t)</code></span>。
 - 设 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 是泊松过程中，到事件发生为止经过的时间，则
+
 <span class="course-math course-math-display" data-tex="P(X\leq t) =1-P(X&gt;t)=1-P(\text{no event occurred in } [0,t])=1- \frac{(\lambda t)^{0}}{0!}e^{-\lambda t}=1-e^{-\lambda t}" data-display="true"><code>P(X\leq t) =1-P(X&gt;t)=1-P(\text{no event occurred in } [0,t])=1- \frac{(\lambda t)^{0}}{0!}e^{-\lambda t}=1-e^{-\lambda t}</code></span>
 - 也就是说 <span class="course-math" data-tex="X\sim\mathrm{Exp}(\lambda)" data-display="false"><code>X\sim\mathrm{Exp}(\lambda)</code></span>。这个 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span> 是泊松过程的速率；长度为 <span class="course-math" data-tex="t" data-display="false"><code>t</code></span> 的区间对应的泊松分布参数为 <span class="course-math" data-tex="\lambda t" data-display="false"><code>\lambda t</code></span>。
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Probability%20Distributions%20-%20%E6%A6%82%E7%8E%87%E5%88%86%E5%B8%83-1.webp' | relative_url }}{% raw %}" alt="Probability Distributions - 概率分布-1" width="576" height="82" loading="lazy" decoding="async">
 期望与方差：
 <span class="course-math course-math-display" data-tex="\mathrm{E}(X)= \frac{1}{\lambda}" data-display="true"><code>\mathrm{E}(X)= \frac{1}{\lambda}</code></span>

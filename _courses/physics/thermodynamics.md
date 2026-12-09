@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "上"
 status: "completed"
 created_at: "2025-12-11T10:26:58+08:00"
-updated_at: "2026-10-09T16:13:40+08:00"
+updated_at: "2026-12-09T17:14:08+08:00"
 reference: false
 order: 8
 layout: "course"
@@ -223,9 +223,9 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 
 克劳修斯表述：热量不能自发地从低温物体传递到高温物体。
 
-开尔文表示：不可能从单一热源吸取热量并将其完全转化为有用的功而不产生其他影响。
+开尔文表述：不可能从单一热源吸取热量并将其完全转化为有用的功而不产生其他影响。
 
-实质：自发发生的热现象有方向性，一切与热现象的实际过程都是不可逆的。
+实质：自发发生的热现象有方向性，一切与热现象有关的实际过程都是不可逆的。
 
 
 #### 熵
@@ -244,6 +244,7 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 4. 等容过程（Isochoric Process）：<span class="course-math" data-tex="\Delta S = nC_{v} \ln \frac{T_{2}}{T_{1}}=nC_{v} \ln \frac{p_{2}}{p_{1}}" data-display="false"><code>\Delta S = nC_{v} \ln \frac{T_{2}}{T_{1}}=nC_{v} \ln \frac{p_{2}}{p_{1}}</code></span>。
 5. 相变（Phase Change）：<span class="course-math" data-tex="\Delta S=\frac{\Delta Q}{T}=\frac{Lm}{T}" data-display="false"><code>\Delta S=\frac{\Delta Q}{T}=\frac{Lm}{T}</code></span>。
 6. 同相变温（Same Phase, Change in Temperature）：<span class="course-math" data-tex="\Delta S= \int \frac{\mathrm{d}Q}{T}=\int \frac{cm}{T}dT=cm\ln \frac{T_{2}}{T_{1}}" data-display="false"><code>\Delta S= \int \frac{\mathrm{d}Q}{T}=\int \frac{cm}{T}dT=cm\ln \frac{T_{2}}{T_{1}}</code></span>
+
 **熵增定律（热力学第二定律）：** 绝热过程中 <span class="course-math" data-tex="S_{f}-S_{i}\geq 0" data-display="false"><code>S_{f}-S_{i}\geq 0</code></span>，当且仅当过程可逆时取等。
 推论：孤立系统的熵永远不减，达到平衡态时熵达到最大值。
 

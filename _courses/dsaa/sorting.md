@@ -5,7 +5,7 @@ course_title: "数据结构与算法分析"
 section: ""
 status: "updating"
 created_at: "2026-09-29T16:21:34+08:00"
-updated_at: "2026-11-15T12:52:35+08:00"
+updated_at: "2026-12-09T16:42:03+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -78,6 +78,7 @@ excerpt: "数据结构与算法分析 · Sorting"
 - 这是因为，大多数节点的高度都很小。实际上，高度为 <span class="course-math" data-tex="h" data-display="false"><code>h</code></span> 的节点最多只有 <span class="course-math" data-tex="\left\lceil  \frac{n}{2^{h+1}}  \right\rceil" data-display="false"><code>\left\lceil  \frac{n}{2^{h+1}}  \right\rceil</code></span> 个。
 - 这个可以归纳证明，首先 <span class="course-math" data-tex="h=0" data-display="false"><code>h=0</code></span> 时就是叶子节点，确实最多是 <span class="course-math" data-tex="\lceil n / 2 \rceil" data-display="false"><code>\lceil n / 2 \rceil</code></span> 个；然后高度 <span class="course-math" data-tex="h" data-display="false"><code>h</code></span> 的节点个数相当于我们删掉叶子节点之后的新的树（节点数是 <span class="course-math" data-tex="\lfloor n / 2 \rfloor" data-display="false"><code>\lfloor n / 2 \rfloor</code></span>）的高度 <span class="course-math" data-tex="h-1" data-display="false"><code>h-1</code></span> 的节点个数，这个最多就是 <span class="course-math" data-tex="\lceil \lfloor n / 2 \rfloor / 2^{h} \rceil\leq \lceil n / 2^{h+1} \rceil" data-display="false"><code>\lceil \lfloor n / 2 \rfloor / 2^{h} \rceil\leq \lceil n / 2^{h+1} \rceil</code></span>，证明完毕。
 - 那么运行时间就是
+
 <span class="course-math course-math-display" data-tex="T(n)=\sum_{h=1}^{\lfloor \log n \rfloor }\left\lceil  \frac{n}{2^{h+1}}  \right\rceil O(h)=O\left( n\sum_{h=1}^{\lfloor \log n \rfloor } \frac{h}{2^{h}} \right)=O\left( n\sum_{h=1}^{\infty} \frac{h}{2^{h}}\right)=O(n)" data-display="true"><code>T(n)=\sum_{h=1}^{\lfloor \log n \rfloor }\left\lceil  \frac{n}{2^{h+1}}  \right\rceil O(h)=O\left( n\sum_{h=1}^{\lfloor \log n \rfloor } \frac{h}{2^{h}} \right)=O\left( n\sum_{h=1}^{\infty} \frac{h}{2^{h}}\right)=O(n)</code></span>
 - 还可以证明 <span class="course-math" data-tex="\Omega(n)" data-display="false"><code>\Omega(n)</code></span>（循环带来的）。
 - 因此是 <span class="course-math" data-tex="\Theta(n)" data-display="false"><code>\Theta(n)</code></span> 的。
@@ -123,16 +124,35 @@ excerpt: "数据结构与算法分析 · Sorting"
 \end{algorithmic}
 \end{algorithm}
 </pre>
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Sorting-5.webp' | relative_url }}{% raw %}" alt="Sorting-5" width="385" height="252" loading="lazy" decoding="async">
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{Partition}{$A, p, r$}
+    \State $x = A[r]$
+    \State $i = p - 1$
+    \For{$j = p$ \To $r - 1$}
+      \If{$A[j] \le x$}
+        \State $i = i + 1$
+        \State exchange $A[i]$ with $A[j]$
+      \EndIf
+    \EndFor
+    \State exchange $A[i + 1]$ with $A[r]$
+    \Return $i + 1$
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Sorting-5-diagram.png' | relative_url }}{% raw %}" alt="Sorting-5-diagram" width="438" height="98" loading="lazy" decoding="async">
 
 Partition 的正确性可以用 loop invariant 证明。在每次迭代开始时：
 - <span class="course-math" data-tex="A[k]\leq x" data-display="false"><code>A[k]\leq x</code></span> 对于 <span class="course-math" data-tex="p\leq k\leq i" data-display="false"><code>p\leq k\leq i</code></span>。
 - <span class="course-math" data-tex="A[k]&gt;x" data-display="false"><code>A[k]&gt;x</code></span> 对于 <span class="course-math" data-tex="i+1\leq k\leq j-1" data-display="false"><code>i+1\leq k\leq j-1</code></span>。
 - <span class="course-math" data-tex="A[k]=x" data-display="false"><code>A[k]=x</code></span> 对于 <span class="course-math" data-tex="k=r" data-display="false"><code>k=r</code></span>。
+
 Initialization 显然成立。通过对每次迭代的 <span class="course-math" data-tex="A[j]" data-display="false"><code>A[j]</code></span> 与 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的大小关系分类，容易说明 Maintenance。当循环结束时，这个 loop invariant 就证明了这个循环把 <span class="course-math" data-tex="A[p\dots r]" data-display="false"><code>A[p\dots r]</code></span> 分成了三个部分：
 - <span class="course-math" data-tex="A[p\dots i](\leq A[r])" data-display="false"><code>A[p\dots i](\leq A[r])</code></span>
 - <span class="course-math" data-tex="A[i+1\dots r-1](&gt;A[r])" data-display="false"><code>A[i+1\dots r-1](&gt;A[r])</code></span>
 - <span class="course-math" data-tex="A[r]" data-display="false"><code>A[r]</code></span>
+
 再做一次交换，就可以把 <span class="course-math" data-tex="A[r]" data-display="false"><code>A[r]</code></span> 放到正确的位置上：<span class="course-math" data-tex="i+1" data-display="false"><code>i+1</code></span>。
 
 Partition 的运行时间是 <span class="course-math" data-tex="\Theta(n)" data-display="false"><code>\Theta(n)</code></span>。
@@ -151,8 +171,10 @@ Partition 的运行时间是 <span class="course-math" data-tex="\Theta(n)" data
 <span class="course-math course-math-display" data-tex="T(n)=T(n-1)+T(0)+\Theta(n)" data-display="true"><code>T(n)=T(n-1)+T(0)+\Theta(n)</code></span>
 通过 substitution method 容易说明此时 <span class="course-math" data-tex="T(n)=\Theta(n^{2})" data-display="false"><code>T(n)=\Theta(n^{2})</code></span>。（直观上，可以理解为等差数列求和）
 - **证明：** 考虑最坏情况的递归表达式：
+
 <span class="course-math course-math-display" data-tex="T(n)=\max _{0\leq q\leq n-1}(T(q)+T(n-q-1))+\Theta(n)" data-display="true"><code>T(n)=\max _{0\leq q\leq n-1}(T(q)+T(n-q-1))+\Theta(n)</code></span>
 - 猜测 <span class="course-math" data-tex="T(n)\leq cn^{2}" data-display="false"><code>T(n)\leq cn^{2}</code></span>，考虑通过 substitution method 证明：若对更小的 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 已经成立，那么
+
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;T(n)&amp;\leq \max _{0\leq q\leq n-1}(c q ^{2}+c(n-q-1) ^{2})+\Theta(n) \\&#10;&amp;\leq c (n-1)^{2}+\Theta(n) \\&#10;&amp;\leq cn^{2}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;T(n)&amp;\leq \max _{0\leq q\leq n-1}(c q ^{2}+c(n-q-1) ^{2})+\Theta(n) \\&#10;&amp;\leq c (n-1)^{2}+\Theta(n) \\&#10;&amp;\leq cn^{2}&#10;\end{aligned}</code></span>
 - 这里这个 <span class="course-math" data-tex="\max" data-display="false"><code>\max</code></span> 的取等在 <span class="course-math" data-tex="q" data-display="false"><code>q</code></span> 是端点的时候取到，也就是上面说的最坏情况。
 
@@ -185,13 +207,17 @@ Partition 的运行时间是 <span class="course-math" data-tex="\Theta(n)" data
 当数组元素互异时，随机化的 QuickSort 的**期望运行时间**是 <span class="course-math" data-tex="\Theta(n\log n)" data-display="false"><code>\Theta(n\log n)</code></span>。
 - **直觉：** 一个好的 partition 是把数组分成它的某个常数比例，例如，分成 <span class="course-math" data-tex="3:1" data-display="false"><code>3:1</code></span>。一个不好的 partition 是把数组分成 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 和 <span class="course-math" data-tex="n-1" data-display="false"><code>n-1</code></span>。如果好的和坏的等可能交替出现，那好的 partition 会主导，导致 <span class="course-math" data-tex="\Theta(n\log n)" data-display="false"><code>\Theta(n\log n)</code></span>。
 - **直观证明：** 假设每种 split <span class="course-math" data-tex="q=1,2, \dots, n" data-display="false"><code>q=1,2, \dots, n</code></span> 等可能，对这些情况取平均：
+
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;T(n)=&amp; \frac{1}{n} \cdot \sum _{q=1}^{n}(T(q-1)+T(n-q)+\Theta(n)) \\&#10;=&amp;  \frac{1}{n} \cdot \sum _{q=1}^{n}T(q-1)+ \frac{1}{n} \sum _{q=1}^{n}T(n-q)+\frac{1}{n} \sum _{q=1}^{n}\Theta(n) \\&#10;=&amp; \frac{1}{n} \cdot \sum _{k=0}^{n-1}2T(k)+\Theta(n) &#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;T(n)=&amp; \frac{1}{n} \cdot \sum _{q=1}^{n}(T(q-1)+T(n-q)+\Theta(n)) \\&#10;=&amp;  \frac{1}{n} \cdot \sum _{q=1}^{n}T(q-1)+ \frac{1}{n} \sum _{q=1}^{n}T(n-q)+\frac{1}{n} \sum _{q=1}^{n}\Theta(n) \\&#10;=&amp; \frac{1}{n} \cdot \sum _{k=0}^{n-1}2T(k)+\Theta(n) &#10;\end{aligned}</code></span>
 - 通过归纳证明，可以证明上面的 <span class="course-math" data-tex="T(n)\leq cn\ln n" data-display="false"><code>T(n)\leq cn\ln n</code></span>，于是 <span class="course-math" data-tex="T(n)=O(n\log n)" data-display="false"><code>T(n)=O(n\log n)</code></span>。
 - **证明：** 我们考虑在整个 QuickSort 中，Partition 的 Line 4 执行的总次数 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span>。可以看出，这个 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 决定了整个算法的上界（其他行的执行次数都不会更大），其实也是下界，所以 <span class="course-math" data-tex="T(n)=\Theta(X(n))" data-display="false"><code>T(n)=\Theta(X(n))</code></span>。用 indicator random variable <span class="course-math" data-tex="X_{ij}" data-display="false"><code>X_{ij}</code></span> 表示 <span class="course-math" data-tex="z_{i}" data-display="false"><code>z_{i}</code></span> 和 <span class="course-math" data-tex="z_{j}" data-display="false"><code>z_{j}</code></span>  发生了一次比较（这里 <span class="course-math" data-tex="z_{1},z_{2},\dots,z_{n}" data-display="false"><code>z_{1},z_{2},\dots,z_{n}</code></span> 表示从小到大排列的元素）。那么
+
 <span class="course-math course-math-display" data-tex="\mathrm{E}(X)=\sum _{i=1}^{n-1}\sum _{j=i+1}^{n}\mathrm{E}(X_{ij})=\sum _{i=1}^{n-1}\sum _{j=i+1}^{n}P(X_{ij}=1)" data-display="true"><code>\mathrm{E}(X)=\sum _{i=1}^{n-1}\sum _{j=i+1}^{n}\mathrm{E}(X_{ij})=\sum _{i=1}^{n-1}\sum _{j=i+1}^{n}P(X_{ij}=1)</code></span>
 - 那么我们要考虑 <span class="course-math" data-tex="X_{ij}=1" data-display="false"><code>X_{ij}=1</code></span> 的概率，也就是 <span class="course-math" data-tex="z_{i}" data-display="false"><code>z_{i}</code></span> 与 <span class="course-math" data-tex="z_{j}" data-display="false"><code>z_{j}</code></span> 发生了一次比较的概率。观察到，比较发生且只发生在这种情况：在 <span class="course-math" data-tex="z_{i},z_{i+1},\dots,z_{j-1},z_{j}" data-display="false"><code>z_{i},z_{i+1},\dots,z_{j-1},z_{j}</code></span> 这些元素之间， <span class="course-math" data-tex="z_{i}" data-display="false"><code>z_{i}</code></span> 或 <span class="course-math" data-tex="z_{j}" data-display="false"><code>z_{j}</code></span> 被首先选为了 pivot，在其他元素还没被选到之前（否则，若这些元素中的其他元素先被选为了 pivot，数组就会从这个元素分成两半，两边的元素不可能再发生比较）。那么发生的概率就是：
+
 <span class="course-math course-math-display" data-tex="P(X_{ij}=1)= \frac{2}{j-i+1}" data-display="true"><code>P(X_{ij}=1)= \frac{2}{j-i+1}</code></span>
 - 于是 
+
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;\mathrm{E}(X)&amp;=\sum _{i=1}^{n-1}\sum _{j=i+1}^{n} \frac{2}{j-i+1} \\&#10;&amp;= \sum _{i=1}^{n-1}\sum _{k=2}^{n-i+1} \frac{2}{k} \\&#10;&amp;&lt;\sum _{i=1}^{n-1}\sum _{k=1}^{n} \frac{2}{k} \\ &#10;&amp;=\sum _{i=1}^{n-1} O(\log n) \\&#10;&amp;=O(n\log n)&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;\mathrm{E}(X)&amp;=\sum _{i=1}^{n-1}\sum _{j=i+1}^{n} \frac{2}{j-i+1} \\&#10;&amp;= \sum _{i=1}^{n-1}\sum _{k=2}^{n-i+1} \frac{2}{k} \\&#10;&amp;&lt;\sum _{i=1}^{n-1}\sum _{k=1}^{n} \frac{2}{k} \\ &#10;&amp;=\sum _{i=1}^{n-1} O(\log n) \\&#10;&amp;=O(n\log n)&#10;\end{aligned}</code></span>
 - 于是 <span class="course-math" data-tex="T(n)=O(n\log n)" data-display="false"><code>T(n)=O(n\log n)</code></span>。
 

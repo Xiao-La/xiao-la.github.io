@@ -39,6 +39,7 @@ excerpt: "数字逻辑 · Combinational Logic - 组合逻辑"
 **Timing Hazard / Glitches（毛刺）.** 由于不同路径的传播延迟不同，在电路的特定情况下会产生跳变，跳变到错误的状态，这时又恰好进行了采样，就会发生不想要的结果。
 - static 1 hazard
 - static 0 hazard
+
 例如这里 <span class="course-math" data-tex="F" data-display="false"><code>F</code></span> 本不应该变化，但是因为 D 与 E 是不同步的，导致有一段时间，<span class="course-math" data-tex="F" data-display="false"><code>F</code></span> 发生了变化。这就是一个 static 1 hazard.
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Combinational%20Logic%20-%20%E7%BB%84%E5%90%88%E9%80%BB%E8%BE%91-1.webp' | relative_url }}{% raw %}" alt="Combinational Logic - 组合逻辑-1" width="472" height="243" loading="lazy" decoding="async">
 **Remark:** 对 static 1 hazard，若输入变化对应的两个相邻 1 不在同一个圈内，就存在毛刺风险（见上图，从紫色的圈跳到了黄色的圈）。可以增加一个覆盖这两个 1 的冗余圈来消除该风险。

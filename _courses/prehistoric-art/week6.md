@@ -30,6 +30,7 @@ New things in the Upper Palaeolithic
 - portable, figurative
 - exaggerated sexual characteristics
 - missing / diminished faces, hands, feet
+
 -> Clothing, weaving tech
 Some interpretations
 - pornography
@@ -48,6 +49,7 @@ Generally shown in Upper Palaeolithic cave art
 - figurative, representational
 - drawn in profile(side view)
 - most common: horses, bison, deer, ibex, mammoths
+
 maybe:
 - binary opposites
 - marking territory

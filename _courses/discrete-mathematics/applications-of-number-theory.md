@@ -30,6 +30,7 @@ excerpt: "离散数学 · Applications of Number Theory - 数论的应用"
 - 乘数 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span>
 - 增量 <span class="course-math" data-tex="c" data-display="false"><code>c</code></span>
 - 种子 <span class="course-math" data-tex="x_{0}" data-display="false"><code>x_{0}</code></span>
+
 那么可以得到伪随机数序列 <span class="course-math" data-tex="x_{1},x_{2},\dots,x_{n},\dots" data-display="false"><code>x_{1},x_{2},\dots,x_{n},\dots</code></span>，这里 <span class="course-math" data-tex="0\leq x_{i}&lt;m" data-display="false"><code>0\leq x_{i}&lt;m</code></span>：
 <span class="course-math course-math-display" data-tex="x_{n+1}=(ax_{n}+c)\pmod{m}" data-display="true"><code>x_{n+1}=(ax_{n}+c)\pmod{m}</code></span>
 这种方法很容易被攻击，不能用于安全性依赖于随机性的情景。
@@ -89,9 +90,11 @@ Kerckhoffs's Principle：即使算法已知了，只要密钥未知，系统也�
 正确性证明：只需要证明
 <span class="course-math course-math-display" data-tex="\forall x\in \mathbb{Z}_{n},x^{ed}\equiv x\pmod{n}" data-display="true"><code>\forall x\in \mathbb{Z}_{n},x^{ed}\equiv x\pmod{n}</code></span>
 - Case 1: <span class="course-math" data-tex="\gcd(x,n)=1" data-display="false"><code>\gcd(x,n)=1</code></span>。那么由欧拉定理，<span class="course-math" data-tex="x^{\phi(n)}\equiv1 \pmod{n}" data-display="false"><code>x^{\phi(n)}\equiv1 \pmod{n}</code></span>。于是
+
 <span class="course-math course-math-display" data-tex="x^{ed}\equiv x^{k\phi(n)+1}\equiv(x^{\phi(n)})^{k}\cdot x\equiv x \pmod{n}" data-display="true"><code>x^{ed}\equiv x^{k\phi(n)+1}\equiv(x^{\phi(n)})^{k}\cdot x\equiv x \pmod{n}</code></span>
 - 这也可以通过费马小定理+中国剩余定理证明。
 - Case 2: <span class="course-math" data-tex="\gcd(x,n)=p" data-display="false"><code>\gcd(x,n)=p</code></span>。那么 <span class="course-math" data-tex="x=tp,\gcd(t,q)=1" data-display="false"><code>x=tp,\gcd(t,q)=1</code></span>。 只需证明
+
 <span class="course-math course-math-display" data-tex="x^{ed}-x=x(x^{ed-1}-1)\equiv0 \pmod{n}" data-display="true"><code>x^{ed}-x=x(x^{ed-1}-1)\equiv0 \pmod{n}</code></span>
 - 这里 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 有因子 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span>，<span class="course-math" data-tex="x^{ed-1}-1=x^{k(p-1)(q-1)}-1" data-display="false"><code>x^{ed-1}-1=x^{k(p-1)(q-1)}-1</code></span> 有因子 <span class="course-math" data-tex="q" data-display="false"><code>q</code></span>（由费马小定理），于是成立。
 - Case 3: <span class="course-math" data-tex="\gcd(x,n)=q" data-display="false"><code>\gcd(x,n)=q</code></span>。这与 Case 2 相同。
@@ -120,6 +123,7 @@ Kerckhoffs's Principle：即使算法已知了，只要密钥未知，系统也�
 - 私钥：<span class="course-math" data-tex="x" data-display="false"><code>x</code></span>。这里 <span class="course-math" data-tex="1&lt;x&lt;p-2" data-display="false"><code>1&lt;x&lt;p-2</code></span>。
 - 公钥：<span class="course-math" data-tex="p,g,y" data-display="false"><code>p,g,y</code></span>。这里 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 是一个素数，<span class="course-math" data-tex="g" data-display="false"><code>g</code></span> 是 <span class="course-math" data-tex="\mathbb{Z}_{p}" data-display="false"><code>\mathbb{Z}_{p}</code></span> 的一个生成元，且 <span class="course-math" data-tex="y=g ^{x}\bmod p" data-display="false"><code>y=g ^{x}\bmod p</code></span>。
 - 加密：要加密 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span>。选一个随机数 <span class="course-math" data-tex="k\in \mathbb{Z}_{p-1}" data-display="false"><code>k\in \mathbb{Z}_{p-1}</code></span>，令
+
 <span class="course-math course-math-display" data-tex="a=g ^{k} \bmod p, b=My ^{k} \bmod p" data-display="true"><code>a=g ^{k} \bmod p, b=My ^{k} \bmod p</code></span>
 - 那么密文就是 <span class="course-math" data-tex="(a,b)" data-display="false"><code>(a,b)</code></span>。
 - 解密： <span class="course-math" data-tex="M=b(a^{x})^{-1}\bmod p" data-display="false"><code>M=b(a^{x})^{-1}\bmod p</code></span>。
@@ -141,6 +145,7 @@ Kerckhoffs's Principle：即使算法已知了，只要密钥未知，系统也�
 
 量子计算对于大整数分解问题与离散对数问题有较快的解决，因此挑战了公钥密码学。后量子时代的公钥密码学需要解决密钥封装（KEM），数字签名；需要找其他的困难问题。技术路线有：
 - Lattice, Code, Isogeny, Multivariable, Hash
+
 密码学除了加密解密之外：
 - 数字签名
 - 零知识证明

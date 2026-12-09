@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-05-06T16:22:03+08:00"
-updated_at: "2026-10-13T11:47:00+08:00"
+updated_at: "2026-12-09T17:12:05+08:00"
 reference: false
 order: 7
 layout: "course"
@@ -27,7 +27,7 @@ excerpt: "线性代数 · Eigenvalues and Eigenvectors - 特征值和特征向�
 称 <span class="course-math" data-tex="f(\lambda)=\det(A-\lambda I)" data-display="false"><code>f(\lambda)=\det(A-\lambda I)</code></span> 为特征多项式（Characteristic polynomial），方程 <span class="course-math" data-tex="f(\lambda)=0" data-display="false"><code>f(\lambda)=0</code></span> 为特征方程（Characteristic Equation），是一个关于 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span> 的 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 次方程。
 解这个方程，就可以得到所有 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span>；再回代求解 <span class="course-math" data-tex="\boldsymbol{x}" data-display="false"><code>\boldsymbol{x}</code></span>，那么对每个 <span class="course-math" data-tex="\lambda_{i}" data-display="false"><code>\lambda_{i}</code></span>，<span class="course-math" data-tex="\boldsymbol{x}" data-display="false"><code>\boldsymbol{x}</code></span> 就落在 <span class="course-math" data-tex="A-\lambda_{i} I" data-display="false"><code>A-\lambda_{i} I</code></span> 的零空间中。
 
-几何意义 ：经过  <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 代表的线性变换后，于原来的向量共线的向量就是特征向量。如果是投影矩阵，几何意义就比较明显。
+几何意义 ：经过  <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 代表的线性变换后，与原来的向量共线的向量就是特征向量。如果是投影矩阵，几何意义就比较明显。
 
 定义矩阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的迹（trace）为其对角线之和：
 <span class="course-math course-math-display" data-tex="\operatorname{tr}(A)=\sum a_{ii}" data-display="true"><code>\operatorname{tr}(A)=\sum a_{ii}</code></span>
@@ -57,6 +57,7 @@ excerpt: "线性代数 · Eigenvalues and Eigenvectors - 特征值和特征向�
 
 **定理：若  <span class="course-math" data-tex="\boldsymbol{x}" data-display="false"><code>\boldsymbol{x}</code></span> 是 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的特征向量，对应特征值 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span>，则 <span class="course-math" data-tex="\boldsymbol{x}" data-display="false"><code>\boldsymbol{x}</code></span> 同时也是 <span class="course-math" data-tex="A^k" data-display="false"><code>A^k</code></span> 的特征向量，对应特征值 <span class="course-math" data-tex="\lambda^k" data-display="false"><code>\lambda^k</code></span>。**
 - 证明： <span class="course-math" data-tex="A^k\boldsymbol{x}=A^{k-1}A\boldsymbol{x}=A^{k-1}\lambda \boldsymbol{x}=\lambda A^{k-1}\boldsymbol{x}=\dots=\lambda^k\boldsymbol{x}" data-display="false"><code>A^k\boldsymbol{x}=A^{k-1}A\boldsymbol{x}=A^{k-1}\lambda \boldsymbol{x}=\lambda A^{k-1}\boldsymbol{x}=\dots=\lambda^k\boldsymbol{x}</code></span>。
+
 进一步，令  <span class="course-math" data-tex="f(x)=a_{n}x^n+a_{n-1}x^{n-1}+\dots+a_{0}" data-display="false"><code>f(x)=a_{n}x^n+a_{n-1}x^{n-1}+\dots+a_{0}</code></span>，且 <span class="course-math" data-tex="\boldsymbol{v}" data-display="false"><code>\boldsymbol{v}</code></span> 为 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的一个特征向量，对应特征值 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span>，那么有
 <span class="course-math course-math-display" data-tex="f(A)\boldsymbol{v}=\sum_{i=0}^n a_{i}A^i\boldsymbol{v}=\sum_{i=0}^n a_{i}\lambda^{i}\boldsymbol{v}=f(\lambda)\boldsymbol{v}" data-display="true"><code>f(A)\boldsymbol{v}=\sum_{i=0}^n a_{i}A^i\boldsymbol{v}=\sum_{i=0}^n a_{i}\lambda^{i}\boldsymbol{v}=f(\lambda)\boldsymbol{v}</code></span>
 也就是说， <span class="course-math" data-tex="\boldsymbol{v}" data-display="false"><code>\boldsymbol{v}</code></span> 仍然是 <span class="course-math" data-tex="f(A)" data-display="false"><code>f(A)</code></span> 的特征向量，对应特征值 <span class="course-math" data-tex="f(\lambda)" data-display="false"><code>f(\lambda)</code></span>。
@@ -104,13 +105,16 @@ excerpt: "线性代数 · Eigenvalues and Eigenvectors - 特征值和特征向�
 对于一般的递推数列，通用的方法是，构造差分方程
 <span class="course-math course-math-display" data-tex="\boldsymbol{u}_{k+1}=A\boldsymbol{u}_{k}" data-display="true"><code>\boldsymbol{u}_{k+1}=A\boldsymbol{u}_{k}</code></span>
 - 若 <span class="course-math" data-tex="\boldsymbol{u}_{0}=\boldsymbol{x}_{i}" data-display="false"><code>\boldsymbol{u}_{0}=\boldsymbol{x}_{i}</code></span> 是一个 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的特征向量，特征值为 <span class="course-math" data-tex="\lambda_{i}" data-display="false"><code>\lambda_{i}</code></span>，那么有
+
 <span class="course-math course-math-display" data-tex="\boldsymbol{u}_{k}=A^k \boldsymbol{u}_{0} =\lambda_{i}^k \boldsymbol{x}_{i}" data-display="true"><code>\boldsymbol{u}_{k}=A^k \boldsymbol{u}_{0} =\lambda_{i}^k \boldsymbol{x}_{i}</code></span>
 - 若 <span class="course-math" data-tex="\boldsymbol{u}_{0}=c_{1}\boldsymbol{x}_{1}+\dots+c_{n}\boldsymbol{x}_{n}" data-display="false"><code>\boldsymbol{u}_{0}=c_{1}\boldsymbol{x}_{1}+\dots+c_{n}\boldsymbol{x}_{n}</code></span>，其中 <span class="course-math" data-tex="\boldsymbol{x}_{i}" data-display="false"><code>\boldsymbol{x}_{i}</code></span> 为 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的特征向量，特征值为 <span class="course-math" data-tex="\lambda _i" data-display="false"><code>\lambda _i</code></span>，则有
+
 <span class="course-math course-math-display" data-tex="\boldsymbol{u}_{k}=A^k\boldsymbol{u}_{0}=\sum c_{i}\lambda_{i}^k\boldsymbol{x}_{i}" data-display="true"><code>\boldsymbol{u}_{k}=A^k\boldsymbol{u}_{0}=\sum c_{i}\lambda_{i}^k\boldsymbol{x}_{i}</code></span>
 也就是说，先用特征向量为基表示 <span class="course-math" data-tex="\boldsymbol{u}_{0}" data-display="false"><code>\boldsymbol{u}_{0}</code></span>，然后矩阵的幂次就直接变成特征值的幂次。
 典型的应用就是 Markov 链（概率的转移），对应的递推矩阵称为 Markov 矩阵。定义：一个 <span class="course-math" data-tex="n\times n" data-display="false"><code>n\times n</code></span> 矩阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 被称为 Markov 矩阵，当且仅当
 - <span class="course-math" data-tex="a_{ij}\geq 0" data-display="false"><code>a_{ij}\geq 0</code></span>。
 - 每一列的和都是 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。
+
 它具有的性质：
 - <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 一定有一个特征值 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。
   - 证明：由于 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的每列之和为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>，有 <span class="course-math" data-tex="\begin{bmatrix}1 &amp;  \dots &amp; 1\end{bmatrix}A=\begin{bmatrix}1 &amp; \dots &amp; 1\end{bmatrix}" data-display="false"><code>\begin{bmatrix}1 &amp;  \dots &amp; 1\end{bmatrix}A=\begin{bmatrix}1 &amp; \dots &amp; 1\end{bmatrix}</code></span>。那么就有 <span class="course-math" data-tex="\begin{bmatrix}1 &amp; \dots &amp; 1\end{bmatrix}^{\top}" data-display="false"><code>\begin{bmatrix}1 &amp; \dots &amp; 1\end{bmatrix}^{\top}</code></span> 是 <span class="course-math" data-tex="A^{\top}" data-display="false"><code>A^{\top}</code></span> 的一个特征向量，特征值为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。由于 <span class="course-math" data-tex="\det(A^{\top}-\lambda I)=\det((A-\lambda I)^{\top})=\det(A-\lambda I)" data-display="false"><code>\det(A^{\top}-\lambda I)=\det((A-\lambda I)^{\top})=\det(A-\lambda I)</code></span>，<span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 与 <span class="course-math" data-tex="A^{\top}" data-display="false"><code>A^{\top}</code></span> 具有相同的特征方程，因而 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 也有特征值 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。
