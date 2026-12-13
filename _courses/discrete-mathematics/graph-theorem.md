@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-11-25T20:35:00+08:00"
-updated_at: "2026-12-09T16:44:09+08:00"
+updated_at: "2026-12-13T15:02:00+08:00"
 reference: false
 order: 10
 layout: "course"
@@ -282,4 +282,67 @@ TSP（判定性版本是 NPC 的）
 
 
 应用：集成电路设计，路网设计
+
+
+## 图染色（Graph Coloring）
+{: #section-9 }
+
+
+**四色定理（Four-color theorem）：** 任意一个地图可以用 4 个颜色染色，使得相邻的地区颜色不同。（1976, the first computer-aided proof）
+
+定义一个简单图的 **染色（coloring）：** 对每一个顶点赋一个颜色，使得相邻的顶点颜色不同。
+定义 **染色数（chromatic number）：** 染色一个图至少需要的颜色种类数，记为 <span class="course-math" data-tex="\chi(G)" data-display="false"><code>\chi(G)</code></span>.
+
+那么四色定理指出：任何平面图的染色数不大于 4。
+四色定理的证明十分复杂。
+
+六色定理的证明：
+- 不失一般性，假设图是连通的。
+- 对顶点个数做归纳法。
+- Base Case：对于一个顶点，用任意颜色染色即可。
+- I.H.： <span class="course-math" data-tex="\leq k" data-display="false"><code>\leq k</code></span> 个顶点的平面图可以做 6-染色。
+- I.S.：对于 <span class="course-math" data-tex="k+1" data-display="false"><code>k+1</code></span> 个顶点的平面图，由上面对平面图的推论，存在一个顶点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 使得 <span class="course-math" data-tex="\mathrm{deg}(v)\leq5" data-display="false"><code>\mathrm{deg}(v)\leq5</code></span>，那么删掉这个顶点和关联的边，剩下的 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个顶点可以 6-染色，加回这个顶点，因为它只和 5 个颜色相邻，它还有一个颜色可以选，所以这个图也可以 6-染色。
+
+五色定理的证明：
+- 前面与六色定理一样，还是选取那个 <span class="course-math" data-tex="\mathrm{deg}(v)\leq5" data-display="false"><code>\mathrm{deg}(v)\leq5</code></span> 的顶点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，剩下的 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个顶点可以 5-染色，加回这个顶点，接下来对这个顶点进行分类讨论。
+- 如果这个顶点度数 <span class="course-math" data-tex="\leq4" data-display="false"><code>\leq4</code></span>，那么它还有颜色可以选。
+- 如果这个顶点度数恰是 5，但相邻的顶点没有用尽 5 种颜色，那也还有颜色可以选。
+- 如果这个顶点度数恰是 5，但相邻的顶点用尽了 5 种颜色，这种情况就没得选了。考虑只用颜色1 或颜色 3 染色的顶点构成的子图。一种情况是，与 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 相连的染颜色 1 和 颜色 3 的那两个点在子图中不连通，那么我们可以没有冲突地把其中一边的 1, 3 进行互换，这样就省出了一种颜色：
+
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-15.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-15" width="597" height="126" loading="lazy" decoding="async">
+- 另一种情况是，那两个点形成了回路，那么我们考虑颜色 2 和颜色 4 染色的子图，那么与 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 相连的染颜色 2 和颜色 4 的两个点之间不会有回路（否则图就不是平面图，因为被 1 和 3 的回路围住了）。那对 2 和 4 的其中一个路径上顶点颜色交换一下就省出来了。图会长这样：
+
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-16.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-16" width="582" height="186" loading="lazy" decoding="async">一些特殊图的染色数：
+- <span class="course-math" data-tex="\chi(K_{n})=n" data-display="false"><code>\chi(K_{n})=n</code></span>
+- <span class="course-math" data-tex="\chi(K_{m,n})=2" data-display="false"><code>\chi(K_{m,n})=2</code></span>（二分图）
+- <span class="course-math" data-tex="\chi(C_{2k})=2" data-display="false"><code>\chi(C_{2k})=2</code></span>（二分图）
+- <span class="course-math" data-tex="\chi(C_{2k+1})=3" data-display="false"><code>\chi(C_{2k+1})=3</code></span>
+
+应用：考试时间安排，信道分配
+
+判定性图染色（判定 <span class="course-math" data-tex="\chi(G)\leq k" data-display="false"><code>\chi(G)\leq k</code></span>，<span class="course-math" data-tex="k\geq 3" data-display="false"><code>k\geq 3</code></span>）是 NPC 问题。
+
+
+## 树
+{: #section-10 }
+
+
+树（tree）是一个**连通且无环**的无向图。
+**定理：** 一个无向图是树，当且仅当任意两个顶点之间都有唯一的简单路径。
+有根树（rooted tree）：选定一个顶点作为根。
+在有根树中，就定义 parent, child, sibling, ancestor, descendant, leaf, internal vertex, subtree 这些概念。
+
+<span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 叉树（<span class="course-math" data-tex="m" data-display="false"><code>m</code></span>-ary tree）：每个 internal vertex 的 children 不超过 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 个。
+满 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 叉树（full <span class="course-math" data-tex="m" data-display="false"><code>m</code></span>-ary tree）：每个 internal vertex 的 children 恰好是 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 个。
+一个有 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 个内部节点的满 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 叉树的顶点个数 <span class="course-math" data-tex="n=im+1" data-display="false"><code>n=im+1</code></span>。另外有 <span class="course-math" data-tex="n=i+l" data-display="false"><code>n=i+l</code></span>，其中 <span class="course-math" data-tex="l" data-display="false"><code>l</code></span> 为叶子节点个数。于是 <span class="course-math" data-tex="n,i,l" data-display="false"><code>n,i,l</code></span> 之间可以二推一。
+
+定义有根树中顶点的 level：它到根的路径长度。
+height <span class="course-math" data-tex="h" data-display="false"><code>h</code></span>：所有顶点 level 的最大值。
+对于 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 叉树，定义 balanced：所有叶子节点的 level 为 <span class="course-math" data-tex="h" data-display="false"><code>h</code></span> 或 <span class="course-math" data-tex="h-1" data-display="false"><code>h-1</code></span>。
+定理：<span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 叉树最多有 <span class="course-math" data-tex="m^{h}" data-display="false"><code>m^{h}</code></span> 个叶子节点。（归纳证明）
+推论：对于 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 叉树，<span class="course-math" data-tex="h\geq \lceil \log _{m}l \rceil" data-display="false"><code>h\geq \lceil \log _{m}l \rceil</code></span>。若 full & balanced，则取等。
+
+树有三种遍历方式：前序遍历，中序遍历，后序遍历（preorder, inorder, postorder traversal）
+可以通过递归定义。这也等价于：画一个包裹线，前序就是在第一次碰到某个点就访问，中序就是第二次，后序就是最后一次。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-17.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-17" width="390" height="304" loading="lazy" decoding="async">表达式树：一个二叉树，叶子节点是操作数，内部节点是运算符。那么根据对树的遍历方式不同，就会有表达式的不同记号：前缀（Prefix / Polish），中缀（Infix），后缀（Postfix / reverse Polish notation）。中缀需要加括号（否则有歧义），前缀和后缀都不需要，用栈就可以算。
 {% endraw %}
