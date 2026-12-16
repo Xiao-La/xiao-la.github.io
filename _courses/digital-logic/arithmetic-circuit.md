@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "updating"
 created_at: "2026-12-08T14:16:45+08:00"
-updated_at: "2026-12-09T16:45:19+08:00"
+updated_at: "2026-12-16T17:56:28+08:00"
 reference: false
 order: 7
 layout: "course"
@@ -81,4 +81,12 @@ excerpt: "数字逻辑 · Arithmetic Circuit - 算术电路"
 
 
 Reduction：例如加减乘除常量，就是把原来的加法器/减法器等中的某些信号换成常量，然后做 contraction（去掉此时不必要的 Gate）
+
+位扩展：
+- Zero Extension
+    - 01110101 filled to 16 bits: 0000000001110101 `{{8{0}}, 01110101}`
+    - 11110101 filled to 16 bits: 0000000011110101 `{{8{0}}, 11110101}`
+- Sign Extension: copies the MSB of the operand into the new positions
+    - 01110101 extended to 16 bits: 0000000001110101 `{{8{a7}}, a7, 1110101}`
+    - 11110101 extended to 16 bits: 1111111111110101 `{{8{a7}}, a7, 1110101}`
 {% endraw %}

@@ -973,7 +973,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-11-20T18:00:00+08:00",
-        "updated_at": "2026-12-08T11:53:49+08:00",
+        "updated_at": "2026-12-16T17:56:28+08:00",
         "reference": false,
         "order": 6
       }
@@ -1020,7 +1020,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-09-30T19:28:05+08:00",
-        "updated_at": "2026-12-09T17:09:28+08:00",
+        "updated_at": "2026-12-16T17:56:28+08:00",
         "reference": false,
         "order": 3
       },
@@ -1104,7 +1104,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-11-25T20:35:00+08:00",
-        "updated_at": "2026-12-13T15:02:00+08:00",
+        "updated_at": "2026-12-16T17:56:28+08:00",
         "reference": false,
         "order": 10
       }
@@ -1117,7 +1117,7 @@
     "coverage": "持续补充",
     "status": "updating",
     "url": "/courses/digital-logic/",
-    "count": 7,
+    "count": 8,
     "notes": [
       {
         "title": "Number Systems - 数字系统",
@@ -1199,9 +1199,21 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-12-08T14:16:45+08:00",
-        "updated_at": "2026-12-09T16:45:19+08:00",
+        "updated_at": "2026-12-16T17:56:28+08:00",
         "reference": false,
         "order": 7
+      },
+      {
+        "title": "Memory - 内存",
+        "url": "/courses/digital-logic/memory/",
+        "course_id": "digital-logic",
+        "course_title": "数字逻辑",
+        "section": "",
+        "status": "updating",
+        "created_at": "2026-12-15T14:26:28+08:00",
+        "updated_at": "2026-12-16T17:56:28+08:00",
+        "reference": false,
+        "order": 8
       }
     ],
     "resources": []
@@ -1282,7 +1294,7 @@
         "section": "",
         "status": "updating",
         "created_at": "2026-12-01T16:26:46+08:00",
-        "updated_at": "2026-12-09T16:42:09+08:00",
+        "updated_at": "2026-12-16T17:56:28+08:00",
         "reference": false,
         "order": 6
       }

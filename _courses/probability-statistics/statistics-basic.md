@@ -5,7 +5,7 @@ course_title: "概率与统计"
 section: ""
 status: "updating"
 created_at: "2026-11-20T18:00:00+08:00"
-updated_at: "2026-12-08T11:53:49+08:00"
+updated_at: "2026-12-16T17:56:28+08:00"
 reference: false
 order: 6
 layout: "course"
@@ -283,4 +283,23 @@ excerpt: "概率与统计 · Statistics Basic - 统计基础"
 - 不能理解为，这个区间覆盖真值的概率为 95%，因为它要么覆盖了，要么没覆盖，没有随机性。
 - 也不能理解为，95% 的样本观测值落在这个区间里。
 - 正确的理解方式是：抽 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 组样本，每组用同一种方法算出一个“95% 置信区间”，那么当 <span class="course-math" data-tex="M\to \infty" data-display="false"><code>M\to \infty</code></span> 时，盖住真值的区间所占比例**依概率收敛**到 95%。
+
+如果上面的例子中，<span class="course-math" data-tex="\sigma ^{2}" data-display="false"><code>\sigma ^{2}</code></span> 未知怎么办？可以用相合估计 <span class="course-math" data-tex="S^{2}" data-display="false"><code>S^{2}</code></span> 来代替未知的 <span class="course-math" data-tex="\sigma ^{2}" data-display="false"><code>\sigma ^{2}</code></span>。于是有
+<span class="course-math course-math-display" data-tex="1-\alpha=P\left(  - \frac{\sqrt{n}c_{2}}{S}\leq T\leq \frac{\sqrt{n}c_{1}}{S} \right)" data-display="true"><code>1-\alpha=P\left(  - \frac{\sqrt{n}c_{2}}{S}\leq T\leq \frac{\sqrt{n}c_{1}}{S} \right)</code></span>
+其中 <span class="course-math" data-tex="T= \frac{\overline{X} - \mu}{S / \sqrt{n}}" data-display="false"><code>T= \frac{\overline{X} - \mu}{S / \sqrt{n}}</code></span>。这里 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 的精确分布叫做 Student t 分布，但是当样本量 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 很大时， <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 近似服从 <span class="course-math" data-tex="N(0,1)" data-display="false"><code>N(0,1)</code></span>。于是可以得到 **大样本置信区间（large sample confidence interval）：**
+<span class="course-math course-math-display" data-tex="\Big(\bar X-z_{\alpha/2}\frac{S}{\sqrt n},\ \ \bar X+z_{\alpha/2}\frac{S}{\sqrt n}\Big)" data-display="true"><code>\Big(\bar X-z_{\alpha/2}\frac{S}{\sqrt n},\ \ \bar X+z_{\alpha/2}\frac{S}{\sqrt n}\Big)</code></span>
+
+#### 构造置信区间的一般方法
+{: #section-11 }
+
+
+定义**标准误差**（standard error）： <span class="course-math" data-tex="\hat\theta_l" data-display="false"><code>\hat\theta_l</code></span> 是 <span class="course-math" data-tex="\theta_l" data-display="false"><code>\theta_l</code></span> 的**无偏**估计，它的标准差
+<span class="course-math course-math-display" data-tex="\sigma(\hat\theta_l)=\text{SD}(\hat\theta_l)" data-display="true"><code>\sigma(\hat\theta_l)=\text{SD}(\hat\theta_l)</code></span>
+称为 <span class="course-math" data-tex="\hat\theta_l" data-display="false"><code>\hat\theta_l</code></span> 的**标准误差**。
+注意区分：<span class="course-math" data-tex="\sigma" data-display="false"><code>\sigma</code></span> 是**总体**的标准差，<span class="course-math" data-tex="\sigma(\hat\theta_l)" data-display="false"><code>\sigma(\hat\theta_l)</code></span> 是**估计量**的标准差。例如 <span class="course-math" data-tex="\bar X" data-display="false"><code>\bar X</code></span> 的标准误差是 <span class="course-math" data-tex="\frac{\sigma}{\sqrt n}" data-display="false"><code>\frac{\sigma}{\sqrt n}</code></span>，不是 <span class="course-math" data-tex="\sigma" data-display="false"><code>\sigma</code></span>。
+
+**一般方法（Construction of Confidence Intervals）**
+ **情形一：精确置信区间。** 若 <span class="course-math" data-tex="\hat\theta_l" data-display="false"><code>\hat\theta_l</code></span> **精确地**服从正态分布 <span class="course-math" data-tex="N\big(\theta_l,\sigma^2(\hat\theta_l)\big)" data-display="false"><code>N\big(\theta_l,\sigma^2(\hat\theta_l)\big)</code></span>，且 <span class="course-math" data-tex="\sigma^2(\hat\theta_l)" data-display="false"><code>\sigma^2(\hat\theta_l)</code></span> **不依赖任何未知参数**，则 <span class="course-math" data-tex="\theta_l" data-display="false"><code>\theta_l</code></span> 的**精确** <span class="course-math" data-tex="100(1-\alpha)\%" data-display="false"><code>100(1-\alpha)\%</code></span> 置信区间为
+<span class="course-math course-math-display" data-tex="\hat\theta_l\pm z_{\alpha/2}\,\sigma(\hat\theta_l)" data-display="true"><code>\hat\theta_l\pm z_{\alpha/2}\,\sigma(\hat\theta_l)</code></span>
+**情形二：大样本置信区间。** 若 <span class="course-math" data-tex="\hat\theta_l" data-display="false"><code>\hat\theta_l</code></span> **近似**服从 <span class="course-math" data-tex="N\big(\theta_l,\sigma^2(\hat\theta_l)\big)" data-display="false"><code>N\big(\theta_l,\sigma^2(\hat\theta_l)\big)</code></span>，**或者** <span class="course-math" data-tex="\sigma^2(\hat\theta_l)" data-display="false"><code>\sigma^2(\hat\theta_l)</code></span> 依赖未知参数，且 <span class="course-math" data-tex="\hat\sigma^2(\hat\theta_l)" data-display="false"><code>\hat\sigma^2(\hat\theta_l)</code></span> 是 <span class="course-math" data-tex="\sigma^2(\hat\theta_l)" data-display="false"><code>\sigma^2(\hat\theta_l)</code></span> 的**相合估计**，则 <span class="course-math" data-tex="\theta_l" data-display="false"><code>\theta_l</code></span> 的**大样本** <span class="course-math" data-tex="100(1-\alpha)\%" data-display="false"><code>100(1-\alpha)\%</code></span> 置信区间为<span class="course-math course-math-display" data-tex="\hat\theta_l\pm z_{\alpha/2}\,\hat\sigma(\hat\theta_l)" data-display="true"><code>\hat\theta_l\pm z_{\alpha/2}\,\hat\sigma(\hat\theta_l)</code></span>
 {% endraw %}

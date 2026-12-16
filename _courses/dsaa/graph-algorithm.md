@@ -5,7 +5,7 @@ course_title: "数据结构与算法分析"
 section: ""
 status: "updating"
 created_at: "2026-12-01T16:26:46+08:00"
-updated_at: "2026-12-09T16:42:09+08:00"
+updated_at: "2026-12-16T17:56:28+08:00"
 reference: false
 order: 6
 layout: "course"
@@ -268,4 +268,142 @@ DFS 结束的顺序，反过来就是拓扑序：
 Base Case: 只有一个 SCC，那上面我们证明了它可以正确找到。
 I.H.: 假设算法对 <span class="course-math" data-tex="k-1" data-display="false"><code>k-1</code></span> 个 SCCs 的图正确。
 I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个 SCCs 的图，我们先找到它的第一个 SCC，记为 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span>，那么 <span class="course-math" data-tex="G-C" data-display="false"><code>G-C</code></span> 就是 <span class="course-math" data-tex="k-1" data-display="false"><code>k-1</code></span> 个 SCCs 的图，根据 I.H.，对 <span class="course-math" data-tex="G-C" data-display="false"><code>G-C</code></span> 使用这个算法可以正确地找到这些 SCCs！于是对 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个 SCCs 的图也正确。
+
+
+## 最小生成树（MST）
+{: #section-9 }
+
+
+一个图的 生成树（spanning tree） 是让所有顶点连通且无环的子图。
+要找最小生成树（minimum(-weight) spanning tree），用的是贪心算法，即不断加边，直到形成一个生成树。这如果要是正确的，那么每一步选择的边都应该是 “safe choice”，即选了之后的边集被包含在某个 MST 中。有了这样的 "safe edge"，就有了下面的算法，可以用 loop invariant 来证明正确性。
+
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{Generic-MST}{$G, w$}
+    \State $A = \emptyset$
+    \While{$A$ does not form a spanning tree}
+      \State find an edge $(u, v)$ that is safe for $A$
+      \State $A = A \cup \{(u, v)\}$
+    \EndWhile
+    \State \Return $A$
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
+
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-11.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-11" width="554" height="196" loading="lazy" decoding="async">
+定义割（cut）：一个 <span class="course-math" data-tex="V" data-display="false"><code>V</code></span> 的划分 <span class="course-math" data-tex="(S,V \setminus S)" data-display="false"><code>(S,V \setminus S)</code></span>.
+- 如果一条边 (edge) 恰好有一个端点 (endpoint) 位于 S 中，则称该边**横跨 (crosses)** 该割 (cut)。
+- 如果边集 A 中没有任何边横跨某个割，则称该割**尊重 (respects)** 边集 A。
+- 如果一条边在所有满足某种性质的边中权重 (weight) 最小（例如，在所有横跨该割的边中），则称该边为**轻边 (light edge)**。
+
+那么，什么样的边是 safe choice？**定理：** 对于当前选中的部分 MST <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 和一个尊重 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的割，加一条最小权重的 **横跨边** 是 safe choice。证明：
+- 设这里的割是 <span class="course-math" data-tex="(S,V\setminus S)" data-display="false"><code>(S,V\setminus S)</code></span>，加的边是 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span>，它是横跨这个割的轻边。设 <span class="course-math" data-tex="A\subseteq T" data-display="false"><code>A\subseteq T</code></span>，<span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 是一个 MST。
+- 如果 <span class="course-math" data-tex="(u,v)\in T" data-display="false"><code>(u,v)\in T</code></span>，显然成立。
+- 如果 <span class="course-math" data-tex="(u,v)\notin T" data-display="false"><code>(u,v)\notin T</code></span>：由于 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 是一个生成树，那么它里面有 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的路径 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span>。把 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 加到 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中，就会形成一个环。
+- 由于 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 和 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在割的两边，那么在 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 上，至少会有一个边 <span class="course-math" data-tex="(x,y)" data-display="false"><code>(x,y)</code></span> 横跨这个割。这个边 <span class="course-math" data-tex="(x,y)" data-display="false"><code>(x,y)</code></span> 不在 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 里，因为这个割尊重 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>。
+- 由于在 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中，<span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的路径是唯一的，删掉 <span class="course-math" data-tex="(x,y)" data-display="false"><code>(x,y)</code></span> 会把 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 断成两半，加回 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 就会重新连起两半，所以会形成一个新的生成树 <span class="course-math" data-tex="T&#x27;=T- \{ (x,y) \} \cup \{ (u,v) \}" data-display="false"><code>T&#x27;=T- \{ (x,y) \} \cup \{ (u,v) \}</code></span>。
+- 这里 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是横跨的轻边，所以 <span class="course-math" data-tex="w(u,v)\leq w(x,y)" data-display="false"><code>w(u,v)\leq w(x,y)</code></span>。于是 <span class="course-math" data-tex="w(T&#x27;)\leq w(T)" data-display="false"><code>w(T&#x27;)\leq w(T)</code></span>，因此 <span class="course-math" data-tex="T&#x27;" data-display="false"><code>T&#x27;</code></span> 一定是个 MST。于是加 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是 safe choice：加了它之后， <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 仍然被包含在某个 MST 中。
+
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-12.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-12" width="252" height="235" loading="lazy" decoding="async">
+上面加边的过程中，会形成一个森林 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>，任选一个树 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>，那么横跨 <span class="course-math" data-tex="(T,V\setminus T)" data-display="false"><code>(T,V\setminus T)</code></span> 的轻边就是一个 safe choice。于是只要不断选可以连接孤立的树的轻边即可（把边从小到大排序，如果是可以连接孤立的树的边，就加进去），这就是 Kruskal's Algorithm。
+我们需要并查集（Union-Find Set）来判定一条边是否连接了孤立的树：一种支持查找所在集合 Find-Set(u) 以及合并两个集合 Union(u,v) 操作的数据结构。
+两种 naive 的实现：
+**Linked lists: Find-Set: <span class="course-math" data-tex="O(1)" data-display="false"><code>O(1)</code></span>; Union: <span class="course-math" data-tex="O(n)" data-display="false"><code>O(n)</code></span>** **Disjoint-set Forest: Find-Set: <span class="course-math" data-tex="O(n)" data-display="false"><code>O(n)</code></span>; Union: <span class="course-math" data-tex="O(1)" data-display="false"><code>O(1)</code></span>**
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-13.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-13" width="968" height="294" loading="lazy" decoding="async">按秩合并和路径压缩可以用来加速这个 disjoint-set forest：<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-14.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-14" width="664" height="168" loading="lazy" decoding="async">时间复杂度：<span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 个操作，<span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个元素，运行时间 <span class="course-math" data-tex="O(m \alpha(n))=O(m\log n)" data-display="false"><code>O(m \alpha(n))=O(m\log n)</code></span>。这里 <span class="course-math" data-tex="\alpha(n)" data-display="false"><code>\alpha(n)</code></span> 增长很慢，实践中可以认为是常数。
+
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{Kruskal}{$G, w$}
+    \State $A = \emptyset$
+    \ForAll{vertex $v \in V$}
+      \State make a set $\{v\}$
+    \EndFor
+    \State sort the edges of $E$ in nondecreasing order by weight $w$
+    \For{each edge $(u, v)$ in this order}
+      \If{\Call{Find-Set}{$u$} $\ne$ \Call{Find-Set}{$v$}}
+        \State $A = A \cup \{(u, v)\}$
+        \State \Call{Union}{$u, v$}
+      \EndIf
+    \EndFor
+    \State \Return $A$
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
+
+运行时间：<span class="course-math" data-tex="O(e\log e)" data-display="false"><code>O(e\log e)</code></span>。由于 <span class="course-math" data-tex="e\leq v ^{2}" data-display="false"><code>e\leq v ^{2}</code></span>，有 <span class="course-math" data-tex="\log e\leq2\log v" data-display="false"><code>\log e\leq2\log v</code></span>，于是 运行时间也可以写成 <span class="course-math" data-tex="O(e\log v)" data-display="false"><code>O(e\log v)</code></span>。
+
+另一种 safe choice，就是只种一棵树 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>，然后不断加 <span class="course-math" data-tex="(V_{A},V\setminus V_{A})" data-display="false"><code>(V_{A},V\setminus V_{A})</code></span> 的轻边（恰有一个顶点在 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 中的边里，权重最小的，这个可以用堆/优先队列维护）。这就是 Prim's Algorithm。
+
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{Prim}{$G, w, r$}
+    \ForAll{vertex $u \in V$}
+      \State $u.\mathit{key} = \infty$
+      \State $u.\pi = \textsc{nil}$
+    \EndFor
+    \State $r.\mathit{key} = 0$
+    \State $Q = V$
+    \State \Call{Build-Min-Heap}{$Q$}
+    \While{$Q \ne \emptyset$}
+      \State $u =$ \Call{Extract-Min}{$Q$}
+      \ForAll{vertex $v \in \mathrm{Adj}[u]$}
+        \If{$v \in Q$ and $w(u, v) &lt; v.\mathit{key}$}
+          \State $v.\pi = u$
+          \State \Call{Decrease-Key}{$Q, v, w(u, v)$}
+        \EndIf
+      \EndFor
+    \EndWhile
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
+
+运行时间：<span class="course-math" data-tex="O(e\log v)" data-display="false"><code>O(e\log v)</code></span>。
+
+## 最短路径（Shortest paths）
+{: #section-10 }
+
+
+若边权非负，那么最短路径问题有最优子结构：一个 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的最短路径由 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 和 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的最短路径组成。
+最短路径问题分为这几类：
+**Single-source shortest paths problem (SSSP)**
+**Single-destination shortest paths problem (SDSP)**
+**Single-pair shortest-paths problem (SPSP)**
+**All-pairs shortest paths problem (APSP)**
+对于 SSSP，有 Dijkstra's Algorithm：
+
+<pre class="course-pseudocode">\begin{algorithm}
+\begin{algorithmic}
+  \Procedure{Dijkstra}{$G, w, s$}
+    \State Initialise $d$ and $\pi$ in the usual way.
+    \State $S = \emptyset$
+    \State $Q = V$
+    \While{$Q \ne \emptyset$}
+      \State $u =$ \Call{Extract-Min}{$Q$}
+      \State $S = S \cup \{u\}$
+      \ForAll{vertex $v \in \mathit{Adj}[u]$}
+        \If{$v.d &gt; u.d + w(u, v)$}
+          \State $v.d = u.d + w(u, v)$
+          \State $v.\pi = u$
+          \State \Call{Decrease-Key}{$Q, v, v.d$}
+        \EndIf
+      \EndFor
+    \EndWhile
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
+
+这里维护距离的估计 <span class="course-math" data-tex="v.d" data-display="false"><code>v.d</code></span>，它不小于实际的最短距离。用 Prim's Algorithm 的想法，每次都贪心地加 <span class="course-math" data-tex="V\setminus S" data-display="false"><code>V\setminus S</code></span> 中最近的顶点到 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中，然后用它来更新相邻的顶点。
+正确性证明：
+- 就是要证明当 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 被加到 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中时，<span class="course-math" data-tex="u.d=\delta(s,u)" data-display="false"><code>u.d=\delta(s,u)</code></span>，其中 <span class="course-math" data-tex="\delta(s,u)" data-display="false"><code>\delta(s,u)</code></span> 是 <span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的实际最短路径长度。
+- 用反证法。假设 <span class="course-math" data-tex="u\neq s" data-display="false"><code>u\neq s</code></span> 是所有反例中第一个被加到 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中的，即 <span class="course-math" data-tex="u.d\neq \delta(s,u)" data-display="false"><code>u.d\neq \delta(s,u)</code></span>。
+- 考虑 <span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的一条最短路 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span>，令 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 是 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 上第一个在 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 之外的顶点，令 <span class="course-math" data-tex="x\in S" data-display="false"><code>x\in S</code></span> 为 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 的前驱。
+- 我们有 <span class="course-math" data-tex="x.d=\delta(s,x)" data-display="false"><code>x.d=\delta(s,x)</code></span>，而且 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 加到 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中时，<span class="course-math" data-tex="y.d" data-display="false"><code>y.d</code></span> 被设为了 <span class="course-math" data-tex="x.d+w(x,y)=\delta(s,y)" data-display="false"><code>x.d+w(x,y)=\delta(s,y)</code></span>（因为 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 是一条最短的路径，由于最优子结构，<span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 到 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 的这个路径也是最短的）
+- 那么从 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的路径 <span class="course-math" data-tex="p_{2}" data-display="false"><code>p_{2}</code></span> 的距离非负，因此 <span class="course-math" data-tex="y.d =\delta(s,y)\leq \delta(s,u)\leq u.d" data-display="false"><code>y.d =\delta(s,y)\leq \delta(s,u)\leq u.d</code></span>。
+- 由于 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 在 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 之前加入 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span>，有 <span class="course-math" data-tex="u.d\leq y.d" data-display="false"><code>u.d\leq y.d</code></span> 。因此 <span class="course-math" data-tex="u.d=y.d" data-display="false"><code>u.d=y.d</code></span>。于是 <span class="course-math" data-tex="u.d=\delta(s,u)" data-display="false"><code>u.d=\delta(s,u)</code></span>，矛盾。
+
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-15.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-15" width="400" height="194" loading="lazy" decoding="async">运行时间：<span class="course-math" data-tex="O((v+e)\log v)" data-display="false"><code>O((v+e)\log v)</code></span>。如果所有顶点都可达，那么 <span class="course-math" data-tex="v\leq e+1" data-display="false"><code>v\leq e+1</code></span>，可以写成 <span class="course-math" data-tex="O(e\log v)" data-display="false"><code>O(e\log v)</code></span>。
 {% endraw %}

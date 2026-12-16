@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-11-25T20:35:00+08:00"
-updated_at: "2026-12-13T15:02:00+08:00"
+updated_at: "2026-12-16T17:56:28+08:00"
 reference: false
 order: 10
 layout: "course"
@@ -345,4 +345,56 @@ height <span class="course-math" data-tex="h" data-display="false"><code>h</code
 树有三种遍历方式：前序遍历，中序遍历，后序遍历（preorder, inorder, postorder traversal）
 可以通过递归定义。这也等价于：画一个包裹线，前序就是在第一次碰到某个点就访问，中序就是第二次，后序就是最后一次。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-17.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-17" width="390" height="304" loading="lazy" decoding="async">表达式树：一个二叉树，叶子节点是操作数，内部节点是运算符。那么根据对树的遍历方式不同，就会有表达式的不同记号：前缀（Prefix / Polish），中缀（Infix），后缀（Postfix / reverse Polish notation）。中缀需要加括号（否则有歧义），前缀和后缀都不需要，用栈就可以算。
+
+
+### 生成树（Spanning Tree）
+{: #section-11 }
+
+
+对于一个简单图 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span>，它的一个生成树（spanning tree）是它的一个子图，且是一个包含了 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 所有顶点的树。
+**定理：** 一个简单图 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 是连通的，当且仅当它有一个生成树。
+- 仅当：若 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 是连通的，只需把所有环破坏了即可得到生成树。
+- 当：若有生成树，那 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 显然是连通的，因为这个包含所有顶点的子图都连通了。
+
+找生成树，删边是不高效的，可以不断加边。例如，可以用 DFS 树或 BFS 树作为生成树。
+
+最小生成树（minimum spanning tree, MST）：边权之和最小的生成树。
+两个算法：Prim's Algorithm; Kruskal's Algorithm
+Prim's Algorithm：维护一个子图 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>，不断把最小的，且与已经在 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中的顶点关联的，且不会造成环路的边加到 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中。时间复杂度：<span class="course-math" data-tex="O(e\log v)" data-display="false"><code>O(e\log v)</code></span>。正确性的归纳证明：
+- I.H.: 每次迭代后，<span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 是某个 MST <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 的子图。对于 base case 是显然成立的，因为最开始只有一个顶点在 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中。
+- I.S.：加上了某个边 <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> 后集合变成了 <span class="course-math" data-tex="T \cup \{ e \}" data-display="false"><code>T \cup \{ e \}</code></span>。若 <span class="course-math" data-tex="e\in M" data-display="false"><code>e\in M</code></span>，那显然 <span class="course-math" data-tex="T \cup \{ e \}\subseteq M" data-display="false"><code>T \cup \{ e \}\subseteq M</code></span>。若 <span class="course-math" data-tex="e\notin M" data-display="false"><code>e\notin M</code></span>，如果加边 <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> 到 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 中就会产生一个回路。由于 <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> 有一个 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中的顶点，有一个不在 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中的顶点，那么，在这个回路中，肯定会有某个其他边 <span class="course-math" data-tex="e&#x27;" data-display="false"><code>e&#x27;</code></span> 也恰有一个顶点在 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中。那么把 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 中的 <span class="course-math" data-tex="e&#x27;" data-display="false"><code>e&#x27;</code></span> 换成 <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> 得到的 <span class="course-math" data-tex="M&#x27;" data-display="false"><code>M&#x27;</code></span> 也是一个最小生成树，因为 <span class="course-math" data-tex="w(e)\leq w(e&#x27;)" data-display="false"><code>w(e)\leq w(e&#x27;)</code></span>。那么 <span class="course-math" data-tex="T \cup \{ e \} \subseteq M&#x27;" data-display="false"><code>T \cup \{ e \} \subseteq M&#x27;</code></span>。
+
+<pre class="course-pseudocode">\begin{algorithm}
+\caption{Prim&#x27;s Algorithm.}
+\begin{algorithmic}
+  \Procedure{Prim}{$G$: weighted connected undirected graph with $n$ vertices}
+    \State $T \gets$ a minimum-weight edge
+    \For{$i \gets 1$ \To $n - 2$}
+      \State $e \gets$ an edge of minimum weight incident to a vertex in $T$ and not forming a simple circuit in $T$ if added to $T$
+      \State $T \gets T$ with $e$ added
+    \EndFor
+    \State \Return $T$ \{$T$ is a minimum spanning tree of $G$\}
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
+
+Kruskal's Algorithm：维护一个子图 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>，不断把最小的，且不会造成环路的边加到 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中。时间复杂度：<span class="course-math" data-tex="O(e\log e)" data-display="false"><code>O(e\log e)</code></span>。正确性的归纳证明：
+- 先定义 <span class="course-math" data-tex="G=(V,E)" data-display="false"><code>G=(V,E)</code></span> 中的一个结构：每个顶点集 <span class="course-math" data-tex="S\subseteq V" data-display="false"><code>S\subseteq V</code></span> 定义一个 cut <span class="course-math" data-tex="(S,\overline{S})" data-display="false"><code>(S,\overline{S})</code></span>。考虑 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 与 <span class="course-math" data-tex="\overline{S}" data-display="false"><code>\overline{S}</code></span> 中的边的集合。
+- 定理：对于 <span class="course-math" data-tex="(S,\overline{S})" data-display="false"><code>(S,\overline{S})</code></span> 中边的集合中具有最小边权的那些边 <span class="course-math" data-tex="E&#x27;" data-display="false"><code>E&#x27;</code></span>，任意的 MST 都包含 <span class="course-math" data-tex="E&#x27;" data-display="false"><code>E&#x27;</code></span> 中的某个边。
+
+<pre class="course-pseudocode">\begin{algorithm}
+\caption{Kruskal&#x27;s Algorithm.}
+\begin{algorithmic}
+  \Procedure{Kruskal}{$G$: weighted connected undirected graph with $n$ vertices}
+    \State $T :=$ empty graph
+    \For{$i := 1$ \To $n - 1$}
+      \State $e :=$ any edge in $G$ with smallest weight that does not form a simple circuit when added to $T$
+      \State $T := T$ with $e$ added
+    \EndFor
+    \State \Return $T$ \{$T$ is a minimum spanning tree of $G$\}
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
 {% endraw %}

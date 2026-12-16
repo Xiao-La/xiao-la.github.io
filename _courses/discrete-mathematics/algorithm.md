@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-09-30T19:28:05+08:00"
-updated_at: "2026-12-09T17:09:28+08:00"
+updated_at: "2026-12-16T17:56:28+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -148,4 +148,56 @@ DKnapsack 也属于 NP。验证一个子集，只需要求和即可。
 
 假如 <span class="course-math" data-tex="\mathrm{P}\neq{}\mathrm{NP}" data-display="false"><code>\mathrm{P}\neq{}\mathrm{NP}</code></span>，那么可以画这样一个集合关系图：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Algorithm%20-%20%E7%AE%97%E6%B3%95-3.webp' | relative_url }}{% raw %}" alt="Algorithm - 算法-3" width="351" height="352" loading="lazy" decoding="async">
+
+### 近似算法（Approximation Algorithm）
+{: #section-6 }
+
+
+对于 NP 问题，有时可以在较快的时间内找到一个近似解。
+
+
+### SAT 问题
+{: #section-7 }
+
+
+可满足性问题（Satisfiable / SAT Problem）：是否存在一组赋值，能使得一个布尔表达式为真。
+- CNF（Conjunctive Normal Form, 括号之间是 <span class="course-math" data-tex="\land" data-display="false"><code>\land</code></span>） / DNF（Disjunctive Normal Form, 括号之间是 <span class="course-math" data-tex="\lor" data-display="false"><code>\lor</code></span>）
+- 2-CNF：括号里面是两个 literal。例如 <span class="course-math" data-tex="(x\lor y)\land(\neg x\lor y)\land(x\lor \neg y)" data-display="false"><code>(x\lor y)\land(\neg x\lor y)\land(x\lor \neg y)</code></span>.
+- k-CNF：<span class="course-math" data-tex="f_{1}\land f_{2}\land \dots \land f_{n}" data-display="false"><code>f_{1}\land f_{2}\land \dots \land f_{n}</code></span>，其中 <span class="course-math" data-tex="f_i = y_{i,1} \lor y_{i,2} \lor \cdots \lor y_{i,k}" data-display="false"><code>f_i = y_{i,1} \lor y_{i,2} \lor \cdots \lor y_{i,k}</code></span>。
+
+kSAT：判定一个 k-CNF 是否是可满足的。
+2SAT 属于 P。图论建模：建立一个图，每个顶点表示一个 literal（变量或变量的否定），且
+<span class="course-math course-math-display" data-tex="(x,y)\in E \leftrightarrow \exists \text{ a clause }(\neg x\lor y)" data-display="true"><code>(x,y)\in E \leftrightarrow \exists \text{ a clause }(\neg x\lor y)</code></span>
+注意到，如果有边 <span class="course-math" data-tex="(x,y)" data-display="false"><code>(x,y)</code></span>，那么就会有边 <span class="course-math" data-tex="(\neg y,\neg x)" data-display="false"><code>(\neg y,\neg x)</code></span>。
+**定理。** 一个 2-CNF <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 是不可满足的，当且仅当存在一个变量 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 使得，存在一条从 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 到 <span class="course-math" data-tex="\neg x" data-display="false"><code>\neg x</code></span> 的路径且存在一条从 <span class="course-math" data-tex="\neg x" data-display="false"><code>\neg x</code></span> 到 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的路径。证明：
+- “当”：存在路径 <span class="course-math" data-tex="p_{1}:x\to\dots\to \neg x" data-display="false"><code>p_{1}:x\to\dots\to \neg x</code></span>，<span class="course-math" data-tex="p_{2}:\neg x\to\dots\to x" data-display="false"><code>p_{2}:\neg x\to\dots\to x</code></span>。对于任意赋值 <span class="course-math" data-tex="\rho" data-display="false"><code>\rho</code></span>，若 <span class="course-math" data-tex="\rho(x)=T" data-display="false"><code>\rho(x)=T</code></span>，那么 <span class="course-math" data-tex="p_{1}" data-display="false"><code>p_{1}</code></span> 上就存在一条边 <span class="course-math" data-tex="(\alpha, \beta)" data-display="false"><code>(\alpha, \beta)</code></span> 使得 <span class="course-math" data-tex="\rho(\alpha)=T,\rho(\beta)=F" data-display="false"><code>\rho(\alpha)=T,\rho(\beta)=F</code></span>，于是 clause <span class="course-math" data-tex="(\neg \alpha \lor \beta)" data-display="false"><code>(\neg \alpha \lor \beta)</code></span> 就为 <span class="course-math" data-tex="F" data-display="false"><code>F</code></span>，于是不可满足。若 <span class="course-math" data-tex="\rho(x)=F" data-display="false"><code>\rho(x)=F</code></span>，那么 <span class="course-math" data-tex="p_{2}" data-display="false"><code>p_{2}</code></span> 上就存在这样的边，于是也不可满足。
+- “仅当”：通过逆否命题证明。如果不存在这样的路径，那么存在这样的算法来找到一组满足 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 的赋值：不断找到还没有赋值的 literal <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>，如果没有从 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 到 <span class="course-math" data-tex="\neg \alpha" data-display="false"><code>\neg \alpha</code></span> 的路径，就从 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 出发，把所有可到达的顶点都设为 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>，把对应的 negation 设为 false。
+- 这样的算法是良定义的，因为不会同时存在从 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 到 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 与 <span class="course-math" data-tex="\neg y" data-display="false"><code>\neg y</code></span> 的路径。若同时存在，那么就存在 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 到 <span class="course-math" data-tex="\neg y" data-display="false"><code>\neg y</code></span> 与 <span class="course-math" data-tex="\neg y" data-display="false"><code>\neg y</code></span> 到 <span class="course-math" data-tex="\neg x" data-display="false"><code>\neg x</code></span> 的路径，于是有 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 到 <span class="course-math" data-tex="\neg x" data-display="false"><code>\neg x</code></span> 的路径，矛盾！
+
+这个定理也就相当于：可满足等价于对于任意变量 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span>，从 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 到 <span class="course-math" data-tex="\neg x" data-display="false"><code>\neg x</code></span> 的路径和从 <span class="course-math" data-tex="\neg x" data-display="false"><code>\neg x</code></span> 到 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的路径不同时存在。
+于是这个判定问题也就相当于对于每个变量去判定是否同时存在 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 到 <span class="course-math" data-tex="\neg x" data-display="false"><code>\neg x</code></span> 和 <span class="course-math" data-tex="\neg x" data-display="false"><code>\neg x</code></span> 到 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的路径。这些判定都是多项式时间内可以完成的。故 2SAT 属于 P。
+
+Cook's Theorem：
+<span class="course-math course-math-display" data-tex="\mathrm{SAT} \in NPC" data-display="true"><code>\mathrm{SAT} \in NPC</code></span>
+特别的，<span class="course-math" data-tex="3\mathrm{SAT}\in NPC" data-display="false"><code>3\mathrm{SAT}\in NPC</code></span>。我们会用这个来证明一些问题是 NPC 的：只需证明一个问题属于 NP，且 3SAT 可以归约到它。
+
+
+### DCLIQUE 问题
+{: #section-8 }
+
+
+clique：<span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 的一个完全子图。
+CLIQUE 问题：找到一个图的最大的 clique。
+DCLIQUE 问题：给定一个无向图 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 和整数 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span>，判定是否 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 有一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的 clique。
+**定理：** <span class="course-math" data-tex="\mathrm{DCLIQUE}\in NPC" data-display="false"><code>\mathrm{DCLIQUE}\in NPC</code></span>。
+- 证明 <span class="course-math" data-tex="\mathrm{DCLIQUE}\in NP" data-display="false"><code>\mathrm{DCLIQUE}\in NP</code></span>：证书 certificate 就是一个顶点集 <span class="course-math" data-tex="V&#x27;\subseteq V" data-display="false"><code>V&#x27;\subseteq V</code></span>，且 <span class="course-math" data-tex="\lvert V&#x27; \rvert=k" data-display="false"><code>\lvert V&#x27; \rvert=k</code></span>，那么可以在多项式时间内验证它可以是一个完全子图：只需验证它们之间的边都在 <span class="course-math" data-tex="E" data-display="false"><code>E</code></span> 中。
+- 证明 <span class="course-math" data-tex="\mathrm{3SAT}\leq _{P}\mathrm{DCLIQUE}" data-display="false"><code>\mathrm{3SAT}\leq _{P}\mathrm{DCLIQUE}</code></span>：对于一个 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个从句的 <span class="course-math" data-tex="\mathrm{3SAT}" data-display="false"><code>\mathrm{3SAT}</code></span> 的 input，定义这样一个图：clause 内部没有连边，clause 之间的顶点都有连边，除了一个变量和它的 negation 不连边。于是一个 satisfiable 赋值可以映射到一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的 clique，clique 也可以反过来对应到一个赋值。
+
+
+### DVC 问题
+{: #section-9 }
+
+
+顶点覆盖（vertex cover）问题的判定性版本。（顶点覆盖：一个顶点集，它们关联的所有边覆盖了图中的所有边）
+定理： <span class="course-math" data-tex="\mathrm{DVC}\in NPC" data-display="false"><code>\mathrm{DVC}\in NPC</code></span>。
 {% endraw %}
