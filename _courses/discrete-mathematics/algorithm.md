@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-09-30T19:28:05+08:00"
-updated_at: "2026-12-16T17:56:28+08:00"
+updated_at: "2026-12-21T16:31:20+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -191,13 +191,46 @@ CLIQUE 问题：找到一个图的最大的 clique。
 DCLIQUE 问题：给定一个无向图 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 和整数 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span>，判定是否 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 有一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的 clique。
 **定理：** <span class="course-math" data-tex="\mathrm{DCLIQUE}\in NPC" data-display="false"><code>\mathrm{DCLIQUE}\in NPC</code></span>。
 - 证明 <span class="course-math" data-tex="\mathrm{DCLIQUE}\in NP" data-display="false"><code>\mathrm{DCLIQUE}\in NP</code></span>：证书 certificate 就是一个顶点集 <span class="course-math" data-tex="V&#x27;\subseteq V" data-display="false"><code>V&#x27;\subseteq V</code></span>，且 <span class="course-math" data-tex="\lvert V&#x27; \rvert=k" data-display="false"><code>\lvert V&#x27; \rvert=k</code></span>，那么可以在多项式时间内验证它可以是一个完全子图：只需验证它们之间的边都在 <span class="course-math" data-tex="E" data-display="false"><code>E</code></span> 中。
-- 证明 <span class="course-math" data-tex="\mathrm{3SAT}\leq _{P}\mathrm{DCLIQUE}" data-display="false"><code>\mathrm{3SAT}\leq _{P}\mathrm{DCLIQUE}</code></span>：对于一个 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个从句的 <span class="course-math" data-tex="\mathrm{3SAT}" data-display="false"><code>\mathrm{3SAT}</code></span> 的 input，定义这样一个图：clause 内部没有连边，clause 之间的顶点都有连边，除了一个变量和它的 negation 不连边。于是一个 satisfiable 赋值可以映射到一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的 clique，clique 也可以反过来对应到一个赋值。
+- 证明 <span class="course-math" data-tex="\mathrm{3SAT}\leq _{P}\mathrm{DCLIQUE}" data-display="false"><code>\mathrm{3SAT}\leq _{P}\mathrm{DCLIQUE}</code></span>：需要找一个多项式时间的从 <span class="course-math" data-tex="3\mathrm{SAT}" data-display="false"><code>3\mathrm{SAT}</code></span> 到 <span class="course-math" data-tex="\mathrm{DCLIQUE}" data-display="false"><code>\mathrm{DCLIQUE}</code></span> 的变换。对于一个 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个 clauses 的 <span class="course-math" data-tex="\mathrm{3SAT}" data-display="false"><code>\mathrm{3SAT}</code></span> 的 input，定义这样一个图：clause 内部没有连边，clause 之间的顶点都有连边，除了一个变量和它的 negation 不连边。于是一个 satisfiable 赋值可以映射到一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的 clique，clique 也可以反过来对应到一个赋值。下图是一个 <span class="course-math" data-tex="3" data-display="false"><code>3</code></span> 个 clause 的情况，对应
 
+<span class="course-math course-math-display" data-tex="\phi = C_1 \wedge C_2 \wedge C_3" data-display="true"><code>\phi = C_1 \wedge C_2 \wedge C_3</code></span>
+<span class="course-math course-math-display" data-tex="C_1 = (x_1 \vee \neg x_2 \vee \neg x_3), \ C_2 = (\neg x_1 \vee x_2 \vee x_3), \ C_3 = (x_1 \vee x_2 \vee x_3)" data-display="true"><code>C_1 = (x_1 \vee \neg x_2 \vee \neg x_3), \ C_2 = (\neg x_1 \vee x_2 \vee x_3), \ C_3 = (x_1 \vee x_2 \vee x_3)</code></span>
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Algorithm%20-%20%E7%AE%97%E6%B3%95.png' | relative_url }}{% raw %}" alt="Algorithm - 算法" width="314" height="244" loading="lazy" decoding="async">
 
 ### DVC 问题
 {: #section-9 }
 
 
-顶点覆盖（vertex cover）问题的判定性版本。（顶点覆盖：一个顶点集，它们关联的所有边覆盖了图中的所有边）
-定理： <span class="course-math" data-tex="\mathrm{DVC}\in NPC" data-display="false"><code>\mathrm{DVC}\in NPC</code></span>。
+顶点覆盖（vertex cover）：一个顶点集，使得图中的每条边都关联了至少一个集合中的顶点。
+VC 问题：找到一个图的最小的顶点覆盖。
+DVC 问题：顶点覆盖问题的判定性版本，即判定是否存在一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的顶点覆盖。
+**定理：** <span class="course-math" data-tex="\mathrm{DVC}\in NPC" data-display="false"><code>\mathrm{DVC}\in NPC</code></span>。
+- 证明 <span class="course-math" data-tex="\mathrm{DVC}\in NP" data-display="false"><code>\mathrm{DVC}\in NP</code></span>：证书 certificate 就是一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的顶点集 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span>，暴力检查这是否是一个顶点覆盖是多项式时间 <span class="course-math" data-tex="O(ke)" data-display="false"><code>O(ke)</code></span> 的。
+- 证明 <span class="course-math" data-tex="\mathrm{DCLIQUE}\leq _{P}\mathrm{DVC}" data-display="false"><code>\mathrm{DCLIQUE}\leq _{P}\mathrm{DVC}</code></span>：对于 <span class="course-math" data-tex="\mathrm{DCLIQUE}" data-display="false"><code>\mathrm{DCLIQUE}</code></span> 的输入 <span class="course-math" data-tex="G=(V,E)" data-display="false"><code>G=(V,E)</code></span>，考虑它的补图（complement graph）<span class="course-math" data-tex="\overline{G}=(V,\overline{E})" data-display="false"><code>\overline{G}=(V,\overline{E})</code></span> ，那么一个 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 中大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的 clique <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 就等价于一个 <span class="course-math" data-tex="\overline{G}" data-display="false"><code>\overline{G}</code></span> 中大小为 <span class="course-math" data-tex="\lvert V \rvert-k" data-display="false"><code>\lvert V \rvert-k</code></span> 的顶点覆盖 <span class="course-math" data-tex="V\setminus C" data-display="false"><code>V\setminus C</code></span>。（另外，也等价于 <span class="course-math" data-tex="\overline{G}" data-display="false"><code>\overline{G}</code></span> 中的大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的独立集）。
+
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Algorithm%20-%20%E7%AE%97%E6%B3%95-4.webp' | relative_url }}{% raw %}" alt="Algorithm - 算法-4" width="516" height="180" loading="lazy" decoding="async">
+VC 问题的一个近似算法：不断拿出两端顶点**都还没有被选**的边，把它的两端顶点选进顶点覆盖中。
+
+<pre class="course-pseudocode">\begin{algorithm}
+\caption{Approx-Vertex-Cover($G=(V, E)$)}
+\begin{algorithmic}
+  \Procedure{Approx-Vertex-Cover}{$G=(V, E)$}
+    \State $C =$ empty-set;
+    \State $E&#x27; = E$;
+    \While{$E&#x27;$ is not empty}
+      \State let $(u, v)$ be any edge in $E&#x27;$ \Comment{$(*)$};
+      \State add $u$ and $v$ to $C$;
+      \State remove from $E&#x27;$ all edges incident to $u$ or $v$;
+    \EndWhile
+    \Return $C$;
+  \EndProcedure
+\end{algorithmic}
+\end{algorithm}
+</pre>
+
+**定理：** 这个算法是一个 2-approximation 算法，即
+<span class="course-math course-math-display" data-tex="\frac{\lvert C \rvert}{\lvert C^{*} \rvert} \leq2" data-display="true"><code>\frac{\lvert C \rvert}{\lvert C^{*} \rvert} \leq2</code></span>
+证明：
+- 观察到这个算法会选择到的边集是一个极大匹配 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span>，也就是说，<span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 中没有两条边关联同一个顶点。所以一个点最多只能覆盖 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 中的一条边。
+- 最优的顶点覆盖必须覆盖 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 中的每条边，所以 <span class="course-math" data-tex="\lvert C^{*} \rvert \geq \lvert M \rvert" data-display="false"><code>\lvert C^{*} \rvert \geq \lvert M \rvert</code></span>。而这个算法会返回一个大小为 <span class="course-math" data-tex="2\lvert M \rvert" data-display="false"><code>2\lvert M \rvert</code></span> 的顶点集。因此 <span class="course-math" data-tex="\lvert C \rvert\leq2\lvert C^{*} \rvert" data-display="false"><code>\lvert C \rvert\leq2\lvert C^{*} \rvert</code></span>。
 {% endraw %}

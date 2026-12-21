@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "updating"
 created_at: "2026-11-25T20:35:00+08:00"
-updated_at: "2026-12-16T17:56:28+08:00"
+updated_at: "2026-12-21T14:02:42+08:00"
 reference: false
 order: 10
 layout: "course"
