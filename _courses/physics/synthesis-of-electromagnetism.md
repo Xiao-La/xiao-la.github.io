@@ -7,6 +7,7 @@ status: "completed"
 created_at: "2026-04-28T15:01:35+08:00"
 updated_at: "2026-12-09T17:14:08+08:00"
 reference: false
+ai: true
 order: 13
 layout: "course"
 permalink: "/courses/physics/synthesis-of-electromagnetism/"

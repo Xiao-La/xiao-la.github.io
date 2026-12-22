@@ -7,6 +7,7 @@ status: "completed"
 created_at: "2026-05-29T17:22:15+08:00"
 updated_at: "2026-11-18T17:43:16+08:00"
 reference: false
+ai: true
 order: 15
 layout: "course"
 permalink: "/courses/physics/relativity/"
