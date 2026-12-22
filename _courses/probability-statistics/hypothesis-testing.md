@@ -5,7 +5,7 @@ course_title: "概率与统计"
 section: ""
 status: "updating"
 created_at: "2026-12-16T21:09:32+08:00"
-updated_at: "2026-12-18T17:07:02+08:00"
+updated_at: "2026-12-22T12:10:52+08:00"
 reference: false
 order: 7
 layout: "course"
@@ -48,4 +48,22 @@ excerpt: "概率与统计 · Hypothesis Testing - 假设检验"
 
 ### 显著性检验
 {: #section-2 }
+
+
+**定义（显著性检验）**　
+设 <span class="course-math" data-tex="X=(X_1,\ldots,X_n)" data-display="false"><code>X=(X_1,\ldots,X_n)</code></span> 是来自总体 <span class="course-math" data-tex="X\sim f(x;\theta_1,\ldots,\theta_k)" data-display="false"><code>X\sim f(x;\theta_1,\ldots,\theta_k)</code></span> 的简单随机样本（simple random sample）。
+对检验问题 <span class="course-math" data-tex="H_0:\theta_l\in\Theta_{l0}\leftrightarrow H_1:\theta_l\in\Theta_{l1}" data-display="false"><code>H_0:\theta_l\in\Theta_{l0}\leftrightarrow H_1:\theta_l\in\Theta_{l1}</code></span> 和任意 <span class="course-math" data-tex="\alpha\in(0,1)" data-display="false"><code>\alpha\in(0,1)</code></span>，若一个检验的拒绝域 <span class="course-math" data-tex="RR" data-display="false"><code>RR</code></span> 满足
+<span class="course-math course-math-display" data-tex="P_\theta(X\in RR)\le\alpha,\ \forall\theta\in\mathbf{\Theta}\text{且}\theta_l\in\Theta_{l0}," data-display="true"><code>P_\theta(X\in RR)\le\alpha,\ \forall\theta\in\mathbf{\Theta}\text{且}\theta_l\in\Theta_{l0},</code></span>
+则称它为 <span class="course-math" data-tex="\theta_l" data-display="false"><code>\theta_l</code></span> 的**显著性水平为 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 的显著性检验**（significance test with significance level <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>），简称水平为 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 的检验（test with level <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>）。
+
+这里 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 相当于可以接受的最大第 I 类错误率（<span class="course-math" data-tex="P(X\in RR\mid H_{0} \text{ 为真})" data-display="false"><code>P(X\in RR\mid H_{0} \text{ 为真})</code></span>）。让第一类错误率恰好等于 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>，就可以最小化第二类错误率。
+
+例如上面那个问题（<span class="course-math" data-tex="H_{0}:\mu _{X}\leq8" data-display="false"><code>H_{0}:\mu _{X}\leq8</code></span>），拒绝域的形式为 <span class="course-math" data-tex="\{ \boldsymbol{X}: \overline{X}-8&gt;c \}" data-display="false"><code>\{ \boldsymbol{X}: \overline{X}-8&gt;c \}</code></span>。先考虑 <span class="course-math" data-tex="H_{0}^{*}:\mu _{X}=8" data-display="false"><code>H_{0}^{*}:\mu _{X}=8</code></span> 的情况，那么由 CLT，<span class="course-math" data-tex="\mu _{X}=8" data-display="false"><code>\mu _{X}=8</code></span> 时，有
+<span class="course-math course-math-display" data-tex="\bar{X} \overset{\text{approx.}}{\sim} N\left(8, \frac{\sigma_X^2}{n}\right) \quad (H_0^* \text{ 下})" data-display="true"><code>\bar{X} \overset{\text{approx.}}{\sim} N\left(8, \frac{\sigma_X^2}{n}\right) \quad (H_0^* \text{ 下})</code></span>
+于是，令第 I 类错误率等于 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>，得到
+<span class="course-math course-math-display" data-tex="\alpha = P\left(\frac{\bar{X}-8}{\sigma_X/\sqrt{n}} &gt; \frac{c}{\sigma_X/\sqrt{n}}\right) \approx 1-\Phi\left(\frac{c}{\sigma_X/\sqrt{n}}\right)" data-display="true"><code>\alpha = P\left(\frac{\bar{X}-8}{\sigma_X/\sqrt{n}} &gt; \frac{c}{\sigma_X/\sqrt{n}}\right) \approx 1-\Phi\left(\frac{c}{\sigma_X/\sqrt{n}}\right)</code></span>
+于是
+<span class="course-math course-math-display" data-tex="\frac{c}{\sigma_X/\sqrt{n}} \approx z_\alpha \quad \Rightarrow \quad c \approx z_\alpha \frac{\sigma_X}{\sqrt{n}}" data-display="true"><code>\frac{c}{\sigma_X/\sqrt{n}} \approx z_\alpha \quad \Rightarrow \quad c \approx z_\alpha \frac{\sigma_X}{\sqrt{n}}</code></span>
+回到 <span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span>，对于任意 <span class="course-math" data-tex="\mu _{X}\leq8" data-display="false"><code>\mu _{X}\leq8</code></span>，上面这个拒绝域也是水平为 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 的检验，这是因为，把 <span class="course-math" data-tex="\overline{X}-8" data-display="false"><code>\overline{X}-8</code></span> 写成 <span class="course-math" data-tex="(\overline{X}-\mu _{X})-(8-\mu _{X})" data-display="false"><code>(\overline{X}-\mu _{X})-(8-\mu _{X})</code></span>：
+<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;P\left(\frac{\bar{X}-8}{\sigma_X/\sqrt{n}}&gt;z_\alpha\right) &amp;= P\left(\frac{\bar{X}-\mu_X}{\sigma_X/\sqrt{n}}&gt;z_\alpha+\frac{8-\mu_X}{\sigma_X/\sqrt{n}}\right) \\&#10;&amp;\le P\left(\frac{\bar{X}-\mu_X}{\sigma_X/\sqrt{n}}&gt;z_\alpha\right) \approx \alpha&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;P\left(\frac{\bar{X}-8}{\sigma_X/\sqrt{n}}&gt;z_\alpha\right) &amp;= P\left(\frac{\bar{X}-\mu_X}{\sigma_X/\sqrt{n}}&gt;z_\alpha+\frac{8-\mu_X}{\sigma_X/\sqrt{n}}\right) \\&#10;&amp;\le P\left(\frac{\bar{X}-\mu_X}{\sigma_X/\sqrt{n}}&gt;z_\alpha\right) \approx \alpha&#10;\end{aligned}</code></span>
 {% endraw %}

@@ -7,6 +7,7 @@ status: "completed"
 created_at: "2026-05-09T15:54:47+08:00"
 updated_at: "2026-12-09T17:14:08+08:00"
 reference: false
+ai: true
 order: 14
 layout: "course"
 permalink: "/courses/physics/optics/"

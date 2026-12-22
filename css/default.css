@@ -677,6 +677,13 @@ div.date {
   min-width: 0;
 }
 
+.ai-badge {
+  color: #777;
+  font-size: .75rem;
+  font-weight: normal;
+  white-space: nowrap;
+}
+
 .article-course {
   margin-left: auto;
   color: #777;

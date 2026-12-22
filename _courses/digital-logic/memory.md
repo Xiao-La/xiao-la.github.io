@@ -7,6 +7,7 @@ status: "updating"
 created_at: "2026-12-15T14:26:28+08:00"
 updated_at: "2026-12-16T17:56:28+08:00"
 reference: false
+ai: true
 order: 8
 layout: "course"
 permalink: "/courses/digital-logic/memory/"

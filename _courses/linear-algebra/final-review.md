@@ -7,6 +7,7 @@ status: "completed"
 created_at: "2026-06-12T01:12:17+08:00"
 updated_at: "2026-10-13T11:51:23+08:00"
 reference: false
+ai: true
 order: 10
 layout: "course"
 permalink: "/courses/linear-algebra/final-review/"

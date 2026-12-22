@@ -152,13 +152,17 @@ PS.maskFontGroups = function maskFontGroups(tex, transform) {
 /* LaTeX helpers                                                       */
 /* ------------------------------------------------------------------ */
 
-/** Read a balanced `{...}` group starting at text[start] (which must be "{"). */
+/** Read a balanced `{...}` group starting at text[start] (which must be "{"); `\{` and `\}` are characters. */
 function readGroup(text, start) {
   if (text[start] !== '{') return null;
   let depth = 0;
   let value = '';
   for (let i = start; i < text.length; i++) {
     const ch = text[i];
+    if (ch === '\\' && i + 1 < text.length) {
+      value += ch + text[++i];
+      continue;
+    }
     if (ch === '{') {
       depth += 1;
       if (depth === 1) continue;
@@ -192,6 +196,28 @@ function countDollars(value) {
     else if (value[i] === '$') count++;
   }
   return count;
+}
+
+/**
+ * Free text (a title, a comment, a procedure name) typed in the builder, safe between
+ * braces: a `$` or brace without a partner (cost $5) is a character, so it is escaped.
+ */
+function balanceText(text) {
+  const value = String(text == null ? '' : text);
+  const alone = new Set();
+  const open = [];
+  let dollar = -1;
+  for (let i = 0; i < value.length; i++) {
+    const ch = value[i];
+    if (ch === '\\') i++;
+    else if (ch === '$') dollar = dollar < 0 ? i : -1;
+    else if (ch === '{') open.push(i);
+    else if (ch === '}' && open.length) open.pop();
+    else if (ch === '}') alone.add(i);
+  }
+  open.forEach((i) => alone.add(i));
+  if (dollar >= 0) alone.add(dollar);
+  return alone.size ? value.split('').map((ch, i) => (alone.has(i) ? `\\${ch}` : ch)).join('') : value;
 }
 
 /*
@@ -508,6 +534,19 @@ const COMMENTABLE = new Set([
 // Fields that may be calls, constants or math joined by logic words.
 const LOGIC_SOURCE = /\\Call\b|\\textbf\{(?:and|or|not|error|spawn|sync)\}|\\textsc\{|(?:^|\$)\s*(?:and|or|not)\s+\$/;
 
+// Between the bounds of a for head, in or outside math.
+const FOR_TO = /\s*(?:\\(?:text|textbf|mathbf|mathrm|textrm)\{\s*(?:to|downto)\s*\}|\\(?:to|To|DownTo)\b|\b(?:to|downto)\b)\s*/i;
+
+/** `$i = 1 \to n$`: both bounds in one math run → `$i = 1$ \To $n$`. */
+function splitForMath(content) {
+  if (!isSingleMath(content)) return content;
+  const inner = content.trim().slice(1, -1);
+  const word = inner.match(FOR_TO);
+  if (!word) return content;
+  const [from, to] = [inner.slice(0, word.index), inner.slice(word.index + word[0].length)].map((part) => part.replace(/^(?:\\[ ,;:]|\s)+|(?:\\[ ,;:]|\s)+$/g, ''));
+  return from && to ? `$${from}$ ${/downto/i.test(word[0]) ? '\\DownTo' : '\\To'} $${to}$` : content;
+}
+
 /** `{ field: value, fieldMath: wasSingleMath }` for a math-carrying field. */
 function mathField(name, raw) {
   // Older notes set the logic words bold; CLRS has them roman, as plain words.
@@ -527,11 +566,47 @@ function conditionField(name, raw) {
   return out;
 }
 
-/** Join physical lines: an odd number of `$` continues on the next line. */
+// Commands that start a line of their own.
+const STATEMENT = /^\\(?:(?:State|Statex|Require|Ensure|Input|Output|If|Elif|ElsIf|ElseIf|Else|While|For|ForAll|ForEach|ParFor|Repeat|Until|Loop|Function|Procedure|Switch|Case|Default|Return|Break|Continue|Print|End(?:Function|Procedure|If|While|For|ParFor|ForAll|ForEach|Loop|Switch|Case|Default))(?![A-Za-z])|(?:begin|end)\{algorithm(?:ic)?\}|caption\{)/;
+
+/** `\If{$x$} \Return $y$ \EndIf` on one line → one line per statement. */
+function splitStatements(line) {
+  if (/^\s*%/.test(line) || countDollars(line) % 2) return [line];
+  const parts = [];
+  let last = 0;
+  let depth = 0;
+  let math = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '\\') {
+      const before = line.slice(last, i).trim();
+      // \State \Return x is one statement
+      if (!math && depth === 0 && before && before !== '\\State' && STATEMENT.test(line.slice(i))) {
+        parts.push(line.slice(last, i).trimEnd());
+        last = i;
+      }
+      i++;
+    } else if (ch === '$') math = !math;
+    else if (ch === '{') depth += 1;
+    else if (ch === '}') depth -= 1;
+  }
+  parts.push(line.slice(last));
+  return parts;
+}
+
+/**
+ * Join physical lines: an odd number of `$` continues on the next line, unless that
+ * line is a statement of its own (then the `$` was only a dollar sign).
+ */
 function logicalLines(source) {
   const lines = [];
   let pending = '';
-  for (const piece of String(source == null ? '' : source).split(/\r?\n/)) {
+  const pieces = String(source == null ? '' : source).split(/\r?\n/).flatMap(splitStatements);
+  for (const piece of pieces) {
+    if (pending && STATEMENT.test(piece.trim())) {
+      lines.push(pending);
+      pending = '';
+    }
     pending = pending ? `${pending} ${piece.trim()}` : piece;
     if (countDollars(pending) % 2 === 0) {
       lines.push(pending);
@@ -713,7 +788,7 @@ PS.parseLatex = function parseLatex(source) {
       }
       case 'For':
       case 'ParFor': {
-        const content = group ? group.value : '';
+        const content = splitForMath(group ? group.value : '');
         const parts = content.split(/\s*(?:\\textbf\{(?:to|downto)\}|\\To\b|\\DownTo\b|\bto\b|\bdownto\b)\s*/i);
         const bound = parts.length > 1 ? parts.slice(1).join('') : '';
         const node = PS.node('for', Object.assign(
@@ -1007,7 +1082,18 @@ PS.toMath = toMath;
 PS.normalizeExpr = normalizeExpr;
 PS.mathOrRaw = mathOrRaw;
 
-const commentSuffix = (comment) => (comment ? ` \\Comment{${comment}}` : '');
+// References keep their underscores: \ref{loop_test}.
+const REFERENCE = /\\(?:ref|eqref|label|cite|url)\{[^{}]*\}/g;
+
+/** Free text for a LaTeX document: `%`, `&`, `#` and `_` outside math are characters. */
+function documentText(text) {
+  const kept = [];
+  return balanceText(text)
+    .replace(REFERENCE, (all) => `\u0000${kept.push(all) - 1}\u0001`)
+    // escaped characters and math runs are matched first and stay
+    .replace(/\\[\s\S]|\$(?:\\[\s\S]|[^\\$])*\$|[%&#_]/g, (part) => (part.length > 1 ? part : `\\${part}`))
+    .replace(/\u0000(\d+)\u0001/g, (all, index) => kept[Number(index)]);
+}
 const field = (node, key) => mathOrRaw(node[key], node[`${key}Math`]);
 
 // CLRS: `=` assigns, `==` tests. A single `=` in a condition is written as `==`.
@@ -1030,6 +1116,8 @@ function forAllHead(init) {
  */
 function emitNodes(nodes, depth, out, standard = false, used = new Set()) {
   const pad = '  '.repeat(depth);
+  const free = standard ? documentText : balanceText;
+  const commentSuffix = (comment) => (comment ? ` \\Comment{${free(comment)}}` : '');
   const line = (text, comment, holder, prefix = '') => {
     const label = holder && holder[metaKey(prefix, 'label')];
     const mark = holder && holder[metaKey(prefix, 'mark')];
@@ -1048,7 +1136,7 @@ function emitNodes(nodes, depth, out, standard = false, used = new Set()) {
       }
         break;
       case 'call':
-        line(`\\State \\Call{${node.name || ''}}{${field(node, 'args')}}`, node.comment, node);
+        line(`\\State \\Call{${free(node.name)}}{${field(node, 'args')}}`, node.comment, node);
         break;
       case 'require':
       case 'ensure':
@@ -1065,7 +1153,7 @@ function emitNodes(nodes, depth, out, standard = false, used = new Set()) {
         line(keyword(node.type), node.comment, node);
         break;
       case 'comment':
-        line(`\\Comment{${node.text || ''}}`, null, node);
+        line(`\\Comment{${free(node.text)}}`, null, node);
         break;
       case 'statex': {
         const text = field(node, 'text');
@@ -1132,7 +1220,7 @@ function emitNodes(nodes, depth, out, standard = false, used = new Set()) {
         break;
       case 'function': {
         const kind = node.kind === 'Procedure' ? 'Procedure' : 'Function';
-        line(`\\${kind}{${node.name || ''}}{${field(node, 'args')}}`, node.comment, node);
+        line(`\\${kind}{${free(node.name)}}{${field(node, 'args')}}`, node.comment, node);
         body(node.body);
         line(`\\End${kind}`);
         break;
@@ -1158,13 +1246,21 @@ function startCounter(model, standard) {
 
 PS.serializeLatex = function serializeLatex(model) {
   const out = ['\\begin{algorithm}'];
-  if (model.caption) out.push(`\\caption{${model.caption}}`);
+  if (model.caption) out.push(`\\caption{${balanceText(model.caption)}}`);
   out.push(algorithmicBegin(model, false));
   const counter = startCounter(model, false);
   if (counter) out.push(counter);
   emitNodes(model.nodes, 1, out);
   out.push('\\end{algorithmic}');
   out.push('\\end{algorithm}');
+  return out.join('\n');
+};
+
+/** Some lines alone, for the clipboard: parsePasted() reads them back. */
+PS.serializeLines = function serializeLines(nodes) {
+  const out = ['\\begin{algorithmic}'];
+  emitNodes(nodes, 1, out);
+  out.push('\\end{algorithmic}');
   return out.join('\n');
 };
 
@@ -1193,7 +1289,7 @@ const EXPORT_DEFINITIONS = {
  */
 PS.exportLatex = function exportLatex(model) {
   const out = ['\\begin{algorithm}'];
-  if (model.caption) out.push(`\\caption{${model.caption}}`);
+  if (model.caption) out.push(`\\caption{${documentText(model.caption)}}`);
   out.push(algorithmicBegin(model, true));
   const counter = startCounter(model, true);
   if (counter) out.push(counter);
@@ -2389,6 +2485,10 @@ PS.parsePasted = function parsePasted(text) {
           row(`\\kw{${node.type === 'require' ? 'Require' : 'Ensure'}:} ${expr(node.text, node.textMath)}`, node.comment, false, meta(node));
           break;
 
+        case 'raw':
+          // `% …` is a comment of the LaTeX source, not a line of the algorithm.
+          if (!/^\s*%/.test(node.text || '') || node.comment) row(simpleText(node) || '', node.comment, true, meta(node));
+          break;
         case 'comment': {
           const last = rows[rows.length - 1];
           if (last && !last.comment) last.comment = node.text || '';

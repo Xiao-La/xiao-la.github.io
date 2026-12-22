@@ -40,6 +40,7 @@ CODE = re.compile(r"(`+)([^`\n]*?)\1")
 MATH = re.compile(r"(?<!\\)\$\$([\s\S]*?)(?<!\\)\$\$|(?<![\\$])\$(?!\$)([^\n$]*?)(?<!\\)\$(?!\$)")
 WIKI = re.compile(r"(!?)\[\[([^\n]+?)\]\]")
 HEADING = re.compile(r'^#{1,6}[ \t]+.+$', re.M)
+PROPERTIES = re.compile(r'\A---[ \t]*\n((?:[\w-]+:.*\n|[ \t]+.*\n)+)---[ \t]*(?:\n|\Z)')
 LIST_ITEM = re.compile(r'^[ \t]*(?:[-*+]|\d+[.)])[ \t]+')
 PSEUDOCODE_PLUGIN = Path('.obsidian/plugins/pseudocode-suite')
 PSEUDOCODE_BUNDLE = 'assets/vendor/pseudocode-suite/pseudocode-suite.js'
@@ -53,6 +54,20 @@ def frontmatter(meta, body):
     # JSON strings are also valid YAML scalars.
     return "---\n" + "".join(f"{key}: {json.dumps(value, ensure_ascii=False)}\n"
                                 for key, value in meta.items()) + "---\n\n" + body.rstrip() + "\n"
+
+
+def note_text(path):
+    """A note's body, without the Obsidian properties at the top."""
+    return PROPERTIES.sub('', path.read_text(), count=1)
+
+
+def is_ai_note(path):
+    """Whether the note is marked `ai: true` in its Obsidian properties."""
+    properties = PROPERTIES.match(path.read_text())
+    value = re.search(r'^ai:[ \t]*(.*?)[ \t]*$', properties[1], re.M) if properties else None
+    if value and value[1] not in {'true', 'false', ''}:
+        raise ValueError(f'{path.name}: the ai property must be true or false, not {value[1]}')
+    return bool(value) and value[1] == 'true'
 
 
 def slug(value):
@@ -256,6 +271,8 @@ class Exporter:
                             'updated_at': timestamp(stat.st_mtime),
                             'output': f'_courses/{cid}/{note_slug}.md',
                             'reference': course is None}
+        if is_ai_note(path):
+            self.notes[path]['ai'] = True
 
     def published_created(self, output):
         path = self.site / output if self.site else None
@@ -302,7 +319,7 @@ class Exporter:
         while set(self.notes) - visited:
             for p in sorted(set(self.notes) - visited):
                 visited.add(p)
-                for m in WIKI.finditer(visible_text(p.read_text())):
+                for m in WIKI.finditer(visible_text(note_text(p))):
                     target = m[2].split('|', 1)[0].split('#', 1)[0]
                     dest = self.resolve(p, target)
                     if dest.suffix == '.md' and dest not in self.notes:
@@ -410,7 +427,7 @@ class Exporter:
             if anchor.startswith('^'):
                 url += '#block-' + anchor[1:]
             elif anchor:
-                headings = heading_titles(dest.read_text())
+                headings = heading_titles(note_text(dest))
                 if anchor not in headings:
                     raise ValueError(f'Heading missing: {target}')
                 url += '#section-' + str(headings.index(anchor) + 1)
@@ -469,7 +486,7 @@ class Exporter:
                 raise ValueError(f'Unsupported plugin block: {source}: {lang}')
             return protect(m[0])
 
-        text = FENCE.sub(fence, source.read_text())
+        text = FENCE.sub(fence, note_text(source))
         text = CODE.sub(lambda m: protect(m[0]), text)
 
         def math(m):
@@ -514,7 +531,7 @@ class Exporter:
                 anchor = unquote(target[1:])
                 if anchor.startswith('^'):
                     return f'[{label}](#block-{anchor[1:]})'
-                headings = heading_titles(source.read_text())
+                headings = heading_titles(note_text(source))
                 matches = [i for i, h in enumerate(headings) if heading_slug(h) == anchor or h == anchor]
                 if len(matches) != 1:
                     self.warnings.append({'source': str(source.relative_to(self.vault)),
@@ -603,7 +620,7 @@ class Exporter:
                   'reference_notes': len(references), 'attachments': len(self.assets),
                   'pdf_resources': sum(len(c['resources']) for c in self.courses),
                   'stats': dict(self.stats), 'note_links': self.links,
-                  'heading_counts': {note['url']: len(heading_titles(source.read_text()))
+                  'heading_counts': {note['url']: len(heading_titles(note_text(source)))
                                      for source, note in self.notes.items()},
                   'warnings': self.warnings,
                   'generated_files': generated}

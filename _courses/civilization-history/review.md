@@ -7,6 +7,7 @@ status: "completed"
 created_at: "2026-05-25T19:57:30+08:00"
 updated_at: "2026-10-13T12:13:22+08:00"
 reference: false
+ai: true
 order: 4
 layout: "course"
 permalink: "/courses/civilization-history/review/"

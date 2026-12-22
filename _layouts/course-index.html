@@ -11,7 +11,7 @@ layout: default
     {% if section.name != '' %}<h2>{{ section.name | escape }}</h2>{% endif %}
     <ul class="course-note-list">
     {% for note in section.items %}
-      <li><a href="{{ note.url | relative_url }}">{{ note.title | escape }}</a></li>
+      <li><a href="{{ note.url | relative_url }}">{{ note.title | escape }}</a>{% if note.ai %} <span class="ai-badge" title="本篇主要由 AI 生成">[AI]</span>{% endif %}</li>
     {% endfor %}
     </ul>
   {% endfor %}

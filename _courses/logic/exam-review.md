@@ -7,6 +7,7 @@ status: "completed"
 created_at: "2026-06-08T20:15:52+08:00"
 updated_at: "2026-10-09T17:01:15+08:00"
 reference: false
+ai: true
 order: 6
 layout: "course"
 permalink: "/courses/logic/exam-review/"

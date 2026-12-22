@@ -76,6 +76,19 @@ class CourseExportTests(unittest.TestCase):
         self.assertNotIn('&#10;&gt; ', result)
         self.assertEqual(e.stats['display_math'], 1)
 
+    def test_ai_property_marks_the_note_and_stays_out_of_the_body(self):
+        marked = self.write('Example/Marked.md', '---\nai: true\n---\n# Title\ntext')
+        plain = self.write('Example/Plain.md', '---\ntext after a rule\n---\nmore')
+        e = self.exporter()
+        e.collect()
+        self.assertTrue(e.notes[marked]['ai'])
+        self.assertNotIn('ai', e.notes[plain])
+        self.assertNotIn('ai: true', e.convert(marked))
+        self.assertIn('text after a rule', e.convert(plain))
+        self.write('Example/Marked.md', '---\nai: maybe\n---\ntext')
+        with self.assertRaisesRegex(ValueError, 'ai property'):
+            self.exporter().collect()
+
     def test_transitive_dependencies_are_included(self):
         self.write('Example/First.md', '[[Proof]]')
         self.write('笔记依赖/证明/Proof.md', '[[Second]]')

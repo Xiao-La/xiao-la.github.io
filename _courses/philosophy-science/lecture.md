@@ -7,6 +7,7 @@ status: "updating"
 created_at: "2026-09-11T14:01:00+08:00"
 updated_at: "2026-12-21T16:30:43+08:00"
 reference: false
+ai: true
 order: 1
 layout: "course"
 permalink: "/courses/philosophy-science/lecture/"
