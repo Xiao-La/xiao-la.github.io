@@ -1,9 +1,9 @@
 .course-meta { color: #777; font-size: .85em; }
 .course-status { color: inherit; }
 .course-catalog { border-top: 1px solid #d8d8d8; }
-.course-card { padding: .85em .2em; border-bottom: 1px solid #e4e4e4; }
-.course-card h2 { font-size: 1.1em; margin: 0; padding: 0; border: 0; width: auto; }
-.course-card p { font-size: .85em; color: #777; margin: .35em 0 0; }
+.course-card { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2em 1em; padding: .6em .2em; border-bottom: 1px solid #e4e4e4; }
+.course-card h3 { font-size: 1.1em; margin: 0; padding: 0; border: 0; width: auto; }
+.course-card p { font-size: .85em; color: #777; margin: 0; }
 .course-note-list { padding-left: 1.4em; }
 .course-note-list li { margin: .5em 0; }
 .course-note a, .course-index a, .course-catalog a { word-break: normal; overflow-wrap: anywhere; }

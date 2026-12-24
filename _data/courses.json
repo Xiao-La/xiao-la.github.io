@@ -2,6 +2,7 @@
   {
     "id": "physics",
     "title": "大学物理（上）/（下）",
+    "category": "自然科学",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/physics/",
@@ -208,6 +209,7 @@
   {
     "id": "calculus",
     "title": "高等数学（上）/（下）",
+    "category": "数学",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/calculus/",
@@ -363,6 +365,7 @@
   {
     "id": "linear-algebra",
     "title": "线性代数",
+    "category": "数学",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/linear-algebra/",
@@ -495,6 +498,7 @@
   {
     "id": "civilization-history",
     "title": "科学与文明史概论",
+    "category": "人文社科",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/civilization-history/",
@@ -555,6 +559,7 @@
   {
     "id": "java",
     "title": "计算机程序设计基础/JavaA",
+    "category": "计算机",
     "coverage": "仅期末复习",
     "status": "completed",
     "url": "/courses/java/",
@@ -578,6 +583,7 @@
   {
     "id": "life-science",
     "title": "生命科学概论",
+    "category": "自然科学",
     "coverage": "仅期末复习",
     "status": "completed",
     "url": "/courses/life-science/",
@@ -634,6 +640,7 @@
   {
     "id": "chemistry",
     "title": "大学化学",
+    "category": "自然科学",
     "coverage": "仅期中复习",
     "status": "completed",
     "url": "/courses/chemistry/",
@@ -657,6 +664,7 @@
   {
     "id": "english-iii",
     "title": "SUSTech English III",
+    "category": "人文社科",
     "coverage": "仅少量草稿",
     "status": "completed",
     "url": "/courses/english-iii/",
@@ -680,6 +688,7 @@
   {
     "id": "prehistoric-art",
     "title": "旧石器艺术与符号",
+    "category": "人文社科",
     "coverage": "仅前 6 周",
     "status": "completed",
     "url": "/courses/prehistoric-art/",
@@ -762,7 +771,8 @@
   },
   {
     "id": "philosophy-science",
-    "title": "科学哲学",
+    "title": "人工智能的科学哲学基础",
+    "category": "人文社科",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/philosophy-science/",
@@ -772,7 +782,7 @@
         "title": "Lecture",
         "url": "/courses/philosophy-science/lecture/",
         "course_id": "philosophy-science",
-        "course_title": "科学哲学",
+        "course_title": "人工智能的科学哲学基础",
         "section": "",
         "status": "completed",
         "created_at": "2026-09-11T14:01:00+08:00",
@@ -787,6 +797,7 @@
   {
     "id": "logic",
     "title": "数理逻辑导论",
+    "category": "数学",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/logic/",
@@ -871,6 +882,7 @@
   {
     "id": "cs50-ai",
     "title": "CS50's Introduction to Artificial Intelligence with Python",
+    "category": "计算机",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/cs50-ai/",
@@ -966,6 +978,7 @@
   {
     "id": "missing-semester",
     "title": "MIT Missing Semester",
+    "category": "计算机",
     "coverage": "仅重点",
     "status": "completed",
     "url": "/courses/missing-semester/",
@@ -1013,6 +1026,7 @@
   {
     "id": "probability-statistics",
     "title": "概率与统计",
+    "category": "数学",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/probability-statistics/",
@@ -1108,6 +1122,7 @@
   {
     "id": "discrete-mathematics",
     "title": "离散数学",
+    "category": "数学",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/discrete-mathematics/",
@@ -1239,6 +1254,7 @@
   {
     "id": "digital-logic",
     "title": "数字逻辑",
+    "category": "计算机",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/digital-logic/",
@@ -1347,6 +1363,7 @@
   {
     "id": "dsaa",
     "title": "数据结构与算法分析",
+    "category": "计算机",
     "coverage": "全",
     "status": "completed",
     "url": "/courses/dsaa/",
@@ -1430,6 +1447,7 @@
   {
     "id": "differential-geometry",
     "title": "微分几何",
+    "category": "数学",
     "coverage": "持续补充",
     "status": "updating",
     "url": "/courses/differential-geometry/",

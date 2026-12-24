@@ -2,6 +2,7 @@
   {
     "id": "physics",
     "title": "大学物理（上）/（下）",
+    "category": "自然科学",
     "coverage": "全",
     "sources": [
       "其他通识课/大学物理"
@@ -11,6 +12,7 @@
   {
     "id": "calculus",
     "title": "高等数学（上）/（下）",
+    "category": "数学",
     "coverage": "全",
     "sources": [
       "数学/高等数学"
@@ -34,6 +36,7 @@
   {
     "id": "linear-algebra",
     "title": "线性代数",
+    "category": "数学",
     "coverage": "全",
     "sources": [
       "数学/线性代数"
@@ -55,6 +58,7 @@
   {
     "id": "civilization-history",
     "title": "科学与文明史概论",
+    "category": "人文社科",
     "coverage": "全",
     "sources": [
       "其他通识课/科学与文明史概论"
@@ -64,6 +68,7 @@
   {
     "id": "java",
     "title": "计算机程序设计基础/JavaA",
+    "category": "计算机",
     "coverage": "仅期末复习",
     "sources": [
       "计算机/SUSTech CS109 - Java.md"
@@ -73,6 +78,7 @@
   {
     "id": "life-science",
     "title": "生命科学概论",
+    "category": "自然科学",
     "coverage": "仅期末复习",
     "sources": [
       "其他通识课/生命科学概论"
@@ -82,6 +88,7 @@
   {
     "id": "chemistry",
     "title": "大学化学",
+    "category": "自然科学",
     "coverage": "仅期中复习",
     "sources": [
       "其他通识课/大化 Midterm Review.md"
@@ -91,6 +98,7 @@
   {
     "id": "english-iii",
     "title": "SUSTech English III",
+    "category": "人文社科",
     "coverage": "仅少量草稿",
     "sources": [
       "其他通识课/SE III Draft.md"
@@ -100,6 +108,7 @@
   {
     "id": "prehistoric-art",
     "title": "旧石器艺术与符号",
+    "category": "人文社科",
     "coverage": "仅前 6 周",
     "sources": [
       "其他通识课/旧石器艺术与符号"
@@ -107,7 +116,8 @@
   },
   {
     "id": "philosophy-science",
-    "title": "科学哲学",
+    "title": "人工智能的科学哲学基础",
+    "category": "人文社科",
     "coverage": "全",
     "sources": [
       "其他通识课/科学哲学"
@@ -116,6 +126,7 @@
   {
     "id": "logic",
     "title": "数理逻辑导论",
+    "category": "数学",
     "coverage": "全",
     "sources": [
       "数学/数理逻辑导论"
@@ -125,6 +136,7 @@
   {
     "id": "cs50-ai",
     "title": "CS50's Introduction to Artificial Intelligence with Python",
+    "category": "计算机",
     "coverage": "全",
     "sources": [
       "计算机/Harvard CS50 - AI"
@@ -134,6 +146,7 @@
   {
     "id": "missing-semester",
     "title": "MIT Missing Semester",
+    "category": "计算机",
     "coverage": "仅重点",
     "sources": [
       "计算机/MIT Missing Semester"
@@ -143,6 +156,7 @@
   {
     "id": "probability-statistics",
     "title": "概率与统计",
+    "category": "数学",
     "coverage": "全",
     "sources": [
       "数学/概率与统计"
@@ -156,6 +170,7 @@
   {
     "id": "discrete-mathematics",
     "title": "离散数学",
+    "category": "数学",
     "coverage": "全",
     "sources": [
       "数学/离散数学"
@@ -164,6 +179,7 @@
   {
     "id": "digital-logic",
     "title": "数字逻辑",
+    "category": "计算机",
     "coverage": "全",
     "sources": [
       "计算机/数字逻辑"
@@ -172,6 +188,7 @@
   {
     "id": "dsaa",
     "title": "数据结构与算法分析",
+    "category": "计算机",
     "coverage": "全",
     "sources": [
       "计算机/DSAA"
@@ -180,6 +197,7 @@
   {
     "id": "differential-geometry",
     "title": "微分几何",
+    "category": "数学",
     "coverage": "持续补充",
     "status": "updating",
     "sources": [

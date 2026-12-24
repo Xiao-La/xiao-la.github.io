@@ -1,6 +1,6 @@
 ---
 layout: "course-index"
-title: "科学哲学"
+title: "人工智能的科学哲学基础"
 course_id: "philosophy-science"
 status: "completed"
 permalink: "/courses/philosophy-science/"

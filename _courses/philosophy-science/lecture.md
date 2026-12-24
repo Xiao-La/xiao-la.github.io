@@ -1,7 +1,7 @@
 ---
 title: "Lecture"
 course_id: "philosophy-science"
-course_title: "科学哲学"
+course_title: "人工智能的科学哲学基础"
 section: ""
 status: "completed"
 created_at: "2026-09-11T14:01:00+08:00"
@@ -13,8 +13,8 @@ layout: "course"
 permalink: "/courses/philosophy-science/lecture/"
 course_page: true
 doc_type: "note"
-description: "科学哲学 · Lecture"
-excerpt: "科学哲学 · Lecture"
+description: "人工智能的科学哲学基础 · Lecture"
+excerpt: "人工智能的科学哲学基础 · Lecture"
 ---
 
 {% raw %}

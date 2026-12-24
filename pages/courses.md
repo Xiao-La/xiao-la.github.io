@@ -9,14 +9,15 @@ course_page: true
 <nav class="breadcrumb course-breadcrumb" aria-label="当前位置"><a href="{{ '/study/' | relative_url }}">学习</a> / 课程笔记</nav>
 <h1>课程笔记</h1>
 <p class="course-meta">标有 [AI] 的笔记，主要内容为 AI 生成。</p>
-{% assign course_groups = site.data.courses | group_by: 'status' %}
-{% for group in course_groups %}
-<h2>{% if group.name == 'updating' %}还在更新{% else %}已完成{% endif %}</h2>
+{% assign categories = "数学,计算机,自然科学,人文社科" | split: "," %}
+{% for category in categories %}
+<h2>{{ category }}</h2>
 <div class="course-catalog">
-{% for course in group.items %}
+{% assign category_courses = site.data.courses | where: 'category', category %}
+{% for course in category_courses %}
   <section class="course-card" data-status="{{ course.status }}">
-    <h2><a href="{{ course.url | relative_url }}">{{ course.title | escape }}</a></h2>
-    <p><span class="course-status">{% if course.status == 'updating' %}更新中{% else %}已完成{% endif %}</span> · {{ course.coverage | escape }} · {{ course.count }} 篇笔记{% if course.resources.size > 0 %} · {{ course.resources.size }} 份 PDF{% endif %}</p>
+    <h3><a href="{{ course.url | relative_url }}">{{ course.title | escape }}</a></h3>
+    <p>{% if course.status == 'updating' %}更新中{% else %}{{ course.coverage | escape }}{% endif %} · {{ course.count }} 篇笔记{% if course.resources.size > 0 %} · {{ course.resources.size }} 份 PDF{% endif %}</p>
   </section>
 {% endfor %}
 </div>
