@@ -1,4 +1,5 @@
 import importlib.util
+import json
 from pathlib import Path
 import shutil
 import struct
@@ -149,6 +150,18 @@ class CourseExportTests(unittest.TestCase):
         self.assertIn(pdf, assets.values())
         self.assertNotIn(other, assets.values())
         self.assertEqual(report['pdf_resources'], 1)
+
+    def test_ai_resources_are_marked_and_must_exist(self):
+        self.write('Example/First.md', 'Note.')
+        self.write('Example/Review.pdf', '%PDF-1.4')
+        self.write('Example/Slides.pdf', '%PDF-1.4')
+        e = sync.Exporter(self.vault, [{**self.course, 'ai_resources': ['Review']}])
+        course = json.loads(e.export()[0]['_data/courses.json'])[0]
+        self.assertEqual([(r['title'], r.get('ai', False)) for r in course['resources']],
+                         [('Review', True), ('Slides', False)])
+        self.assertNotIn('ai_resources', course)
+        with self.assertRaisesRegex(ValueError, 'Invalid ai_resources'):
+            sync.Exporter(self.vault, [{**self.course, 'ai_resources': ['Missing']}]).collect()
 
     def write_png(self, name, width=300, height=200):
         """Write an uncompressed gradient PNG, large enough to be converted."""

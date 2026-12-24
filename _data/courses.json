@@ -629,11 +629,13 @@
     "resources": [
       {
         "title": "总复习",
-        "url": "/assets/courses/%E5%85%B6%E4%BB%96%E9%80%9A%E8%AF%86%E8%AF%BE/%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AE%BA/%E6%80%BB%E5%A4%8D%E4%B9%A0.pdf"
+        "url": "/assets/courses/%E5%85%B6%E4%BB%96%E9%80%9A%E8%AF%86%E8%AF%BE/%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AE%BA/%E6%80%BB%E5%A4%8D%E4%B9%A0.pdf",
+        "ai": true
       },
       {
         "title": "考前速记",
-        "url": "/assets/courses/%E5%85%B6%E4%BB%96%E9%80%9A%E8%AF%86%E8%AF%BE/%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AE%BA/%E8%80%83%E5%89%8D%E9%80%9F%E8%AE%B0.pdf"
+        "url": "/assets/courses/%E5%85%B6%E4%BB%96%E9%80%9A%E8%AF%86%E8%AF%BE/%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AE%BA/%E8%80%83%E5%89%8D%E9%80%9F%E8%AE%B0.pdf",
+        "ai": true
       }
     ]
   },

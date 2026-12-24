@@ -315,6 +315,13 @@ class Exporter:
                             c['resources'].append({'title': resource.stem, 'url': self.asset_url(resource),
                                                    'source_path': str(resource.relative_to(self.vault))})
             order_course_notes(c)
+            # PDFs cannot carry the `ai` property, so the configuration names them.
+            ai_resources = set(c.get('ai_resources', []))
+            if ai_resources - {r['title'] for r in c['resources']}:
+                raise ValueError(f"Invalid ai_resources for {c['id']}: {sorted(ai_resources)}")
+            for resource in c['resources']:
+                if resource['title'] in ai_resources:
+                    resource['ai'] = True
         visited = set()
         while set(self.notes) - visited:
             for p in sorted(set(self.notes) - visited):
@@ -602,7 +609,7 @@ class Exporter:
             n.pop('output', None)
         public_courses = []
         for course in self.courses:
-            public = {k: v for k, v in course.items() if k not in {'sources', 'notes', 'resources', 'note_order'}}
+            public = {k: v for k, v in course.items() if k not in {'sources', 'notes', 'resources', 'note_order', 'ai_resources'}}
             public['notes'] = [{k: v for k, v in n.items() if k != 'source_path'} for n in course['notes']]
             public['resources'] = [{k: v for k, v in r.items() if k != 'source_path'} for r in course['resources']]
             public_courses.append(public)

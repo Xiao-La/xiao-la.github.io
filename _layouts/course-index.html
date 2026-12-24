@@ -19,7 +19,7 @@ layout: default
     <h2>复习资料</h2>
     <ul class="course-resource-list">
       {% for resource in course.resources %}
-        <li><a href="{{ resource.url | relative_url }}">{{ resource.title | escape }}（PDF）</a></li>
+        <li><a href="{{ resource.url | relative_url }}">{{ resource.title | escape }}（PDF）</a>{% if resource.ai %} <span class="ai-badge" title="本资料主要由 AI 生成">[AI]</span>{% endif %}</li>
       {% endfor %}
     </ul>
   {% endif %}
