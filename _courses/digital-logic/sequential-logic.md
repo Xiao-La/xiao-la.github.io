@@ -3,7 +3,7 @@ title: "Sequential Logic - 时序逻辑"
 course_id: "digital-logic"
 course_title: "数字逻辑"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-10-20T15:28:58+08:00"
 updated_at: "2026-12-09T16:49:53+08:00"
 reference: false

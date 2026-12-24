@@ -3,7 +3,7 @@ title: "Sorting"
 course_id: "dsaa"
 course_title: "数据结构与算法分析"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-09-29T16:21:34+08:00"
 updated_at: "2026-12-09T16:42:03+08:00"
 reference: false

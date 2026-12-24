@@ -98,6 +98,22 @@
     "status": "completed"
   },
   {
+    "id": "prehistoric-art",
+    "title": "旧石器艺术与符号",
+    "coverage": "仅前 6 周",
+    "sources": [
+      "其他通识课/旧石器艺术与符号"
+    ]
+  },
+  {
+    "id": "philosophy-science",
+    "title": "科学哲学",
+    "coverage": "全",
+    "sources": [
+      "其他通识课/科学哲学"
+    ]
+  },
+  {
     "id": "logic",
     "title": "数理逻辑导论",
     "coverage": "全",
@@ -127,8 +143,7 @@
   {
     "id": "probability-statistics",
     "title": "概率与统计",
-    "coverage": "持续补充",
-    "status": "updating",
+    "coverage": "全",
     "sources": [
       "数学/概率与统计"
     ],
@@ -141,8 +156,7 @@
   {
     "id": "discrete-mathematics",
     "title": "离散数学",
-    "coverage": "持续补充",
-    "status": "updating",
+    "coverage": "全",
     "sources": [
       "数学/离散数学"
     ]
@@ -150,8 +164,7 @@
   {
     "id": "digital-logic",
     "title": "数字逻辑",
-    "coverage": "持续补充",
-    "status": "updating",
+    "coverage": "全",
     "sources": [
       "计算机/数字逻辑"
     ]
@@ -159,28 +172,9 @@
   {
     "id": "dsaa",
     "title": "数据结构与算法分析",
-    "coverage": "持续补充",
-    "status": "updating",
+    "coverage": "全",
     "sources": [
       "计算机/DSAA"
-    ]
-  },
-  {
-    "id": "prehistoric-art",
-    "title": "旧石器艺术与符号",
-    "coverage": "持续补充",
-    "status": "updating",
-    "sources": [
-      "其他通识课/旧石器艺术与符号"
-    ]
-  },
-  {
-    "id": "philosophy-science",
-    "title": "科学哲学",
-    "coverage": "持续补充",
-    "status": "updating",
-    "sources": [
-      "其他通识课/科学哲学"
     ]
   },
   {

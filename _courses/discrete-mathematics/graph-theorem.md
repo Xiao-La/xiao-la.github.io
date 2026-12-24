@@ -3,7 +3,7 @@ title: "Graph Theorem - 图论"
 course_id: "discrete-mathematics"
 course_title: "离散数学"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-11-25T20:35:00+08:00"
 updated_at: "2026-12-21T14:02:42+08:00"
 reference: false

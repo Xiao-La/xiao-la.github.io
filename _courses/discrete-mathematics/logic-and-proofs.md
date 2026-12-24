@@ -3,7 +3,7 @@ title: "Logic and Proofs - 逻辑与证明"
 course_id: "discrete-mathematics"
 course_title: "离散数学"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-09-07T15:27:48+08:00"
 updated_at: "2026-11-13T19:44:49+08:00"
 reference: false

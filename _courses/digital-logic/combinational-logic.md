@@ -3,7 +3,7 @@ title: "Combinational Logic - 组合逻辑"
 course_id: "digital-logic"
 course_title: "数字逻辑"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-09-29T14:11:02+08:00"
 updated_at: "2026-10-14T21:52:12+08:00"
 reference: false

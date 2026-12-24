@@ -3,7 +3,7 @@ title: "Lecture"
 course_id: "philosophy-science"
 course_title: "科学哲学"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-09-11T14:01:00+08:00"
 updated_at: "2026-12-21T16:30:43+08:00"
 reference: false

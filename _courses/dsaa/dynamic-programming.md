@@ -3,7 +3,7 @@ title: "Dynamic Programming"
 course_id: "dsaa"
 course_title: "数据结构与算法分析"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-11-17T16:46:38+08:00"
 updated_at: "2026-11-21T13:27:50+08:00"
 reference: false

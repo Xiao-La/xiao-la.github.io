@@ -3,7 +3,7 @@ title: "Applications of Number Theory - 数论的应用"
 course_id: "discrete-mathematics"
 course_title: "离散数学"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-10-26T22:06:04+08:00"
 updated_at: "2026-12-08T11:55:20+08:00"
 reference: false

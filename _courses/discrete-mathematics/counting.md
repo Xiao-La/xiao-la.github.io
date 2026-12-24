@@ -3,7 +3,7 @@ title: "Counting - 计数"
 course_id: "discrete-mathematics"
 course_title: "离散数学"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-11-09T14:04:06+08:00"
 updated_at: "2026-12-09T20:31:19+08:00"
 reference: false

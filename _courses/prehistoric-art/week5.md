@@ -3,7 +3,7 @@ title: "Week5"
 course_id: "prehistoric-art"
 course_title: "旧石器艺术与符号"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-10-10T10:33:44+08:00"
 updated_at: "2026-10-13T11:23:11+08:00"
 reference: false

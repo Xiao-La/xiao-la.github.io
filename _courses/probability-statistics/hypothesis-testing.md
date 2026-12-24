@@ -3,9 +3,9 @@ title: "Hypothesis Testing - 假设检验"
 course_id: "probability-statistics"
 course_title: "概率与统计"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-12-16T21:09:32+08:00"
-updated_at: "2026-12-22T12:10:52+08:00"
+updated_at: "2026-12-24T11:29:40+08:00"
 reference: false
 order: 7
 layout: "course"
@@ -66,4 +66,112 @@ excerpt: "概率与统计 · Hypothesis Testing - 假设检验"
 <span class="course-math course-math-display" data-tex="\frac{c}{\sigma_X/\sqrt{n}} \approx z_\alpha \quad \Rightarrow \quad c \approx z_\alpha \frac{\sigma_X}{\sqrt{n}}" data-display="true"><code>\frac{c}{\sigma_X/\sqrt{n}} \approx z_\alpha \quad \Rightarrow \quad c \approx z_\alpha \frac{\sigma_X}{\sqrt{n}}</code></span>
 回到 <span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span>，对于任意 <span class="course-math" data-tex="\mu _{X}\leq8" data-display="false"><code>\mu _{X}\leq8</code></span>，上面这个拒绝域也是水平为 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 的检验，这是因为，把 <span class="course-math" data-tex="\overline{X}-8" data-display="false"><code>\overline{X}-8</code></span> 写成 <span class="course-math" data-tex="(\overline{X}-\mu _{X})-(8-\mu _{X})" data-display="false"><code>(\overline{X}-\mu _{X})-(8-\mu _{X})</code></span>：
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;P\left(\frac{\bar{X}-8}{\sigma_X/\sqrt{n}}&gt;z_\alpha\right) &amp;= P\left(\frac{\bar{X}-\mu_X}{\sigma_X/\sqrt{n}}&gt;z_\alpha+\frac{8-\mu_X}{\sigma_X/\sqrt{n}}\right) \\&#10;&amp;\le P\left(\frac{\bar{X}-\mu_X}{\sigma_X/\sqrt{n}}&gt;z_\alpha\right) \approx \alpha&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;P\left(\frac{\bar{X}-8}{\sigma_X/\sqrt{n}}&gt;z_\alpha\right) &amp;= P\left(\frac{\bar{X}-\mu_X}{\sigma_X/\sqrt{n}}&gt;z_\alpha+\frac{8-\mu_X}{\sigma_X/\sqrt{n}}\right) \\&#10;&amp;\le P\left(\frac{\bar{X}-\mu_X}{\sigma_X/\sqrt{n}}&gt;z_\alpha\right) \approx \alpha&#10;\end{aligned}</code></span>
+这里 <span class="course-math" data-tex="\sigma _{X}^{2}" data-display="false"><code>\sigma _{X}^{2}</code></span> 未知，可以用它的无偏相合估计 <span class="course-math" data-tex="S_{X}^{2}" data-display="false"><code>S_{X}^{2}</code></span> 来代替，于是拒绝域为
+<span class="course-math course-math-display" data-tex="RR = \left\{ \mathbf{X} : \frac{\bar{X} - 8}{S_X / \sqrt{n}} &gt; z_\alpha \right\}" data-display="true"><code>RR = \left\{ \mathbf{X} : \frac{\bar{X} - 8}{S_X / \sqrt{n}} &gt; z_\alpha \right\}</code></span>
+用这个拒绝域进行的检验，就是一个 **大样本检验（large sample test）**，称这里的 <span class="course-math" data-tex="\frac{\overline{X}-8}{S_{X} / \sqrt{n}}" data-display="false"><code>\frac{\overline{X}-8}{S_{X} / \sqrt{n}}</code></span> 为检验统计量（test statistic）。因此，对于本题：
+- 如果代入样本数据与 <span class="course-math" data-tex="\alpha=0.05" data-display="false"><code>\alpha=0.05</code></span> 后，落在了拒绝域内，就可以拒绝（reject）原假设，结论写为：在显著性水平 <span class="course-math" data-tex="\alpha=0.05" data-display="false"><code>\alpha=0.05</code></span> 下，总体均值显著大于 8。（**... is significantly greater than** 8 **at significance level <span class="course-math" data-tex="\alpha=0.05" data-display="false"><code>\alpha=0.05</code></span>**）
+- 否则就是不拒绝（fail to reject）原假设，结论写为：在显著性水平 <span class="course-math" data-tex="0.05" data-display="false"><code>0.05</code></span> 下，没有足够证据表明总体均值显著大于 8。（**There is not enough evidence to show that** ... **is significantly greater than** 8 at significance level <span class="course-math" data-tex="\alpha=0.05" data-display="false"><code>\alpha=0.05</code></span>）
+
+一般的，对于 <span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span> 是参数落在某个范围的，可以把它简化成参数**等于**最接近 <span class="course-math" data-tex="H_{1}" data-display="false"><code>H_{1}</code></span> 的那个值，得到的拒绝域也是可用的。
+
+
+### <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 值和统计功效
+{: #section-3 }
+
+
+定义 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 值 (<span class="course-math" data-tex="p" data-display="false"><code>p</code></span>–value) = <span class="course-math" data-tex="P" data-display="false"><code>P</code></span>(观测到的数据，或更极端的数据 &#124; <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span> 为真)，也就是“<span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span> 为真时，出现**至少这么反常**的结果有多难”。
+<span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 越小，反对 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span> 的证据越强（stronger evidence against <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span>）。
+一般的，可以这样定拒绝域：给定显著性水平 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>，若 **<span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 值 <span class="course-math" data-tex="&lt;\alpha" data-display="false"><code>&lt;\alpha</code></span>，拒绝 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span>**；否则，不拒绝 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span>。
+
+上面一直关心的是第 I 类错误率 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>。考虑 <span class="course-math" data-tex="H_{1}" data-display="false"><code>H_{1}</code></span> 为真的情况，可以定义 **统计功效**（statistical power，简称 power），即 <span class="course-math" data-tex="H_{1}" data-display="false"><code>H_{1}</code></span> 为真时正确地拒绝了 <span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span> 的概率：
+<span class="course-math course-math-display" data-tex="\text{power}=P(X\in RR\mid H_1\text{为真})=1-\beta" data-display="true"><code>\text{power}=P(X\in RR\mid H_1\text{为真})=1-\beta</code></span>
+这里 <span class="course-math" data-tex="\beta" data-display="false"><code>\beta</code></span> 就是第 II 类错误率。
+影响功效的三个主要因素：
+- **显著性水平 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>**（significance level）：<span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 越大，<span class="course-math" data-tex="\beta" data-display="false"><code>\beta</code></span> 越小，功效越高。
+- **效应量**（effect size）：参数真值与 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span> 中的值相差多少。差得越大，越容易发现，功效越高。
+- **样本量**（sample size）：样本越小，越容易受抽样误差（sampling error）影响，越难发现效应。
+
+### 一般流程
+{: #section-4 }
+
+
+显著性检验的通用流程：
+1. **写假设**（formulate the hypotheses）。根据实际问题写出 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span> 和 <span class="course-math" data-tex="H_1" data-display="false"><code>H_1</code></span>。
+2. **选检验统计量 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>**（choose a test statistic），并求出它在 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span> 下的分布。
+
+从第 3 步开始，有两种等价的方法：
+- 拒绝域（rejection region）
+	- **第 3 步**：由 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 在 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span> 下的分布和 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span>，确定拒绝域。
+	- **第 4 步**：代入样本算出 <span class="course-math" data-tex="t_{\text{obs}}" data-display="false"><code>t_{\text{obs}}</code></span>，看它是否落入拒绝域，决定是否拒绝 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span>。
+- <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 值（p value）
+	- **第 3 步**：代入样本算出 <span class="course-math" data-tex="t_{\text{obs}}" data-display="false"><code>t_{\text{obs}}</code></span>。
+	- **第 4 步**：求出 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 值，和 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 比较，决定是否拒绝 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span>。
+
+选检验统计量的方法：对于参数 <span class="course-math" data-tex="\theta _{l}" data-display="false"><code>\theta _{l}</code></span> 的检验，设 <span class="course-math" data-tex="H_{0}: \theta _{l}=\theta _{l 0}" data-display="false"><code>H_{0}: \theta _{l}=\theta _{l 0}</code></span>，那么令
+<span class="course-math course-math-display" data-tex="T = \frac{\hat{\theta}_l - \theta_{l0}}{\sigma(\hat{\theta}_l)}" data-display="true"><code>T = \frac{\hat{\theta}_l - \theta_{l0}}{\sigma(\hat{\theta}_l)}</code></span>
+这里 <span class="course-math" data-tex="\theta _{l0}" data-display="false"><code>\theta _{l0}</code></span> 就是 <span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span> 中假设的 <span class="course-math" data-tex="\theta _{l}" data-display="false"><code>\theta _{l}</code></span> 的值，<span class="course-math" data-tex="\hat{\theta}_{l}" data-display="false"><code>\hat{\theta}_{l}</code></span> 是 <span class="course-math" data-tex="\theta _{l}" data-display="false"><code>\theta _{l}</code></span> 的无偏估计量，分母为标准误差，若 <span class="course-math" data-tex="\hat{\theta}_{l}" data-display="false"><code>\hat{\theta}_{l}</code></span> 的方差已知就直接用这个 <span class="course-math" data-tex="\sigma(\hat{\theta}_{l})" data-display="false"><code>\sigma(\hat{\theta}_{l})</code></span>，如果未知就用它的相合估计 <span class="course-math" data-tex="\hat{\sigma}(\hat{\theta}_{l})" data-display="false"><code>\hat{\sigma}(\hat{\theta}_{l})</code></span> 代替。
+如果 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 可以求出精确分布（exact distribution）就用精确的，不能求出的话就用中心极限定理得到近似分布（approximate distribution），通常在 <span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span> 下近似为 <span class="course-math" data-tex="N(0,1)" data-display="false"><code>N(0,1)</code></span>。
+
+<span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span> 的形式都是 <span class="course-math" data-tex="\theta _{l}=\theta _{l 0}" data-display="false"><code>\theta _{l}=\theta _{l 0}</code></span>。而依据 <span class="course-math" data-tex="H_{1}" data-display="false"><code>H_{1}</code></span> 不同，分为以下三类情况：
+
+| <span class="course-math" data-tex="H_1" data-display="false"><code>H_1</code></span>                  | 名称                    | 拒绝域                                  | <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 值的定义                                                                  | <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 值的计算式                                     |
+| ---------------------- | --------------------- | ------------------------------------ | ------------------------------------------------------------------------- | --------------------------------------------- |
+| <span class="course-math" data-tex="\theta &lt; \theta_0" data-display="false"><code>\theta &lt; \theta_0</code></span>    | one-sided, left-tail  | <span class="course-math" data-tex="\{T &lt; -z_\alpha\}" data-display="false"><code>\{T &lt; -z_\alpha\}</code></span>                  | <span class="course-math" data-tex="P(T &lt; t_{\mathrm{obs}} \mid H_0 \text{ 为真})" data-display="false"><code>P(T &lt; t_{\mathrm{obs}} \mid H_0 \text{ 为真})</code></span>                             | <span class="course-math" data-tex="\Phi(t_{\mathrm{obs}})" data-display="false"><code>\Phi(t_{\mathrm{obs}})</code></span>                      |
+| <span class="course-math" data-tex="\theta &gt; \theta_0" data-display="false"><code>\theta &gt; \theta_0</code></span>    | one-sided, right-tail | <span class="course-math" data-tex="\{T &gt; z_\alpha\}" data-display="false"><code>\{T &gt; z_\alpha\}</code></span>                   | <span class="course-math" data-tex="P(T &gt; t_{\mathrm{obs}} \mid H_0 \text{ 为真})" data-display="false"><code>P(T &gt; t_{\mathrm{obs}} \mid H_0 \text{ 为真})</code></span>                             | <span class="course-math" data-tex="1 - \Phi(t_{\mathrm{obs}})" data-display="false"><code>1 - \Phi(t_{\mathrm{obs}})</code></span>                  |
+| <span class="course-math" data-tex="\theta \neq \theta_0" data-display="false"><code>\theta \neq \theta_0</code></span> | two-sided             | <span class="course-math" data-tex="\{\lvert T \rvert &gt; z_{\alpha/2}\}" data-display="false"><code>\{\lvert T \rvert &gt; z_{\alpha/2}\}</code></span> | <span class="course-math" data-tex="P(\lvert T \rvert &gt; \lvert t_{\mathrm{obs}} \rvert \mid H_0 \text{ 为真})" data-display="false"><code>P(\lvert T \rvert &gt; \lvert t_{\mathrm{obs}} \rvert \mid H_0 \text{ 为真})</code></span> | <span class="course-math" data-tex="2[1 - \Phi(\lvert t_{\mathrm{obs}} \rvert)]" data-display="false"><code>2[1 - \Phi(\lvert t_{\mathrm{obs}} \rvert)]</code></span> |
+
+ 也就是说，<span class="course-math" data-tex="H_{1}" data-display="false"><code>H_{1}</code></span> 指向哪边，就看哪边的尾巴。
+
+一些例题中的标准误差：
+- 一个均值：标准误差是 <span class="course-math" data-tex="S/\sqrt{n}" data-display="false"><code>S/\sqrt{n}</code></span>。
+- 两个均值之差：标准误差是 <span class="course-math" data-tex="\sqrt{S_X^2/n+S_Y^2/m}" data-display="false"><code>\sqrt{S_X^2/n+S_Y^2/m}</code></span>，方差相加。
+- 两个比例之差：标准误差是 <span class="course-math" data-tex="\sqrt{{\hat{p}}_1(1-{\hat{p}}_1)/n_1+{\hat{p}}_2(1-{\hat{p}}_2)/n_2}" data-display="false"><code>\sqrt{{\hat{p}}_1(1-{\hat{p}}_1)/n_1+{\hat{p}}_2(1-{\hat{p}}_2)/n_2}</code></span>。
+
+
+### 反解出需要的样本量
+{: #section-5 }
+
+
+考虑这样一个问题：厂家 A 承诺次品率（defective proportion）低于 2%。质检员想随机抽 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个零件，在 5% 的显著性水平下做检验。假设真实的次品率其实是 2.5%，要让检验的功效（power）至少达到 0.90，样本量 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 需要多大？
+
+设 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 表示抽到的零件是否为次品，那么 <span class="course-math" data-tex="X\sim \mathrm{Bernoulli}(p)" data-display="false"><code>X\sim \mathrm{Bernoulli}(p)</code></span>，且 <span class="course-math" data-tex="\hat{p}=\overline{X}" data-display="false"><code>\hat{p}=\overline{X}</code></span> 是 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 的相合估计。这里的假设检验问题为：
+<span class="course-math course-math-display" data-tex="H_{0}:p=0.02\leftrightarrow H_{1}:p&gt;0.02" data-display="true"><code>H_{0}:p=0.02\leftrightarrow H_{1}:p&gt;0.02</code></span>
+首先算出 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 在 <span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span> 下（<span class="course-math" data-tex="p=0.02" data-display="false"><code>p=0.02</code></span>）的分布：
+<span class="course-math course-math-display" data-tex="T= \frac{\hat{p}-0.02}{\sqrt{0.02\times0.98 / n}} \overset{\mathrm{approx.}}{\sim} N(0,1)" data-display="true"><code>T= \frac{\hat{p}-0.02}{\sqrt{0.02\times0.98 / n}} \overset{\mathrm{approx.}}{\sim} N(0,1)</code></span>
+这是一个右边检验，拒绝域为 <span class="course-math" data-tex="T&gt;z_{\alpha}=1.645" data-display="false"><code>T&gt;z_{\alpha}=1.645</code></span>。
+
+第二步是写出功效，注意功效是 <span class="course-math" data-tex="H_{1}" data-display="false"><code>H_{1}</code></span> 为真时拒绝 <span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span> 的概率：
+<span class="course-math course-math-display" data-tex="\mathrm{power} =P(T&gt;1.645 \mid p=0.025)" data-display="true"><code>\mathrm{power} =P(T&gt;1.645 \mid p=0.025)</code></span>
+这里由于 <span class="course-math" data-tex="H_{1}" data-display="false"><code>H_{1}</code></span> 为真（<span class="course-math" data-tex="p=0.025" data-display="false"><code>p=0.025</code></span>），<span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 不再近似服从于 <span class="course-math" data-tex="N(0,1)" data-display="false"><code>N(0,1)</code></span>！考虑 <span class="course-math" data-tex="\hat{p}" data-display="false"><code>\hat{p}</code></span> 的分布，由 CLT，这个均值会趋向于正态分布：
+<span class="course-math course-math-display" data-tex="\hat{p} \overset{\text{approx.}}{\sim} N\left( p, \frac{p(1-p)}{n} \right)" data-display="true"><code>\hat{p} \overset{\text{approx.}}{\sim} N\left( p, \frac{p(1-p)}{n} \right)</code></span>
+这里 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 本身的公式还是不变的，因为只能通过 <span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span> 来算 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>，只是说 <span class="course-math" data-tex="H_{1}" data-display="false"><code>H_{1}</code></span> 下，<span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 的分布变了。由于正态分布的线性变换仍然是正态分布，我们容易算出 <span class="course-math" data-tex="H_{1}" data-display="false"><code>H_{1}</code></span> 下，新的正态分布的均值和方差：
+<span class="course-math course-math-display" data-tex="\mu _{T}= \frac{E(\hat{p})-0.02}{\sqrt{0.02\times0.98 / n}}= \frac{0.025-0.02}{\sqrt{0.02\times0.98 / n}}" data-display="true"><code>\mu _{T}= \frac{E(\hat{p})-0.02}{\sqrt{0.02\times0.98 / n}}= \frac{0.025-0.02}{\sqrt{0.02\times0.98 / n}}</code></span>
+<span class="course-math course-math-display" data-tex="\sigma _{T}^{2} = \frac{\mathrm{Var}(\hat{p})}{0.02\times0.98 / n} = \frac{0.025 \times0.975}{0.02 \times 0.98}" data-display="true"><code>\sigma _{T}^{2} = \frac{\mathrm{Var}(\hat{p})}{0.02\times0.98 / n} = \frac{0.025 \times0.975}{0.02 \times 0.98}</code></span>
+于是在 <span class="course-math" data-tex="H_{1}" data-display="false"><code>H_{1}</code></span> 下，<span class="course-math" data-tex="T\overset{\text{approx}.}{\sim}N(\mu _{T},\sigma _{T}^{2})" data-display="false"><code>T\overset{\text{approx}.}{\sim}N(\mu _{T},\sigma _{T}^{2})</code></span>。于是功效变为了
+<span class="course-math course-math-display" data-tex="P(T&gt;1.645) \approx 1- \Phi \left(  \frac{1.645-\mu _{T}}{\sigma _{T}} \right) \geq 0.9" data-display="true"><code>P(T&gt;1.645) \approx 1- \Phi \left(  \frac{1.645-\mu _{T}}{\sigma _{T}} \right) \geq 0.9</code></span>
+这个不等式只有 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 这一个未知数，最后就能解出 <span class="course-math" data-tex="n\geq7412" data-display="false"><code>n\geq7412</code></span>。
+
+因此，求样本量一共有五步：写 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 和拒绝域，写出 power，求**真值下** <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 的分布，重新标准化，解不等式并向上取整。
+
+注意到，效应量（真值与 <span class="course-math" data-tex="H_{0}" data-display="false"><code>H_{0}</code></span> 的差距）越小，要达到相同的功效，需要的样本越多。
+
+
+### 与置信区间的关系
+{: #section-6 }
+
+
+置信区间（confidence interval, CI）和显著性检验很像，因为它们都依赖参数估计量的分布。对双边问题 <span class="course-math" data-tex="H_0:\theta=\theta_0\leftrightarrow H_1:\theta\ne\theta_0" data-display="false"><code>H_0:\theta=\theta_0\leftrightarrow H_1:\theta\ne\theta_0</code></span>，除了拒绝域和 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 值，还有第三种办法：看 <span class="course-math" data-tex="\theta" data-display="false"><code>\theta</code></span> 的 <span class="course-math" data-tex="100(1-\alpha)\%" data-display="false"><code>100(1-\alpha)\%</code></span> 置信区间。
+- 区间**包含**（contains）<span class="course-math" data-tex="\theta_0" data-display="false"><code>\theta_0</code></span>：水平为 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 的检验几乎总是不拒绝 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span>。
+- 区间**不包含** <span class="course-math" data-tex="\theta_0" data-display="false"><code>\theta_0</code></span>：水平为 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 的检验几乎总是拒绝 <span class="course-math" data-tex="H_0" data-display="false"><code>H_0</code></span>。
+
+这是因为，不拒绝的条件：<span class="course-math" data-tex="\lvert T \rvert=\left\lvert \frac{\hat{\theta}-\theta_0}{\hat{\sigma}(\hat{\theta})} \right\rvert&lt;z_{\alpha/2}" data-display="false"><code>\lvert T \rvert=\left\lvert \frac{\hat{\theta}-\theta_0}{\hat{\sigma}(\hat{\theta})} \right\rvert&lt;z_{\alpha/2}</code></span>。把 <span class="course-math" data-tex="\theta_0" data-display="false"><code>\theta_0</code></span> 移到中间，就是 <span class="course-math" data-tex="\hat{\theta}-z_{\alpha/2}\hat{\sigma}(\hat{\theta})&lt;\theta_0&lt;\hat{\theta}+z_{\alpha/2}\hat{\sigma}(\hat{\theta})" data-display="false"><code>\hat{\theta}-z_{\alpha/2}\hat{\sigma}(\hat{\theta})&lt;\theta_0&lt;\hat{\theta}+z_{\alpha/2}\hat{\sigma}(\hat{\theta})</code></span>，正好是对应的大样本置信区间。
+
+
+
+### 局限性
+{: #section-7 }
+
+
+1. 总会有错误率（第一类 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 和第二类 <span class="course-math" data-tex="\beta" data-display="false"><code>\beta</code></span>）
+2. 统计显著（statistical significance）和实际显著（practical significance）是不同的。样本量足够大的时候，很微小的差异也可以被检测出来，但这个差异是否有实际意义还要由相关领域的专家来判断。
 {% endraw %}

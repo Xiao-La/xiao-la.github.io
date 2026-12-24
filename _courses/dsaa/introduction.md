@@ -3,7 +3,7 @@ title: "Introduction"
 course_id: "dsaa"
 course_title: "数据结构与算法分析"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-09-08T16:23:16+08:00"
 updated_at: "2026-12-09T17:12:05+08:00"
 reference: false

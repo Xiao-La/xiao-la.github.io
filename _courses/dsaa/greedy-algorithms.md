@@ -3,7 +3,7 @@ title: "Greedy Algorithms"
 course_id: "dsaa"
 course_title: "数据结构与算法分析"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-11-24T16:37:06+08:00"
 updated_at: "2026-11-26T17:46:44+08:00"
 reference: false

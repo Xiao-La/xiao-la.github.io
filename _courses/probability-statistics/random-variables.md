@@ -3,7 +3,7 @@ title: "Random Variables - 随机变量"
 course_id: "probability-statistics"
 course_title: "概率与统计"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-04-30T19:28:27+08:00"
 updated_at: "2026-10-13T14:04:27+08:00"
 reference: false

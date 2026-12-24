@@ -3,7 +3,7 @@ title: "Probability Basic - 概率基础"
 course_id: "probability-statistics"
 course_title: "概率与统计"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-09-09T16:58:35+08:00"
 updated_at: "2026-12-09T17:13:02+08:00"
 reference: false

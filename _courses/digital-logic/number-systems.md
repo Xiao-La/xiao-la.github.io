@@ -3,7 +3,7 @@ title: "Number Systems - 数字系统"
 course_id: "digital-logic"
 course_title: "数字逻辑"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-09-08T13:58:29+08:00"
 updated_at: "2026-12-09T17:12:05+08:00"
 reference: false

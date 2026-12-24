@@ -3,7 +3,7 @@ title: "Boolean Algebra - 布尔代数"
 course_id: "digital-logic"
 course_title: "数字逻辑"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-09-15T14:47:35+08:00"
 updated_at: "2026-12-09T16:46:54+08:00"
 reference: false

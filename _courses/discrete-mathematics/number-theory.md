@@ -3,7 +3,7 @@ title: "Number Theory - 数论"
 course_id: "discrete-mathematics"
 course_title: "离散数学"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-10-12T15:33:52+08:00"
 updated_at: "2026-12-09T17:09:28+08:00"
 reference: false

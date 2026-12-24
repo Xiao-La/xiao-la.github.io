@@ -3,7 +3,7 @@ title: "Algorithm - 算法"
 course_id: "discrete-mathematics"
 course_title: "离散数学"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-09-30T19:28:05+08:00"
 updated_at: "2026-12-21T16:31:20+08:00"
 reference: false

@@ -3,7 +3,7 @@ title: "Joint Probability - 联合概率"
 course_id: "probability-statistics"
 course_title: "概率与统计"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-10-10T16:52:41+08:00"
 updated_at: "2026-12-09T17:13:02+08:00"
 reference: false

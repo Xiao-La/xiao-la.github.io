@@ -3,7 +3,7 @@ title: "Monte Carlo Methods - 蒙特卡洛方法"
 course_id: "probability-statistics"
 course_title: "概率与统计"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-11-11T16:20:45+08:00"
 updated_at: "2026-11-21T13:27:50+08:00"
 reference: false

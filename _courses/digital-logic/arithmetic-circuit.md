@@ -3,7 +3,7 @@ title: "Arithmetic Circuit - 算术电路"
 course_id: "digital-logic"
 course_title: "数字逻辑"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-12-08T14:16:45+08:00"
 updated_at: "2026-12-16T17:56:28+08:00"
 reference: false

@@ -3,7 +3,7 @@ title: "Recurrence - 递归"
 course_id: "discrete-mathematics"
 course_title: "离散数学"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-11-11T20:08:35+08:00"
 updated_at: "2026-12-09T17:46:17+08:00"
 reference: false

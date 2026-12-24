@@ -3,7 +3,7 @@ title: "Algebraic Structures - 代数结构"
 course_id: "discrete-mathematics"
 course_title: "离散数学"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-10-14T21:43:17+08:00"
 updated_at: "2026-12-21T16:30:43+08:00"
 reference: false

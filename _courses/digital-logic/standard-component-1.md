@@ -3,7 +3,7 @@ title: "Standard Component 1 - 标准组件（组合电路）"
 course_id: "digital-logic"
 course_title: "数字逻辑"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-10-13T15:24:29+08:00"
 updated_at: "2026-11-13T20:14:57+08:00"
 reference: false

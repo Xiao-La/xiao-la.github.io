@@ -3,9 +3,9 @@ title: "Statistics Basic - 统计基础"
 course_id: "probability-statistics"
 course_title: "概率与统计"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-11-20T18:00:00+08:00"
-updated_at: "2026-12-16T17:56:28+08:00"
+updated_at: "2026-12-24T10:39:13+08:00"
 reference: false
 order: 6
 layout: "course"

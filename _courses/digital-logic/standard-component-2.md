@@ -3,7 +3,7 @@ title: "Standard Component 2 - 标准组件（时序电路）"
 course_id: "digital-logic"
 course_title: "数字逻辑"
 section: ""
-status: "updating"
+status: "completed"
 created_at: "2026-11-17T14:28:13+08:00"
 updated_at: "2026-12-09T16:45:19+08:00"
 reference: false
