@@ -71,7 +71,7 @@ class CourseExportTests(unittest.TestCase):
         e = self.exporter()
         e.collect()
         result = e.convert(p)
-        self.assertIn('> [!note]- Proof', result)
+        self.assertIn('> **Proof**', result)
         self.assertIn('a&amp;=b', result)
         self.assertIn('c&amp;&gt;d', result)
         self.assertNotIn('&#10;&gt; ', result)
@@ -284,6 +284,18 @@ class CourseExportTests(unittest.TestCase):
         self.write('README.md', '已经完成的课程：\n- 【全】Example\n还在更新的课程：\n- New Course')
         with self.assertRaisesRegex(ValueError, 'updating-course list changed'):
             self.exporter().collect()
+
+    def test_callouts_become_quotes_with_bold_titles(self):
+        p = self.write('Example/First.md', '> [!quote] Einstein\n> Text $x$.\n\n> [!important]- **Key** idea\n> - Item\n\n'
+                       '> [!note]\n> Body\n\n> Plain [link](https://example.com)\n\n```md\n> [!tip] Code\n```')
+        e = self.exporter()
+        e.collect()
+        result = e.convert(p)
+        self.assertIn('> **Einstein**\n> Text ', result)
+        self.assertIn('> **Key idea**\n> - Item', result)
+        self.assertIn('> **Note**\n> Body', result)
+        self.assertIn('> Plain [link](https://example.com)', result)
+        self.assertIn('```md\n> [!tip] Code\n```', result)
 
     def test_headings_after_lists_and_quotes_get_block_boundaries(self):
         p = self.write('Example/First.md', '> Quote\n### First\n\n- Item\n#### Second\n\n```python\n# Code comment\n```')

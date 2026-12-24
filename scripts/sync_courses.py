@@ -41,6 +41,7 @@ MATH = re.compile(r"(?<!\\)\$\$([\s\S]*?)(?<!\\)\$\$|(?<![\\$])\$(?!\$)([^\n$]*?
 WIKI = re.compile(r"(!?)\[\[([^\n]+?)\]\]")
 HEADING = re.compile(r'^#{1,6}[ \t]+.+$', re.M)
 PROPERTIES = re.compile(r'\A---[ \t]*\n((?:[\w-]+:.*\n|[ \t]+.*\n)+)---[ \t]*(?:\n|\Z)')
+CALLOUT = re.compile(r'^([ \t]*(?:>[ \t]*)+)\[!([\w-]+)(?:\|[^\]\n]*)?\][+-]?[ \t]*(.*?)[ \t]*$', re.M)
 LIST_ITEM = re.compile(r'^[ \t]*(?:[-*+]|\d+[.)])[ \t]+')
 PSEUDOCODE_PLUGIN = Path('.obsidian/plugins/pseudocode-suite')
 PSEUDOCODE_BUNDLE = 'assets/vendor/pseudocode-suite/pseudocode-suite.js'
@@ -514,6 +515,9 @@ class Exporter:
             return protect(f'<span class="{cls}" data-tex="{attr}" data-display="{str(display).lower()}"><code>{fallback}</code></span>')
 
         text = MATH.sub(math, text)
+        # An Obsidian callout becomes a plain quote headed by its bold title,
+        # or by its type when it has none, as Obsidian shows it.
+        text = CALLOUT.sub(lambda m: f"{m[1]}**{m[3].replace('**', '') or m[2].capitalize()}**", text)
         text = WIKI.sub(lambda m: self.wiki(source, m), text)
         text = re.sub(r'==([^\n]+?)==', lambda m: '<mark>' + m[1] + '</mark>', text)
         text = re.sub(r'%%[\s\S]*?%%', '', text)

@@ -47,7 +47,7 @@ excerpt: "人工智能的科学哲学基础 · Lecture"
 - **认知确定性**：思考与推理的可靠，靠逻辑和数学
 - **物理确定性**：对自然和宇宙规律的把握
 
-> [!quote] 爱因斯坦
+> **爱因斯坦**
 > 数学一旦用来描述现实，就不再绝对确定；数学绝对确定的时候，说的就不是现实。
 
 **第一节课的 6 个“直觉命题”如何被后面逐个动摇**：
@@ -473,7 +473,7 @@ excerpt: "人工智能的科学哲学基础 · Lecture"
 - **虫口模型（Logistic 映射）**：极简公式随繁殖率提高，依次经历灭绝 → 稳定 → 2/4 周期跳动 → **完全混沌**。**湍流**：水流过快后因密度差、速度差（KH）、温度差（RB）失稳进入混沌。
 - **分形（芒德勃罗）**：放大局部仍与整体相似（**自相似**），如雪花、海岸线、肺泡。英国海岸线没有固定长度，尺子越短量得越长；分形**维数可以是小数**（<span class="course-math" data-tex="D = \log N / \log M" data-display="false"><code>D = \log N / \log M</code></span>，科赫曲线 <span class="course-math" data-tex="\approx \mathbf{1.26}" data-display="false"><code>\approx \mathbf{1.26}</code></span>，英国西海岸 <span class="course-math" data-tex="\approx \mathbf{1.25}" data-display="false"><code>\approx \mathbf{1.25}</code></span>，肺泡 <span class="course-math" data-tex="\mathbf{2.17}" data-display="false"><code>\mathbf{2.17}</code></span>）。
 
-> [!important] 核心金句
+> **核心金句**
 > **时间上的混沌，对应空间上的分形。**（混沌有确定规律，**不等于随机**。）
 
 ---
