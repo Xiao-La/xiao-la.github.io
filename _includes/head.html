@@ -12,11 +12,25 @@
     <meta name="keywords" content="{{ page.keywords | join: ',' | escape }}">
   {% endif %}
   <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  {% for alternate in page.alternates %}
+    <link rel="alternate" hreflang="{{ alternate.lang }}" href="{{ alternate.url | absolute_url }}">
+  {% endfor %}
+  {% if page.share_image %}
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ page_title | escape }}">
+    <meta property="og:description" content="{{ page_description | strip_html | normalize_whitespace | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="{{ page.share_image | absolute_url }}">
+    <meta name="twitter:card" content="summary_large_image">
+  {% endif %}
   {% feed_meta %}
 
   <link rel="stylesheet" href="{{ '/css/default.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/css/small.css' | relative_url }}" media="(max-width: 720px)">
   <link rel="stylesheet" href="{{ '/css/syntax.css' | relative_url }}">
+  {% if page.stylesheet %}
+    <link rel="stylesheet" href="{{ page.stylesheet | relative_url }}">
+  {% endif %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon">
   {% if page.learning_page or page.learning_area %}
     <link rel="stylesheet" href="{{ '/css/learning.css' | relative_url }}">

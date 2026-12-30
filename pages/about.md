@@ -24,4 +24,6 @@ permalink: /about/
 
 - 一些学术、技术问题的讨论
 
+我做了一个读外语原著的软件 [Luthier]({{ '/luthier/' | relative_url }})，支持 Mac、iPad 和 iPhone。
+
 你可以在[这里]({{ '/footprint/' | relative_url }})看到我曾旅游过的中国的城市。

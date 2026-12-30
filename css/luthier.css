@@ -1,0 +1,16 @@
+/* The Luthier pages */
+.luthier-head { display: flex; align-items: center; gap: 1em; margin: .25em 0 1.25em; padding-bottom: 1em; border-bottom: 1px solid #ddd; }
+.luthier-head h1 { margin: 0; padding: 0; border: 0; }
+.luthier-head p { margin: .15em 0 0; color: #555; line-height: 1.5; }
+.main article .luthier-head img { flex: none; width: 72px; height: 72px; margin: 0; padding: 0; border: 0; border-radius: 16px; background: none; box-shadow: none; }
+.luthier-get { margin: 1.25em 0 1.75em; }
+.luthier-get a.luthier-button { display: inline-block; padding: .4em 1.1em; background: #204a87; color: #fff; }
+.luthier-get a.luthier-button:hover { background: #183968; text-decoration: none; }
+.luthier-get small { display: block; margin-top: .6em; color: #555; }
+.main article figure { margin: 1.5em 0; }
+.main article figure img { display: block; width: 100%; height: auto; margin: 0; }
+.main article figcaption { margin-top: .5em; color: #555; font-size: .85em; line-height: 1.5; }
+.luthier-phones { display: grid; grid-template-columns: repeat(2, minmax(0, 270px)); justify-content: center; gap: 20px; }
+.luthier-phones figcaption { grid-column: 1 / -1; }
+.main article .luthier-phones figcaption { margin-top: 0; }
+@media (max-width: 720px) { .luthier-phones { gap: 10px; } }
