@@ -59,7 +59,7 @@ alternates:
 
 **Mac**：[下载](https://github.com/Xiao-La/Luthier/releases/latest) `.dmg` 文件，打开后把 Luthier 拖进“应用程序”。因为软件没有经过苹果公证，第一次打开时 macOS 会拦下来，关掉提示后，到“系统设置”里的“隐私与安全性”最下面点一下“仍要打开”，以后就能正常使用了。
 
-**iPhone 和 iPad**：软件没有上架 App Store，需要用自己的 Apple ID 签名安装，具体步骤写在 [README](https://github.com/Xiao-La/Luthier#iphone-and-ipad) 里。
+**iPhone 和 iPad**：软件没有上架 App Store，需要用自己的 Apple ID 签名安装，具体步骤写在 [中文说明](https://github.com/Xiao-La/Luthier/blob/main/README.zh.md#iphone-和-ipad) 里。
 
 ---
 
