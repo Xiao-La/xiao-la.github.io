@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2025-12-10T17:22:32+08:00"
-updated_at: "2026-12-09T17:12:05+08:00"
+updated_at: "2027-01-01T16:42:27+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -26,9 +26,10 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 
 矩阵的线性运算（加减，数乘）和向量是一样的，直接对对应的分量（Entry）运算。
 
-单位矩阵/恒等矩阵（Identity Matrix）：记作 <span class="course-math" data-tex="I_{n}" data-display="false"><code>I_{n}</code></span> ，其中 <span class="course-math" data-tex="a_{i,i}=1" data-display="false"><code>a_{i,i}=1</code></span>，其他为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 的方矩阵。
+单位矩阵/恒等矩阵（Identity Matrix）：记作 <span class="course-math" data-tex="I_{n}" data-display="false"><code>I_{n}</code></span>，其中 <span class="course-math" data-tex="a_{i,i}=1" data-display="false"><code>a_{i,i}=1</code></span>，其他为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 的方矩阵。
 
-## 矩阵乘法 (Matrix Multiplication)
+
+## 矩阵乘法（Matrix Multiplication）
 {: #section-2 }
 
 
@@ -37,9 +38,9 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 有几种视角来解释矩阵乘法：
 1. 新矩阵中，第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 行第 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 列的数由 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 行与 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 的第 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 列做向量点乘得到。
 2. 新矩阵的列由 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的列组合而来。
-   >  <span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;a&amp;b \\&#10;c&amp;d \\&#10;e&amp;f&#10;\end{bmatrix}&#10;\begin{bmatrix}&#10;x&amp;y \\&#10;z&amp;l&#10;\end{bmatrix}&#10;\text{的第1列为：}x\begin{bmatrix}&#10;a \\&#10;c \\&#10;e&#10;\end{bmatrix}&#10;+z \begin{bmatrix}&#10;b \\&#10;d \\&#10;f&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;a&amp;b \\&#10;c&amp;d \\&#10;e&amp;f&#10;\end{bmatrix}&#10;\begin{bmatrix}&#10;x&amp;y \\&#10;z&amp;l&#10;\end{bmatrix}&#10;\text{的第1列为：}x\begin{bmatrix}&#10;a \\&#10;c \\&#10;e&#10;\end{bmatrix}&#10;+z \begin{bmatrix}&#10;b \\&#10;d \\&#10;f&#10;\end{bmatrix}</code></span>
+   >  <span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;a&amp;b \\&#10;c&amp;d \\&#10;e&amp;f&#10;\end{bmatrix}&#10;\begin{bmatrix}&#10;x&amp;y \\&#10;z&amp;l&#10;\end{bmatrix}&#10;\text{的第 1 列为：}x\begin{bmatrix}&#10;a \\&#10;c \\&#10;e&#10;\end{bmatrix}&#10;+z \begin{bmatrix}&#10;b \\&#10;d \\&#10;f&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;a&amp;b \\&#10;c&amp;d \\&#10;e&amp;f&#10;\end{bmatrix}&#10;\begin{bmatrix}&#10;x&amp;y \\&#10;z&amp;l&#10;\end{bmatrix}&#10;\text{的第 1 列为：}x\begin{bmatrix}&#10;a \\&#10;c \\&#10;e&#10;\end{bmatrix}&#10;+z \begin{bmatrix}&#10;b \\&#10;d \\&#10;f&#10;\end{bmatrix}</code></span>
 3. 新矩阵的行由 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 的行组合而来。
-4. 新矩阵由 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的列（<span class="course-math" data-tex="n\times 1" data-display="false"><code>n\times 1</code></span>）和 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 的行（<span class="course-math" data-tex="1 \times p" data-display="false"><code>1 \times p</code></span> ）相乘（得到 <span class="course-math" data-tex="n\times p" data-display="false"><code>n\times p</code></span> 矩阵）再相加而来。
+4. 新矩阵由 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的列（<span class="course-math" data-tex="n\times 1" data-display="false"><code>n\times 1</code></span>）和 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 的行（<span class="course-math" data-tex="1 \times p" data-display="false"><code>1 \times p</code></span>）相乘（得到 <span class="course-math" data-tex="n\times p" data-display="false"><code>n\times p</code></span> 矩阵）再相加而来。
 
 矩阵乘法满足：
 1. 结合律（Associative Law）：<span class="course-math" data-tex="(AB)C=A(BC)" data-display="false"><code>(AB)C=A(BC)</code></span>。
@@ -47,7 +48,7 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 
 但不满足交换律（Commutative Law）：<span class="course-math" data-tex="AB" data-display="false"><code>AB</code></span> 与 <span class="course-math" data-tex="BA" data-display="false"><code>BA</code></span> 不一定相等。
 
-方矩阵的幂： <span class="course-math" data-tex="A^0=I_{n}, A^k=A^{k-1}A" data-display="false"><code>A^0=I_{n}, A^k=A^{k-1}A</code></span>。
+方矩阵的幂：<span class="course-math" data-tex="A^0=I_{n}, A^k=A^{k-1}A" data-display="false"><code>A^0=I_{n}, A^k=A^{k-1}A</code></span>。
 一个矩阵与单位矩阵相乘会得到它自己，与零矩阵相乘会得到零矩阵。
 
 
@@ -65,14 +66,13 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 >  【左行右列】以上如果换成右乘这些变换矩阵，会变成初等列变换。
 
 
-
 ## 线性方程组（Linear System）
 {: #section-4 }
 
 
-用矩阵可以表示线性方程组：<span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{b}</code></span>，其中 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 为线性方程组的系数矩阵（Coefficient Matrix）。
+用矩阵可以表示线性方程组：<span class="course-math" data-tex="A\mathbf{x}=\mathbf{b}" data-display="false"><code>A\mathbf{x}=\mathbf{b}</code></span>，其中 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 为线性方程组的系数矩阵（Coefficient Matrix）。
 
-将线性方程组的系数矩阵右侧添加常数列，就构成了增广矩阵（Augmented Matrix），记作 <span class="course-math" data-tex="[A&#124;\boldsymbol{b}]" data-display="false"><code>[A&#124;\boldsymbol{b}]</code></span>。
+将线性方程组的系数矩阵右侧添加常数列，就构成了增广矩阵（Augmented Matrix），记作 <span class="course-math" data-tex="[A&#124;\mathbf{b}]" data-display="false"><code>[A&#124;\mathbf{b}]</code></span>。
 
 
 ### 行观点和列观点
@@ -83,13 +83,15 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 - 行观点（Row Picture）：每个方程表示一个平面。线性方程组相容，当且仅当所有平面有非空交。
 - 列观点（Column Picture）：方程组表示了向量的线性组合。线性方程组相容，当且仅当常数列表示的向量落在系数列表示的向量张成的空间。
 
+
 ### 线性方程组的奇异性
 {: #section-6 }
 
 
 以下针对 <span class="course-math" data-tex="n\times n" data-display="false"><code>n\times n</code></span> 方阵系数的线性方程组。奇异（Singular）：没有解或无穷多组解。
-非奇异 （Nonsingular）：有且仅有一组解。
-方阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 非奇异当且仅当，对任意 <span class="course-math" data-tex="\boldsymbol{b}\in\mathbb{R}^n" data-display="false"><code>\boldsymbol{b}\in\mathbb{R}^n</code></span>，<span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{b}</code></span> 有且仅有一组解。这与 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 可逆等价。
+非奇异（Nonsingular）：有且仅有一组解。
+方阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 非奇异当且仅当，对任意 <span class="course-math" data-tex="\mathbf{b}\in\mathbb{R}^n" data-display="false"><code>\mathbf{b}\in\mathbb{R}^n</code></span>，<span class="course-math" data-tex="A\mathbf{x}=\mathbf{b}" data-display="false"><code>A\mathbf{x}=\mathbf{b}</code></span> 有且仅有一组解。这与 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 可逆等价。
+
 
 ## 高斯消元与 LU 分解
 {: #section-7 }
@@ -111,11 +113,11 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 >  每一行中第一个非零的元素称为主元（Pivots）。
 
 
-### LU 分解 （LU factorization）
+### LU 分解（LU factorization）
 {: #section-9 }
 
 
-假设矩阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 进行高斯消元之后得到上三角矩阵（Upper triangular matrix） <span class="course-math" data-tex="U" data-display="false"><code>U</code></span>，则它可以分解为：
+假设矩阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 进行高斯消元之后得到上三角矩阵（Upper triangular matrix）<span class="course-math" data-tex="U" data-display="false"><code>U</code></span>，则它可以分解为：
 <span class="course-math course-math-display" data-tex="A=LU" data-display="true"><code>A=LU</code></span>
 其中 <span class="course-math" data-tex="L" data-display="false"><code>L</code></span> 是下三角矩阵（Lower triangle matrix），对角元素为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。高斯消元的乘子（Multiplier）记录在对角线（Diagonal）的下方。
 - <span class="course-math" data-tex="l_{ij}" data-display="false"><code>l_{ij}</code></span> 表示高斯消元中的步骤：<span class="course-math" data-tex="E_{i} \leftarrow E_{i}-l_{ij}E_{j}" data-display="false"><code>E_{i} \leftarrow E_{i}-l_{ij}E_{j}</code></span>。
@@ -125,16 +127,13 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 >  若发现高斯消元中需要进行交换两行的操作，则引入 <span class="course-math" data-tex="A&#x27;=PA" data-display="false"><code>A&#x27;=PA</code></span>，然后再对 <span class="course-math" data-tex="A&#x27;" data-display="false"><code>A&#x27;</code></span> 进行高斯消元。一般的，有：
 >  <span class="course-math course-math-display" data-tex="PA=LU" data-display="true"><code>PA=LU</code></span>
 
-若已知 LU 分解，则可以把方程 <span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{b}</code></span> 转换为：
-<span class="course-math course-math-display" data-tex="\begin{cases}&#10; U\boldsymbol{x}=\boldsymbol{c} \\&#10;L\boldsymbol{c}=\boldsymbol{b}&#10;\end{cases}" data-display="true"><code>\begin{cases}&#10; U\boldsymbol{x}=\boldsymbol{c} \\&#10;L\boldsymbol{c}=\boldsymbol{b}&#10;\end{cases}</code></span>
+若已知 LU 分解，则可以把方程 <span class="course-math" data-tex="A\mathbf{x}=\mathbf{b}" data-display="false"><code>A\mathbf{x}=\mathbf{b}</code></span> 转换为：
+<span class="course-math course-math-display" data-tex="\begin{cases}&#10;U\mathbf{x}=\mathbf{c} \\&#10;L\mathbf{c}=\mathbf{b}&#10;\end{cases}" data-display="true"><code>\begin{cases}&#10;U\mathbf{x}=\mathbf{c} \\&#10;L\mathbf{c}=\mathbf{b}&#10;\end{cases}</code></span>
 这两个方程分别为下三角和上三角方程组，可以用前代与回代求解。
 
 >  LU 分解的唯一性：若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 可逆，且 <span class="course-math" data-tex="A=L_{1}U_{1}=L_{2}U_{2}" data-display="false"><code>A=L_{1}U_{1}=L_{2}U_{2}</code></span>，且 <span class="course-math" data-tex="L_{1}, L_{2}" data-display="false"><code>L_{1}, L_{2}</code></span> 的对角元素都是 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>，则 <span class="course-math" data-tex="L_{1}=L_{2}, U_{1}=U_{2}" data-display="false"><code>L_{1}=L_{2}, U_{1}=U_{2}</code></span>。
 
->  LDU 分解：使用对角矩阵 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span> （对角元素为主元）使得 <span class="course-math" data-tex="L, U" data-display="false"><code>L, U</code></span> 的对角元素都是 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。
-
-
-
+>  LDU 分解：使用对角矩阵 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span>（对角元素为主元）使得 <span class="course-math" data-tex="L, U" data-display="false"><code>L, U</code></span> 的对角元素都是 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。
 
 
 ### 解一般的方程组 Ax=b
@@ -143,13 +142,13 @@ excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与�
 
 >  行最简形（Reduced row echelon form）：主元都是 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>，且每个主元位置所在列都只有这个主元不为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。
 
-一般的，对于 <span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{0}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{0}</code></span>，可以用初等行变换得到行最简形 <span class="course-math" data-tex="R\boldsymbol{x}=\boldsymbol{0}" data-display="false"><code>R\boldsymbol{x}=\boldsymbol{0}</code></span>。
+一般的，对于 <span class="course-math" data-tex="A\mathbf{x}=\mathbf{0}" data-display="false"><code>A\mathbf{x}=\mathbf{0}</code></span>，可以用初等行变换得到行最简形 <span class="course-math" data-tex="R\mathbf{x}=\mathbf{0}" data-display="false"><code>R\mathbf{x}=\mathbf{0}</code></span>。
 把变量分为主元变量和自由变量。
-将自由变量其中一个赋值为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>，其他赋值为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，会得到（ # 自由变量 ）个特解，它们的线性组合即为所有解 （也就是零空间 <span class="course-math" data-tex="N(A)" data-display="false"><code>N(A)</code></span>）。
+将自由变量其中一个赋值为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>，其他赋值为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，会得到（# 自由变量）个特解，它们的线性组合即为所有解（也就是零空间 <span class="course-math" data-tex="N(A)" data-display="false"><code>N(A)</code></span>）。
 
-对一般的方程组 <span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{b}, \boldsymbol{b} \neq \boldsymbol{0}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{b}, \boldsymbol{b} \neq \boldsymbol{0}</code></span>，其中 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 为 <span class="course-math" data-tex="m\times n" data-display="false"><code>m\times n</code></span> 矩阵：
-- <span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{b}\to U\boldsymbol{x}=\boldsymbol{c}\to R\boldsymbol{x}=\boldsymbol{d}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{b}\to U\boldsymbol{x}=\boldsymbol{c}\to R\boldsymbol{x}=\boldsymbol{d}</code></span>，有 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 个主元行和 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 个主元列，则 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的秩（Rank）为 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>。<span class="course-math" data-tex="U" data-display="false"><code>U</code></span> 和 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 的最后 <span class="course-math" data-tex="m-r" data-display="false"><code>m-r</code></span> 行都是 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。故当且仅当 <span class="course-math" data-tex="\boldsymbol{c}" data-display="false"><code>\boldsymbol{c}</code></span> 和 <span class="course-math" data-tex="\boldsymbol{d}" data-display="false"><code>\boldsymbol{d}</code></span> 的最后 <span class="course-math" data-tex="m-r" data-display="false"><code>m-r</code></span> 个分量为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 时，原方程有解。
+对一般的方程组 <span class="course-math" data-tex="A\mathbf{x}=\mathbf{b}, \mathbf{b} \neq \mathbf{0}" data-display="false"><code>A\mathbf{x}=\mathbf{b}, \mathbf{b} \neq \mathbf{0}</code></span>，其中 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 为 <span class="course-math" data-tex="m\times n" data-display="false"><code>m\times n</code></span> 矩阵：
+- <span class="course-math" data-tex="A\mathbf{x}=\mathbf{b}\to U\mathbf{x}=\mathbf{c}\to R\mathbf{x}=\mathbf{d}" data-display="false"><code>A\mathbf{x}=\mathbf{b}\to U\mathbf{x}=\mathbf{c}\to R\mathbf{x}=\mathbf{d}</code></span>，有 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 个主元行和 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 个主元列，则 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的秩（Rank）为 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>。<span class="course-math" data-tex="U" data-display="false"><code>U</code></span> 和 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 的最后 <span class="course-math" data-tex="m-r" data-display="false"><code>m-r</code></span> 行都是 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。故当且仅当 <span class="course-math" data-tex="\mathbf{c}" data-display="false"><code>\mathbf{c}</code></span> 和 <span class="course-math" data-tex="\mathbf{d}" data-display="false"><code>\mathbf{d}</code></span> 的最后 <span class="course-math" data-tex="m-r" data-display="false"><code>m-r</code></span> 个分量为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 时，原方程有解。
   >  也就是说，原方程有解有 <span class="course-math" data-tex="m-r" data-display="false"><code>m-r</code></span> 个条件。
-- 完整的解集为： <span class="course-math" data-tex="\boldsymbol{x}=\boldsymbol{x}_{p}+\boldsymbol{x}_{n}" data-display="false"><code>\boldsymbol{x}=\boldsymbol{x}_{p}+\boldsymbol{x}_{n}</code></span>，其中 <span class="course-math" data-tex="\boldsymbol{x}_{p}" data-display="false"><code>\boldsymbol{x}_{p}</code></span> 为使得所有自由变量为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 的 <span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{b}</code></span> 的特解，<span class="course-math" data-tex="\boldsymbol{x}_{n}\in N(A)" data-display="false"><code>\boldsymbol{x}_{n}\in N(A)</code></span>（也就是解 <span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{0}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{0}</code></span> 时将自由变量其中一个赋值为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>，其他赋值为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，得到的 <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> 个特解的线性组合）。
-  >  也就是说， <span class="course-math" data-tex="N(A)" data-display="false"><code>N(A)</code></span> 有 <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> 个特解。
+- 完整的解集为：<span class="course-math" data-tex="\mathbf{x}=\mathbf{x}_{p}+\mathbf{x}_{n}" data-display="false"><code>\mathbf{x}=\mathbf{x}_{p}+\mathbf{x}_{n}</code></span>，其中 <span class="course-math" data-tex="\mathbf{x}_{p}" data-display="false"><code>\mathbf{x}_{p}</code></span> 为使得所有自由变量为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 的 <span class="course-math" data-tex="A\mathbf{x}=\mathbf{b}" data-display="false"><code>A\mathbf{x}=\mathbf{b}</code></span> 的特解，<span class="course-math" data-tex="\mathbf{x}_{n}\in N(A)" data-display="false"><code>\mathbf{x}_{n}\in N(A)</code></span>（也就是解 <span class="course-math" data-tex="A\mathbf{x}=\mathbf{0}" data-display="false"><code>A\mathbf{x}=\mathbf{0}</code></span> 时将自由变量其中一个赋值为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>，其他赋值为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，得到的 <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> 个特解的线性组合）。
+  >  也就是说，<span class="course-math" data-tex="N(A)" data-display="false"><code>N(A)</code></span> 有 <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> 个特解。
 {% endraw %}

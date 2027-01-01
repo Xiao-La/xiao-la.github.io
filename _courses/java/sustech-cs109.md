@@ -5,7 +5,7 @@ course_title: "计算机程序设计基础/JavaA"
 section: ""
 status: "completed"
 created_at: "2025-12-22T14:23:58+08:00"
-updated_at: "2026-12-31T23:01:36+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -48,7 +48,7 @@ JDK：Java Development Kit = JRE + 开发工具
 转义字符（Escape Character）：`\n` 换行，`\t` Tab，`\"` 转义 `"` 字符。
 
 
-## 数据类型与计算 (Data Type and Calculation)
+## 数据类型与计算（Data Type and Calculation）
 {: #section-2 }
 
 
@@ -63,7 +63,7 @@ JDK：Java Development Kit = JRE + 开发工具
   ```
 - 引用类型（Reference Type），也叫复杂数据类型（Complex Data Type）。
 
-考虑  `++a or a++` 的区别。
+考虑 `++a or a++` 的区别。
 
 逻辑运算符：与，或，非，异或。
 `&& or ||` 和 `& or |` 的区别：前者会短路，后者不会短路。
@@ -88,7 +88,7 @@ JDK：Java Development Kit = JRE + 开发工具
 
 `String.format("%d", 1)` 返回格式化后的字符串 `"1"`。
 
-类型强制转换（Explicit Conversion） `(double)a * b`，其中 `b` 也会被隐式提升（Implicitly Promoted） 为 `double`。
+类型强制转换（Explicit Conversion）`(double)a * b`，其中 `b` 也会被隐式提升（Implicitly Promoted）为 `double`。
 
 拓宽转换不一定保留精度（例如 `int/long` 转 `float` 或 `long` 转 `double`）；比如 `float` 可以提升为 `double`，`short` 可以提升为 `long`，反过来却不安全。
 
@@ -142,11 +142,12 @@ switch (a) {
 
 循环：`for, while, do...while`。
 
+
 ## 数组（Array）
 {: #section-4 }
 
 
-数组 `int[] a = new int[10];`  其中 `10` 为数组的大小。
+数组 `int[] a = new int[10];` 其中 `10` 为数组的大小。
 创建后大小不能更改，大小通过 `a.length` 可以获取。
 
 > 注意：
@@ -191,6 +192,7 @@ int[][] arr1 = {{1, 2}, {3, 4, 5}};
 可变数量参数 `public static double sum(double... numbers)`
 
 调用栈（Method-Call Stack）：调用方法时会创建栈帧，推入调用栈，然后在栈顶执行，执行完会弹出栈顶。
+
 
 ## 字符串与包装类（String and Wrapper Classes）
 {: #section-6 }
@@ -311,6 +313,7 @@ Integer b = a; // auto-boxing
 int c = b; // auto-unboxing
 ```
 
+
 ## 类与对象（Class and Object）
 {: #section-7 }
 
@@ -320,7 +323,7 @@ int c = b; // auto-unboxing
 2. 变量 / 字段（Variables / Fields）
 3. 方法
 
-包（Package）：例如 `java.util` ，`edu.sustech.xiangqi`。
+包（Package）：例如 `java.util`，`edu.sustech.xiangqi`。
 可以导入包中的类，例如 `import java.util.*`。
 还可以导入类的静态成员，例如 `import static java.lang.Math.*`。
 但导入了同名的静态成员会有编译错误。
@@ -353,7 +356,7 @@ Collections.sort(list);
 Collections.reverse(list);
 ```
 
-考虑  `static` 关键字修饰变量或修饰方法的作用。
+考虑 `static` 关键字修饰变量或修饰方法的作用。
 
 
 ## 继承（Inheritance）
@@ -376,7 +379,7 @@ Collections.reverse(list);
 子类不继承超类的 `private` 成员，但对象仍保留超类的私有状态。
 子类可以通过 `super` 关键字调用（invoke）超类的构造方法。
 没有修饰符（no modifier）相当于 `package-private`。
-使用  `extends` 关键字继承。
+使用 `extends` 关键字继承。
 
 重写（Overriding）比如
 ```java
@@ -423,7 +426,7 @@ Child.staticMethod(); // 输出 "Child static"
 父类变量可以放子类对象。
 
 使用多态时，如果子类和父类有同名的方法，那么调用的是子类还是父类的方法，取决于绑定的模式：
-- 动态绑定 (Dynamic Binding)：方法调用基于运行时的实际类型，而不是变量的声明类型。
+- 动态绑定（Dynamic Binding）：方法调用基于运行时的实际类型，而不是变量的声明类型。
 
 ```java
 Animal animal;
@@ -454,10 +457,9 @@ p.staticMethod(); // 输出 "Parent static"
 
   ```java
   public abstract class Animal {
-  	public abstract void move();
+    public abstract void move();
   }
   ```
-
 
 
 ## 接口（Interface）
@@ -472,7 +474,7 @@ p.staticMethod(); // 输出 "Parent static"
 ```java
 Payable p1 = new Alipay();
 ```
-一个类只能继承 `extends`  一个类，但可以实现 `implements`  很多个接口。
+一个类只能继承 `extends` 一个类，但可以实现 `implements` 很多个接口。
 
 **接口 vs 抽象类**
 
@@ -482,7 +484,6 @@ Payable p1 = new Alipay();
 - 抽象类**可以有**构造函数。接口**不能有**构造函数
 - 抽象类**可以有** `protected` 和 `public` 的抽象方法。接口**只能有** `public` 的抽象方法
 - 抽象类可以具有**任何访问修饰符**的 `static final` 或 `static` 或 `final` 变量。接口只能具有 `public static final` 常量
-
 
 
 ## 泛型（Generic Methods）
@@ -519,7 +520,7 @@ List<String> ls = new ArrayList<String>();
 List<Object> lo = ls; // compile error
 ```
 也就是说，`List<String>` 并不是 `List<Object>` 的子类型。
-要怎么遍历各种类型的 `List` 呢，除了使用泛型类型参数（Type Parameter）`T`，还可以使用通配符（Wildcard）`? ` 。
+要怎么遍历各种类型的 `List` 呢，除了使用泛型类型参数（Type Parameter）`T`，还可以使用通配符（Wildcard）`? `。
 ```java
 public void processList(List<?> list) {
 	for (Object element : list) {

@@ -5,7 +5,7 @@ course_title: "旧石器艺术与符号"
 section: ""
 status: "completed"
 created_at: "2026-09-09T10:24:19+08:00"
-updated_at: "2026-12-09T17:16:02+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -52,9 +52,9 @@ Humans equipped from birth for language
 Sapir-Whorf hypothesis
 ▪ Aka linguistic relativity principle
 ▪ Language patterns influence thought patterns
-▪ Language influences perception of reality 
+▪ Language influences perception of reality
 
-**Symbol**  
+**Symbol**
 Signs
 - Sign (representations), object (what it refers to), interpreter
 - Shared framework to receive the message

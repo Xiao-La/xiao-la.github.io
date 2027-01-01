@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "completed"
 created_at: "2026-09-08T13:58:29+08:00"
-updated_at: "2026-12-09T17:12:05+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -71,7 +71,7 @@ Physical Layer -> transistor -> logic gate -> microarchitecture -> system
 {: #section-4 }
 
 
-若基数（Radix / Base） 为 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>，则 <span class="course-math" data-tex="n+m" data-display="false"><code>n+m</code></span> 位数字
+若基数（Radix / Base）为 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>，则 <span class="course-math" data-tex="n+m" data-display="false"><code>n+m</code></span> 位数字
 <span class="course-math course-math-display" data-tex="D=d_{n-1}d_{n-2}\dots d_{0}.d_{-1}d_{-2}\dots d_{-m}" data-display="true"><code>D=d_{n-1}d_{n-2}\dots d_{0}.d_{-1}d_{-2}\dots d_{-m}</code></span>
 的十进制值为
 <span class="course-math course-math-display" data-tex="D=\sum_{i=-m}^{n-1} d_{i}r^i" data-display="true"><code>D=\sum_{i=-m}^{n-1} d_{i}r^i</code></span>
@@ -81,7 +81,7 @@ Physical Layer -> transistor -> logic gate -> microarchitecture -> system
 {: #section-5 }
 
 
-整数部分：不断去除以 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> ，考察每次的余数。
+整数部分：不断去除以 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>，考察每次的余数。
 小数部分：不断去乘以 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>，考察每次的整数部分。
 MSD (Most-significant Digit)：权重最高的位。
 LSD（Least-significant Digit）：权重最低的位。
@@ -97,7 +97,6 @@ LSD（Least-significant Digit）：权重最低的位。
 
 Answer：<span class="course-math" data-tex="(13)_{10}=(a_3a_2a_1a_0)_2=(1101)_2" data-display="false"><code>(13)_{10}=(a_3a_2a_1a_0)_2=(1101)_2</code></span>，<span class="course-math" data-tex="a_3" data-display="false"><code>a_3</code></span> 为 MSB，<span class="course-math" data-tex="a_0" data-display="false"><code>a_0</code></span> 为 LSB
 
-
 <span class="course-math" data-tex="(0.625)_{10}" data-display="false"><code>(0.625)_{10}</code></span>
 
 |             | Integer | Fraction | Coefficient |
@@ -107,7 +106,6 @@ Answer：<span class="course-math" data-tex="(13)_{10}=(a_3a_2a_1a_0)_2=(1101)_2
 | <span class="course-math" data-tex="0.5\times 2=" data-display="false"><code>0.5\times 2=</code></span>   | 1       | .0       | <span class="course-math" data-tex="a_{-3}=1" data-display="false"><code>a_{-3}=1</code></span>  |
 
 Answer：<span class="course-math" data-tex="(0.625)_{10}=(0.a_{-1}a_{-2}a_{-3})_2=(0.101)_2" data-display="false"><code>(0.625)_{10}=(0.a_{-1}a_{-2}a_{-3})_2=(0.101)_2</code></span>，<span class="course-math" data-tex="a_{-1}" data-display="false"><code>a_{-1}</code></span> 为 MSB，<span class="course-math" data-tex="a_{-3}" data-display="false"><code>a_{-3}</code></span> 为 LSB
-
 
 
 ### 其他进制之间转换
@@ -133,7 +131,6 @@ Answer：<span class="course-math" data-tex="(0.625)_{10}=(0.a_{-1}a_{-2}a_{-3})
 | <span class="course-math" data-tex="2^{70}" data-display="false"><code>2^{70}</code></span> | <span class="course-math" data-tex="1024^7" data-display="false"><code>1024^7</code></span> | Zetta | Z |
 
 
-
 ## BCD 码
 {: #section-7 }
 
@@ -143,6 +140,7 @@ Answer：<span class="course-math" data-tex="(0.625)_{10}=(0.a_{-1}a_{-2}a_{-3})
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Number%20Systems%20-%20%E6%95%B0%E5%AD%97%E7%B3%BB%E7%BB%9F-8.webp' | relative_url }}{% raw %}" alt="Number Systems - 数字系统-8" width="385" height="168" loading="lazy" decoding="async">
 做减法可以转换为做 10's complement 再加。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Number%20Systems%20-%20%E6%95%B0%E5%AD%97%E7%B3%BB%E7%BB%9F-12.webp' | relative_url }}{% raw %}" alt="Number Systems - 数字系统-12" width="483" height="195" loading="lazy" decoding="async">
+
 
 ## 格雷码
 {: #section-8 }
@@ -186,7 +184,7 @@ Answer：<span class="course-math" data-tex="(0.625)_{10}=(0.a_{-1}a_{-2}a_{-3})
 {: #section-9 }
 
 
-American Standard Code for Information Interchange ：编码字符。
+American Standard Code for Information Interchange：编码字符。
 
 
 ## 校验码
@@ -195,8 +193,6 @@ American Standard Code for Information Interchange ：编码字符。
 
 Error-Detecting Code：
 - 奇偶校验码：提前规定好奇校验/偶校验，放在信息的某一位，代表我 1 的数量是奇数还是偶数，这样可以检验出 1 比特的错误。
-
-
 
 
 ## 原码，反码与补码
@@ -208,10 +204,10 @@ Error-Detecting Code：
 {: #section-12 }
 
 
-为了表示 <span class="course-math" data-tex="0110_{2}" data-display="false"><code>0110_{2}</code></span> （<span class="course-math" data-tex="6_{10}" data-display="false"><code>6_{10}</code></span>）的相反数：
-原码（Signed Magnitude）：符号位+数值： <span class="course-math" data-tex="1&#124;110" data-display="false"><code>1&#124;110</code></span>，第一位表示符号为负，剩下不变。
-反码（1's complement / Diminished radix complement）：<span class="course-math" data-tex="1001" data-display="false"><code>1001</code></span>  按位取反。
-补码（2's complement / Radix Complement）： <span class="course-math" data-tex="1010" data-display="false"><code>1010</code></span>，按位取反再加一。
+为了表示 <span class="course-math" data-tex="0110_{2}" data-display="false"><code>0110_{2}</code></span>（<span class="course-math" data-tex="6_{10}" data-display="false"><code>6_{10}</code></span>）的相反数：
+原码（Signed Magnitude）：符号位+数值：<span class="course-math" data-tex="1&#124;110" data-display="false"><code>1&#124;110</code></span>，第一位表示符号为负，剩下不变。
+反码（1's complement / Diminished radix complement）：<span class="course-math" data-tex="1001" data-display="false"><code>1001</code></span> 按位取反。
+补码（2's complement / Radix Complement）：<span class="course-math" data-tex="1010" data-display="false"><code>1010</code></span>，按位取反再加一。
 
 | Decimal | Signed-2’s Complement | Signed-1’s Complement | Signed Magnitude |
 | --- | --- | --- | --- |
@@ -244,8 +240,8 @@ Error-Detecting Code：
 
 
 同样可以定义：
-反码（<span class="course-math" data-tex="(r-1)" data-display="false"><code>(r-1)</code></span> 's complement）： <span class="course-math" data-tex="(r^n-1)-x" data-display="false"><code>(r^n-1)-x</code></span>
-补码（<span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 's complement）： <span class="course-math" data-tex="r^{n}-x" data-display="false"><code>r^{n}-x</code></span>
+反码（<span class="course-math" data-tex="(r-1)" data-display="false"><code>(r-1)</code></span> 's complement）：<span class="course-math" data-tex="(r^n-1)-x" data-display="false"><code>(r^n-1)-x</code></span>
+补码（<span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 's complement）：<span class="course-math" data-tex="r^{n}-x" data-display="false"><code>r^{n}-x</code></span>
 计算上，反码相当于每一位都用 <span class="course-math" data-tex="r-1" data-display="false"><code>r-1</code></span> 去减掉（按位取反），补码就等于反码加一。
 例如，在 <span class="course-math" data-tex="r=10" data-display="false"><code>r=10</code></span> 下利用 <span class="course-math" data-tex="10" data-display="false"><code>10</code></span> 's complement 算减法：
 <span class="course-math course-math-display" data-tex="3250-72532" data-display="true"><code>3250-72532</code></span>

@@ -5,7 +5,7 @@ course_title: "MIT Missing Semester"
 section: ""
 status: "completed"
 created_at: "2025-10-21T21:37:22+08:00"
-updated_at: "2026-10-13T12:13:22+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -36,6 +36,7 @@ o <-- o <-- o <-- o <----  o
 
 其中每个点都指向它的父辈，最左边的点是最旧的节点，最右边的点是最新的节点，可以看到上面的图中在第三次提交后分叉成了两个独立的分支，又最后合并起来。
 
+
 ### 对象的储存和引用
 {: #section-2 }
 
@@ -44,6 +45,7 @@ o <-- o <-- o <-- o <----  o
 为了让人类可以方便的使用这些对象，我们又用引用（References）作为指向 `commit` 的指针，来给这些哈希值取名。
 例如，引用 `master` 指向的是当前分支的最新提交。
 
+
 ## Git 命令
 {: #section-3 }
 
@@ -51,6 +53,7 @@ o <-- o <-- o <-- o <----  o
 事实上，在硬盘上，Git 只储存对象和引用。修改历史的命令可能增加对象或更新引用，查询命令只读取状态。
 Git 有一个**暂存区**的概念，只有加入到暂存区的改动才会包含在 `commit` 中。
 HEAD 指向当前所在的 `commit`。
+
 
 ### 基础
 {: #section-4 }
@@ -75,7 +78,7 @@ HEAD 指向当前所在的 `commit`。
 - `git branch`: 显示分支
 - `git branch <name>`: 创建分支
 - `git checkout -b <name>`: 创建分支并切换到该分支
-    - 相当于 `git branch <name>; git checkout <name>`
+  - 相当于 `git branch <name>; git checkout <name>`
 - `git merge <revision>`: 合并到当前分支
 - `git mergetool`: 使用工具来处理合并冲突
 
@@ -91,6 +94,7 @@ HEAD 指向当前所在的 `commit`。
 - `git fetch`: 从远端获取对象/索引
 - `git pull`: 相当于 `git fetch; git merge`
 - `git clone`: 从远端下载仓库
+
 
 ### Git 高级操作
 {: #section-7 }

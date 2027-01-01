@@ -5,7 +5,7 @@ course_title: "数理逻辑导论"
 section: ""
 status: "completed"
 created_at: "2026-04-29T11:06:10+08:00"
-updated_at: "2026-12-09T17:16:02+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -19,6 +19,7 @@ excerpt: "数理逻辑导论 · FOL - 一阶逻辑"
 {% raw %}
 <span class="course-math course-math-display" data-tex="\mathscr{L}" data-display="true"><code>\mathscr{L}</code></span>
 
+
 ## 语法（Syntax）
 {: #section-1 }
 
@@ -28,21 +29,21 @@ excerpt: "数理逻辑导论 · FOL - 一阶逻辑"
 {: #section-2 }
 
 
-Domain （论域）：一个非空的对象（Objects）的集合。
+Domain（论域）：一个非空的对象（Objects）的集合。
 Constant（常量）：论域中确定的（Concrete）对象。
 Variable（变量）：确定的值的“占位符（Place Holders）”。
-Predicate （谓词）：论域单个对象的一种属性，或多个对象之间的一种关系。
+Predicate（谓词）：论域单个对象的一种属性，或多个对象之间的一种关系。
 - 例如：用 <span class="course-math" data-tex="S(\text{andy})" data-display="false"><code>S(\text{andy})</code></span> 表示 Andy 是一个学生，这是一个一元谓词（Unary Predicate）。两个参数的谓词就是二元谓词（Binary Predicate），以此类推。
 
 Quantifiers（量词）：描述有多少对象使命题成立。
-- The universal quantifier <span class="course-math" data-tex="\forall" data-display="false"><code>\forall</code></span>（全称量词）。"for all", "every"
-- The existential quantifier <span class="course-math" data-tex="\exists" data-display="false"><code>\exists</code></span>（存在量词）。"there exists", "for some"
+- The universal quantifier <span class="course-math" data-tex="\forall" data-display="false"><code>\forall</code></span>（全称量词）。“for all”, “every”
+- The existential quantifier <span class="course-math" data-tex="\exists" data-display="false"><code>\exists</code></span>（存在量词）。“there exists”, “for some”
 
 Universal Proposition（全称命题）：<span class="course-math" data-tex="\forall x P(x)" data-display="false"><code>\forall x P(x)</code></span>。
 Existential Proposition（存在命题）：<span class="course-math" data-tex="\exists xP(x)" data-display="false"><code>\exists xP(x)</code></span>。
 这里 <span class="course-math" data-tex="P" data-display="false"><code>P</code></span> 是某种属性。
 Function（函数）：<span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 元到一元的映射，记作 <span class="course-math" data-tex="f^{(n)}" data-display="false"><code>f^{(n)}</code></span>。
-- 例如：<span class="course-math" data-tex="m(y)" data-display="false"><code>m(y)</code></span> 表示 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 的母亲，是一个一元函数 （Unary Function）。
+- 例如：<span class="course-math" data-tex="m(y)" data-display="false"><code>m(y)</code></span> 表示 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 的母亲，是一个一元函数（Unary Function）。
 
 
 ### 字母表
@@ -73,13 +74,14 @@ Terms（项）是表示对象的语法表达式，其值由阐释与变量赋值
 
 <span class="course-math" data-tex="\text{Term}(\mathscr{L})" data-display="false"><code>\text{Term}(\mathscr{L})</code></span>
 
+
 ### 原子公式
 {: #section-5 }
 
 
 Atomic Formula/Atom（原子公式）为施加在项上的 **Predicate**。严格定义为，它为以下两种形式之一：
 - <span class="course-math" data-tex="P(t_{1},\dots,t_{n})" data-display="false"><code>P(t_{1},\dots,t_{n})</code></span>，其中 <span class="course-math" data-tex="P" data-display="false"><code>P</code></span> 是一个 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 元 Predicate，而 <span class="course-math" data-tex="t_{i}\in\text{Term}(\mathscr{L})" data-display="false"><code>t_{i}\in\text{Term}(\mathscr{L})</code></span>.
-- <span class="course-math" data-tex="=(t_{1},t_{2})" data-display="false"><code>=(t_{1},t_{2})</code></span> （有时写作 <span class="course-math" data-tex="t_{1}=t_{2}" data-display="false"><code>t_{1}=t_{2}</code></span>），<span class="course-math" data-tex="t_{1},t_{2}\in\text{Term}(\mathscr{L})" data-display="false"><code>t_{1},t_{2}\in\text{Term}(\mathscr{L})</code></span>。
+- <span class="course-math" data-tex="=(t_{1},t_{2})" data-display="false"><code>=(t_{1},t_{2})</code></span>（有时写作 <span class="course-math" data-tex="t_{1}=t_{2}" data-display="false"><code>t_{1}=t_{2}</code></span>），<span class="course-math" data-tex="t_{1},t_{2}\in\text{Term}(\mathscr{L})" data-display="false"><code>t_{1},t_{2}\in\text{Term}(\mathscr{L})</code></span>。
 
 <span class="course-math" data-tex="\text{Atom}(\mathscr{L})" data-display="false"><code>\text{Atom}(\mathscr{L})</code></span>
 
@@ -88,11 +90,11 @@ Atomic Formula/Atom（原子公式）为施加在项上的 **Predicate**。严�
 {: #section-6 }
 
 
-Formula（公式）的定义为， <span class="course-math" data-tex="\alpha \in Form(\mathscr{L})" data-display="false"><code>\alpha \in Form(\mathscr{L})</code></span> 当且仅当它能由以下规则（有限次使用）生成：
-- <span class="course-math" data-tex="Atom(\mathscr{L})\subseteq Form(\mathscr{L})" data-display="false"><code>Atom(\mathscr{L})\subseteq Form(\mathscr{L})</code></span>。
-- 若 <span class="course-math" data-tex="\alpha\in Form(\mathscr{L})" data-display="false"><code>\alpha\in Form(\mathscr{L})</code></span>，则 <span class="course-math" data-tex="(\neg\alpha)\in Form(\mathscr{L})" data-display="false"><code>(\neg\alpha)\in Form(\mathscr{L})</code></span>。
-- 若 <span class="course-math" data-tex="\alpha,\beta\in Form(\mathscr{L})" data-display="false"><code>\alpha,\beta\in Form(\mathscr{L})</code></span>，则 <span class="course-math" data-tex="(\alpha * \beta)\in Form(\mathscr{L})" data-display="false"><code>(\alpha * \beta)\in Form(\mathscr{L})</code></span>，其中 <span class="course-math" data-tex="*\in\{\land,\lor,\to,\leftrightarrow\}" data-display="false"><code>*\in\{\land,\lor,\to,\leftrightarrow\}</code></span>。
-- 若 <span class="course-math" data-tex="\alpha\in Form(\mathscr{L})" data-display="false"><code>\alpha\in Form(\mathscr{L})</code></span> 且 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 是变量，则 <span class="course-math" data-tex="(\forall x\,\alpha)\in Form(\mathscr{L})" data-display="false"><code>(\forall x\,\alpha)\in Form(\mathscr{L})</code></span> 且 <span class="course-math" data-tex="(\exists x\,\alpha)\in Form(\mathscr{L})" data-display="false"><code>(\exists x\,\alpha)\in Form(\mathscr{L})</code></span>。
+Formula（公式）的定义为，<span class="course-math" data-tex="\alpha \in \text{Form}(\mathscr{L})" data-display="false"><code>\alpha \in \text{Form}(\mathscr{L})</code></span> 当且仅当它能由以下规则（有限次使用）生成：
+- <span class="course-math" data-tex="\text{Atom}(\mathscr{L})\subseteq \text{Form}(\mathscr{L})" data-display="false"><code>\text{Atom}(\mathscr{L})\subseteq \text{Form}(\mathscr{L})</code></span>。
+- 若 <span class="course-math" data-tex="\alpha\in \text{Form}(\mathscr{L})" data-display="false"><code>\alpha\in \text{Form}(\mathscr{L})</code></span>，则 <span class="course-math" data-tex="(\neg\alpha)\in \text{Form}(\mathscr{L})" data-display="false"><code>(\neg\alpha)\in \text{Form}(\mathscr{L})</code></span>。
+- 若 <span class="course-math" data-tex="\alpha,\beta\in \text{Form}(\mathscr{L})" data-display="false"><code>\alpha,\beta\in \text{Form}(\mathscr{L})</code></span>，则 <span class="course-math" data-tex="(\alpha * \beta)\in \text{Form}(\mathscr{L})" data-display="false"><code>(\alpha * \beta)\in \text{Form}(\mathscr{L})</code></span>，其中 <span class="course-math" data-tex="*\in\{\land,\lor,\to,\leftrightarrow\}" data-display="false"><code>*\in\{\land,\lor,\to,\leftrightarrow\}</code></span>。
+- 若 <span class="course-math" data-tex="\alpha\in \text{Form}(\mathscr{L})" data-display="false"><code>\alpha\in \text{Form}(\mathscr{L})</code></span> 且 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 是变量，则 <span class="course-math" data-tex="(\forall x\,\alpha)\in \text{Form}(\mathscr{L})" data-display="false"><code>(\forall x\,\alpha)\in \text{Form}(\mathscr{L})</code></span> 且 <span class="course-math" data-tex="(\exists x\,\alpha)\in \text{Form}(\mathscr{L})" data-display="false"><code>(\exists x\,\alpha)\in \text{Form}(\mathscr{L})</code></span>。
 
 惯例：
 - 可像命题逻辑中一样省略部分括号。
@@ -120,7 +122,7 @@ Every student is younger than some instructor.
 <span class="course-math" data-tex="\forall x(S(x)\to(\exists y(I(y)\land Y(x,y))))" data-display="false"><code>\forall x(S(x)\to(\exists y(I(y)\land Y(x,y))))</code></span>
 
 Every Son of my father is my brother.
-用 Predicate： <span class="course-math" data-tex="\forall x\forall y(F(x,m)\land S(y,x)\to B(y,m))" data-display="false"><code>\forall x\forall y(F(x,m)\land S(y,x)\to B(y,m))</code></span>
+用 Predicate：<span class="course-math" data-tex="\forall x\forall y(F(x,m)\land S(y,x)\to B(y,m))" data-display="false"><code>\forall x\forall y(F(x,m)\land S(y,x)\to B(y,m))</code></span>
 用 Function：<span class="course-math" data-tex="\forall x(S(x,f(m))\to B(x,m))" data-display="false"><code>\forall x(S(x,f(m))\to B(x,m))</code></span>
 
 
@@ -147,7 +149,7 @@ Define an interpretation <span class="course-math" data-tex="\mathcal{I}" data-d
 - Functions: <span class="course-math" data-tex="f^{\mathcal{I}}(1)=2,\ f^{\mathcal{I}}(2)=3,\ f^{\mathcal{I}}(3)=1,\ h^{\mathcal{I}}:(x,y)\mapsto\min\{x,y\}" data-display="false"><code>f^{\mathcal{I}}(1)=2,\ f^{\mathcal{I}}(2)=3,\ f^{\mathcal{I}}(3)=1,\ h^{\mathcal{I}}:(x,y)\mapsto\min\{x,y\}</code></span>
 - Predicates: <span class="course-math" data-tex="P^{\mathcal{I}}=\{1,3\},\ Q^{\mathcal{I}}=\{\langle1,2\rangle,\langle3,3\rangle,\langle3,1\rangle\}" data-display="false"><code>P^{\mathcal{I}}=\{1,3\},\ Q^{\mathcal{I}}=\{\langle1,2\rangle,\langle3,3\rangle,\langle3,1\rangle\}</code></span>
 
-对变量也赋予一个值，就是环境（Environment）。例如：<span class="course-math" data-tex="E(x)=1" data-display="false"><code>E(x)=1</code></span> 就是说在环境 <span class="course-math" data-tex="E" data-display="false"><code>E</code></span> 中， <span class="course-math" data-tex="x=1" data-display="false"><code>x=1</code></span>。
+对变量也赋予一个值，就是环境（Environment）。例如：<span class="course-math" data-tex="E(x)=1" data-display="false"><code>E(x)=1</code></span> 就是说在环境 <span class="course-math" data-tex="E" data-display="false"><code>E</code></span> 中，<span class="course-math" data-tex="x=1" data-display="false"><code>x=1</code></span>。
 定义：在 <span class="course-math" data-tex="\mathcal{I}" data-display="false"><code>\mathcal{I}</code></span> 和 <span class="course-math" data-tex="E" data-display="false"><code>E</code></span> 中，项 <span class="course-math" data-tex="t" data-display="false"><code>t</code></span> 的值记为 <span class="course-math" data-tex="t^{(\mathcal{I},E)}" data-display="false"><code>t^{(\mathcal{I},E)}</code></span>。若它是常量，则为 <span class="course-math" data-tex="c^{\mathcal{I}}" data-display="false"><code>c^{\mathcal{I}}</code></span>。若它为变量，则为 <span class="course-math" data-tex="x^E" data-display="false"><code>x^E</code></span>。若为函数，则为迭代的产物。
 有了阐释和环境，原子公式（Atom Formula）的值也就可以确定了：<span class="course-math" data-tex="P(t_{1},\dots,t_{n})^{(\mathcal{I},E)}" data-display="false"><code>P(t_{1},\dots,t_{n})^{(\mathcal{I},E)}</code></span>。进一步，可迭代定义出任何 wff 的值。
 为了形式化定义含有量词的公式的值，我们定义一个新的记号 <span class="course-math" data-tex="E\left[ x\mapsto d \right]" data-display="false"><code>E\left[ x\mapsto d \right]</code></span>：
@@ -159,7 +161,7 @@ Define an interpretation <span class="course-math" data-tex="\mathcal{I}" data-d
 <span class="course-math course-math-display" data-tex="(\exists x\ \alpha)^{(\mathcal{I},E)}=\begin{cases}&#10;1 &amp; \text{if } \alpha^{(\mathcal{I},E[x\mapsto d])}=1 \text{ for some } d \text{ in the domain of } \mathcal{I} \\&#10;0 &amp; \text{otherwise}&#10;\end{cases}" data-display="true"><code>(\exists x\ \alpha)^{(\mathcal{I},E)}=\begin{cases}&#10;1 &amp; \text{if } \alpha^{(\mathcal{I},E[x\mapsto d])}=1 \text{ for some } d \text{ in the domain of } \mathcal{I} \\&#10;0 &amp; \text{otherwise}&#10;\end{cases}</code></span>
 
 **逻辑等价：**
-对偶性 （Duality）：
+对偶性（Duality）：
 <span class="course-math course-math-display" data-tex="\neg \forall xP(x)\equiv \exists x\neg P(x)" data-display="true"><code>\neg \forall xP(x)\equiv \exists x\neg P(x)</code></span>
 <span class="course-math course-math-display" data-tex="\neg \exists xP(x)\equiv \forall x\neg P(x)" data-display="true"><code>\neg \exists xP(x)\equiv \forall x\neg P(x)</code></span>
 因而 <span class="course-math" data-tex="\exists \sim \neg \forall \neg, \forall\sim \neg \exists \neg" data-display="false"><code>\exists \sim \neg \forall \neg, \forall\sim \neg \exists \neg</code></span>。
@@ -227,7 +229,7 @@ ND for FOL 是完备的（Complete）和可靠的（Sound）。
 其中 <span class="course-math" data-tex="Q_{i}" data-display="false"><code>Q_{i}</code></span> 为量词，<span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 为无量词的公式。
 
 *其他逻辑系统：*
-- Higher-Order Logic(HOL, 可描述 Property of a property / function 等)
+- Higher-Order Logic (HOL, 可描述 Property of a property / function 等)
 - Temporal Logic（描述时间线上的逻辑）
 - Modal Logic（描述必要性/可能性）
 - Hoare Logic（可证明计算机程序的正确性）

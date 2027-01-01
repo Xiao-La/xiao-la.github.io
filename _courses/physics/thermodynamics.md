@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "上"
 status: "completed"
 created_at: "2025-12-11T10:26:58+08:00"
-updated_at: "2026-12-09T17:14:08+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 8
 layout: "course"
@@ -42,7 +42,6 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 2. 多组分系统（Multi-Component System）
 
 
-
 ### 热平衡
 {: #section-2 }
 
@@ -61,8 +60,8 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 2. 处于热平衡的物体拥有相同的温度（Temperature）。
 
 经验温标：如摄氏度/华氏度等，由生活中的某事物的冷热程度标定。
-绝对温标：开氏温标（Kelvin Scale），与摄氏温标的换算为 <span class="course-math" data-tex="0 \degree \mathrm{C}=273.15 \mathrm{K}" data-display="false"><code>0 \degree \mathrm{C}=273.15 \mathrm{K}</code></span>。
-开氏温标下，水的三相点的温度：<span class="course-math" data-tex="273.16 \mathrm{K}" data-display="false"><code>273.16 \mathrm{K}</code></span>。
+绝对温标：开氏温标（Kelvin Scale），与摄氏温标的换算为 <span class="course-math" data-tex="0\,^{\circ}\mathrm{C}=273.15\,\mathrm{K}" data-display="false"><code>0\,^{\circ}\mathrm{C}=273.15\,\mathrm{K}</code></span>。
+开氏温标下，水的三相点的温度：<span class="course-math" data-tex="273.16\,\mathrm{K}" data-display="false"><code>273.16\,\mathrm{K}</code></span>。
 
 用压强测温度：依赖于 <span class="course-math" data-tex="T=Cp" data-display="false"><code>T=Cp</code></span>（理想气体），则 <span class="course-math" data-tex="T=T_{3} \frac{p}{p_{3}}" data-display="false"><code>T=T_{3} \frac{p}{p_{3}}</code></span>，其中 <span class="course-math" data-tex="T_{3}, p_{3}" data-display="false"><code>T_{3}, p_{3}</code></span> 为水的三相点的温度与压强。
 
@@ -99,6 +98,7 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 
 热传递（Heat Transfer）的方法：
 
+
 #### 热传导
 {: #section-7 }
 
@@ -116,6 +116,7 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 
 
 流体热胀冷缩导致其流动，从而传递热量。
+
 
 #### 辐射
 {: #section-9 }
@@ -147,9 +148,9 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 其中 <span class="course-math" data-tex="L" data-display="false"><code>L</code></span> 为相变潜热（Latent Heat）。
 
 
-
 ### 热力学第一定律
 {: #section-12 }
+
 
 
 #### 热力学过程
@@ -163,7 +164,8 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 
 绝热过程（Adiabatic Process）：<span class="course-math" data-tex="Q=0" data-display="false"><code>Q=0</code></span>。
 恒容过程（Isochoric / Constant-volume Process）：<span class="course-math" data-tex="W=0" data-display="false"><code>W=0</code></span>。
-循环过程(Cyclical / Loop Process)：<span class="course-math" data-tex="\Delta E_{\mathrm{int}}=0" data-display="false"><code>\Delta E_{\mathrm{int}}=0</code></span>。
+循环过程（Cyclical / Loop Process）：<span class="course-math" data-tex="\Delta E_{\mathrm{int}}=0" data-display="false"><code>\Delta E_{\mathrm{int}}=0</code></span>。
+
 
 #### 热力学过程中的功
 {: #section-14 }
@@ -171,6 +173,7 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 
 将系统对外界做的功（Work done by the system）定义为正：
 <span class="course-math course-math-display" data-tex="W_{\mathrm{by}}=\int_{V_{i}}^{V_{f}} p\,\mathrm{d}V" data-display="true"><code>W_{\mathrm{by}}=\int_{V_{i}}^{V_{f}} p\,\mathrm{d}V</code></span>
+
 
 #### 热力学过程中的热
 {: #section-15 }
@@ -205,16 +208,17 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Thermodynamics-2.webp' | relative_url }}{% raw %}" alt="Thermodynamics-2" width="400" height="353" loading="lazy" decoding="async">
 对整个过程，<span class="course-math" data-tex="\lvert Q\rvert =\lvert W\rvert =Q_{\mathrm{in}}-Q_{\mathrm{out}}" data-display="false"><code>\lvert Q\rvert =\lvert W\rvert =Q_{\mathrm{in}}-Q_{\mathrm{out}}</code></span>。而且通过绝热过程的方程可推 <span class="course-math" data-tex="\frac{V_{2}}{V_{1}}=\frac{V_{3}}{V_{4}}" data-display="false"><code>\frac{V_{2}}{V_{1}}=\frac{V_{3}}{V_{4}}</code></span>。
 有 <span class="course-math" data-tex="W=nRT_{H}\ln\frac{V_{2}}{V_{1}}-nRT_{L}\ln\frac{V_{3}}{V_{4}}=nR(T_{H}-T_{L})\ln\frac{V_{2}}{V_{1}}" data-display="false"><code>W=nRT_{H}\ln\frac{V_{2}}{V_{1}}-nRT_{L}\ln\frac{V_{3}}{V_{4}}=nR(T_{H}-T_{L})\ln\frac{V_{2}}{V_{1}}</code></span>，<span class="course-math" data-tex="Q_{H}=nRT_{H}\ln\frac{V_{2}}{V_{1}}" data-display="false"><code>Q_{H}=nRT_{H}\ln\frac{V_{2}}{V_{1}}</code></span>（<span class="course-math" data-tex="T_L=T_C" data-display="false"><code>T_L=T_C</code></span>，表示冷源温度）。
-那么 <span class="course-math" data-tex="0\leq \varepsilon = 1- \frac{T_{C}}{T_{H}}&lt;1" data-display="false"><code>0\leq \varepsilon = 1- \frac{T_{C}}{T_{H}}&lt;1</code></span> 。
+那么 <span class="course-math" data-tex="0\leq \varepsilon = 1- \frac{T_{C}}{T_{H}}&lt;1" data-display="false"><code>0\leq \varepsilon = 1- \frac{T_{C}}{T_{H}}&lt;1</code></span>。
 
 卡诺指出，不同的热机在冷源和热源温度一致时，卡诺热机的效率是最高的。
+
 
 ### 制冷机
 {: #section-18 }
 
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Thermodynamics-3.png' | relative_url }}{% raw %}" alt="Thermodynamics-3" width="270" height="320" loading="lazy" decoding="async">
 <span class="course-math" data-tex="K= \frac{\lvert Q_{L}\rvert }{\lvert W\rvert }=\frac{\lvert Q_{L}\rvert }{\lvert Q_{H}\rvert -\lvert Q_{L}\rvert }= \frac{T_{L}}{T_{H}-T_{L}}" data-display="false"><code>K= \frac{\lvert Q_{L}\rvert }{\lvert W\rvert }=\frac{\lvert Q_{L}\rvert }{\lvert Q_{H}\rvert -\lvert Q_{L}\rvert }= \frac{T_{L}}{T_{H}-T_{L}}</code></span>。
-
 
 
 ### 热力学第二定律
@@ -234,16 +238,16 @@ excerpt: "大学物理（上）/（下） · Thermodynamics - 热力学"
 
 定义熵变（Entropy Change）：
 
-<span class="course-math course-math-display" data-tex="dS=\frac{\mathrm{d}Q_{\mathrm{rev}}}{T}" data-display="true"><code>dS=\frac{\mathrm{d}Q_{\mathrm{rev}}}{T}</code></span>
+<span class="course-math course-math-display" data-tex="\mathrm{d}S=\frac{\mathrm{d}Q_{\mathrm{rev}}}{T}" data-display="true"><code>\mathrm{d}S=\frac{\mathrm{d}Q_{\mathrm{rev}}}{T}</code></span>
 那么理想气体可逆过程的熵变：
-<span class="course-math course-math-display" data-tex="\Delta S= \int \frac{\mathrm{d}E+\mathrm{d}W}{T}= \int \frac{nC_{v}}{T}dT + \int \frac{nR}{V}\,\mathrm{d}V=nC_{v} \ln \frac{T_{2}}{T_{1}} + nR \ln \frac{V_{2}}{V_{1}}" data-display="true"><code>\Delta S= \int \frac{\mathrm{d}E+\mathrm{d}W}{T}= \int \frac{nC_{v}}{T}dT + \int \frac{nR}{V}\,\mathrm{d}V=nC_{v} \ln \frac{T_{2}}{T_{1}} + nR \ln \frac{V_{2}}{V_{1}}</code></span>
+<span class="course-math course-math-display" data-tex="\Delta S= \int \frac{\mathrm{d}E+\mathrm{d}W}{T}= \int \frac{nC_{v}}{T}\,\mathrm{d}T + \int \frac{nR}{V}\,\mathrm{d}V=nC_{v} \ln \frac{T_{2}}{T_{1}} + nR \ln \frac{V_{2}}{V_{1}}" data-display="true"><code>\Delta S= \int \frac{\mathrm{d}E+\mathrm{d}W}{T}= \int \frac{nC_{v}}{T}\,\mathrm{d}T + \int \frac{nR}{V}\,\mathrm{d}V=nC_{v} \ln \frac{T_{2}}{T_{1}} + nR \ln \frac{V_{2}}{V_{1}}</code></span>
 一些特例：
 1. 等压过程（Isobaric Process）：<span class="course-math" data-tex="\Delta S=nC_{p} \ln \frac{T_{2}}{T_{1}}" data-display="false"><code>\Delta S=nC_{p} \ln \frac{T_{2}}{T_{1}}</code></span>。
-2. 等温过程（Isothermal Process）：<span class="course-math" data-tex="\Delta S= nR\ln \frac{V_{2}}{V_{1}}" data-display="false"><code>\Delta S= nR\ln \frac{V_{2}}{V_{1}}</code></span> 。
+2. 等温过程（Isothermal Process）：<span class="course-math" data-tex="\Delta S= nR\ln \frac{V_{2}}{V_{1}}" data-display="false"><code>\Delta S= nR\ln \frac{V_{2}}{V_{1}}</code></span>。
 3. 可逆绝热过程（Reversible Adiabatic Process）：<span class="course-math" data-tex="\Delta S=0" data-display="false"><code>\Delta S=0</code></span>。
 4. 等容过程（Isochoric Process）：<span class="course-math" data-tex="\Delta S = nC_{v} \ln \frac{T_{2}}{T_{1}}=nC_{v} \ln \frac{p_{2}}{p_{1}}" data-display="false"><code>\Delta S = nC_{v} \ln \frac{T_{2}}{T_{1}}=nC_{v} \ln \frac{p_{2}}{p_{1}}</code></span>。
 5. 相变（Phase Change）：<span class="course-math" data-tex="\Delta S=\frac{\Delta Q}{T}=\frac{Lm}{T}" data-display="false"><code>\Delta S=\frac{\Delta Q}{T}=\frac{Lm}{T}</code></span>。
-6. 同相变温（Same Phase, Change in Temperature）：<span class="course-math" data-tex="\Delta S= \int \frac{\mathrm{d}Q}{T}=\int \frac{cm}{T}dT=cm\ln \frac{T_{2}}{T_{1}}" data-display="false"><code>\Delta S= \int \frac{\mathrm{d}Q}{T}=\int \frac{cm}{T}dT=cm\ln \frac{T_{2}}{T_{1}}</code></span>
+6. 同相变温（Same Phase, Change in Temperature）：<span class="course-math" data-tex="\Delta S= \int \frac{\mathrm{d}Q}{T}=\int \frac{cm}{T}\,\mathrm{d}T=cm\ln \frac{T_{2}}{T_{1}}" data-display="false"><code>\Delta S= \int \frac{\mathrm{d}Q}{T}=\int \frac{cm}{T}\,\mathrm{d}T=cm\ln \frac{T_{2}}{T_{1}}</code></span>
 
 **熵增定律（热力学第二定律）：** 绝热过程中 <span class="course-math" data-tex="S_{f}-S_{i}\geq 0" data-display="false"><code>S_{f}-S_{i}\geq 0</code></span>，当且仅当过程可逆时取等。
 推论：孤立系统的熵永远不减，达到平衡态时熵达到最大值。

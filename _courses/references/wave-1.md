@@ -5,7 +5,7 @@ course_title: "补充材料"
 section: ""
 status: "reference"
 created_at: "2025-11-26T12:05:55+08:00"
-updated_at: "2026-12-09T16:46:15+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: true
 layout: "course"
 permalink: "/courses/references/wave-1/"

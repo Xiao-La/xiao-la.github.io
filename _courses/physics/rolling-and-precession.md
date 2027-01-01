@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "上"
 status: "completed"
 created_at: "2025-10-23T11:02:29+08:00"
-updated_at: "2026-11-24T15:23:17+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -17,16 +17,17 @@ excerpt: "大学物理（上）/（下） · Rolling and Precession - 滚动和�
 ---
 
 {% raw %}
-前置： <a href="{% endraw %}{{ '/courses/physics/rotation/' | relative_url }}{% raw %}">Rotation - 定轴转动</a>
+前置：<a href="{% endraw %}{{ '/courses/physics/rotation/' | relative_url }}{% raw %}">Rotation - 定轴转动</a>
+
 
 ## 滚动
 {: #section-1 }
 
 
-纯滚动 (Smooth Rolling) = 纯平动 + 纯转动。
+纯滚动（Smooth Rolling） = 纯平动 + 纯转动。
 其中平动和转动的关系满足 <span class="course-math" data-tex="v_{\mathrm{com}}=\omega R" data-display="false"><code>v_{\mathrm{com}}=\omega R</code></span>，这可以用位移求导得出。
 在每一个瞬间，也可以看作绕着点 P 的纯转动。
-证明： <a href="{% endraw %}{{ '/courses/references/rolling-1/' | relative_url }}{% raw %}">Rolling-1</a>
+证明：<a href="{% endraw %}{{ '/courses/references/rolling-1/' | relative_url }}{% raw %}">Rolling-1</a>
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Rolling-1.webp' | relative_url }}{% raw %}" alt="Rolling-1" width="338" height="406" loading="lazy" decoding="async">
 
 纯滚动的动能 <span class="course-math" data-tex="K=K_{\mathrm{translation}}+K_{\mathrm{rotation}}=\frac{1}{2}mv_{\mathrm{com}}^2 + \frac{1}{2} I_{\mathrm{com}} \omega^2" data-display="false"><code>K=K_{\mathrm{translation}}+K_{\mathrm{rotation}}=\frac{1}{2}mv_{\mathrm{com}}^2 + \frac{1}{2} I_{\mathrm{com}} \omega^2</code></span>。
@@ -39,6 +40,7 @@ excerpt: "大学物理（上）/（下） · Rolling and Precession - 滚动和�
 质心系：<span class="course-math" data-tex="\mathbf{L}_{\mathrm{tot}}=\mathbf{R}\times M\mathbf{v}+\mathbf{L}_{\mathrm{com}}" data-display="false"><code>\mathbf{L}_{\mathrm{tot}}=\mathbf{R}\times M\mathbf{v}+\mathbf{L}_{\mathrm{com}}</code></span>。
 
 计算中常用 <span class="course-math" data-tex="\gamma =\frac{I_{\mathrm{com}}}{MR^2}" data-display="false"><code>\gamma =\frac{I_{\mathrm{com}}}{MR^2}</code></span> 简化表达式。
+
 
 ## 进动
 {: #section-2 }

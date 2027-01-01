@@ -5,7 +5,7 @@ course_title: "数据结构与算法分析"
 section: ""
 status: "completed"
 created_at: "2026-09-08T16:23:16+08:00"
-updated_at: "2026-12-09T17:12:05+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -25,8 +25,8 @@ excerpt: "数据结构与算法分析 · Introduction"
 定义：一个良定义的计算步骤，接受输入（input）并产生输出（output）
 - 用于解决计算问题（Computational problem）
 
-例如：排序问题 (Sorting Problems)
-- 输入： 一个包含 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个数字的序列
+例如：排序问题（Sorting Problems）
+- 输入：一个包含 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个数字的序列
 - 输出：一个输入序列的排列，使得这些数呈升序。
 
 一个具体的输入叫做实例（instance）。
@@ -76,7 +76,7 @@ excerpt: "数据结构与算法分析 · Introduction"
 {: #section-3 }
 
 
-Proof by loop invariant （通过循环不变量证明）
+Proof by loop invariant（通过循环不变量证明）
 - 循环不变量：在循环的过程中，一个永远正确的陈述，可以反映算法的进度。
 - 类似于数学归纳法，我们先说明这个循环不变量在初始时是正确的（Initialisation），再说明 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 次迭代中正确可推第 <span class="course-math" data-tex="i+1" data-display="false"><code>i+1</code></span> 次迭代中正确（Maintenance），最后说明算法结束时这个循环不变量可以推出算法正确（Termination）
 - 例如，对于插入排序，循环不变量可以是：
@@ -99,7 +99,6 @@ Proof by loop invariant （通过循环不变量证明）
 因此，最坏的情况往往很重要，它保证了算法不会花的更久。很多情况下，平均时间就和最坏情况一样坏。
 
 
-
 ### 渐进记号（Asymptotic Notation）
 {: #section-5 }
 
@@ -114,12 +113,12 @@ Proof by loop invariant （通过循环不变量证明）
 这里 <span class="course-math" data-tex="\Theta(g(n))" data-display="false"><code>\Theta(g(n))</code></span> 同时表示了 <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 的上界和下界。另外有 <span class="course-math" data-tex="O(g(n))" data-display="false"><code>O(g(n))</code></span>，只表示上界（Upper bound）；以及 <span class="course-math" data-tex="\Omega(g(n))" data-display="false"><code>\Omega(g(n))</code></span>，只表示下界（Lower bound）。形式化的定义方式与 <span class="course-math" data-tex="\Theta" data-display="false"><code>\Theta</code></span> 类似。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Introduction-1.webp' | relative_url }}{% raw %}" alt="Introduction-1" width="544" height="188" loading="lazy" decoding="async">
 <span class="course-math" data-tex="O" data-display="false"><code>O</code></span> 与 <span class="course-math" data-tex="\Omega" data-display="false"><code>\Omega</code></span> 都弱于 <span class="course-math" data-tex="\Theta" data-display="false"><code>\Theta</code></span>。同时满足这两个可以得出 <span class="course-math" data-tex="\Theta" data-display="false"><code>\Theta</code></span>。
-另外还有 <span class="course-math" data-tex="o(g(n))" data-display="false"><code>o(g(n))</code></span> 表示严格小于某个上界（对**任意**常数 <span class="course-math" data-tex="c" data-display="false"><code>c</code></span>，<span class="course-math" data-tex="f(n)&lt;cg(n)" data-display="false"><code>f(n)&lt;cg(n)</code></span>，也就是说 <span class="course-math" data-tex="\lim_{ n \to \infty }f(n)/g(n)=0" data-display="false"><code>\lim_{ n \to \infty }f(n)/g(n)=0</code></span>），<span class="course-math" data-tex="\omega(g(n))" data-display="false"><code>\omega(g(n))</code></span> 表示渐近严格大于 <span class="course-math" data-tex="g(n)" data-display="false"><code>g(n)</code></span>（对任意 <span class="course-math" data-tex="c&gt;0" data-display="false"><code>c&gt;0</code></span>，最终有 <span class="course-math" data-tex="f(n)&gt;cg(n)" data-display="false"><code>f(n)&gt;cg(n)</code></span>）。若 <span class="course-math" data-tex="f(n)=o(g(n))" data-display="false"><code>f(n)=o(g(n))</code></span>，我们说 <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 渐进小于（Asymptotically Smaller） <span class="course-math" data-tex="g(n)" data-display="false"><code>g(n)</code></span>。类似的有渐进大于（Asymptotically larger）
+另外还有 <span class="course-math" data-tex="o(g(n))" data-display="false"><code>o(g(n))</code></span> 表示严格小于某个上界（对**任意**常数 <span class="course-math" data-tex="c" data-display="false"><code>c</code></span>，<span class="course-math" data-tex="f(n)&lt;cg(n)" data-display="false"><code>f(n)&lt;cg(n)</code></span>，也就是说 <span class="course-math" data-tex="\lim_{ n \to \infty }f(n)/g(n)=0" data-display="false"><code>\lim_{ n \to \infty }f(n)/g(n)=0</code></span>），<span class="course-math" data-tex="\omega(g(n))" data-display="false"><code>\omega(g(n))</code></span> 表示渐近严格大于 <span class="course-math" data-tex="g(n)" data-display="false"><code>g(n)</code></span>（对任意 <span class="course-math" data-tex="c&gt;0" data-display="false"><code>c&gt;0</code></span>，最终有 <span class="course-math" data-tex="f(n)&gt;cg(n)" data-display="false"><code>f(n)&gt;cg(n)</code></span>）。若 <span class="course-math" data-tex="f(n)=o(g(n))" data-display="false"><code>f(n)=o(g(n))</code></span>，我们说 <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 渐进小于（Asymptotically Smaller）<span class="course-math" data-tex="g(n)" data-display="false"><code>g(n)</code></span>。类似的有渐进大于（Asymptotically larger）
 
 | Notation | Meaning | Analogy |
 | --- | --- | --- |
-| <span class="course-math" data-tex="f(n)=O(g(n))" data-display="false"><code>f(n)=O(g(n))</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> grows at most as fast as <span class="course-math" data-tex="g" data-display="false"><code>g</code></span> | “<span class="course-math" data-tex="f\le g" data-display="false"><code>f\le g</code></span>” |
-| <span class="course-math" data-tex="f(n)=\Omega(g(n))" data-display="false"><code>f(n)=\Omega(g(n))</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> grows at least as fast as <span class="course-math" data-tex="g" data-display="false"><code>g</code></span> | “<span class="course-math" data-tex="f\ge g" data-display="false"><code>f\ge g</code></span>” |
+| <span class="course-math" data-tex="f(n)=O(g(n))" data-display="false"><code>f(n)=O(g(n))</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> grows at most as fast as <span class="course-math" data-tex="g" data-display="false"><code>g</code></span> | “<span class="course-math" data-tex="f\leq g" data-display="false"><code>f\leq g</code></span>” |
+| <span class="course-math" data-tex="f(n)=\Omega(g(n))" data-display="false"><code>f(n)=\Omega(g(n))</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> grows at least as fast as <span class="course-math" data-tex="g" data-display="false"><code>g</code></span> | “<span class="course-math" data-tex="f\geq g" data-display="false"><code>f\geq g</code></span>” |
 | <span class="course-math" data-tex="f(n)=\Theta(g(n))" data-display="false"><code>f(n)=\Theta(g(n))</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> grows as fast as <span class="course-math" data-tex="g" data-display="false"><code>g</code></span> | “<span class="course-math" data-tex="f=g" data-display="false"><code>f=g</code></span>” |
 | <span class="course-math" data-tex="f(n)=o(g(n))" data-display="false"><code>f(n)=o(g(n))</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> grows slower than <span class="course-math" data-tex="g" data-display="false"><code>g</code></span> | “<span class="course-math" data-tex="f&lt;g" data-display="false"><code>f&lt;g</code></span>” |
 | <span class="course-math" data-tex="f(n)=\omega(g(n))" data-display="false"><code>f(n)=\omega(g(n))</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> grows faster than <span class="course-math" data-tex="g" data-display="false"><code>g</code></span> | “<span class="course-math" data-tex="f&gt;g" data-display="false"><code>f&gt;g</code></span>” |
@@ -137,7 +136,7 @@ Proof by loop invariant （通过循环不变量证明）
 | <span class="course-math" data-tex="2^{n}" data-display="false"><code>2^{n}</code></span>             | exponential time  |
 
 其中，任何 <span class="course-math" data-tex="\log n" data-display="false"><code>\log n</code></span> 的多项式都比 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 的多项式增长得慢；任何 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 的多项式都比 <span class="course-math" data-tex="2^{n^{\varepsilon}}" data-display="false"><code>2^{n^{\varepsilon}}</code></span> 增长得慢。
-渐进记号表示的是运行时间的增长速度和 <span class="course-math" data-tex="g(n)" data-display="false"><code>g(n)</code></span> 之间的关系（一样快/至少/至多/大于/小于...）
+渐进记号表示的是运行时间的增长速度和 <span class="course-math" data-tex="g(n)" data-display="false"><code>g(n)</code></span> 之间的关系（一样快/至少/至多/大于/小于……）
 
 要找到 <span class="course-math" data-tex="c_{1},c_{2},n_{0}" data-display="false"><code>c_{1},c_{2},n_{0}</code></span> 以证明渐进记号的正确性，通常在两边同时除以 <span class="course-math" data-tex="g(n)" data-display="false"><code>g(n)</code></span> 以化简不等式。
 一定要注意 <span class="course-math" data-tex="c_{1}&gt;0" data-display="false"><code>c_{1}&gt;0</code></span>，也要注意不等式应该对所有 <span class="course-math" data-tex="n\geq n_{0}" data-display="false"><code>n\geq n_{0}</code></span> 成立。
@@ -147,7 +146,7 @@ Proof by loop invariant （通过循环不变量证明）
 - <span class="course-math" data-tex="\Theta(f(n))\cdot\Theta(g(n))=\Theta(f(n)\cdot g(n))" data-display="false"><code>\Theta(f(n))\cdot\Theta(g(n))=\Theta(f(n)\cdot g(n))</code></span>
 
 我们可以写 <span class="course-math" data-tex="O(n)=O(n^{2})" data-display="false"><code>O(n)=O(n^{2})</code></span>，这里指的是子集的关系，<span class="course-math" data-tex="O(n)\subseteq O(n^{2})" data-display="false"><code>O(n)\subseteq O(n^{2})</code></span>。但是不能写 <span class="course-math" data-tex="O(n^{2})\subseteq O(n)" data-display="false"><code>O(n^{2})\subseteq O(n)</code></span>。
-这样的式子： <span class="course-math" data-tex="2n^{2}+\Theta(n)=\Theta(n^{2})" data-display="false"><code>2n^{2}+\Theta(n)=\Theta(n^{2})</code></span> 指的是，对于任意的左边的匿名函数（Anonymous Function） <span class="course-math" data-tex="f(n)\in \Theta(n)" data-display="false"><code>f(n)\in \Theta(n)</code></span>, 总存在一个右边的匿名函数 <span class="course-math" data-tex="g(n)\in \Theta(n^{2})" data-display="false"><code>g(n)\in \Theta(n^{2})</code></span>，使得等式成立。
+这样的式子：<span class="course-math" data-tex="2n^{2}+\Theta(n)=\Theta(n^{2})" data-display="false"><code>2n^{2}+\Theta(n)=\Theta(n^{2})</code></span> 指的是，对于任意的左边的匿名函数（Anonymous Function）<span class="course-math" data-tex="f(n)\in \Theta(n)" data-display="false"><code>f(n)\in \Theta(n)</code></span>, 总存在一个右边的匿名函数 <span class="course-math" data-tex="g(n)\in \Theta(n^{2})" data-display="false"><code>g(n)\in \Theta(n^{2})</code></span>，使得等式成立。
 
 并不是任意两个函数都是渐进可比的。
 
@@ -234,14 +233,14 @@ A design paradigms: Divide-and-conquer.
 其中 <span class="course-math" data-tex="a\geq 1, b&gt;1" data-display="false"><code>a\geq 1, b&gt;1</code></span>。
 我们称 <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 为 driving function（表示 divide 和 combine 的代价），而 <span class="course-math" data-tex="T(n)" data-display="false"><code>T(n)</code></span> 称为 master recurrence（表示我们分成 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> 个子问题，每个需要 <span class="course-math" data-tex="T(n / b)" data-display="false"><code>T(n / b)</code></span> 的时间解决）。另外称 <span class="course-math" data-tex="n^{\log_{b}a}" data-display="false"><code>n^{\log_{b}a}</code></span> 为 watershed function。
 那么 **The Master Theorem** 指出：
-1. If there exists a constant <span class="course-math" data-tex="\epsilon&gt;0" data-display="false"><code>\epsilon&gt;0</code></span> such that <span class="course-math" data-tex="f(n)=O(n^{\log_{b}a-\epsilon})" data-display="false"><code>f(n)=O(n^{\log_{b}a-\epsilon})</code></span>, then <span class="course-math" data-tex="T(n)=\Theta(n^{\log_{b}a})" data-display="false"><code>T(n)=\Theta(n^{\log_{b}a})</code></span>.
+1. If there exists a constant <span class="course-math" data-tex="\varepsilon&gt;0" data-display="false"><code>\varepsilon&gt;0</code></span> such that <span class="course-math" data-tex="f(n)=O(n^{\log_{b}a-\varepsilon})" data-display="false"><code>f(n)=O(n^{\log_{b}a-\varepsilon})</code></span>, then <span class="course-math" data-tex="T(n)=\Theta(n^{\log_{b}a})" data-display="false"><code>T(n)=\Theta(n^{\log_{b}a})</code></span>.
 2. If there exists a constant <span class="course-math" data-tex="k\geq 0" data-display="false"><code>k\geq 0</code></span> such that <span class="course-math" data-tex="f(n)=\Theta(n^{\log_{b}a}\lg^{k}n)" data-display="false"><code>f(n)=\Theta(n^{\log_{b}a}\lg^{k}n)</code></span>, then <span class="course-math" data-tex="T(n)=\Theta(n^{\log_{b}a}\lg^{k+1}n)" data-display="false"><code>T(n)=\Theta(n^{\log_{b}a}\lg^{k+1}n)</code></span>.
-3. If there exists a constant <span class="course-math" data-tex="\epsilon&gt;0" data-display="false"><code>\epsilon&gt;0</code></span> such that <span class="course-math" data-tex="f(n)=\Omega(n^{\log_{b}a+\epsilon})" data-display="false"><code>f(n)=\Omega(n^{\log_{b}a+\epsilon})</code></span>, and if <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> additionally satisfies the ***regularity condition*** <span class="course-math" data-tex="af(n/b)\leq cf(n)" data-display="false"><code>af(n/b)\leq cf(n)</code></span> for some constant <span class="course-math" data-tex="c&lt;1" data-display="false"><code>c&lt;1</code></span> and all sufficiently large <span class="course-math" data-tex="n" data-display="false"><code>n</code></span>, then <span class="course-math" data-tex="T(n)=\Theta(f(n))" data-display="false"><code>T(n)=\Theta(f(n))</code></span>.
+3. If there exists a constant <span class="course-math" data-tex="\varepsilon&gt;0" data-display="false"><code>\varepsilon&gt;0</code></span> such that <span class="course-math" data-tex="f(n)=\Omega(n^{\log_{b}a+\varepsilon})" data-display="false"><code>f(n)=\Omega(n^{\log_{b}a+\varepsilon})</code></span>, and if <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> additionally satisfies the ***regularity condition*** <span class="course-math" data-tex="af(n/b)\leq cf(n)" data-display="false"><code>af(n/b)\leq cf(n)</code></span> for some constant <span class="course-math" data-tex="c&lt;1" data-display="false"><code>c&lt;1</code></span> and all sufficiently large <span class="course-math" data-tex="n" data-display="false"><code>n</code></span>, then <span class="course-math" data-tex="T(n)=\Theta(f(n))" data-display="false"><code>T(n)=\Theta(f(n))</code></span>.
 
 三种情况分别为：
-- <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 相比于 watershed 来说小一个多项式的量级（慢  <span class="course-math" data-tex="\Theta(n^{\varepsilon})" data-display="false"><code>\Theta(n^{\varepsilon})</code></span>）。
+- <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 相比于 watershed 来说小一个多项式的量级（慢 <span class="course-math" data-tex="\Theta(n^{\varepsilon})" data-display="false"><code>\Theta(n^{\varepsilon})</code></span>）。
 - <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 和 watershed 差不多量级（差的只是 <span class="course-math" data-tex="\log^kn" data-display="false"><code>\log^kn</code></span> 的量级）。
-- <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 相比于 watershed 来说大一个多项式的量级（快 <span class="course-math" data-tex="\Theta(n^{\varepsilon})" data-display="false"><code>\Theta(n^{\varepsilon})</code></span>）且要满足 regularity condition （存在 <span class="course-math" data-tex="c&lt;1" data-display="false"><code>c&lt;1</code></span> 使得 <span class="course-math" data-tex="af(n / b) \leq cf(n)" data-display="false"><code>af(n / b) \leq cf(n)</code></span>）
+- <span class="course-math" data-tex="f(n)" data-display="false"><code>f(n)</code></span> 相比于 watershed 来说大一个多项式的量级（快 <span class="course-math" data-tex="\Theta(n^{\varepsilon})" data-display="false"><code>\Theta(n^{\varepsilon})</code></span>）且要满足 regularity condition（存在 <span class="course-math" data-tex="c&lt;1" data-display="false"><code>c&lt;1</code></span> 使得 <span class="course-math" data-tex="af(n / b) \leq cf(n)" data-display="false"><code>af(n / b) \leq cf(n)</code></span>）
 
 应用到归并排序上：<span class="course-math" data-tex="a=2,b=2\implies\text{watershed=}n^{1}; f(n)=\Theta(n)" data-display="false"><code>a=2,b=2\implies\text{watershed=}n^{1}; f(n)=\Theta(n)</code></span>，那么是处于 Case 2，且 <span class="course-math" data-tex="k=0" data-display="false"><code>k=0</code></span>, 于是得到 <span class="course-math" data-tex="T(n)=\Theta(n\log n)" data-display="false"><code>T(n)=\Theta(n\log n)</code></span>。
 {% endraw %}

@@ -5,7 +5,7 @@ course_title: "概率与统计"
 section: ""
 status: "completed"
 created_at: "2026-11-11T16:20:45+08:00"
-updated_at: "2026-11-21T13:27:50+08:00"
+updated_at: "2027-01-01T16:37:58+08:00"
 reference: false
 order: 5
 layout: "course"
@@ -26,17 +26,17 @@ excerpt: "概率与统计 · Monte Carlo Methods - 蒙特卡洛方法"
 {: #section-1 }
 
 
-**大数定律（the law of large numbers）：** 令 <span class="course-math" data-tex="X_{1},X_{2}, \dots" data-display="false"><code>X_{1},X_{2}, \dots</code></span> 是 i.i.d. 的随机变量，而 <span class="course-math" data-tex="\mu=\mathrm{E}(X_{i})&lt;\infty" data-display="false"><code>\mu=\mathrm{E}(X_{i})&lt;\infty</code></span>，且 <span class="course-math" data-tex="\overline{X}_{n}= (X_{1} + X_{2} + \dots + X_{n}) / n" data-display="false"><code>\overline{X}_{n}= (X_{1} + X_{2} + \dots + X_{n}) / n</code></span>。那么当 <span class="course-math" data-tex="n\to \infty" data-display="false"><code>n\to \infty</code></span>， <span class="course-math" data-tex="\overline{X}_{n}" data-display="false"><code>\overline{X}_{n}</code></span> 依概率收敛（converges in probability）到 <span class="course-math" data-tex="\mu" data-display="false"><code>\mu</code></span>：
+**大数定律（the law of large numbers）：** 令 <span class="course-math" data-tex="X_{1},X_{2}, \dots" data-display="false"><code>X_{1},X_{2}, \dots</code></span> 是 i.i.d. 的随机变量，而 <span class="course-math" data-tex="\mu=\mathrm{E}(X_{i})&lt;\infty" data-display="false"><code>\mu=\mathrm{E}(X_{i})&lt;\infty</code></span>，且 <span class="course-math" data-tex="\overline{X}_{n}= (X_{1} + X_{2} + \dots + X_{n}) / n" data-display="false"><code>\overline{X}_{n}= (X_{1} + X_{2} + \dots + X_{n}) / n</code></span>。那么当 <span class="course-math" data-tex="n\to \infty" data-display="false"><code>n\to \infty</code></span>，<span class="course-math" data-tex="\overline{X}_{n}" data-display="false"><code>\overline{X}_{n}</code></span> 依概率收敛（converges in probability）到 <span class="course-math" data-tex="\mu" data-display="false"><code>\mu</code></span>：
 <span class="course-math course-math-display" data-tex="\overline{X}_{n} \xrightarrow[]{P} \mu, \quad  n\to \infty" data-display="true"><code>\overline{X}_{n} \xrightarrow[]{P} \mu, \quad  n\to \infty</code></span>
 这是较弱的版本，较强的版本是说“几乎处处收敛”。
 不同的“收敛”：
-- 几乎处处收敛（a.s.）：<span class="course-math course-math-display" data-tex="P\Big(\big\{\omega:\ \lim_{n\to\infty} X_n(\omega) = X(\omega)\big\}\Big) = 1,\qquad \text{记作 } X_n \xrightarrow{a.s.} X" data-display="true"><code>P\Big(\big\{\omega:\ \lim_{n\to\infty} X_n(\omega) = X(\omega)\big\}\Big) = 1,\qquad \text{记作 } X_n \xrightarrow{a.s.} X</code></span>
+- 几乎处处收敛（a.s.）：<span class="course-math course-math-display" data-tex="P\Big(\big\{\omega\mid \lim_{n\to\infty} X_n(\omega) = X(\omega)\big\}\Big) = 1,\qquad \text{记作 } X_n \xrightarrow{\text{a.s.}} X" data-display="true"><code>P\Big(\big\{\omega\mid \lim_{n\to\infty} X_n(\omega) = X(\omega)\big\}\Big) = 1,\qquad \text{记作 } X_n \xrightarrow{\text{a.s.}} X</code></span>
 - <span class="course-math" data-tex="L^{p}" data-display="false"><code>L^{p}</code></span> 收敛：
 
-<span class="course-math course-math-display" data-tex="\lim_{n\to\infty} E\big[&#124;X_n - X&#124;^p\big] = 0," data-display="true"><code>\lim_{n\to\infty} E\big[&#124;X_n - X&#124;^p\big] = 0,</code></span>
+<span class="course-math course-math-display" data-tex="\lim_{n\to\infty} \mathrm{E}\big(\lvert X_n - X\rvert^p\big) = 0," data-display="true"><code>\lim_{n\to\infty} \mathrm{E}\big(\lvert X_n - X\rvert^p\big) = 0,</code></span>
 - 依概率收敛：
 
-<span class="course-math course-math-display" data-tex="\lim_{n\to\infty} P\big(&#124;\bar X_n - \mu&#124; &gt; \varepsilon\big) = 0,\qquad \text{记作 } \bar X_n \xrightarrow{P} \mu" data-display="true"><code>\lim_{n\to\infty} P\big(&#124;\bar X_n - \mu&#124; &gt; \varepsilon\big) = 0,\qquad \text{记作 } \bar X_n \xrightarrow{P} \mu</code></span>
+<span class="course-math course-math-display" data-tex="\lim_{n\to\infty} P\big(\lvert\overline{X}_n - \mu\rvert&gt; \varepsilon\big) = 0,\qquad \text{记作 } \overline{X}_n \xrightarrow{P} \mu" data-display="true"><code>\lim_{n\to\infty} P\big(\lvert\overline{X}_n - \mu\rvert&gt; \varepsilon\big) = 0,\qquad \text{记作 } \overline{X}_n \xrightarrow{P} \mu</code></span>
 - 依分布收敛：<span class="course-math" data-tex="F_{X_n}(x)\to F_X(x)" data-display="false"><code>F_{X_n}(x)\to F_X(x)</code></span>，对 <span class="course-math" data-tex="F_X" data-display="false"><code>F_X</code></span> 的**所有连续点** <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 成立，记作 <span class="course-math" data-tex="X_n \xrightarrow{d} X" data-display="false"><code>X_n \xrightarrow{d} X</code></span>。
 
 这里的强弱关系：
@@ -50,12 +50,13 @@ excerpt: "概率与统计 · Monte Carlo Methods - 蒙特卡洛方法"
 <span class="course-math course-math-display" data-tex="\overline{X}_{n} \overset{\text{approx.}}{\sim} N\left( \mu, \frac{\sigma ^{2}}{n} \right)" data-display="true"><code>\overline{X}_{n} \overset{\text{approx.}}{\sim} N\left( \mu, \frac{\sigma ^{2}}{n} \right)</code></span>
 当 <span class="course-math" data-tex="n\to \infty" data-display="false"><code>n\to \infty</code></span>，这个正态分布的方差就接近 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，于是 <span class="course-math" data-tex="\overline{X}_{n}" data-display="false"><code>\overline{X}_{n}</code></span> 就会集中在 <span class="course-math" data-tex="\mu" data-display="false"><code>\mu</code></span>。
 
+
 ## 随机数生成
 {: #section-2 }
 
 
 在蒙特卡洛方法中，很重要的一个事就是从一个分布中去抽样。这就需要用伪随机数生成器（pseudo-random number generator）来实现。
-通常一个伪随机数生成器会支持生成一个序列 <span class="course-math" data-tex="u_{1},u_{2}, \dots u_{n}" data-display="false"><code>u_{1},u_{2}, \dots u_{n}</code></span>，每个数独立且服从 <span class="course-math" data-tex="U[0,1]" data-display="false"><code>U[0,1]</code></span> 。
+通常一个伪随机数生成器会支持生成一个序列 <span class="course-math" data-tex="u_{1},u_{2}, \dots u_{n}" data-display="false"><code>u_{1},u_{2}, \dots u_{n}</code></span>，每个数独立且服从 <span class="course-math" data-tex="U[0,1]" data-display="false"><code>U[0,1]</code></span>。
 从 <span class="course-math" data-tex="U\sim U[0,1]" data-display="false"><code>U\sim U[0,1]</code></span> 可以得到 序列 <span class="course-math" data-tex="u_{1}, u_{2}, \dots, u_{n}" data-display="false"><code>u_{1}, u_{2}, \dots, u_{n}</code></span>，那么：
 - <span class="course-math" data-tex="\mathrm{Bernoulli}(p)" data-display="false"><code>\mathrm{Bernoulli}(p)</code></span>：
 

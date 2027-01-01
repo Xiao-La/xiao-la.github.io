@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "completed"
 created_at: "2026-09-29T14:11:02+08:00"
-updated_at: "2026-10-14T21:52:12+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -18,7 +18,7 @@ excerpt: "数字逻辑 · Combinational Logic - 组合逻辑"
 
 {% raw %}
 组合逻辑中，任何时候的输出只与当前的输入有关；而时序逻辑中，还与先前的输入有关。
-- 无记忆性（Memoryless）：<span class="course-math" data-tex="o=f(i)" data-display="false"><code>o=f(i)</code></span> (o 为输出，i 为输入)
+- 无记忆性（Memoryless）：<span class="course-math" data-tex="o=f(i)" data-display="false"><code>o=f(i)</code></span>（o 为输出，i 为输入）
 - 使用真值表 + K-map 或是代数化简，来让这个布尔函数更简单。
 
 分析
@@ -34,7 +34,6 @@ excerpt: "数字逻辑 · Combinational Logic - 组合逻辑"
 对于有多个输出的电路，为了简化，我们可以把它们卡诺图共有部分单独圈出来以减少 gate 的使用：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Combinational%20Logic%20-%20%E7%BB%84%E5%90%88%E9%80%BB%E8%BE%91-4.webp' | relative_url }}{% raw %}" alt="Combinational Logic - 组合逻辑-4" width="434" height="390" loading="lazy" decoding="async">
 
-
 **Gate Delay.** 逻辑门存在传播延迟（Propagation Delay），即输出的变化会滞后于输入。
 **Timing Hazard / Glitches（毛刺）.** 由于不同路径的传播延迟不同，在电路的特定情况下会产生跳变，跳变到错误的状态，这时又恰好进行了采样，就会发生不想要的结果。
 - static 1 hazard
@@ -47,7 +46,6 @@ excerpt: "数字逻辑 · Combinational Logic - 组合逻辑"
 上面是 static 1 hazard。
 对于 static 0 hazard，若两个相邻 0 不在同一个圈内，也存在毛刺风险。可以增加覆盖它们的冗余 0 圈来消除该风险。例如：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Combinational%20Logic%20-%20%E7%BB%84%E5%90%88%E9%80%BB%E8%BE%91-3.webp' | relative_url }}{% raw %}" alt="Combinational Logic - 组合逻辑-3" width="279" height="296" loading="lazy" decoding="async">
-
 
 
 ## 仿真与测试

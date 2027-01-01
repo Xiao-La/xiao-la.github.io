@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "completed"
 created_at: "2026-09-07T15:27:48+08:00"
-updated_at: "2026-11-13T19:44:49+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -50,9 +50,9 @@ excerpt: "离散数学 · Logic and Proofs - 逻辑与证明"
 - <span class="course-math" data-tex="p\to q \equiv \neg p\lor q" data-display="false"><code>p\to q \equiv \neg p\lor q</code></span> (Useful Law)
 
 关于 Implication，有一些对应的概念：
-- Converse of <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span> ： <span class="course-math" data-tex="q\to p" data-display="false"><code>q\to p</code></span>（反/逆命题）
-- Contrapositive of <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span>： <span class="course-math" data-tex="\neg q\to \neg p" data-display="false"><code>\neg q\to \neg p</code></span>（逆否命题）
-- Inverse of <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span> ：<span class="course-math" data-tex="\neg p\to \neg q" data-display="false"><code>\neg p\to \neg q</code></span>（否命题）
+- Converse of <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span>：<span class="course-math" data-tex="q\to p" data-display="false"><code>q\to p</code></span>（反/逆命题）
+- Contrapositive of <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span>：<span class="course-math" data-tex="\neg q\to \neg p" data-display="false"><code>\neg q\to \neg p</code></span>（逆否命题）
+- Inverse of <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span>：<span class="course-math" data-tex="\neg p\to \neg q" data-display="false"><code>\neg p\to \neg q</code></span>（否命题）
 
 从 truth table 得到逻辑表达式：把那些 True 的行用 disjunction 连接，例如异或可以写成 <span class="course-math" data-tex="(p\land \neg q)\lor(\neg p\land q)" data-display="false"><code>(p\land \neg q)\lor(\neg p\land q)</code></span>。
 
@@ -72,7 +72,6 @@ Contingency：可真可假。
 - 另一种定义：<span class="course-math" data-tex="p\leftrightarrow q" data-display="false"><code>p\leftrightarrow q</code></span> 是永真式。
 - 记作 <span class="course-math" data-tex="p\equiv q" data-display="false"><code>p\equiv q</code></span> 或 <span class="course-math" data-tex="p \iff q" data-display="false"><code>p \iff q</code></span>。
 
-
 De Morgan's Law：
 - <span class="course-math" data-tex="\neg(p\lor q)\equiv \neg p\land \neg q" data-display="false"><code>\neg(p\lor q)\equiv \neg p\land \neg q</code></span>
 - <span class="course-math" data-tex="\neg(p\land q)\equiv \neg p\lor \neg q" data-display="false"><code>\neg(p\land q)\equiv \neg p\lor \neg q</code></span>
@@ -83,7 +82,7 @@ Identity Law：
 
 Domination Law：
 - <span class="course-math" data-tex="p\lor T\equiv T" data-display="false"><code>p\lor T\equiv T</code></span>
-- <span class="course-math" data-tex="p\land F\equiv F" data-display="false"><code>p\land F\equiv F</code></span> 
+- <span class="course-math" data-tex="p\land F\equiv F" data-display="false"><code>p\land F\equiv F</code></span>
 
 Idempotent Law：
 - <span class="course-math" data-tex="p\lor p\equiv p" data-display="false"><code>p\lor p\equiv p</code></span>
@@ -117,13 +116,14 @@ Negation Laws
 - Logical Equivalence inference
 - By discussion
 
+
 ## Predicate Logic / First Order Logic
 {: #section-2 }
 
 
 有量词的逻辑。
 - Existential Quantifier：<span class="course-math" data-tex="\exists" data-display="false"><code>\exists</code></span>
-- Universal Quantifier：<span class="course-math" data-tex="\forall" data-display="false"><code>\forall</code></span> 
+- Universal Quantifier：<span class="course-math" data-tex="\forall" data-display="false"><code>\forall</code></span>
 
 谓词逻辑包含
 - Constant
@@ -137,14 +137,13 @@ Predicate <span class="course-math" data-tex="P(x_{1},\dots,x_{n})" data-display
 <span class="course-math" data-tex="\forall" data-display="false"><code>\forall</code></span> 和 <span class="course-math" data-tex="\exists" data-display="false"><code>\exists</code></span> 的优先级比其他逻辑运算符更高。
 
 通常 <span class="course-math" data-tex="\forall, \to" data-display="false"><code>\forall, \to</code></span> 搭配，<span class="course-math" data-tex="\exists, \land" data-display="false"><code>\exists, \land</code></span> 搭配。
--  <span class="course-math" data-tex="\neg \exists x P(x)\equiv \forall x\neg P(x)" data-display="false"><code>\neg \exists x P(x)\equiv \forall x\neg P(x)</code></span> (De Morgan Law) 否定之后改变量词类型，把否定放到谓词上。这对嵌套也成立：  <span class="course-math" data-tex="\neg(\forall x\exists yP(x,y))\equiv \exists x\forall y\neg P(x,y)" data-display="false"><code>\neg(\forall x\exists yP(x,y))\equiv \exists x\forall y\neg P(x,y)</code></span>。
+- <span class="course-math" data-tex="\neg \exists x P(x)\equiv \forall x\neg P(x)" data-display="false"><code>\neg \exists x P(x)\equiv \forall x\neg P(x)</code></span> (De Morgan Law) 否定之后改变量词类型，把否定放到谓词上。这对嵌套也成立：<span class="course-math" data-tex="\neg(\forall x\exists yP(x,y))\equiv \exists x\forall y\neg P(x,y)" data-display="false"><code>\neg(\forall x\exists yP(x,y))\equiv \exists x\forall y\neg P(x,y)</code></span>。
 - <span class="course-math" data-tex="\neg \forall x(P(x)\to Q(x))\equiv \exists x(P(x)\land \neg Q(x))" data-display="false"><code>\neg \forall x(P(x)\to Q(x))\equiv \exists x(P(x)\land \neg Q(x))</code></span>
 
 嵌套的量词若种类不同不可交换。
 
 翻译：There is **EXACTLY** one person whom everybody loves.
 <span class="course-math course-math-display" data-tex="\exists y(\forall xL(x,y) \land \forall z(\forall xL(x,z)\to z=y))" data-display="true"><code>\exists y(\forall xL(x,y) \land \forall z(\forall xL(x,z)\to z=y))</code></span>
-
 
 
 ## Inference
@@ -213,15 +212,15 @@ Predicate <span class="course-math" data-tex="P(x_{1},\dots,x_{n})" data-display
 **Lemma（引理）：** 可以证明的命题，用于证明其他命题。
 **Corollary（推论）：** 从定理可以推出来的结论。
 
-**Formal Proof：** 每一步都遵循逻辑，从前提/公理/引理/定理中获得。  
+**Formal Proof：** 每一步都遵循逻辑，从前提/公理/引理/定理中获得。
 **Informal Proof：** 更常用，使用自然语言。
 
 证明定理（形如 <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span>）的基本方法（可以通过 <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span> 的真值表理解）：
 - Direct proof
-- Proof by contrapositive （逆否命题）
+- Proof by contrapositive（逆否命题）
 - Proof by contradiction（说明 <span class="course-math" data-tex="p\land \neg q" data-display="false"><code>p\land \neg q</code></span> 不可能发生以说明 <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span>）
-- Proof by cases （<span class="course-math" data-tex="(p_{1}\lor\dots \lor p_{n})\to q \equiv(p_{1}\to q)\land(p_{2}\to q)\land\dots \land(p_{n}\to q)" data-display="false"><code>(p_{1}\lor\dots \lor p_{n})\to q \equiv(p_{1}\to q)\land(p_{2}\to q)\land\dots \land(p_{n}\to q)</code></span>）
-- Proof of equivalence （<span class="course-math" data-tex="p\leftrightarrow q\equiv(p\to q)\land(q\to p)" data-display="false"><code>p\leftrightarrow q\equiv(p\to q)\land(q\to p)</code></span>）
+- Proof by cases（<span class="course-math" data-tex="(p_{1}\lor\dots \lor p_{n})\to q \equiv(p_{1}\to q)\land(p_{2}\to q)\land\dots \land(p_{n}\to q)" data-display="false"><code>(p_{1}\lor\dots \lor p_{n})\to q \equiv(p_{1}\to q)\land(p_{2}\to q)\land\dots \land(p_{n}\to q)</code></span>）
+- Proof of equivalence（<span class="course-math" data-tex="p\leftrightarrow q\equiv(p\to q)\land(q\to p)" data-display="false"><code>p\leftrightarrow q\equiv(p\to q)\land(q\to p)</code></span>）
 
 Vacuous Proof：证明 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 永远是假的，那么 <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span> 就是真的。
 Trivial Proof：证明 <span class="course-math" data-tex="q" data-display="false"><code>q</code></span> 永远是真的，那么 <span class="course-math" data-tex="p\to q" data-display="false"><code>p\to q</code></span> 就是真的。
@@ -231,13 +230,14 @@ Trivial Proof：证明 <span class="course-math" data-tex="q" data-display="fals
 - Constructive proof
 - Non constructive - proof by contradiction
 
+
 ## 数学归纳法
 {: #section-5 }
 
 
 数学归纳法（Mathematical Induction），其实是把反证法（非直接证明）转换成一个直接的证明的结果。
 
-**Proof by Smallest Counterexample.**  要证明 <span class="course-math" data-tex="P(n)" data-display="false"><code>P(n)</code></span> 成立 <span class="course-math" data-tex="\forall n=0,1,2, \dots" data-display="false"><code>\forall n=0,1,2, \dots</code></span>：
+**Proof by Smallest Counterexample.** 要证明 <span class="course-math" data-tex="P(n)" data-display="false"><code>P(n)</code></span> 成立 <span class="course-math" data-tex="\forall n=0,1,2, \dots" data-display="false"><code>\forall n=0,1,2, \dots</code></span>：
 - 假设有反例。首先验证 <span class="course-math" data-tex="P(0)" data-display="false"><code>P(0)</code></span> 成立。那么就可以令 <span class="course-math" data-tex="m&gt;0" data-display="false"><code>m&gt;0</code></span> 是 **最小的** 使得 <span class="course-math" data-tex="P(n)" data-display="false"><code>P(n)</code></span> 为假的反例。
 - 那么 <span class="course-math" data-tex="P(m&#x27;)" data-display="false"><code>P(m&#x27;)</code></span> 成立 <span class="course-math" data-tex="\forall0\leq m&#x27;&lt;m" data-display="false"><code>\forall0\leq m&#x27;&lt;m</code></span>。用这件事去说明 <span class="course-math" data-tex="P(m)" data-display="false"><code>P(m)</code></span> 是真的，那就导致了矛盾。
 - 于是没有反例，也就是说 <span class="course-math" data-tex="P(n)" data-display="false"><code>P(n)</code></span> 成立 <span class="course-math" data-tex="\forall n=0,1,2, \dots" data-display="false"><code>\forall n=0,1,2, \dots</code></span>。
@@ -256,7 +256,7 @@ Proof by Smallest Counterexample 的证明过程，其实就相当于数学归�
 
 格式：
 
-A *typical* proof by mathematical induction, showing that a statement <span class="course-math" data-tex="P(n)" data-display="false"><code>P(n)</code></span> is true for all integers <span class="course-math" data-tex="n\ge b" data-display="false"><code>n\ge b</code></span> consists of three steps:
+A *typical* proof by mathematical induction, showing that a statement <span class="course-math" data-tex="P(n)" data-display="false"><code>P(n)</code></span> is true for all integers <span class="course-math" data-tex="n\geq b" data-display="false"><code>n\geq b</code></span> consists of three steps:
 
 1. We show that <span class="course-math" data-tex="P(b)" data-display="false"><code>P(b)</code></span> is true. – Base Step
 2. We then, <span class="course-math" data-tex="\forall n&gt;b" data-display="false"><code>\forall n&gt;b</code></span>, show either
@@ -268,5 +268,5 @@ A *typical* proof by mathematical induction, showing that a statement <span clas
    <span class="course-math" data-tex="(**)\quad P(b)\land P(b+1)\land\cdots\land P(n-1)\to P(n)" data-display="false"><code>(**)\quad P(b)\land P(b+1)\land\cdots\land P(n-1)\to P(n)</code></span>
 
    We need to make the inductive hypothesis of either <span class="course-math" data-tex="P(n-1)" data-display="false"><code>P(n-1)</code></span> or <span class="course-math" data-tex="P(b)\land P(b+1)\land\cdots\land P(n-1)" data-display="false"><code>P(b)\land P(b+1)\land\cdots\land P(n-1)</code></span>. We then use <span class="course-math" data-tex="(*)" data-display="false"><code>(*)</code></span> or <span class="course-math" data-tex="(**)" data-display="false"><code>(**)</code></span> to derive <span class="course-math" data-tex="P(n)" data-display="false"><code>P(n)</code></span>.
-3. We conclude on the basis of the principle of mathematical induction that <span class="course-math" data-tex="P(n)" data-display="false"><code>P(n)</code></span> is true for all <span class="course-math" data-tex="n\ge b" data-display="false"><code>n\ge b</code></span>.
+3. We conclude on the basis of the principle of mathematical induction that <span class="course-math" data-tex="P(n)" data-display="false"><code>P(n)</code></span> is true for all <span class="course-math" data-tex="n\geq b" data-display="false"><code>n\geq b</code></span>.
 {% endraw %}

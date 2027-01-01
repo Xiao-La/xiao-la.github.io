@@ -5,7 +5,7 @@ course_title: "概率与统计"
 section: ""
 status: "completed"
 created_at: "2026-07-25T14:57:40+08:00"
-updated_at: "2026-12-09T17:13:02+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -28,7 +28,7 @@ excerpt: "概率与统计 · Probability Distributions - 概率分布"
 
 
 伯努利试验（Bernoulli Trial）：只有成功和失败两种结果的试验。
-若成功概率为 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span>，定义随机变量 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span>，满足 <span class="course-math" data-tex="P(X=1)=p, P(X=0)=1-p" data-display="false"><code>P(X=1)=p, P(X=0)=1-p</code></span>，那么说 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 服从伯努利分布： <span class="course-math" data-tex="X\sim\mathrm{Bernoulli}(p)" data-display="false"><code>X\sim\mathrm{Bernoulli}(p)</code></span>。
+若成功概率为 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span>，定义随机变量 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span>，满足 <span class="course-math" data-tex="P(X=1)=p, P(X=0)=1-p" data-display="false"><code>P(X=1)=p, P(X=0)=1-p</code></span>，那么说 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 服从伯努利分布：<span class="course-math" data-tex="X\sim\mathrm{Bernoulli}(p)" data-display="false"><code>X\sim\mathrm{Bernoulli}(p)</code></span>。
 - <span class="course-math" data-tex="\mathrm{E}(X)=p" data-display="false"><code>\mathrm{E}(X)=p</code></span>
 - <span class="course-math" data-tex="\operatorname{Var}(X)=p(1-p)" data-display="false"><code>\operatorname{Var}(X)=p(1-p)</code></span>
 
@@ -44,6 +44,7 @@ excerpt: "概率与统计 · Probability Distributions - 概率分布"
 - <span class="course-math" data-tex="\operatorname{Var}(X)=np(1-p)" data-display="false"><code>\operatorname{Var}(X)=np(1-p)</code></span>
 - <span class="course-math" data-tex="\operatorname{SD}(X)=\sqrt{ np(1-p) }" data-display="false"><code>\operatorname{SD}(X)=\sqrt{ np(1-p) }</code></span>
 
+
 ### 几何分布（Geometric Distribution）
 {: #section-4 }
 
@@ -53,7 +54,8 @@ excerpt: "概率与统计 · Probability Distributions - 概率分布"
 且有：
 - <span class="course-math" data-tex="\mathrm{E}(X)=\frac{1}{p}" data-display="false"><code>\mathrm{E}(X)=\frac{1}{p}</code></span>
 - <span class="course-math" data-tex="\operatorname{Var}(X)= \frac{1-p}{p^{2}}" data-display="false"><code>\operatorname{Var}(X)= \frac{1-p}{p^{2}}</code></span>
-- 无记忆性（Memoryless property）： <span class="course-math" data-tex="P(X&gt;m+n\mid X&gt;m)=P(X&gt;n)" data-display="false"><code>P(X&gt;m+n\mid X&gt;m)=P(X&gt;n)</code></span>，其中 <span class="course-math" data-tex="m,n" data-display="false"><code>m,n</code></span> 为非负整数。
+- 无记忆性（Memoryless property）：<span class="course-math" data-tex="P(X&gt;m+n\mid X&gt;m)=P(X&gt;n)" data-display="false"><code>P(X&gt;m+n\mid X&gt;m)=P(X&gt;n)</code></span>，其中 <span class="course-math" data-tex="m,n" data-display="false"><code>m,n</code></span> 为非负整数。
+
 
 ### 泊松分布（Poisson Distribution）
 {: #section-5 }
@@ -77,6 +79,7 @@ excerpt: "概率与统计 · Probability Distributions - 概率分布"
 （这个极限被称为泊松定理，The Poisson Theorem）
 经验表明，当 <span class="course-math" data-tex="n&gt;100" data-display="false"><code>n&gt;100</code></span>，<span class="course-math" data-tex="p&lt;0.05" data-display="false"><code>p&lt;0.05</code></span> 时，可以用泊松分布来近似二项分布。
 
+
 ### 其他
 {: #section-6 }
 
@@ -85,6 +88,7 @@ excerpt: "概率与统计 · Probability Distributions - 概率分布"
 <span class="course-math course-math-display" data-tex="P(X=k)= \frac{\binom{M}{k}\binom{N-M}{n-k}}{\binom{N}{n}}" data-display="true"><code>P(X=k)= \frac{\binom{M}{k}\binom{N-M}{n-k}}{\binom{N}{n}}</code></span>
 **负二项分布（Negative binomial）** <span class="course-math" data-tex="X\sim\text{Nb}(r,p)" data-display="false"><code>X\sim\text{Nb}(r,p)</code></span>。<span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 表示直到第 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 次成功所需的总试验次数，<span class="course-math" data-tex="k=r,r+1,\dots" data-display="false"><code>k=r,r+1,\dots</code></span>。
 <span class="course-math course-math-display" data-tex="P(X=k)= \binom{k-1}{r-1} p^{r} \times (1-p)^{k-r}" data-display="true"><code>P(X=k)= \binom{k-1}{r-1} p^{r} \times (1-p)^{k-r}</code></span>
+
 
 ## 连续概率分布
 {: #section-7 }
@@ -98,7 +102,7 @@ excerpt: "概率与统计 · Probability Distributions - 概率分布"
 “选择一个 <span class="course-math" data-tex="a,b" data-display="false"><code>a,b</code></span> 之间的随机数” 可翻译为 “从 <span class="course-math" data-tex="[a,b]" data-display="false"><code>[a,b]</code></span> 上的连续均匀分布观察到一个值”。
 PDF：
 <span class="course-math course-math-display" data-tex="f(x)=\begin{cases}&#10;\frac{1}{b-a}, &amp; a \leq x \leq b, \\&#10;0, &amp; \text{otherwise}&#10;\end{cases}" data-display="true"><code>f(x)=\begin{cases}&#10;\frac{1}{b-a}, &amp; a \leq x \leq b, \\&#10;0, &amp; \text{otherwise}&#10;\end{cases}</code></span>
-随机变量 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 在 <span class="course-math" data-tex="[a,b]" data-display="false"><code>[a,b]</code></span> 上均匀分布： <span class="course-math" data-tex="X\sim\mathrm{Uniform}(a,b)" data-display="false"><code>X\sim\mathrm{Uniform}(a,b)</code></span> 。
+随机变量 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span> 在 <span class="course-math" data-tex="[a,b]" data-display="false"><code>[a,b]</code></span> 上均匀分布：<span class="course-math" data-tex="X\sim\mathrm{Uniform}(a,b)" data-display="false"><code>X\sim\mathrm{Uniform}(a,b)</code></span>。
 CDF：
 <span class="course-math course-math-display" data-tex="F(x)=\begin{cases}&#10;0, &amp; x\leq a, \\&#10;\frac{x-a}{b-a}, &amp; a&lt; x&lt; b, \\&#10;1, &amp; x\geq b,&#10;\end{cases}" data-display="true"><code>F(x)=\begin{cases}&#10;0, &amp; x\leq a, \\&#10;\frac{x-a}{b-a}, &amp; a&lt; x&lt; b, \\&#10;1, &amp; x\geq b,&#10;\end{cases}</code></span>
 期望与方差：
@@ -144,7 +148,7 @@ CDF：
 <span class="course-math course-math-display" data-tex="f(x)= \frac{1}{\sqrt{ 2\pi }\sigma}e^{- \frac{(x-\mu)^{2}}{2\sigma^{2}}}" data-display="true"><code>f(x)= \frac{1}{\sqrt{ 2\pi }\sigma}e^{- \frac{(x-\mu)^{2}}{2\sigma^{2}}}</code></span>
 若 <span class="course-math" data-tex="\mu=0,\sigma=1" data-display="false"><code>\mu=0,\sigma=1</code></span>，为标准正态分布 <span class="course-math" data-tex="X\sim N(0,1)" data-display="false"><code>X\sim N(0,1)</code></span>，其 PDF：
 <span class="course-math course-math-display" data-tex="\phi(x)= \frac{1}{\sqrt{ 2\pi }} e^{- \frac{x^{2}}{2}}" data-display="true"><code>\phi(x)= \frac{1}{\sqrt{ 2\pi }} e^{- \frac{x^{2}}{2}}</code></span>
-标准正态分布的 CDF 没有初等函数形式的表达式，但它很常用，所以我们记它的 CDF  为 <span class="course-math" data-tex="\Phi(x)" data-display="false"><code>\Phi(x)</code></span>：
+标准正态分布的 CDF 没有初等函数形式的表达式，但它很常用，所以我们记它的 CDF 为 <span class="course-math" data-tex="\Phi(x)" data-display="false"><code>\Phi(x)</code></span>：
 <span class="course-math course-math-display" data-tex="\Phi(x)=P(X\leq x)=\int_{-\infty}^{x} \frac{1}{\sqrt{ 2\pi }} e^{-u^{2}/2}\,\mathrm{d}u" data-display="true"><code>\Phi(x)=P(X\leq x)=\int_{-\infty}^{x} \frac{1}{\sqrt{ 2\pi }} e^{-u^{2}/2}\,\mathrm{d}u</code></span>
 其 PDF 是一个钟形曲线：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Probability%20Distributions%20-%20%E6%A6%82%E7%8E%87%E5%88%86%E5%B8%83-2.webp' | relative_url }}{% raw %}" alt="Probability Distributions - 概率分布-2" width="364" height="229" loading="lazy" decoding="async">
@@ -158,12 +162,12 @@ CDF：
 {: #section-11 }
 
 
-卡方分布（<span class="course-math" data-tex="\chi ^{2}" data-display="false"><code>\chi ^{2}</code></span> 分布）：若 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个随机变量 <span class="course-math" data-tex="Z_{1},\dots{},Z_{k}" data-display="false"><code>Z_{1},\dots{},Z_{k}</code></span> 是相互独立的，且都服从标准正态分布，则这些变量的平方和 
+卡方分布（<span class="course-math" data-tex="\chi ^{2}" data-display="false"><code>\chi ^{2}</code></span> 分布）：若 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个随机变量 <span class="course-math" data-tex="Z_{1},\dots{},Z_{k}" data-display="false"><code>Z_{1},\dots{},Z_{k}</code></span> 是相互独立的，且都服从标准正态分布，则这些变量的平方和
 <span class="course-math course-math-display" data-tex="X=\sum_{i=1}^{k} Z_{i}^{2}" data-display="true"><code>X=\sum_{i=1}^{k} Z_{i}^{2}</code></span>
 服从自由度为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的卡方分布，记作 <span class="course-math" data-tex="X\sim \chi ^{2}(k)" data-display="false"><code>X\sim \chi ^{2}(k)</code></span>。
 
 自由度为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span> 的情况，其 PDF 的推导：若 <span class="course-math" data-tex="X\sim N(0,1)" data-display="false"><code>X\sim N(0,1)</code></span> 且 <span class="course-math" data-tex="Y=X^{2}" data-display="false"><code>Y=X^{2}</code></span>，那么
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;F_{Y}(y)=P(Y\leq{}y)&amp;=P(X^{2}\leq{}y) \\&#10;&amp;=P(-\sqrt{y}\leq{}X\leq{}\sqrt{y}) \\&#10;&amp;=\Phi (\sqrt{y})-\Phi (-\sqrt{y}) \\&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;F_{Y}(y)=P(Y\leq{}y)&amp;=P(X^{2}\leq{}y) \\&#10;&amp;=P(-\sqrt{y}\leq{}X\leq{}\sqrt{y}) \\&#10;&amp;=\Phi (\sqrt{y})-\Phi (-\sqrt{y}) \\&#10;\end{aligned}</code></span>
 从而对于 <span class="course-math" data-tex="y&gt;0" data-display="false"><code>y&gt;0</code></span>：
-<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;f_{Y}(y)=F&#x27;_{Y}(y)&amp;=\phi (\sqrt{y})\cdot \frac{1}{2\sqrt{y}}-\phi (-\sqrt{y})\cdot \left( -\frac{1}{2\sqrt{y}} \right) \\&#10;&amp;=\frac{\phi (\sqrt{y})}{\sqrt{y}} \\&#10;&amp;= \frac{1}{\sqrt{2\pi y}}e^{-y/2} &#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;f_{Y}(y)=F&#x27;_{Y}(y)&amp;=\phi (\sqrt{y})\cdot \frac{1}{2\sqrt{y}}-\phi (-\sqrt{y})\cdot \left( -\frac{1}{2\sqrt{y}} \right) \\&#10;&amp;=\frac{\phi (\sqrt{y})}{\sqrt{y}} \\&#10;&amp;= \frac{1}{\sqrt{2\pi y}}e^{-y/2} &#10;\end{aligned}</code></span>
+<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;f_{Y}(y)=F&#x27;_{Y}(y)&amp;=\phi (\sqrt{y})\cdot \frac{1}{2\sqrt{y}}-\phi (-\sqrt{y})\cdot \left( -\frac{1}{2\sqrt{y}} \right) \\&#10;&amp;=\frac{\phi (\sqrt{y})}{\sqrt{y}} \\&#10;&amp;= \frac{1}{\sqrt{2\pi y}}e^{-y/2}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;f_{Y}(y)=F&#x27;_{Y}(y)&amp;=\phi (\sqrt{y})\cdot \frac{1}{2\sqrt{y}}-\phi (-\sqrt{y})\cdot \left( -\frac{1}{2\sqrt{y}} \right) \\&#10;&amp;=\frac{\phi (\sqrt{y})}{\sqrt{y}} \\&#10;&amp;= \frac{1}{\sqrt{2\pi y}}e^{-y/2}&#10;\end{aligned}</code></span>
 {% endraw %}

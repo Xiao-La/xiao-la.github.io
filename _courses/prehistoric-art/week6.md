@@ -5,7 +5,7 @@ course_title: "旧石器艺术与符号"
 section: ""
 status: "completed"
 created_at: "2026-10-14T10:38:15+08:00"
-updated_at: "2026-10-14T21:52:12+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 6
 layout: "course"
@@ -47,7 +47,7 @@ Chauvet, France
 Generally shown in Upper Palaeolithic cave art
 - adult terrestrial mammals
 - figurative, representational
-- drawn in profile(side view)
+- drawn in profile (side view)
 - most common: horses, bison, deer, ibex, mammoths
 
 maybe:

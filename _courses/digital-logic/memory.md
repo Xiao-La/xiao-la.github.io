@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "completed"
 created_at: "2026-12-15T14:26:28+08:00"
-updated_at: "2026-12-31T23:04:35+08:00"
+updated_at: "2027-01-01T16:36:19+08:00"
 reference: false
 ai: true
 order: 8
@@ -26,8 +26,9 @@ ROM: Read-Only Memory (Nonvolatile)
 ## RAM
 {: #section-1 }
 
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98.webp' | relative_url }}{% raw %}" alt="Memory - 内存" width="409" height="262" loading="lazy" decoding="async">Memory Content Array：一个地址为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> bit 的内存有 <span class="course-math" data-tex="2^{k}" data-display="false"><code>2^{k}</code></span> 词（depth），每个词 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> bit
-- 可以写成 (depth=<span class="course-math" data-tex="2^{k}" data-display="false"><code>2^{k}</code></span>) x (width=<span class="course-math" data-tex="n" data-display="false"><code>n</code></span>) memory 比如 1024x16 memory
+- 可以写成（depth=<span class="course-math" data-tex="2^{k}" data-display="false"><code>2^{k}</code></span>） x (width=<span class="course-math" data-tex="n" data-display="false"><code>n</code></span>) memory 比如 1024x16 memory
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-1.webp' | relative_url }}{% raw %}" alt="Memory - 内存-1" width="720" height="316" loading="lazy" decoding="async">
 Static RAM & Dynamic RAM
@@ -53,9 +54,9 @@ Static RAM & Dynamic RAM
 - 写入时，先等地址稳定，再激活控制信号，并保持足够长的时间；控制信号撤销后，地址和数据还要再稳定一小段时间。
 
 例如：
-- 已知 CPU 时钟频率 <span class="course-math" data-tex="f = 50\text{ MHz} \implies" data-display="false"><code>f = 50\text{ MHz} \implies</code></span> 时钟周期 <span class="course-math" data-tex="T_{\text{clk}} = \dfrac{1}{50\times 10^6} = 20\text{ ns}" data-display="false"><code>T_{\text{clk}} = \dfrac{1}{50\times 10^6} = 20\text{ ns}</code></span>；
-- 已知存储器存取时间与写周期时间均为 <span class="course-math" data-tex="50\text{ ns}" data-display="false"><code>50\text{ ns}</code></span>；
-- 因为 <span class="course-math" data-tex="50\text{ ns} / 20\text{ ns} = 2.5" data-display="false"><code>50\text{ ns} / 20\text{ ns} = 2.5</code></span> 个周期，故每次读写至少需分配 **3 个 CPU 时钟周期**（<span class="course-math" data-tex="T_1, T_2, T_3" data-display="false"><code>T_1, T_2, T_3</code></span>，共 <span class="course-math" data-tex="60\text{ ns}" data-display="false"><code>60\text{ ns}</code></span>）。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-2.webp' | relative_url }}{% raw %}" alt="Memory - 内存-2" width="776" height="318" loading="lazy" decoding="async"><img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-3.webp' | relative_url }}{% raw %}" alt="Memory - 内存-3" width="492" height="290" loading="lazy" decoding="async">
+- 已知 CPU 时钟频率 <span class="course-math" data-tex="f = 50\,\mathrm{MHz} \implies" data-display="false"><code>f = 50\,\mathrm{MHz} \implies</code></span> 时钟周期 <span class="course-math" data-tex="T_{\text{clk}} = \dfrac{1}{50\times 10^6} = 20\,\mathrm{ns}" data-display="false"><code>T_{\text{clk}} = \dfrac{1}{50\times 10^6} = 20\,\mathrm{ns}</code></span>；
+- 已知存储器存取时间与写周期时间均为 <span class="course-math" data-tex="50\,\mathrm{ns}" data-display="false"><code>50\,\mathrm{ns}</code></span>；
+- 因为 <span class="course-math" data-tex="50\,\mathrm{ns} / 20\,\mathrm{ns} = 2.5" data-display="false"><code>50\,\mathrm{ns} / 20\,\mathrm{ns} = 2.5</code></span> 个周期，故每次读写至少需分配 **3 个 CPU 时钟周期**（<span class="course-math" data-tex="T_1, T_2, T_3" data-display="false"><code>T_1, T_2, T_3</code></span>，共 <span class="course-math" data-tex="60\,\mathrm{ns}" data-display="false"><code>60\,\mathrm{ns}</code></span>）。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-2.webp' | relative_url }}{% raw %}" alt="Memory - 内存-2" width="776" height="318" loading="lazy" decoding="async"><img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-3.webp' | relative_url }}{% raw %}" alt="Memory - 内存-3" width="492" height="290" loading="lazy" decoding="async">
 
 
 ## 存储器译码
@@ -74,14 +75,15 @@ Static RAM & Dynamic RAM
 
 例如，这是一个 4x4 RAM：<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-4.webp' | relative_url }}{% raw %}" alt="Memory - 内存-4" width="636" height="363" loading="lazy" decoding="async">
 
-### **Coincident Decoding（二维重合译码）**
+
+### Coincident Decoding（二维重合译码）
 {: #section-4 }
 
 
 - **目的**：将存储阵列尽量排成**正方形**，把 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 位地址拆成行地址 <span class="course-math" data-tex="X" data-display="false"><code>X</code></span>（高 <span class="course-math" data-tex="k/2" data-display="false"><code>k/2</code></span> 位）和列地址 <span class="course-math" data-tex="Y" data-display="false"><code>Y</code></span>（低 <span class="course-math" data-tex="k/2" data-display="false"><code>k/2</code></span> 位），用两个小译码器替代一个大译码器，**大幅降低译码电路复杂度并缩短存储周期**。
 - **1K 字存储器对比算例**：
-    - **一维译码**（1 个 <span class="course-math" data-tex="10\text{-to-}1024" data-display="false"><code>10\text{-to-}1024</code></span> 译码器）：需要 **<span class="course-math" data-tex="1024" data-display="false"><code>1024</code></span> 个 <span class="course-math" data-tex="10" data-display="false"><code>10</code></span> 输入与门**。
-    - **二维重合译码**（2 个 <span class="course-math" data-tex="5\text{-to-}32" data-display="false"><code>5\text{-to-}32</code></span> 译码器）：仅需 **<span class="course-math" data-tex="2 \times 32 = 64" data-display="false"><code>2 \times 32 = 64</code></span> 个 <span class="course-math" data-tex="5" data-display="false"><code>5</code></span> 输入与门**。32 行与 32 列交叉共 <span class="course-math" data-tex="32 \times 32 = 1024" data-display="false"><code>32 \times 32 = 1024</code></span> 个字，每个字由唯一的行线与列线重合选中。
+  - **一维译码**（1 个 <span class="course-math" data-tex="10\text{-to-}1024" data-display="false"><code>10\text{-to-}1024</code></span> 译码器）：需要 **<span class="course-math" data-tex="1024" data-display="false"><code>1024</code></span> 个 <span class="course-math" data-tex="10" data-display="false"><code>10</code></span> 输入与门**。
+  - **二维重合译码**（2 个 <span class="course-math" data-tex="5\text{-to-}32" data-display="false"><code>5\text{-to-}32</code></span> 译码器）：仅需 **<span class="course-math" data-tex="2 \times 32 = 64" data-display="false"><code>2 \times 32 = 64</code></span> 个 <span class="course-math" data-tex="5" data-display="false"><code>5</code></span> 输入与门**。32 行与 32 列交叉共 <span class="course-math" data-tex="32 \times 32 = 1024" data-display="false"><code>32 \times 32 = 1024</code></span> 个字，每个字由唯一的行线与列线重合选中。
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-5.webp' | relative_url }}{% raw %}" alt="Memory - 内存-5" width="425" height="321" loading="lazy" decoding="async">这里的交点处就是一个 AND gate，接到一个 word 上。
 
@@ -89,13 +91,14 @@ Static RAM & Dynamic RAM
 ## ROM
 {: #section-5 }
 
+
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-6.webp' | relative_url }}{% raw %}" alt="Memory - 内存-6" width="502" height="119" loading="lazy" decoding="async">
 只需要根据地址得到输出即可。实现：**ROM Programming（ROM 熔丝编程）**
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-7.webp' | relative_url }}{% raw %}" alt="Memory - 内存-7" width="461" height="284" loading="lazy" decoding="async">
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-8.webp' | relative_url }}{% raw %}" alt="Memory - 内存-8" width="479" height="289" loading="lazy" decoding="async">
 - **PROM 熔丝规则**：
-    - `close [1]`：熔丝闭合保留（图中标 **`×`**），连通高电平信号，输出 `1`；
-    - `open [0]`：施加高压脉冲熔断熔丝（图中留白），下拉/接地，输出 `0`。
+  - `close [1]`：熔丝闭合保留（图中标 **`×`**），连通高电平信号，输出 `1`；
+  - `open [0]`：施加高压脉冲熔断熔丝（图中留白），下拉/接地，输出 `0`。
 
 | 地址  | 输入 <span class="course-math" data-tex="I_4I_3I_2I_1I_0" data-display="false"><code>I_4I_3I_2I_1I_0</code></span> | 输出 <span class="course-math" data-tex="A_7A_6A_5A_4A_3A_2A_1A_0" data-display="false"><code>A_7A_6A_5A_4A_3A_2A_1A_0</code></span> | 对应行打 <span class="course-math" data-tex="\times" data-display="false"><code>\times</code></span> 的输出列        |
 | --- | -------------------- | ----------------------------- | ------------------------- |
@@ -120,14 +123,14 @@ Static RAM & Dynamic RAM
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-11.webp' | relative_url }}{% raw %}" alt="Memory - 内存-11" width="560" height="217" loading="lazy" decoding="async">
 
 
-### **Programmable Logic Array（PLA）**
+### Programmable Logic Array（PLA）
 {: #section-6 }
 
 
 - **可编程与阵列（生成任意乘积项）+ 可编程或阵列（生成乘积项之和）**。
 - **相比 PROM 的优势**：
-    1. **更灵活**：PLA 支持任意“与-或（SOP）”乘积项组合，而 PROM 只能用最小项之和；
-    2. **电路更省**：PLA 只生成所需乘积项（且可跨输出共享），而 PROM 必须生成全部 <span class="course-math" data-tex="2^n" data-display="false"><code>2^n</code></span> 个最小项
+  1. **更灵活**：PLA 支持任意“与-或（SOP）”乘积项组合，而 PROM 只能用最小项之和；
+  2. **电路更省**：PLA 只生成所需乘积项（且可跨输出共享），而 PROM 必须生成全部 <span class="course-math" data-tex="2^n" data-display="false"><code>2^n</code></span> 个最小项
 
 例如：<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-9.webp' | relative_url }}{% raw %}" alt="Memory - 内存-9" width="573" height="399" loading="lazy" decoding="async">
 *PLA Programming Table*
@@ -147,10 +150,10 @@ Static RAM & Dynamic RAM
 <span class="course-math course-math-display" data-tex="F_1(A,B,C) = \sum(0,1,2,4), \qquad F_2(A,B,C) = \sum(0,5,6,7)" data-display="true"><code>F_1(A,B,C) = \sum(0,1,2,4), \qquad F_2(A,B,C) = \sum(0,5,6,7)</code></span>
 
 - **核心思路**：PLA 的优化目标是**使不同乘积项的总数最少**，因此必须同时对每个函数的**原函数（圈 1）和反函数（圈 0）** 做卡诺图化简，再选公共乘积项最多的组合！
-    - <span class="course-math" data-tex="F_1" data-display="false"><code>F_1</code></span> 圈 1：<span class="course-math" data-tex="F_1 = A&#x27;B&#x27; + A&#x27;C&#x27; + B&#x27;C&#x27;" data-display="false"><code>F_1 = A&#x27;B&#x27; + A&#x27;C&#x27; + B&#x27;C&#x27;</code></span>（3 项）；
-    - <span class="course-math" data-tex="F_1" data-display="false"><code>F_1</code></span> 圈 0（<span class="course-math" data-tex="m_3,m_5,m_6,m_7" data-display="false"><code>m_3,m_5,m_6,m_7</code></span>）：<span class="course-math" data-tex="F_1&#x27; = \mathbf{AB} + \mathbf{AC} + BC \implies F_1 = (\mathbf{AB} + \mathbf{AC} + BC)&#x27;" data-display="false"><code>F_1&#x27; = \mathbf{AB} + \mathbf{AC} + BC \implies F_1 = (\mathbf{AB} + \mathbf{AC} + BC)&#x27;</code></span>（3 项，取 `(C)`）；
-    - <span class="course-math" data-tex="F_2" data-display="false"><code>F_2</code></span> 圈 1：<span class="course-math" data-tex="F_2 = \mathbf{AB} + \mathbf{AC} + A&#x27;B&#x27;C&#x27;" data-display="false"><code>F_2 = \mathbf{AB} + \mathbf{AC} + A&#x27;B&#x27;C&#x27;</code></span>（3 项，取 `(T)`）；
-    - <span class="course-math" data-tex="F_2" data-display="false"><code>F_2</code></span> 圈 0（<span class="course-math" data-tex="m_1,m_2,m_3,m_4" data-display="false"><code>m_1,m_2,m_3,m_4</code></span>）：<span class="course-math" data-tex="F_2&#x27; = A&#x27;C + A&#x27;B + AB&#x27;C&#x27;" data-display="false"><code>F_2&#x27; = A&#x27;C + A&#x27;B + AB&#x27;C&#x27;</code></span>（3 项）。
+  - <span class="course-math" data-tex="F_1" data-display="false"><code>F_1</code></span> 圈 1：<span class="course-math" data-tex="F_1 = A&#x27;B&#x27; + A&#x27;C&#x27; + B&#x27;C&#x27;" data-display="false"><code>F_1 = A&#x27;B&#x27; + A&#x27;C&#x27; + B&#x27;C&#x27;</code></span>（3 项）；
+  - <span class="course-math" data-tex="F_1" data-display="false"><code>F_1</code></span> 圈 0（<span class="course-math" data-tex="m_3,m_5,m_6,m_7" data-display="false"><code>m_3,m_5,m_6,m_7</code></span>）：<span class="course-math" data-tex="F_1&#x27; = \mathbf{AB} + \mathbf{AC} + BC \implies F_1 = (\mathbf{AB} + \mathbf{AC} + BC)&#x27;" data-display="false"><code>F_1&#x27; = \mathbf{AB} + \mathbf{AC} + BC \implies F_1 = (\mathbf{AB} + \mathbf{AC} + BC)&#x27;</code></span>（3 项，取 `(C)`）；
+  - <span class="course-math" data-tex="F_2" data-display="false"><code>F_2</code></span> 圈 1：<span class="course-math" data-tex="F_2 = \mathbf{AB} + \mathbf{AC} + A&#x27;B&#x27;C&#x27;" data-display="false"><code>F_2 = \mathbf{AB} + \mathbf{AC} + A&#x27;B&#x27;C&#x27;</code></span>（3 项，取 `(T)`）；
+  - <span class="course-math" data-tex="F_2" data-display="false"><code>F_2</code></span> 圈 0（<span class="course-math" data-tex="m_1,m_2,m_3,m_4" data-display="false"><code>m_1,m_2,m_3,m_4</code></span>）：<span class="course-math" data-tex="F_2&#x27; = A&#x27;C + A&#x27;B + AB&#x27;C&#x27;" data-display="false"><code>F_2&#x27; = A&#x27;C + A&#x27;B + AB&#x27;C&#x27;</code></span>（3 项）。
 - **最优组合**：选 <span class="course-math" data-tex="(F_1&#x27;, F_2)" data-display="false"><code>(F_1&#x27;, F_2)</code></span>，共享 **<span class="course-math" data-tex="AB" data-display="false"><code>AB</code></span>** 和 **<span class="course-math" data-tex="AC" data-display="false"><code>AC</code></span>** 两项，总共只需 **4 个不同乘积项**（若都用原函数则需 6 项）：
 
 |   (参考)   | Product Term | <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> | <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> | <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> | <span class="course-math" data-tex="F_1" data-display="false"><code>F_1</code></span> (C) | <span class="course-math" data-tex="F_2" data-display="false"><code>F_2</code></span> (T) |
@@ -165,7 +168,7 @@ Static RAM & Dynamic RAM
 {: #section-7 }
 
 
-FPGA(Field Programmable Gate Array)
+FPGA (Field Programmable Gate Array)
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-10.webp' | relative_url }}{% raw %}" alt="Memory - 内存-10" width="643" height="312" loading="lazy" decoding="async">
 **Simple FPGA Logic Cell（FPGA 逻辑单元内部结构）**
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-12.webp' | relative_url }}{% raw %}" alt="Memory - 内存-12" width="420" height="346" loading="lazy" decoding="async">

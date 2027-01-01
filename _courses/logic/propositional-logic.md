@@ -5,7 +5,7 @@ course_title: "数理逻辑导论"
 section: ""
 status: "completed"
 created_at: "2026-03-11T10:39:43+08:00"
-updated_at: "2026-12-09T17:16:02+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -18,6 +18,7 @@ excerpt: "数理逻辑导论 · Propositional Logic - 命题逻辑"
 
 {% raw %}
 <span class="course-math course-math-display" data-tex="\mathscr{L}^p" data-display="true"><code>\mathscr{L}^p</code></span>
+
 
 ## 形式语言（Formal Language）
 {: #section-1 }
@@ -39,22 +40,23 @@ excerpt: "数理逻辑导论 · Propositional Logic - 命题逻辑"
 
 逻辑连接词（Logic Connectives）
 1. 否定（Not, Negation） (<span class="course-math" data-tex="\neg" data-display="false"><code>\neg</code></span>)
-2. 合取 （And, Conjunction）(<span class="course-math" data-tex="\land" data-display="false"><code>\land</code></span>)
-3. 析取 （Or, Disjunction）(<span class="course-math" data-tex="\lor" data-display="false"><code>\lor</code></span>)
-4. 异或 （Exclusive Or）(<span class="course-math" data-tex="\oplus" data-display="false"><code>\oplus</code></span>)
-5. 蕴含 （Implication） (<span class="course-math" data-tex="\to" data-display="false"><code>\to</code></span>)
-6. 等价（If and only if, Equivalence）(<span class="course-math" data-tex="\leftrightarrow" data-display="false"><code>\leftrightarrow</code></span>)
+2. 合取（And, Conjunction）(<span class="course-math" data-tex="\land" data-display="false"><code>\land</code></span>)
+3. 析取（Or, Disjunction）(<span class="course-math" data-tex="\lor" data-display="false"><code>\lor</code></span>)
+4. 异或（Exclusive Or）(<span class="course-math" data-tex="\oplus" data-display="false"><code>\oplus</code></span>)
+5. 蕴含（Implication） (<span class="course-math" data-tex="\to" data-display="false"><code>\to</code></span>)
+6. 等价（If and only if, Equivalence） (<span class="course-math" data-tex="\leftrightarrow" data-display="false"><code>\leftrightarrow</code></span>)
 
 标点符号（Punctuation）
+
 
 ### 语法
 {: #section-3 }
 
 
-表达式 (Expression)：有限的符号组合。
+表达式（Expression）：有限的符号组合。
 - 良构公式（Well-formed formulas, wff）
 
-WFF 的形式归纳定义： <span class="course-math" data-tex="\text{Form}(\mathscr{L}^p)" data-display="false"><code>\text{Form}(\mathscr{L}^p)</code></span> 是满足以下条件的表达式的最小集合：
+WFF 的形式归纳定义：<span class="course-math" data-tex="\text{Form}(\mathscr{L}^p)" data-display="false"><code>\text{Form}(\mathscr{L}^p)</code></span> 是满足以下条件的表达式的最小集合：
 - <span class="course-math" data-tex="\text{Atom}(\mathscr{L}^p) \subseteq\text{Form}(\mathscr{L}^p)" data-display="false"><code>\text{Atom}(\mathscr{L}^p) \subseteq\text{Form}(\mathscr{L}^p)</code></span>
 - 若 <span class="course-math" data-tex="\alpha \in\text{Form}(\mathscr{L}^p)" data-display="false"><code>\alpha \in\text{Form}(\mathscr{L}^p)</code></span>，则 <span class="course-math" data-tex="(\neg \alpha) \in\text{Form}(\mathscr{L}^p)" data-display="false"><code>(\neg \alpha) \in\text{Form}(\mathscr{L}^p)</code></span>
 - 若 <span class="course-math" data-tex="\alpha,\beta \in\text{Form}(\mathscr{L}^p)" data-display="false"><code>\alpha,\beta \in\text{Form}(\mathscr{L}^p)</code></span>，则 <span class="course-math" data-tex="(\alpha \land \beta), (\alpha \lor \beta), (\alpha \to \beta), (\alpha \leftrightarrow \beta) \in\text{Form}(\mathscr{L}^p)" data-display="false"><code>(\alpha \land \beta), (\alpha \lor \beta), (\alpha \to \beta), (\alpha \leftrightarrow \beta) \in\text{Form}(\mathscr{L}^p)</code></span>
@@ -63,8 +65,8 @@ WFF 的形式归纳定义： <span class="course-math" data-tex="\text{Form}(\ma
 - 空表达式（Empty expression）：长度为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 的表达式，记作 <span class="course-math" data-tex="\lambda" data-display="false"><code>\lambda</code></span>。
 - 连接（Concatenation）：<span class="course-math" data-tex="uv" data-display="false"><code>uv</code></span> 表示按顺序连接两个表达式 <span class="course-math" data-tex="u,v" data-display="false"><code>u,v</code></span> 得到的结果，<span class="course-math" data-tex="\lambda u = u\lambda = u" data-display="false"><code>\lambda u = u\lambda = u</code></span>。
 - 段（Segment）：若存在表达式 <span class="course-math" data-tex="w_1,w_2" data-display="false"><code>w_1,w_2</code></span> 使得 <span class="course-math" data-tex="u = w_1 v w_2," data-display="false"><code>u = w_1 v w_2,</code></span> 则称 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的一个段。
-- 真段（Proper segment）：若 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的段，且 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 非空并且 <span class="course-math" data-tex="v \ne u" data-display="false"><code>v \ne u</code></span>，则 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的真段。
-- 初始段/前缀（Initial segment / Prefix）与终止段/后缀（Terminal segment / Suffix）：若 <span class="course-math" data-tex="u = vw" data-display="false"><code>u = vw</code></span> ，其中 <span class="course-math" data-tex="u,v,w" data-display="false"><code>u,v,w</code></span> 为表达式，则 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的初始段（前缀），<span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的终止段（后缀）。
+- 真段（Proper segment）：若 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的段，且 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 非空并且 <span class="course-math" data-tex="v \neq u" data-display="false"><code>v \neq u</code></span>，则 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的真段。
+- 初始段/前缀（Initial segment / Prefix）与终止段/后缀（Terminal segment / Suffix）：若 <span class="course-math" data-tex="u = vw" data-display="false"><code>u = vw</code></span>，其中 <span class="course-math" data-tex="u,v,w" data-display="false"><code>u,v,w</code></span> 为表达式，则 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的初始段（前缀），<span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的终止段（后缀）。
 - 真前缀（Proper prefix）与真后缀（Proper suffix）：若 <span class="course-math" data-tex="u = vw" data-display="false"><code>u = vw</code></span>，其中 <span class="course-math" data-tex="u,v,w" data-display="false"><code>u,v,w</code></span> 为表达式，且 <span class="course-math" data-tex="v,w" data-display="false"><code>v,w</code></span> 均非空，则 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的真前缀，<span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的真后缀。
 
 WFF 的性质：
@@ -103,7 +105,7 @@ WFF 的性质：
 **常见逻辑连接词（Logical Connectives）真值表（Truth table）**
 <span class="course-math" data-tex="\neg, \land" data-display="false"><code>\neg, \land</code></span> 的真值表显然。
 <span class="course-math" data-tex="\lor" data-display="false"><code>\lor</code></span> 注意是“Inclusive Or”。
-<span class="course-math" data-tex="\to" data-display="false"><code>\to</code></span>  的真值表：
+<span class="course-math" data-tex="\to" data-display="false"><code>\to</code></span> 的真值表：
 
 | <span class="course-math" data-tex="P" data-display="false"><code>P</code></span>   | <span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span>   | <span class="course-math" data-tex="P\to Q" data-display="false"><code>P\to Q</code></span> |
 | ----- | ----- | -------- |
@@ -113,7 +115,6 @@ WFF 的性质：
 | true  | true  | true     |
 
 这里 <span class="course-math" data-tex="P" data-display="false"><code>P</code></span> 是前件（Antecedent），<span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 是后件（Consequent），<span class="course-math" data-tex="P\to Q" data-display="false"><code>P\to Q</code></span> 相当于 <span class="course-math" data-tex="\neg P\lor Q" data-display="false"><code>\neg P\lor Q</code></span>。
-
 
 <span class="course-math" data-tex="\leftrightarrow" data-display="false"><code>\leftrightarrow</code></span> 的真值表：
 
@@ -167,13 +168,13 @@ WFF 的性质：
 **代换实例（Substitution Instance）：** 将公式中的原子命题统一替换为其他公式，且保持替换的一致性（同一原子命题的所有出现均替换为同一公式）得到的式子。
 - 一个永真式的代换实例仍然是永真式。
 
-**代换定理：** 如果 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 是一个 wff ，它有一个子式 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span>，且 <span class="course-math" data-tex="C \equiv D" data-display="false"><code>C \equiv D</code></span>，则将 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 中的某些 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 代换成 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span> 得到的结果 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 有 <span class="course-math" data-tex="A\equiv B" data-display="false"><code>A\equiv B</code></span>。
+**代换定理：** 如果 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 是一个 wff，它有一个子式 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span>，且 <span class="course-math" data-tex="C \equiv D" data-display="false"><code>C \equiv D</code></span>，则将 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 中的某些 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 代换成 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span> 得到的结果 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 有 <span class="course-math" data-tex="A\equiv B" data-display="false"><code>A\equiv B</code></span>。
 
 逻辑等价（<span class="course-math" data-tex="\equiv" data-display="false"><code>\equiv</code></span>）意味着真值表相同，它是 <span class="course-math" data-tex="\text{Form}(\mathscr{L}^p)" data-display="false"><code>\text{Form}(\mathscr{L}^p)</code></span> 上的一个等价关系，也就是说满足自反性，对称性和传递性。
 
 **一组式子的可满足性（Satisfiability）**：若 <span class="course-math" data-tex="\Sigma \subseteq\text{Form}(\mathscr{L}^p)" data-display="false"><code>\Sigma \subseteq\text{Form}(\mathscr{L}^p)</code></span>，则定义 <span class="course-math" data-tex="\Sigma^v=1" data-display="false"><code>\Sigma^v=1</code></span> 当且仅当 <span class="course-math" data-tex="\forall B\in \Sigma, B^v=1" data-display="false"><code>\forall B\in \Sigma, B^v=1</code></span>。若存在某种赋值 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 使得 <span class="course-math" data-tex="\Sigma^v=1" data-display="false"><code>\Sigma^v=1</code></span>, 则称 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 是可满足的（Satisfiable）；称 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 满足了 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span>.
 
-**蕴含（Entailment）：** 假设 <span class="course-math" data-tex="\Sigma \subseteq\text{Form}(\mathscr{L}^p), \alpha\in\text{Form}(\mathscr{L}^p)" data-display="false"><code>\Sigma \subseteq\text{Form}(\mathscr{L}^p), \alpha\in\text{Form}(\mathscr{L}^p)</code></span>，称 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 蕴含 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>（记作 <span class="course-math" data-tex="\Sigma \vDash A" data-display="false"><code>\Sigma \vDash A</code></span> ），或 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 是 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 推出的结论，当且仅当 <span class="course-math" data-tex="\forall v, \Sigma^v =1\to A^v=1" data-display="false"><code>\forall v, \Sigma^v =1\to A^v=1</code></span>。
+**蕴含（Entailment）：** 假设 <span class="course-math" data-tex="\Sigma \subseteq\text{Form}(\mathscr{L}^p), \alpha\in\text{Form}(\mathscr{L}^p)" data-display="false"><code>\Sigma \subseteq\text{Form}(\mathscr{L}^p), \alpha\in\text{Form}(\mathscr{L}^p)</code></span>，称 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 蕴含 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>（记作 <span class="course-math" data-tex="\Sigma \vDash A" data-display="false"><code>\Sigma \vDash A</code></span>），或 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 是 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 推出的结论，当且仅当 <span class="course-math" data-tex="\forall v, \Sigma^v =1\to A^v=1" data-display="false"><code>\forall v, \Sigma^v =1\to A^v=1</code></span>。
 - <span class="course-math" data-tex="A\equiv B" data-display="false"><code>A\equiv B</code></span> 当且仅当 <span class="course-math" data-tex="A\vDash B" data-display="false"><code>A\vDash B</code></span> 且 <span class="course-math" data-tex="B\vDash A" data-display="false"><code>B\vDash A</code></span>。
 - <span class="course-math" data-tex="\varnothing \vDash A" data-display="false"><code>\varnothing \vDash A</code></span> 说明 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 是永真式（因为空集是空真的）。
 - <span class="course-math" data-tex="A\vDash B" data-display="false"><code>A\vDash B</code></span> 当且仅当 <span class="course-math" data-tex="A\to B" data-display="false"><code>A\to B</code></span> 是永真式。
@@ -191,11 +192,11 @@ WFF 的性质：
 
 一些有意义的二元布尔函数：
 - 或非（Joint Denial）：<span class="course-math" data-tex="p \downarrow q \equiv \neg(p\lor q)" data-display="false"><code>p \downarrow q \equiv \neg(p\lor q)</code></span>
-- 与非（Alternative Denial）： <span class="course-math" data-tex="p\uparrow q \equiv \neg(p\land q)" data-display="false"><code>p\uparrow q \equiv \neg(p\land q)</code></span>
+- 与非（Alternative Denial）：<span class="course-math" data-tex="p\uparrow q \equiv \neg(p\land q)" data-display="false"><code>p\uparrow q \equiv \neg(p\land q)</code></span>
 - 异或（Exclusive or）：<span class="course-math" data-tex="p \otimes q\equiv \neg(p\leftrightarrow q)" data-display="false"><code>p \otimes q\equiv \neg(p\leftrightarrow q)</code></span>。
 
 **完备集合（Adequate Set）：** 所有 wff 都能只用集合中的连接词表示。
-**定理：** <span class="course-math" data-tex="\{ \neg, \land, \lor \},\{ \neg, \land \}, \{ \neg, \lor \}, \{ \neg, \to \}" data-display="false"><code>\{ \neg, \land, \lor \},\{ \neg, \land \}, \{ \neg, \lor \}, \{ \neg, \to \}</code></span>  都是完备集合。
+**定理：** <span class="course-math" data-tex="\{ \neg, \land, \lor \},\{ \neg, \land \}, \{ \neg, \lor \}, \{ \neg, \to \}" data-display="false"><code>\{ \neg, \land, \lor \},\{ \neg, \land \}, \{ \neg, \lor \}, \{ \neg, \to \}</code></span> 都是完备集合。
 
 要证明一个集合完备，只需证明其他逻辑连接词可以只用集合中的连接词表示（这里的全集是 <span class="course-math" data-tex="\{ \neg, \land, \lor , \to, \leftrightarrow \}" data-display="false"><code>\{ \neg, \land, \lor , \to, \leftrightarrow \}</code></span>）。
 要证明一个集合不完备，可以考虑证明该集合构造出来的式子具有一些特性，然后说明用某个其他连接词构造的式子不具备这个特性，从而证明后者无法用前者表示。
@@ -208,20 +209,22 @@ WFF 的性质：
 
 
 形式证明系统（Formal Proof System）
-- 语言 (符号，字母表，wff)
+- 语言（符号，字母表，wff）
 - 推理（公理，推理规则）
 
 由前提 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 可以推出结论 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 记作：
 <span class="course-math course-math-display" data-tex="\Sigma \vdash A" data-display="true"><code>\Sigma \vdash A</code></span>
 
+
 #### Hilbert-style System
 {: #section-6 }
+
 
 <span class="course-math course-math-display" data-tex="\mathscr{H}" data-display="true"><code>\mathscr{H}</code></span>
 线性。
 
 **语言：**
-- 字母表： <span class="course-math" data-tex="\Sigma=\{ (,),\neg, \to, p, q, r, \dots \}" data-display="false"><code>\Sigma=\{ (,),\neg, \to, p, q, r, \dots \}</code></span>
+- 字母表：<span class="course-math" data-tex="\Sigma=\{ (,),\neg, \to, p, q, r, \dots \}" data-display="false"><code>\Sigma=\{ (,),\neg, \to, p, q, r, \dots \}</code></span>
 - 公式：与 wff 类似的定义。
 
 **公理（Axioms）：**
@@ -237,14 +240,14 @@ WFF 的性质：
 **证明（Proof）**：
 - 以 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 为前提（Premises）对 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的一个证明，是一个有限序列 <span class="course-math" data-tex="A_{1}, A_{2}, \dots, A_{n}" data-display="false"><code>A_{1}, A_{2}, \dots, A_{n}</code></span>。
 - 对于任意 <span class="course-math" data-tex="i\leq n" data-display="false"><code>i\leq n</code></span>，<span class="course-math" data-tex="A_{i}" data-display="false"><code>A_{i}</code></span> 是以下三种情况之一：
-    - 是  <span class="course-math" data-tex="\mathscr{H}" data-display="false"><code>\mathscr{H}</code></span> 中的一个公理，或一个 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 中的一个公式。
-    - 是 <span class="course-math" data-tex="A_{j}(j&lt;i)" data-display="false"><code>A_{j}(j&lt;i)</code></span>。
-    - 是通过 MP 从 <span class="course-math" data-tex="A_{j}, A_{k}(j, k&lt;i)" data-display="false"><code>A_{j}, A_{k}(j, k&lt;i)</code></span> 推导出来的。
+  - 是 <span class="course-math" data-tex="\mathscr{H}" data-display="false"><code>\mathscr{H}</code></span> 中的一个公理，或一个 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 中的一个公式。
+  - 是 <span class="course-math" data-tex="A_{j}(j&lt;i)" data-display="false"><code>A_{j}(j&lt;i)</code></span>。
+  - 是通过 MP 从 <span class="course-math" data-tex="A_{j}, A_{k}(j, k&lt;i)" data-display="false"><code>A_{j}, A_{k}(j, k&lt;i)</code></span> 推导出来的。
 - 当 <span class="course-math" data-tex="\Sigma=\varnothing" data-display="false"><code>\Sigma=\varnothing</code></span> 时，称 <span class="course-math" data-tex="A_n" data-display="false"><code>A_n</code></span> 是 <span class="course-math" data-tex="\mathscr{H}" data-display="false"><code>\mathscr{H}</code></span> 中的定理（Theorem）；否则它是由前提 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 导出的结论。
 - <span class="course-math" data-tex="A_{n}" data-display="false"><code>A_{n}</code></span> 可被证明记作 <span class="course-math" data-tex="\Sigma\vdash A_{n}" data-display="false"><code>\Sigma\vdash A_{n}</code></span>。
 - 若 <span class="course-math" data-tex="\Sigma=\varnothing" data-display="false"><code>\Sigma=\varnothing</code></span>，则简记为 <span class="course-math" data-tex="\vdash A_{n}" data-display="false"><code>\vdash A_{n}</code></span>。
 
-例如 (Theorem H1) <span class="course-math" data-tex="A\to A" data-display="false"><code>A\to A</code></span> 的证明：
+例如（Theorem H1）<span class="course-math" data-tex="A\to A" data-display="false"><code>A\to A</code></span> 的证明：
 
 | # | 公式 | 规则 |
 | --- | --- | --- |
@@ -256,7 +259,7 @@ WFF 的性质：
 
 <span class="course-math" data-tex="\blacksquare" data-display="false"><code>\blacksquare</code></span>
 
-**（可靠性定理/Soundness）若 <span class="course-math" data-tex="\vdash A" data-display="false"><code>\vdash A</code></span>，则 <span class="course-math" data-tex="\vDash A" data-display="false"><code>\vDash A</code></span> 。**
+**（可靠性定理/Soundness）若 <span class="course-math" data-tex="\vdash A" data-display="false"><code>\vdash A</code></span>，则 <span class="course-math" data-tex="\vDash A" data-display="false"><code>\vDash A</code></span>。**
 也就是说，任何 Hilbert 系统证明出来的结论都是永真式。
 - 可以对证明序列的长度 <span class="course-math" data-tex="\mathscr{l}" data-display="false"><code>\mathscr{l}</code></span> 归纳来证明此类定理。
   - Base case：长度为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span> 的情况。
@@ -268,7 +271,7 @@ WFF 的性质：
 **导出规则（Derived rules）：** 从 MP 出发可以证明的一些推导规则，用于简化证明。
 - Deduction Rule：<span class="course-math course-math-display" data-tex="\Sigma\cup \{ A \} \vdash B \text{ iff } \Sigma \vdash A\to B" data-display="true"><code>\Sigma\cup \{ A \} \vdash B \text{ iff } \Sigma \vdash A\to B</code></span>
 
-例如 (Theorem H2) <span class="course-math" data-tex="(A\to B)\to((B\to C)\to(A\to C))" data-display="false"><code>(A\to B)\to((B\to C)\to(A\to C))</code></span> 的证明：
+例如（Theorem H2）<span class="course-math" data-tex="(A\to B)\to((B\to C)\to(A\to C))" data-display="false"><code>(A\to B)\to((B\to C)\to(A\to C))</code></span> 的证明：
 
 *Proof*
 
@@ -298,7 +301,7 @@ WFF 的性质：
 (Theorem H4) <span class="course-math" data-tex="\vdash A" data-display="false"><code>\vdash A</code></span> 和 <span class="course-math" data-tex="\vdash \neg A" data-display="false"><code>\vdash \neg A</code></span> 可以证明任何事。
 <span class="course-math course-math-display" data-tex="\vdash \neg A\to(A\to B)" data-display="true"><code>\vdash \neg A\to(A\to B)</code></span>
 <span class="course-math course-math-display" data-tex="\vdash A\to(\neg A\to B)" data-display="true"><code>\vdash A\to(\neg A\to B)</code></span>
-- Double Negation Rule  (Proven by H3)
+- Double Negation Rule (Proven by H3)
   <span class="course-math course-math-display" data-tex="\frac{\vdash \neg \neg A}{\vdash A}" data-display="true"><code>\frac{\vdash \neg \neg A}{\vdash A}</code></span>
 
 <span class="course-math course-math-display" data-tex="\frac{\vdash A}{\vdash \neg \neg A}" data-display="true"><code>\frac{\vdash A}{\vdash \neg \neg A}</code></span>
@@ -317,7 +320,7 @@ WFF 的性质：
 
 
 语言：
-- 字母表： <span class="course-math" data-tex="\Sigma =\{ (,),\neg,\land, \lor, \to,\leftrightarrow,p,q,r, \dots \}" data-display="false"><code>\Sigma =\{ (,),\neg,\land, \lor, \to,\leftrightarrow,p,q,r, \dots \}</code></span>
+- 字母表：<span class="course-math" data-tex="\Sigma =\{ (,),\neg,\land, \lor, \to,\leftrightarrow,p,q,r, \dots \}" data-display="false"><code>\Sigma =\{ (,),\neg,\land, \lor, \to,\leftrightarrow,p,q,r, \dots \}</code></span>
 - 公式：与 wff 类似的定义。
 
 推理规则（Inference Rules）：
@@ -333,10 +336,10 @@ WFF 的性质：
 - <span class="course-math" data-tex="\to\text{i}" data-display="false"><code>\to\text{i}</code></span>：
 
 <span class="course-math course-math-display" data-tex="\frac{\boxed{\begin{aligned}&#10;\alpha \\&#10;\dots \\&#10;\beta&#10;\end{aligned}}}{\alpha\to\beta}" data-display="true"><code>\frac{\boxed{\begin{aligned}&#10;\alpha \\&#10;\dots \\&#10;\beta&#10;\end{aligned}}}{\alpha\to\beta}</code></span>
-或： 若 <span class="course-math" data-tex="\Sigma,\alpha\vdash_{ND} \beta" data-display="false"><code>\Sigma,\alpha\vdash_{ND} \beta</code></span>，则 <span class="course-math" data-tex="\Sigma\vdash_{ND}(\alpha\to\beta)" data-display="false"><code>\Sigma\vdash_{ND}(\alpha\to\beta)</code></span>。这里被框起来的就是一个子证明（Subproof）。
+或：若 <span class="course-math" data-tex="\Sigma,\alpha\vdash_{ND} \beta" data-display="false"><code>\Sigma,\alpha\vdash_{ND} \beta</code></span>，则 <span class="course-math" data-tex="\Sigma\vdash_{ND}(\alpha\to\beta)" data-display="false"><code>\Sigma\vdash_{ND}(\alpha\to\beta)</code></span>。这里被框起来的就是一个子证明（Subproof）。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Propositional%20Logic%20-%20%E5%91%BD%E9%A2%98%E9%80%BB%E8%BE%91-9.webp' | relative_url }}{% raw %}" alt="Propositional Logic - 命题逻辑-9" width="389" height="235" loading="lazy" decoding="async">
 子证明里面可以用外部的行，外部不可以用子证明里面的行。
-- <span class="course-math" data-tex="\lor\text{i}" data-display="false"><code>\lor\text{i}</code></span> ：
+- <span class="course-math" data-tex="\lor\text{i}" data-display="false"><code>\lor\text{i}</code></span>：
 
 <span class="course-math course-math-display" data-tex="\frac{\alpha}{(\alpha \lor\beta)}, \frac{\alpha}{(\beta \lor\alpha)}" data-display="true"><code>\frac{\alpha}{(\alpha \lor\beta)}, \frac{\alpha}{(\beta \lor\alpha)}</code></span>
 - <span class="course-math" data-tex="\lor\text{e}" data-display="false"><code>\lor\text{e}</code></span>（Proof by cases）：
@@ -373,7 +376,6 @@ WFF 的性质：
 这些证明都是语法上的（Syntactic）。不用关心语义。
 
 
-
 ##### 可靠性和完备性
 {: #section-8 }
 
@@ -385,13 +387,13 @@ WFF 的性质：
 
 要证明 ND 的可靠性，可以通过对证明序列的长度来归纳得到。
 - Base Case：<span class="course-math" data-tex="n=1" data-display="false"><code>n=1</code></span>，则 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 是一个前提，则 <span class="course-math" data-tex="\alpha \in \Sigma" data-display="false"><code>\alpha \in \Sigma</code></span>，根据定义，<span class="course-math" data-tex="\Sigma\vDash\alpha" data-display="false"><code>\Sigma\vDash\alpha</code></span>。
-- I.H.： <span class="course-math" data-tex="\Sigma\vdash\alpha\implies \Sigma\vDash\alpha" data-display="false"><code>\Sigma\vdash\alpha\implies \Sigma\vDash\alpha</code></span> 对长度 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的证明成立。
+- I.H.：<span class="course-math" data-tex="\Sigma\vdash\alpha\implies \Sigma\vDash\alpha" data-display="false"><code>\Sigma\vdash\alpha\implies \Sigma\vDash\alpha</code></span> 对长度 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的证明成立。
 - Inductive Step：考虑第 <span class="course-math" data-tex="k+1" data-display="false"><code>k+1</code></span> 步推出 <span class="course-math" data-tex="\alpha" data-display="false"><code>\alpha</code></span> 的各种情况。
   - 考虑有 Sub-proof 的情况，比如第 <span class="course-math" data-tex="k+1" data-display="false"><code>k+1</code></span> 行是一个 <span class="course-math" data-tex="\to\text{i}: \beta\to \gamma" data-display="false"><code>\to\text{i}: \beta\to \gamma</code></span>，I.H. 就不能直接用了，因为前 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 行不是完整的证明。但是可以令 <span class="course-math" data-tex="\Sigma&#x27;=\Sigma \cup \{ \beta \}" data-display="false"><code>\Sigma&#x27;=\Sigma \cup \{ \beta \}</code></span>，在新的 <span class="course-math" data-tex="\Sigma&#x27;" data-display="false"><code>\Sigma&#x27;</code></span> 下，前 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 行就变成完整的证明了，由于 I.H. 对任意的 <span class="course-math" data-tex="\Sigma" data-display="false"><code>\Sigma</code></span> 都成立，所以 <span class="course-math" data-tex="\Sigma&#x27;\vdash \gamma \implies \Sigma&#x27;\vDash\gamma" data-display="false"><code>\Sigma&#x27;\vdash \gamma \implies \Sigma&#x27;\vDash\gamma</code></span>，也就是 <span class="course-math" data-tex="\Sigma\cup \{ \beta \}\vDash \gamma" data-display="false"><code>\Sigma\cup \{ \beta \}\vDash \gamma</code></span>。从而可以通过反证法证明 <span class="course-math" data-tex="\Sigma\vDash \beta\to\gamma" data-display="false"><code>\Sigma\vDash \beta\to\gamma</code></span>。
 
 有了可靠性，证明蕴含就可以用：真值表，定义，反证法，以及 **用 ND 证明**。
 
-要证明 ND 的完备性，设 <span class="course-math" data-tex="\Sigma=\{ a_{0},a_{1},\dots,a_{n} \}" data-display="false"><code>\Sigma=\{ a_{0},a_{1},\dots,a_{n} \}</code></span> ，可以分别证明三个引理：
+要证明 ND 的完备性，设 <span class="course-math" data-tex="\Sigma=\{ a_{0},a_{1},\dots,a_{n} \}" data-display="false"><code>\Sigma=\{ a_{0},a_{1},\dots,a_{n} \}</code></span>，可以分别证明三个引理：
 - Lemma 1: 若 <span class="course-math" data-tex="\Sigma\vDash\beta" data-display="false"><code>\Sigma\vDash\beta</code></span>，则 <span class="course-math" data-tex="\varnothing \vDash(a_{0}\to(a_{1}\to(\dots\to(a_{n}\to\beta))))" data-display="false"><code>\varnothing \vDash(a_{0}\to(a_{1}\to(\dots\to(a_{n}\to\beta))))</code></span>。
 - Lemma 2: 对任意 wff <span class="course-math" data-tex="\gamma" data-display="false"><code>\gamma</code></span>，若 <span class="course-math" data-tex="\varnothing\vDash \gamma" data-display="false"><code>\varnothing\vDash \gamma</code></span>, 则 <span class="course-math" data-tex="\varnothing\vdash_{ND}\gamma" data-display="false"><code>\varnothing\vdash_{ND}\gamma</code></span>。（永真式可以被证明）
 - Lemma 3: 若 <span class="course-math" data-tex="\varnothing\vdash_{ND}(a_{0}\to(a_{1}\to(\dots\to(a_{n}\to\beta)\dots)))" data-display="false"><code>\varnothing\vdash_{ND}(a_{0}\to(a_{1}\to(\dots\to(a_{n}\to\beta)\dots)))</code></span>，则 <span class="course-math" data-tex="\{ a_{0},a_{1},\dots,a_{n} \}\vdash_{ND}\beta" data-display="false"><code>\{ a_{0},a_{1},\dots,a_{n} \}\vdash_{ND}\beta</code></span>。也就是说 <span class="course-math" data-tex="\Sigma\vdash_{ND}\beta" data-display="false"><code>\Sigma\vdash_{ND}\beta</code></span>。
@@ -407,11 +409,11 @@ Lemma 2：
   <span class="course-math course-math-display" data-tex="\hat{p_{i}}=\begin{cases}p_{i} &amp; p_{i}^v=1 \\ \neg p_{i} &amp; p_{i}^v=0\end{cases}" data-display="true"><code>\hat{p_{i}}=\begin{cases}p_{i} &amp; p_{i}^v=1 \\ \neg p_{i} &amp; p_{i}^v=0\end{cases}</code></span>
 
   。
-- 如果证明了这个 Sublemma，那么其第一种情况（<span class="course-math" data-tex="\gamma^v=1" data-display="false"><code>\gamma^v=1</code></span>） 恰好对应了前面的构造，所以就能证明 Lemma 2。
+- 如果证明了这个 Sublemma，那么其第一种情况（<span class="course-math" data-tex="\gamma^v=1" data-display="false"><code>\gamma^v=1</code></span>）恰好对应了前面的构造，所以就能证明 Lemma 2。
 
 Sublemma 的证明：
--  对 <span class="course-math" data-tex="\gamma" data-display="false"><code>\gamma</code></span> 的构造进行归纳证明。
-- Base case:  <span class="course-math" data-tex="\gamma=p_{1}" data-display="false"><code>\gamma=p_{1}</code></span> （atom）
+- 对 <span class="course-math" data-tex="\gamma" data-display="false"><code>\gamma</code></span> 的构造进行归纳证明。
+- Base case: <span class="course-math" data-tex="\gamma=p_{1}" data-display="false"><code>\gamma=p_{1}</code></span>（atom）
   - 若 <span class="course-math" data-tex="\gamma^v=p_{1}^v=1" data-display="false"><code>\gamma^v=p_{1}^v=1</code></span>，则 <span class="course-math" data-tex="\hat{p_{1}}=p_{1}\vdash p_{1}=\gamma" data-display="false"><code>\hat{p_{1}}=p_{1}\vdash p_{1}=\gamma</code></span>。
   - 若 <span class="course-math" data-tex="\gamma^v=p_{1}^v=0" data-display="false"><code>\gamma^v=p_{1}^v=0</code></span>，则 <span class="course-math" data-tex="\hat{p_{1}}=\neg p_{1}\vdash\neg p_{1}=\neg \gamma" data-display="false"><code>\hat{p_{1}}=\neg p_{1}\vdash\neg p_{1}=\neg \gamma</code></span>。
 - Inductive Hypothesis: 用 <span class="course-math" data-tex="P(\gamma)" data-display="false"><code>P(\gamma)</code></span> 表示 <span class="course-math" data-tex="\gamma" data-display="false"><code>\gamma</code></span> 符合 Sublemma，假设 <span class="course-math" data-tex="P(\gamma_{1}), P(\gamma_{2})" data-display="false"><code>P(\gamma_{1}), P(\gamma_{2})</code></span> 成立。
@@ -419,11 +421,10 @@ Sublemma 的证明：
   - Case 1: <span class="course-math" data-tex="\gamma=\neg \gamma_{1}" data-display="false"><code>\gamma=\neg \gamma_{1}</code></span>。
     - 若 <span class="course-math" data-tex="\gamma^v=(\neg \gamma_{1})^v=1" data-display="false"><code>\gamma^v=(\neg \gamma_{1})^v=1</code></span>，则 <span class="course-math" data-tex="\gamma_{1}^v=0" data-display="false"><code>\gamma_{1}^v=0</code></span>。则有 <span class="course-math" data-tex="\{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \} \vdash \neg \gamma_{1}=\gamma" data-display="false"><code>\{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \} \vdash \neg \gamma_{1}=\gamma</code></span>。
     - 若 <span class="course-math" data-tex="\gamma^v=(\neg \gamma_{1})^v=0" data-display="false"><code>\gamma^v=(\neg \gamma_{1})^v=0</code></span>，则 <span class="course-math" data-tex="\gamma_{1}^v=1" data-display="false"><code>\gamma_{1}^v=1</code></span>。则有 <span class="course-math" data-tex="\{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \} \vdash \gamma_{1}" data-display="false"><code>\{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \} \vdash \gamma_{1}</code></span>。用 <span class="course-math" data-tex="\neg \neg\text{i}" data-display="false"><code>\neg \neg\text{i}</code></span> 规则，有 <span class="course-math" data-tex="\{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \}\vdash (\neg(\neg \gamma_{1}))=\neg \gamma" data-display="false"><code>\{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \}\vdash (\neg(\neg \gamma_{1}))=\neg \gamma</code></span>。
-  - Case 2:  <span class="course-math" data-tex="\gamma=\gamma_{1}\to \gamma_{2}" data-display="false"><code>\gamma=\gamma_{1}\to \gamma_{2}</code></span>。
+  - Case 2: <span class="course-math" data-tex="\gamma=\gamma_{1}\to \gamma_{2}" data-display="false"><code>\gamma=\gamma_{1}\to \gamma_{2}</code></span>。
     - 若 <span class="course-math" data-tex="\gamma^v=0" data-display="false"><code>\gamma^v=0</code></span>，则 <span class="course-math" data-tex="\gamma_{1}^v=1, \gamma_{2}^v=0" data-display="false"><code>\gamma_{1}^v=1, \gamma_{2}^v=0</code></span>。假设 <span class="course-math" data-tex="\gamma_{1}" data-display="false"><code>\gamma_{1}</code></span> 包含 <span class="course-math" data-tex="\{ q_{1},\dots,q_{k} \}" data-display="false"><code>\{ q_{1},\dots,q_{k} \}</code></span> 这些 Atom，<span class="course-math" data-tex="\gamma_{2}" data-display="false"><code>\gamma_{2}</code></span> 包含 <span class="course-math" data-tex="\{ r_{1},r_{2},\dots,r_{w} \}" data-display="false"><code>\{ r_{1},r_{2},\dots,r_{w} \}</code></span> 这些 Atom，则 I.H. 给出 <span class="course-math" data-tex="\{ \hat{q_{1}},\dots,\hat{q_{k}} \}\vdash \gamma_{1}, \{ \hat{\mathbf{r}_{1}}, \dots, \hat{\mathbf{r}_{w}} \}\vdash \neg \gamma_{2}" data-display="false"><code>\{ \hat{q_{1}},\dots,\hat{q_{k}} \}\vdash \gamma_{1}, \{ \hat{\mathbf{r}_{1}}, \dots, \hat{\mathbf{r}_{w}} \}\vdash \neg \gamma_{2}</code></span>。由于这里的前提都是 <span class="course-math" data-tex="\{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \}\vdash\gamma" data-display="false"><code>\{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \}\vdash\gamma</code></span> 的子集，所以可以得到 <span class="course-math" data-tex="\{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \}\vdash\gamma_{1}, \{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \}\vdash\neg\gamma_{2}" data-display="false"><code>\{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \}\vdash\gamma_{1}, \{ \hat{p_{1}}, \hat{p_{2}}, \dots, \hat{p_{n}} \}\vdash\neg\gamma_{2}</code></span>。只要构造一个从这两个命题出发对 <span class="course-math" data-tex="\neg(\gamma_{1}\to \gamma_{2})" data-display="false"><code>\neg(\gamma_{1}\to \gamma_{2})</code></span> 的证明即可。这用 PBC 是容易的。
     - 若 <span class="course-math" data-tex="\gamma^v=1" data-display="false"><code>\gamma^v=1</code></span>，类似的去讨论即可。
-   - 其他二元连接符的 Cases 也类似。
-
+  - 其他二元连接符的 Cases 也类似。
 
 
 #### Resolution
@@ -439,12 +440,12 @@ Sublemma 的证明：
 <span class="course-math course-math-display" data-tex="(l_{11} \lor\dots \lor l_{1n_{1}})\land\dots \land(l_{k1}\lor\dots \lor l_{kn_{k}})" data-display="true"><code>(l_{11} \lor\dots \lor l_{1n_{1}})\land\dots \land(l_{k1}\lor\dots \lor l_{kn_{k}})</code></span>
 定义析取范式（Disjunctive Normal Form, DNF）：用 <span class="course-math" data-tex="\lor" data-display="false"><code>\lor</code></span> 连接合取子式，形如
 <span class="course-math course-math-display" data-tex="(l_{11} \land\dots \land l_{1n_{1}})\lor\dots \lor(l_{k1}\land\dots \land l_{kn_{k}})" data-display="true"><code>(l_{11} \land\dots \land l_{1n_{1}})\lor\dots \lor(l_{k1}\land\dots \land l_{kn_{k}})</code></span>
-Lemma: 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 是 CNF 形式， <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 是 DNF 形式，则 <span class="course-math" data-tex="\neg A" data-display="false"><code>\neg A</code></span> 与一个 DNF 形式的式子逻辑等价，<span class="course-math" data-tex="\neg B" data-display="false"><code>\neg B</code></span> 与一个 CNF 形式的式子逻辑等价。
-Theorem: 任何式子 <span class="course-math" data-tex="A\in\text{Form}(\mathscr{L}^p)" data-display="false"><code>A\in\text{Form}(\mathscr{L}^p)</code></span> 都可以与  CNF 形式和 DNF 形式的式子等价。
+Lemma: 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 是 CNF 形式，<span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 是 DNF 形式，则 <span class="course-math" data-tex="\neg A" data-display="false"><code>\neg A</code></span> 与一个 DNF 形式的式子逻辑等价，<span class="course-math" data-tex="\neg B" data-display="false"><code>\neg B</code></span> 与一个 CNF 形式的式子逻辑等价。
+Theorem: 任何式子 <span class="course-math" data-tex="A\in\text{Form}(\mathscr{L}^p)" data-display="false"><code>A\in\text{Form}(\mathscr{L}^p)</code></span> 都可以与 CNF 形式和 DNF 形式的式子等价。
 - 证明：
-  - Case 1： <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 为永真式，则 <span class="course-math" data-tex="A\equiv p\lor \neg p" data-display="false"><code>A\equiv p\lor \neg p</code></span>（CNF/DNF）。
-  - Case 2： <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 为矛盾，则 <span class="course-math" data-tex="A\equiv p\land \neg p" data-display="false"><code>A\equiv p\land \neg p</code></span> （CNF/DNF）。
-  - Case 3： <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 可满足。不失一般性，假设真值表为：
+  - Case 1：<span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 为永真式，则 <span class="course-math" data-tex="A\equiv p\lor \neg p" data-display="false"><code>A\equiv p\lor \neg p</code></span>（CNF/DNF）。
+  - Case 2：<span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 为矛盾，则 <span class="course-math" data-tex="A\equiv p\land \neg p" data-display="false"><code>A\equiv p\land \neg p</code></span>（CNF/DNF）。
+  - Case 3：<span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 可满足。不失一般性，假设真值表为：
 
 | P   | Q   | A   |
 | --- | --- | --- |
@@ -453,8 +454,8 @@ Theorem: 任何式子 <span class="course-math" data-tex="A\in\text{Form}(\maths
 | 1   | 0   | 1   |
 | 1   | 1   | 0   |
 
-  - 则 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的真值表与（row 1 and row 3）相同，即 <span class="course-math" data-tex="A\equiv(\neg p\land \neg q)\lor(p\land \neg q)" data-display="false"><code>A\equiv(\neg p\land \neg q)\lor(p\land \neg q)</code></span> （DNF）。
-  - 另外， <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的真值表与 （not row 2 and not row4）相同，即 <span class="course-math" data-tex="A\equiv \neg(\neg p\land q)\land \neg(p\land q)\equiv(p\lor \neg q)\land(\neg p\lor \neg q)" data-display="false"><code>A\equiv \neg(\neg p\land q)\land \neg(p\land q)\equiv(p\lor \neg q)\land(\neg p\lor \neg q)</code></span>（CNF）.
+- 则 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的真值表与（row 1 and row 3）相同，即 <span class="course-math" data-tex="A\equiv(\neg p\land \neg q)\lor(p\land \neg q)" data-display="false"><code>A\equiv(\neg p\land \neg q)\lor(p\land \neg q)</code></span>（DNF）。
+- 另外，<span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的真值表与（not row 2 and not row4）相同，即 <span class="course-math" data-tex="A\equiv \neg(\neg p\land q)\land \neg(p\land q)\equiv(p\lor \neg q)\land(\neg p\lor \neg q)" data-display="false"><code>A\equiv \neg(\neg p\land q)\land \neg(p\land q)\equiv(p\lor \neg q)\land(\neg p\lor \neg q)</code></span>（CNF）.
 
 将任意式子转化为 DNF/CNF：
 
@@ -508,6 +509,6 @@ Resolution（归结/消解）也称为 Refutation System，用于（计算机辅
 
 Resolution Proof System 是可靠且完备的。
 
-Satisfiability（SAT）问题：一组命题逻辑公式是否可以同时满足。(例如，解决软件包依赖关系)
+Satisfiability（SAT）问题：一组命题逻辑公式是否可以同时满足。（例如，解决软件包依赖关系）
 SAT Solver 可用 Resolution 实现。
 {% endraw %}

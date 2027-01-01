@@ -5,7 +5,7 @@ course_title: "生命科学概论"
 section: ""
 status: "completed"
 created_at: "2026-02-25T08:08:59+08:00"
-updated_at: "2026-12-09T17:16:02+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -17,14 +17,15 @@ excerpt: "生命科学概论 · Cell Biology - 细胞生物学"
 ---
 
 {% raw %}
-* emergence（涌现）
+- emergence（涌现）
+
 
 ### The history of cell biology
 {: #section-1 }
 
 
 - Typical cell sizes: eukaryotic cells <span class="course-math" data-tex="10\text{–}100\,\mu\mathrm{m}" data-display="false"><code>10\text{–}100\,\mu\mathrm{m}</code></span>; prokaryotic cells <span class="course-math" data-tex="0.1\text{–}5\,\mu\mathrm{m}" data-display="false"><code>0.1\text{–}5\,\mu\mathrm{m}</code></span>.
-- The invention of **microscope** 
+- The invention of **microscope**
   - Objective lens and eye lens
 - The word "cell": Robert Hooke
 - The father of Microbiology: Anton van Leeuwenhoek
@@ -41,7 +42,7 @@ Hereditary information is stored in DNA.
 - Double-Helix Structure（双螺旋结构）
 - Human Genome Project（人类基因组计划）
 
-The Central Dogma（中心法则, 1957）
+The Central Dogma（中心法则，1957）
 Plasma Membrane（细胞膜）
 Energy Carrier ATP
 - Cell Respiration (细胞呼吸)
@@ -67,7 +68,7 @@ S. J. Singer and G. L. Nicolson: The fluid mosaic model (流动镶嵌模型)
 
 Transport Across Cell Membranes (跨膜运输)
 
-Endocytosis (内吞作用) 
+Endocytosis (内吞作用)
 - Pinocytosis (胞饮作用): Uptake of extracellular fluid and dissolved solutes; often non-specific
 - Phagocytosis (吞噬作用): Receptor, Happens in specific types of cells, e.g. macrophages (巨噬细胞) and neutrophils (中性粒细胞).
 - Clathrin-Mediated Endocytosis (网格蛋白介导的内吞作用)
@@ -80,8 +81,9 @@ Proteins
 Secretion (分泌)
 
 Endoplasmic Reticulum, ER（内质网）
--  Rough ER
+- Rough ER
 - Smooth ER
+
 
 ### Cancer
 {: #section-3 }

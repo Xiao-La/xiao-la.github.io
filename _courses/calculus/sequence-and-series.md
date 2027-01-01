@@ -5,7 +5,7 @@ course_title: "高等数学（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-02-27T10:23:55+08:00"
-updated_at: "2026-12-09T17:13:02+08:00"
+updated_at: "2027-01-01T16:36:19+08:00"
 reference: false
 order: 8
 layout: "course"
@@ -26,15 +26,14 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 **数列（Sequence）** 收敛（Converge）到 <span class="course-math" data-tex="L" data-display="false"><code>L</code></span> 记作：
 <span class="course-math course-math-display" data-tex="\lim_{ n \to \infty } a_{n}=L" data-display="true"><code>\lim_{ n \to \infty } a_{n}=L</code></span>
 也称 <span class="course-math" data-tex="L" data-display="false"><code>L</code></span> 为数列 <span class="course-math" data-tex="a_{n}" data-display="false"><code>a_{n}</code></span> 的极限。严谨定义为：
- <span class="course-math course-math-display" data-tex="\forall \varepsilon &gt;0, \exists N(\varepsilon)&gt;0,s.t. \lvert a_{n}-L\rvert &lt;\varepsilon,\forall n&gt;N(\varepsilon)" data-display="true"><code>\forall \varepsilon &gt;0, \exists N(\varepsilon)&gt;0,s.t. \lvert a_{n}-L\rvert &lt;\varepsilon,\forall n&gt;N(\varepsilon)</code></span>
+<span class="course-math course-math-display" data-tex="\forall \varepsilon &gt;0, \exists N(\varepsilon)&gt;0,s.t. \lvert a_{n}-L\rvert &lt;\varepsilon,\forall n&gt;N(\varepsilon)" data-display="true"><code>\forall \varepsilon &gt;0, \exists N(\varepsilon)&gt;0,s.t. \lvert a_{n}-L\rvert &lt;\varepsilon,\forall n&gt;N(\varepsilon)</code></span>
 
 数列**有界（Bound）** 的定义为数列同时有上界（Upper Bound）和下界（Lower Bound）。
-- 上界的定义： <span class="course-math" data-tex="a_{n}\leq M, \forall n \in \mathbb{N}^+" data-display="false"><code>a_{n}\leq M, \forall n \in \mathbb{N}^+</code></span>，则 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 为上界。最小的 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 称为最小上界（Least Upper Bound）。
-
+- 上界的定义：<span class="course-math" data-tex="a_{n}\leq M, \forall n \in \mathbb{N}^+" data-display="false"><code>a_{n}\leq M, \forall n \in \mathbb{N}^+</code></span>，则 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 为上界。最小的 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span> 称为最小上界（Least Upper Bound）。
 
 数列**单调（Monotonic）** 的定义为数列不降（Nondecreasing）或不升（Nonincreasing）。
 
-为了使用求函数极限的方法求数列极限，有如下定理：若 <span class="course-math" data-tex="a_{n}=f(n),\forall n\in \mathbb{N}^+" data-display="false"><code>a_{n}=f(n),\forall n\in \mathbb{N}^+</code></span> 且 <span class="course-math" data-tex="\lim_{ x \to \infty }f(x)=L" data-display="false"><code>\lim_{ x \to \infty }f(x)=L</code></span>，那么有 <span class="course-math" data-tex="\lim_{ n \to \infty }a_{n}=\lim_{ x \to \infty }f(x)=L" data-display="false"><code>\lim_{ n \to \infty }a_{n}=\lim_{ x \to \infty }f(x)=L</code></span> 。
+为了使用求函数极限的方法求数列极限，有如下定理：若 <span class="course-math" data-tex="a_{n}=f(n),\forall n\in \mathbb{N}^+" data-display="false"><code>a_{n}=f(n),\forall n\in \mathbb{N}^+</code></span> 且 <span class="course-math" data-tex="\lim_{ x \to \infty }f(x)=L" data-display="false"><code>\lim_{ x \to \infty }f(x)=L</code></span>，那么有 <span class="course-math" data-tex="\lim_{ n \to \infty }a_{n}=\lim_{ x \to \infty }f(x)=L" data-display="false"><code>\lim_{ n \to \infty }a_{n}=\lim_{ x \to \infty }f(x)=L</code></span>。
 
 常见数列极限：
 - <span class="course-math" data-tex="\lim_{ n \to \infty } \frac {{\ln n}} {n}=0" data-display="false"><code>\lim_{ n \to \infty } \frac {{\ln n}} {n}=0</code></span>。
@@ -84,8 +83,8 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 
 常见结果：
 - 单调有界定理（The Monotonic Sequence Theorem）：单调且有界的数列一定收敛。
-- 对公比为 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 的等比级数（Geometric Series） <span class="course-math" data-tex="a+ar+ar^{2}+\dots+ar^{n-1}+\dots" data-display="false"><code>a+ar+ar^{2}+\dots+ar^{n-1}+\dots</code></span>：
-  - 若 <span class="course-math" data-tex="\lvert r\rvert &lt;1" data-display="false"><code>\lvert r\rvert &lt;1</code></span> ，则级数收敛到 <span class="course-math" data-tex="\frac{a}{1-r}" data-display="false"><code>\frac{a}{1-r}</code></span>。
+- 对公比为 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 的等比级数（Geometric Series）<span class="course-math" data-tex="a+ar+ar^{2}+\dots+ar^{n-1}+\dots" data-display="false"><code>a+ar+ar^{2}+\dots+ar^{n-1}+\dots</code></span>：
+  - 若 <span class="course-math" data-tex="\lvert r\rvert &lt;1" data-display="false"><code>\lvert r\rvert &lt;1</code></span>，则级数收敛到 <span class="course-math" data-tex="\frac{a}{1-r}" data-display="false"><code>\frac{a}{1-r}</code></span>。
   - 否则，级数发散。
 - 若级数 <span class="course-math" data-tex="\sum^{\infty}_{n=1} a_{n}" data-display="false"><code>\sum^{\infty}_{n=1} a_{n}</code></span> 收敛，则 <span class="course-math" data-tex="a_{n}\to 0" data-display="false"><code>a_{n}\to 0</code></span>。反过来不一定成立（反例：<span class="course-math" data-tex="a_{n}=\frac{1}{n}" data-display="false"><code>a_{n}=\frac{1}{n}</code></span>）。
 - 发散判别法（The Test for Divergence）：若 <span class="course-math" data-tex="\lim_{ n \to \infty }a_{n}" data-display="false"><code>\lim_{ n \to \infty }a_{n}</code></span> 不存在或不为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，则级数 <span class="course-math" data-tex="\sum^{\infty}_{n=1} a_{n}" data-display="false"><code>\sum^{\infty}_{n=1} a_{n}</code></span> 发散。
@@ -94,14 +93,14 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 - 若级数 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 和 <span class="course-math" data-tex="\sum b_{n}" data-display="false"><code>\sum b_{n}</code></span> 都收敛，则它们的线性运算可以和求和符号交换位置：
 
 <span class="course-math course-math-display" data-tex="\sum(a_{n}+kb_{n})=\sum a_{n}+k\sum b_{n}" data-display="true"><code>\sum(a_{n}+kb_{n})=\sum a_{n}+k\sum b_{n}</code></span>
-- 若级数 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 发散，且 <span class="course-math" data-tex="k\ne0" data-display="false"><code>k\ne0</code></span>，则 <span class="course-math" data-tex="\sum ka_{n}" data-display="false"><code>\sum ka_{n}</code></span> 也发散。
+- 若级数 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 发散，且 <span class="course-math" data-tex="k\neq0" data-display="false"><code>k\neq0</code></span>，则 <span class="course-math" data-tex="\sum ka_{n}" data-display="false"><code>\sum ka_{n}</code></span> 也发散。
 - 若级数 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 发散，级数 <span class="course-math" data-tex="\sum b_{n}" data-display="false"><code>\sum b_{n}</code></span> 收敛，则级数 <span class="course-math" data-tex="\sum (a_{n}+b_{n})" data-display="false"><code>\sum (a_{n}+b_{n})</code></span> 发散。
 
 单调有界定理的推论（Corollary）：若 <span class="course-math" data-tex="a_{n}\geq 0" data-display="false"><code>a_{n}\geq 0</code></span>，则级数 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 收敛当且仅当 <span class="course-math" data-tex="s_{n}" data-display="false"><code>s_{n}</code></span> 有上界。
 
 **积分判别法（The Integral Test）：** 若 <span class="course-math" data-tex="a_{n}=f(n)&gt;0" data-display="false"><code>a_{n}=f(n)&gt;0</code></span>，且 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 在 <span class="course-math" data-tex="x\geq N" data-display="false"><code>x\geq N</code></span> 时连续且递减，则有：
-<span class="course-math course-math-display" data-tex="\sum a_{n} \text{ 收敛} \Longleftrightarrow \int _{N}^{\infty}f(x)\,\mathrm{d}x \text{ 收敛}" data-display="true"><code>\sum a_{n} \text{ 收敛} \Longleftrightarrow \int _{N}^{\infty}f(x)\,\mathrm{d}x \text{ 收敛}</code></span>
-推论： <span class="course-math" data-tex="p-\text{series}" data-display="false"><code>p-\text{series}</code></span> <span class="course-math" data-tex="\sum_{n=1}^{\infty} \frac{1}{n^{p}}" data-display="false"><code>\sum_{n=1}^{\infty} \frac{1}{n^{p}}</code></span> 当 <span class="course-math" data-tex="p&gt;1" data-display="false"><code>p&gt;1</code></span> 时收敛，当 <span class="course-math" data-tex="p\leq 1" data-display="false"><code>p\leq 1</code></span> 时发散。这个和反常积分判断敛散性是一样的。
+<span class="course-math course-math-display" data-tex="\sum a_{n} \text{ 收敛} \iff \int _{N}^{\infty}f(x)\,\mathrm{d}x \text{ 收敛}" data-display="true"><code>\sum a_{n} \text{ 收敛} \iff \int _{N}^{\infty}f(x)\,\mathrm{d}x \text{ 收敛}</code></span>
+推论：<span class="course-math" data-tex="p-\text{series}" data-display="false"><code>p-\text{series}</code></span> <span class="course-math" data-tex="\sum_{n=1}^{\infty} \frac{1}{n^{p}}" data-display="false"><code>\sum_{n=1}^{\infty} \frac{1}{n^{p}}</code></span> 当 <span class="course-math" data-tex="p&gt;1" data-display="false"><code>p&gt;1</code></span> 时收敛，当 <span class="course-math" data-tex="p\leq 1" data-display="false"><code>p\leq 1</code></span> 时发散。这个和反常积分判断敛散性是一样的。
 推论：<span class="course-math" data-tex="\sum\frac{1}{n\ln n}" data-display="false"><code>\sum\frac{1}{n\ln n}</code></span> 是发散的。
 
 在积分判别法中，余项的上下界：
@@ -116,7 +115,7 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 **极限比较判别法（Limit Comparison test）**：若 <span class="course-math" data-tex="a_{n}&gt;0" data-display="false"><code>a_{n}&gt;0</code></span> 且 <span class="course-math" data-tex="b_{n}&gt;0" data-display="false"><code>b_{n}&gt;0</code></span> 对所有 <span class="course-math" data-tex="n\geq N" data-display="false"><code>n\geq N</code></span>：
 - 若 <span class="course-math" data-tex="\lim_{ n \to \infty } \frac{a_{n}}{b_{n}}=c&gt;0" data-display="false"><code>\lim_{ n \to \infty } \frac{a_{n}}{b_{n}}=c&gt;0</code></span>，则 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 和 <span class="course-math" data-tex="\sum b_{n}" data-display="false"><code>\sum b_{n}</code></span> 同敛散。
 - 若 <span class="course-math" data-tex="\lim_{ n \to \infty } \frac{a_{n}}{b_{n}}=0" data-display="false"><code>\lim_{ n \to \infty } \frac{a_{n}}{b_{n}}=0</code></span>，则 <span class="course-math" data-tex="\sum b_{n} \text{收敛}\implies \sum a_{n}\text{收敛}" data-display="false"><code>\sum b_{n} \text{收敛}\implies \sum a_{n}\text{收敛}</code></span>。
-- 若 <span class="course-math" data-tex="\lim_{ n \to \infty } \frac{a_{n}}{b_{n}}=\infty" data-display="false"><code>\lim_{ n \to \infty } \frac{a_{n}}{b_{n}}=\infty</code></span>，则 <span class="course-math" data-tex="\sum b_{n}\text{发散}\implies \sum a_{n}\text{发散}" data-display="false"><code>\sum b_{n}\text{发散}\implies \sum a_{n}\text{发散}</code></span> 。
+- 若 <span class="course-math" data-tex="\lim_{ n \to \infty } \frac{a_{n}}{b_{n}}=\infty" data-display="false"><code>\lim_{ n \to \infty } \frac{a_{n}}{b_{n}}=\infty</code></span>，则 <span class="course-math" data-tex="\sum b_{n}\text{发散}\implies \sum a_{n}\text{发散}" data-display="false"><code>\sum b_{n}\text{发散}\implies \sum a_{n}\text{发散}</code></span>。
 
 **绝对收敛判别法（The Absolute Convergent Test）：** 若 <span class="course-math" data-tex="\sum\lvert a_{n}\rvert" data-display="false"><code>\sum\lvert a_{n}\rvert</code></span> 收敛，则 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 收敛。
 
@@ -132,18 +131,17 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 
 （<span class="course-math" data-tex="\rho=1" data-display="false"><code>\rho=1</code></span> 情形不定）
 
-**交错级数判别法（The Alternating Series Test）：**  <span class="course-math" data-tex="\sum (-1)^{n+1}u_{n}" data-display="false"><code>\sum (-1)^{n+1}u_{n}</code></span> 收敛当：
+**交错级数判别法（The Alternating Series Test）：** <span class="course-math" data-tex="\sum (-1)^{n+1}u_{n}" data-display="false"><code>\sum (-1)^{n+1}u_{n}</code></span> 收敛当：
 - <span class="course-math" data-tex="u_{n}&gt;0" data-display="false"><code>u_{n}&gt;0</code></span>。
 - <span class="course-math" data-tex="u_{n}\geq u_{n+1}" data-display="false"><code>u_{n}\geq u_{n+1}</code></span>。
 - <span class="course-math" data-tex="\lim_{ n \to \infty }u_{n}=0" data-display="false"><code>\lim_{ n \to \infty }u_{n}=0</code></span>
 
 **交错级数估计定理（The Alternating Series Estimation Theorem）：** 若 <span class="course-math" data-tex="u_n&gt;0" data-display="false"><code>u_n&gt;0</code></span> 单调不增并趋于零，且 <span class="course-math" data-tex="\sum a_{n}=\sum (-1)^{n+1}u_{n}=L" data-display="false"><code>\sum a_{n}=\sum (-1)^{n+1}u_{n}=L</code></span>，则：
--  <span class="course-math" data-tex="\lvert s_{n}-L\rvert \le u_{n+1}" data-display="false"><code>\lvert s_{n}-L\rvert \le u_{n+1}</code></span>。
+- <span class="course-math" data-tex="\lvert s_{n}-L\rvert\leq u_{n+1}" data-display="false"><code>\lvert s_{n}-L\rvert\leq u_{n+1}</code></span>。
 - <span class="course-math" data-tex="\text{sgn}(L-s_{n})=\text{sgn}(a_{n+1})=(-1)^{n}" data-display="false"><code>\text{sgn}(L-s_{n})=\text{sgn}(a_{n+1})=(-1)^{n}</code></span>（余项非零时）。
 
 **绝对收敛级数重排定理（The Rearrangement Theorem for Absolutely Convergent Series）：** 若 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 绝对收敛，且 <span class="course-math" data-tex="b_{n}" data-display="false"><code>b_{n}</code></span> 是 <span class="course-math" data-tex="a_{n}" data-display="false"><code>a_{n}</code></span> 的任意重排，则 <span class="course-math" data-tex="\sum a_{n}=\sum b_{n}" data-display="false"><code>\sum a_{n}=\sum b_{n}</code></span>。
 >  若 <span class="course-math" data-tex="\sum a_{n}" data-display="false"><code>\sum a_{n}</code></span> 条件收敛，则它重排之后极限与原来不一定相同。
-
 
 
 ### 幂级数
@@ -160,8 +158,7 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 >  - <span class="course-math" data-tex="R=\infty" data-display="false"><code>R=\infty</code></span>。
 >  其中 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 称为幂级数的收敛半径（Radius of Convergence），收敛的区间称为收敛区间（Interval of Convergence）。
 
-
-**幂级数乘法定理（The Series Multiplication Theorem for Power Series）:** 若 <span class="course-math" data-tex="\sum a_{n}x^{n}" data-display="false"><code>\sum a_{n}x^{n}</code></span> 和 <span class="course-math" data-tex="\sum b_{n}x^n" data-display="false"><code>\sum b_{n}x^n</code></span> 都对 <span class="course-math" data-tex="\lvert x\rvert &lt;R" data-display="false"><code>\lvert x\rvert &lt;R</code></span> 绝对收敛，则
+**幂级数乘法定理（The Series Multiplication Theorem for Power Series）：** 若 <span class="course-math" data-tex="\sum a_{n}x^{n}" data-display="false"><code>\sum a_{n}x^{n}</code></span> 和 <span class="course-math" data-tex="\sum b_{n}x^n" data-display="false"><code>\sum b_{n}x^n</code></span> 都对 <span class="course-math" data-tex="\lvert x\rvert &lt;R" data-display="false"><code>\lvert x\rvert &lt;R</code></span> 绝对收敛，则
 <span class="course-math course-math-display" data-tex="\left( \sum a_{n}x^{n} \right)\left( \sum b_{n}x^{n} \right)=\sum c_{n}x^{n}" data-display="true"><code>\left( \sum a_{n}x^{n} \right)\left( \sum b_{n}x^{n} \right)=\sum c_{n}x^{n}</code></span>
 其中
 <span class="course-math course-math-display" data-tex="c_{n}=\sum^{n}_{k=0}a_{k}b_{n-k}" data-display="true"><code>c_{n}=\sum^{n}_{k=0}a_{k}b_{n-k}</code></span>
@@ -173,6 +170,7 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 
 **逐项积分定理（The Term-by-term Integration Theorem）：** 若 <span class="course-math" data-tex="f(x)=\sum c_{n}(x-a)^n" data-display="false"><code>f(x)=\sum c_{n}(x-a)^n</code></span> 对 <span class="course-math" data-tex="\lvert x-a\rvert &lt;R" data-display="false"><code>\lvert x-a\rvert &lt;R</code></span> 收敛，则有
 <span class="course-math course-math-display" data-tex="\int f(x)\,\mathrm{d}x= \sum c_{n} \frac{(x-a)^{n+1}}{n+1}+C" data-display="true"><code>\int f(x)\,\mathrm{d}x= \sum c_{n} \frac{(x-a)^{n+1}}{n+1}+C</code></span>
+
 
 #### 求幂级数
 {: #section-6 }
@@ -187,9 +185,9 @@ excerpt: "高等数学（上）/（下） · Sequence and Series - 数列与级�
 
 例：
 - 求 <span class="course-math" data-tex="\sum_{n=1}^{\infty}\frac{1}{(n+1)2^n}" data-display="false"><code>\sum_{n=1}^{\infty}\frac{1}{(n+1)2^n}</code></span>。
-   - 令 <span class="course-math" data-tex="f(x)= \sum \frac{1}{n+1} x^n" data-display="false"><code>f(x)= \sum \frac{1}{n+1} x^n</code></span>。故 <span class="course-math" data-tex="xf(x)=\sum \frac{x^{n+1}}{n+1}" data-display="false"><code>xf(x)=\sum \frac{x^{n+1}}{n+1}</code></span>，于是 <span class="course-math" data-tex="(xf(x))&#x27;=\sum x^n=\frac{1}{1-x}-1" data-display="false"><code>(xf(x))&#x27;=\sum x^n=\frac{1}{1-x}-1</code></span>，积分回去就有 <span class="course-math" data-tex="xf(x)=-\ln(1-x)-x" data-display="false"><code>xf(x)=-\ln(1-x)-x</code></span>。代入 <span class="course-math" data-tex="x=\frac{1}{2}" data-display="false"><code>x=\frac{1}{2}</code></span> 得 <span class="course-math" data-tex="\sum \frac{1}{(n+1)2^n}=f\left( \frac{1}{2}\right)=2\ln(2)-1" data-display="false"><code>\sum \frac{1}{(n+1)2^n}=f\left( \frac{1}{2}\right)=2\ln(2)-1</code></span>。
-   - 也可以直接配凑出 <span class="course-math" data-tex="-\ln(1-x)" data-display="false"><code>-\ln(1-x)</code></span> 的展开。
+  - 令 <span class="course-math" data-tex="f(x)= \sum \frac{1}{n+1} x^n" data-display="false"><code>f(x)= \sum \frac{1}{n+1} x^n</code></span>。故 <span class="course-math" data-tex="xf(x)=\sum \frac{x^{n+1}}{n+1}" data-display="false"><code>xf(x)=\sum \frac{x^{n+1}}{n+1}</code></span>，于是 <span class="course-math" data-tex="(xf(x))&#x27;=\sum x^n=\frac{1}{1-x}-1" data-display="false"><code>(xf(x))&#x27;=\sum x^n=\frac{1}{1-x}-1</code></span>，积分回去就有 <span class="course-math" data-tex="xf(x)=-\ln(1-x)-x" data-display="false"><code>xf(x)=-\ln(1-x)-x</code></span>。代入 <span class="course-math" data-tex="x=\frac{1}{2}" data-display="false"><code>x=\frac{1}{2}</code></span> 得 <span class="course-math" data-tex="\sum \frac{1}{(n+1)2^n}=f\left( \frac{1}{2}\right)=2\ln(2)-1" data-display="false"><code>\sum \frac{1}{(n+1)2^n}=f\left( \frac{1}{2}\right)=2\ln(2)-1</code></span>。
+  - 也可以直接配凑出 <span class="course-math" data-tex="-\ln(1-x)" data-display="false"><code>-\ln(1-x)</code></span> 的展开。
 
--  求 <span class="course-math" data-tex="\sum \frac{n}{2^n}" data-display="false"><code>\sum \frac{n}{2^n}</code></span> 。
-  - 令 <span class="course-math" data-tex="f(x)=\sum nx^n" data-display="false"><code>f(x)=\sum nx^n</code></span>。故 <span class="course-math" data-tex="\frac{f(x)}{x}= \sum nx^{n-1}" data-display="false"><code>\frac{f(x)}{x}= \sum nx^{n-1}</code></span>，于是 <span class="course-math" data-tex="\int \frac{f(x)}{x}\,\mathrm{d}x=\sum x^n= \frac{1}{1-x}-1" data-display="false"><code>\int \frac{f(x)}{x}\,\mathrm{d}x=\sum x^n= \frac{1}{1-x}-1</code></span>。于是有 <span class="course-math" data-tex="\frac{f(x)}{x}=\frac{1}{(1-x)^{2}}" data-display="false"><code>\frac{f(x)}{x}=\frac{1}{(1-x)^{2}}</code></span> 。代入  <span class="course-math" data-tex="x=\frac{1}{2}" data-display="false"><code>x=\frac{1}{2}</code></span> 得 <span class="course-math" data-tex="\sum \frac{n}{2^n}=2" data-display="false"><code>\sum \frac{n}{2^n}=2</code></span>。
+- 求 <span class="course-math" data-tex="\sum \frac{n}{2^n}" data-display="false"><code>\sum \frac{n}{2^n}</code></span>。
+  - 令 <span class="course-math" data-tex="f(x)=\sum nx^n" data-display="false"><code>f(x)=\sum nx^n</code></span>。故 <span class="course-math" data-tex="\frac{f(x)}{x}= \sum nx^{n-1}" data-display="false"><code>\frac{f(x)}{x}= \sum nx^{n-1}</code></span>，于是 <span class="course-math" data-tex="\int \frac{f(x)}{x}\,\mathrm{d}x=\sum x^n= \frac{1}{1-x}-1" data-display="false"><code>\int \frac{f(x)}{x}\,\mathrm{d}x=\sum x^n= \frac{1}{1-x}-1</code></span>。于是有 <span class="course-math" data-tex="\frac{f(x)}{x}=\frac{1}{(1-x)^{2}}" data-display="false"><code>\frac{f(x)}{x}=\frac{1}{(1-x)^{2}}</code></span>。代入 <span class="course-math" data-tex="x=\frac{1}{2}" data-display="false"><code>x=\frac{1}{2}</code></span> 得 <span class="course-math" data-tex="\sum \frac{n}{2^n}=2" data-display="false"><code>\sum \frac{n}{2^n}=2</code></span>。
 {% endraw %}

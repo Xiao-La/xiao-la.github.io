@@ -5,7 +5,7 @@ course_title: "数据结构与算法分析"
 section: ""
 status: "completed"
 created_at: "2026-12-01T16:26:46+08:00"
-updated_at: "2026-12-16T17:56:28+08:00"
+updated_at: "2027-01-01T16:44:39+08:00"
 reference: false
 order: 6
 layout: "course"
@@ -38,7 +38,7 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 
 
 广度优先搜索（Breadth-First search / BFS）：从一个源点（source）出发，可以计算出到每个点要经过的最短边数，构建出 BFS 树（breadth-first tree）。我们每次关注已访问和未访问顶点之间的边界（frontier）。使用一个队列来做。每次取出队首的顶点，然后把它的所有邻居加到队尾。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm.webp' | relative_url }}{% raw %}" alt="Graph Algorithm" width="623" height="288" loading="lazy" decoding="async">具体来说可以给每个顶点赋予一个颜色来表示状态：白色表示未访问，灰色表示已访问但还需要处理，黑色表示已访问且不需要处理了。每个顶点有属性 <span class="course-math" data-tex="v.colour,v.d,v.\pi" data-display="false"><code>v.colour,v.d,v.\pi</code></span>，这里 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 表示到 <span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 的距离， <span class="course-math" data-tex="\pi" data-display="false"><code>\pi</code></span> 表示 BFS 树上的 parent 节点。于是伪代码为：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm.webp' | relative_url }}{% raw %}" alt="Graph Algorithm" width="623" height="288" loading="lazy" decoding="async">具体来说可以给每个顶点赋予一个颜色来表示状态：白色表示未访问，灰色表示已访问但还需要处理，黑色表示已访问且不需要处理了。每个顶点有属性 <span class="course-math" data-tex="v.\mathit{colour},v.d,v.\pi" data-display="false"><code>v.\mathit{colour},v.d,v.\pi</code></span>，这里 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 表示到 <span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 的距离，<span class="course-math" data-tex="\pi" data-display="false"><code>\pi</code></span> 表示 BFS 树上的 parent 节点。于是伪代码为：
 <pre class="course-pseudocode">\begin{algorithm}
 \begin{algorithmic}
   \Procedure{BFS}{$G, s$}
@@ -50,9 +50,9 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
     \State $s.\mathit{colour} = \textsc{gray}$
     \State $s.d = 0$
     \State $s.\pi = \textsc{nil}$
-    \State $Q = \emptyset$
+    \State $Q = \varnothing$
     \State \Call{Enqueue}{$Q, s$}
-    \While{$Q \ne \emptyset$}
+    \While{$Q \ne \varnothing$}
       \State $u =$ \Call{Dequeue}{$Q$}
       \For{each $v \in \mathit{Adj}[u]$}
         \If{$v.\mathit{colour} == \textsc{white}$}
@@ -115,7 +115,7 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 - 这是不可能的，因为，当 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 出队的时候：
   - 若 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是白的，则 <span class="course-math" data-tex="v.d=u.d+1" data-display="false"><code>v.d=u.d+1</code></span>。
   - 若 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是黑的，则 <span class="course-math" data-tex="v.d\leq u.d" data-display="false"><code>v.d\leq u.d</code></span>（由 Lemma 2，因为这种情况下 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 先入队）。
-  - 若 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是灰的，那么它被某个顶点 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 染灰，且 <span class="course-math" data-tex="w.d\leq u.d" data-display="false"><code>w.d\leq u.d</code></span> （因为 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 先入队）且 <span class="course-math" data-tex="v.d=w.d+1" data-display="false"><code>v.d=w.d+1</code></span>，于是 <span class="course-math" data-tex="v.d=w.d+1\leq u.d+1" data-display="false"><code>v.d=w.d+1\leq u.d+1</code></span>。
+  - 若 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是灰的，那么它被某个顶点 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 染灰，且 <span class="course-math" data-tex="w.d\leq u.d" data-display="false"><code>w.d\leq u.d</code></span>（因为 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 先入队）且 <span class="course-math" data-tex="v.d=w.d+1" data-display="false"><code>v.d=w.d+1</code></span>，于是 <span class="course-math" data-tex="v.d=w.d+1\leq u.d+1" data-display="false"><code>v.d=w.d+1\leq u.d+1</code></span>。
 
 
 ## DFS
@@ -171,7 +171,7 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 **White-path theorem**
 - <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在 DFS 树中是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代 <span class="course-math" data-tex="\Leftrightarrow" data-display="false"><code>\Leftrightarrow</code></span> 在 <span class="course-math" data-tex="u.d" data-display="false"><code>u.d</code></span> 这个时刻，<span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 存在一个顶点都是白色的路径。
 - <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：如果 <span class="course-math" data-tex="u=v" data-display="false"><code>u=v</code></span>，那么显然成立，因为此时 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 是白色的，路径只包含这一个顶点。如果 <span class="course-math" data-tex="u\neq v" data-display="false"><code>u\neq v</code></span>，那么 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是真后代，<span class="course-math" data-tex="u.d&lt;v.d" data-display="false"><code>u.d&lt;v.d</code></span>，因此 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 此时是白色的。这对所有的 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代都成立，因此有一个白色的路径。
-- <span class="course-math" data-tex="\Leftarrow" data-display="false"><code>\Leftarrow</code></span>：反证法。如果有一个 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的白色的路径，假设 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是路径上**第一个不是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代的顶点**（如果不是，就考虑那个第一个顶点）。考虑路径上 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的前驱 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span>，那么 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代。于是 <span class="course-math" data-tex="w.f\leq u.f" data-display="false"><code>w.f\leq u.f</code></span>。<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 之后，<span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 结束之前被访问，所以 <span class="course-math" data-tex="u.d&lt;v.d&lt;w.f\leq u.f" data-display="false"><code>u.d&lt;v.d&lt;w.f\leq u.f</code></span>。 于是，括号结构给出，唯一的可能是 <span class="course-math" data-tex="u.d&lt;v.d&lt;v.f&lt;u.f" data-display="false"><code>u.d&lt;v.d&lt;v.f&lt;u.f</code></span>，也就是说 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代，矛盾。
+- <span class="course-math" data-tex="\Leftarrow" data-display="false"><code>\Leftarrow</code></span>：反证法。如果有一个 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的白色的路径，假设 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是路径上**第一个不是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代的顶点**（如果不是，就考虑那个第一个顶点）。考虑路径上 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的前驱 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span>，那么 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代。于是 <span class="course-math" data-tex="w.f\leq u.f" data-display="false"><code>w.f\leq u.f</code></span>。<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 之后，<span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 结束之前被访问，所以 <span class="course-math" data-tex="u.d&lt;v.d&lt;w.f\leq u.f" data-display="false"><code>u.d&lt;v.d&lt;w.f\leq u.f</code></span>。于是，括号结构给出，唯一的可能是 <span class="course-math" data-tex="u.d&lt;v.d&lt;v.f&lt;u.f" data-display="false"><code>u.d&lt;v.d&lt;v.f&lt;u.f</code></span>，也就是说 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代，矛盾。
 
 
 ### 用 DFS 对边进行分类
@@ -181,8 +181,8 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 对于有向图：
 1. Tree edges：DFS 树里有的边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是白色的。
 2. Back edges：DFS 树中一个顶点指向它的祖先的边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是灰色的。
-3. Forward edges：DFS 树中一个顶点指向它的后代的非树边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是黑色的，且更晚被访问到： <span class="course-math" data-tex="u.d&lt;v.d" data-display="false"><code>u.d&lt;v.d</code></span>。
-4. Cross edges：其他边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是黑色的，且更早被访问到： <span class="course-math" data-tex="u.d&gt;v.d" data-display="false"><code>u.d&gt;v.d</code></span>。
+3. Forward edges：DFS 树中一个顶点指向它的后代的非树边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是黑色的，且更晚被访问到：<span class="course-math" data-tex="u.d&lt;v.d" data-display="false"><code>u.d&lt;v.d</code></span>。
+4. Cross edges：其他边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是黑色的，且更早被访问到：<span class="course-math" data-tex="u.d&gt;v.d" data-display="false"><code>u.d&gt;v.d</code></span>。
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-6.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-6" width="376" height="279" loading="lazy" decoding="async">
 **定理：** 对于无向图，每条边要么是 tree edge，要么是 back edge。
@@ -199,7 +199,7 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 可以用 DFS 判定一个图是否是无环图（Acyclic Graph）。
 定理：一个图有环（cycle），当且仅当 DFS 发现至少一个 back edge。
 - <span class="course-math" data-tex="\Leftarrow" data-display="false"><code>\Leftarrow</code></span>：若有 back edge <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span>，那么 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的祖先，于是图中有一个全由树边组成的 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的路径，加上 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 就形成了环。
--  <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：有环，设 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是环中第一个被访问的顶点，且环上有边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span>，于是在时刻 <span class="course-math" data-tex="v.d" data-display="false"><code>v.d</code></span>，存在一个 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的白色路径。由 white-path theorem，<span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 是 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的后代，于是 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是一个 back edge。
+- <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：有环，设 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是环中第一个被访问的顶点，且环上有边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span>，于是在时刻 <span class="course-math" data-tex="v.d" data-display="false"><code>v.d</code></span>，存在一个 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的白色路径。由 white-path theorem，<span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 是 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的后代，于是 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是一个 back edge。
 
 
 ### 用 DFS 做拓扑排序
@@ -258,7 +258,7 @@ DFS 结束的顺序，反过来就是拓扑序：
 **找到第一个 SCC。**
 第二遍 DFS 从最后一棵树 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 的根 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 开始；找出的第一个 SCC，就是包含 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 的 SCC，记为 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span>。
 我们发现，<span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 就是 <span class="course-math" data-tex="G ^{\top}" data-display="false"><code>G ^{\top}</code></span> 中从 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 出发可以到达的所有顶点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的集合。
-这是因为，在 <span class="course-math" data-tex="G ^{\top}" data-display="false"><code>G ^{\top}</code></span> 中从 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 出发的 DFS 不会离开 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span>，因此 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 中，于是在 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 中，<span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 可以到达 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>。另一方面，由于 <span class="course-math" data-tex="G ^{\top}" data-display="false"><code>G ^{\top}</code></span> 中 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 到达 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，我们知道在 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 中 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 也可以到达 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>。也就是说， <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 与 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 相互连通。
+这是因为，在 <span class="course-math" data-tex="G ^{\top}" data-display="false"><code>G ^{\top}</code></span> 中从 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 出发的 DFS 不会离开 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span>，因此 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 中，于是在 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 中，<span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 可以到达 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>。另一方面，由于 <span class="course-math" data-tex="G ^{\top}" data-display="false"><code>G ^{\top}</code></span> 中 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 到达 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，我们知道在 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 中 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 也可以到达 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span>。也就是说，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 与 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 相互连通。
 
 **删掉第一个 SCC。**
 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 是一个 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 的连通的部分，因此删掉它后，<span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 会剩下一些子树：
@@ -274,13 +274,13 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
 {: #section-9 }
 
 
-一个图的 生成树（spanning tree） 是让所有顶点连通且无环的子图。
-要找最小生成树（minimum(-weight) spanning tree），用的是贪心算法，即不断加边，直到形成一个生成树。这如果要是正确的，那么每一步选择的边都应该是 “safe choice”，即选了之后的边集被包含在某个 MST 中。有了这样的 "safe edge"，就有了下面的算法，可以用 loop invariant 来证明正确性。
+一个图的 生成树（spanning tree）是让所有顶点连通且无环的子图。
+要找最小生成树（minimum(-weight) spanning tree），用的是贪心算法，即不断加边，直到形成一个生成树。这如果要是正确的，那么每一步选择的边都应该是 “safe choice”，即选了之后的边集被包含在某个 MST 中。有了这样的 “safe edge”，就有了下面的算法，可以用 loop invariant 来证明正确性。
 
 <pre class="course-pseudocode">\begin{algorithm}
 \begin{algorithmic}
   \Procedure{Generic-MST}{$G, w$}
-    \State $A = \emptyset$
+    \State $A = \varnothing$
     \While{$A$ does not form a spanning tree}
       \State find an edge $(u, v)$ that is safe for $A$
       \State $A = A \cup \{(u, v)\}$
@@ -293,9 +293,9 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-11.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-11" width="554" height="196" loading="lazy" decoding="async">
 定义割（cut）：一个 <span class="course-math" data-tex="V" data-display="false"><code>V</code></span> 的划分 <span class="course-math" data-tex="(S,V \setminus S)" data-display="false"><code>(S,V \setminus S)</code></span>.
-- 如果一条边 (edge) 恰好有一个端点 (endpoint) 位于 S 中，则称该边**横跨 (crosses)** 该割 (cut)。
-- 如果边集 A 中没有任何边横跨某个割，则称该割**尊重 (respects)** 边集 A。
-- 如果一条边在所有满足某种性质的边中权重 (weight) 最小（例如，在所有横跨该割的边中），则称该边为**轻边 (light edge)**。
+- 如果一条边（edge）恰好有一个端点（endpoint）位于 S 中，则称该边**横跨（crosses）** 该割（cut）。
+- 如果边集 A 中没有任何边横跨某个割，则称该割**尊重（respects）** 边集 A。
+- 如果一条边在所有满足某种性质的边中权重（weight）最小（例如，在所有横跨该割的边中），则称该边为**轻边（light edge）**。
 
 那么，什么样的边是 safe choice？**定理：** 对于当前选中的部分 MST <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 和一个尊重 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的割，加一条最小权重的 **横跨边** 是 safe choice。证明：
 - 设这里的割是 <span class="course-math" data-tex="(S,V\setminus S)" data-display="false"><code>(S,V\setminus S)</code></span>，加的边是 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span>，它是横跨这个割的轻边。设 <span class="course-math" data-tex="A\subseteq T" data-display="false"><code>A\subseteq T</code></span>，<span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 是一个 MST。
@@ -303,7 +303,7 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
 - 如果 <span class="course-math" data-tex="(u,v)\notin T" data-display="false"><code>(u,v)\notin T</code></span>：由于 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 是一个生成树，那么它里面有 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的路径 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span>。把 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 加到 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中，就会形成一个环。
 - 由于 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 和 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在割的两边，那么在 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 上，至少会有一个边 <span class="course-math" data-tex="(x,y)" data-display="false"><code>(x,y)</code></span> 横跨这个割。这个边 <span class="course-math" data-tex="(x,y)" data-display="false"><code>(x,y)</code></span> 不在 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 里，因为这个割尊重 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>。
 - 由于在 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中，<span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的路径是唯一的，删掉 <span class="course-math" data-tex="(x,y)" data-display="false"><code>(x,y)</code></span> 会把 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 断成两半，加回 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 就会重新连起两半，所以会形成一个新的生成树 <span class="course-math" data-tex="T&#x27;=T- \{ (x,y) \} \cup \{ (u,v) \}" data-display="false"><code>T&#x27;=T- \{ (x,y) \} \cup \{ (u,v) \}</code></span>。
-- 这里 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是横跨的轻边，所以 <span class="course-math" data-tex="w(u,v)\leq w(x,y)" data-display="false"><code>w(u,v)\leq w(x,y)</code></span>。于是 <span class="course-math" data-tex="w(T&#x27;)\leq w(T)" data-display="false"><code>w(T&#x27;)\leq w(T)</code></span>，因此 <span class="course-math" data-tex="T&#x27;" data-display="false"><code>T&#x27;</code></span> 一定是个 MST。于是加 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是 safe choice：加了它之后， <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 仍然被包含在某个 MST 中。
+- 这里 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是横跨的轻边，所以 <span class="course-math" data-tex="w(u,v)\leq w(x,y)" data-display="false"><code>w(u,v)\leq w(x,y)</code></span>。于是 <span class="course-math" data-tex="w(T&#x27;)\leq w(T)" data-display="false"><code>w(T&#x27;)\leq w(T)</code></span>，因此 <span class="course-math" data-tex="T&#x27;" data-display="false"><code>T&#x27;</code></span> 一定是个 MST。于是加 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是 safe choice：加了它之后，<span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 仍然被包含在某个 MST 中。
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-12.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-12" width="252" height="235" loading="lazy" decoding="async">
 上面加边的过程中，会形成一个森林 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>，任选一个树 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>，那么横跨 <span class="course-math" data-tex="(T,V\setminus T)" data-display="false"><code>(T,V\setminus T)</code></span> 的轻边就是一个 safe choice。于是只要不断选可以连接孤立的树的轻边即可（把边从小到大排序，如果是可以连接孤立的树的边，就加进去），这就是 Kruskal's Algorithm。
@@ -315,7 +315,7 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
 <pre class="course-pseudocode">\begin{algorithm}
 \begin{algorithmic}
   \Procedure{Kruskal}{$G, w$}
-    \State $A = \emptyset$
+    \State $A = \varnothing$
     \ForAll{vertex $v \in V$}
       \State make a set $\{v\}$
     \EndFor
@@ -346,7 +346,7 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
     \State $r.\mathit{key} = 0$
     \State $Q = V$
     \State \Call{Build-Min-Heap}{$Q$}
-    \While{$Q \ne \emptyset$}
+    \While{$Q \ne \varnothing$}
       \State $u =$ \Call{Extract-Min}{$Q$}
       \ForAll{vertex $v \in \mathrm{Adj}[u]$}
         \If{$v \in Q$ and $w(u, v) &lt; v.\mathit{key}$}
@@ -361,6 +361,7 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
 </pre>
 
 运行时间：<span class="course-math" data-tex="O(e\log v)" data-display="false"><code>O(e\log v)</code></span>。
+
 
 ## 最短路径（Shortest paths）
 {: #section-10 }
@@ -378,9 +379,9 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
 \begin{algorithmic}
   \Procedure{Dijkstra}{$G, w, s$}
     \State Initialise $d$ and $\pi$ in the usual way.
-    \State $S = \emptyset$
+    \State $S = \varnothing$
     \State $Q = V$
-    \While{$Q \ne \emptyset$}
+    \While{$Q \ne \varnothing$}
       \State $u =$ \Call{Extract-Min}{$Q$}
       \State $S = S \cup \{u\}$
       \ForAll{vertex $v \in \mathit{Adj}[u]$}
@@ -403,7 +404,7 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
 - 考虑 <span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的一条最短路 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span>，令 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 是 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 上第一个在 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 之外的顶点，令 <span class="course-math" data-tex="x\in S" data-display="false"><code>x\in S</code></span> 为 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 的前驱。
 - 我们有 <span class="course-math" data-tex="x.d=\delta(s,x)" data-display="false"><code>x.d=\delta(s,x)</code></span>，而且 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 加到 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中时，<span class="course-math" data-tex="y.d" data-display="false"><code>y.d</code></span> 被设为了 <span class="course-math" data-tex="x.d+w(x,y)=\delta(s,y)" data-display="false"><code>x.d+w(x,y)=\delta(s,y)</code></span>（因为 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 是一条最短的路径，由于最优子结构，<span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 到 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 的这个路径也是最短的）
 - 那么从 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的路径 <span class="course-math" data-tex="p_{2}" data-display="false"><code>p_{2}</code></span> 的距离非负，因此 <span class="course-math" data-tex="y.d =\delta(s,y)\leq \delta(s,u)\leq u.d" data-display="false"><code>y.d =\delta(s,y)\leq \delta(s,u)\leq u.d</code></span>。
-- 由于 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 在 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 之前加入 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span>，有 <span class="course-math" data-tex="u.d\leq y.d" data-display="false"><code>u.d\leq y.d</code></span> 。因此 <span class="course-math" data-tex="u.d=y.d" data-display="false"><code>u.d=y.d</code></span>。于是 <span class="course-math" data-tex="u.d=\delta(s,u)" data-display="false"><code>u.d=\delta(s,u)</code></span>，矛盾。
+- 由于 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 在 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 之前加入 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span>，有 <span class="course-math" data-tex="u.d\leq y.d" data-display="false"><code>u.d\leq y.d</code></span>。因此 <span class="course-math" data-tex="u.d=y.d" data-display="false"><code>u.d=y.d</code></span>。于是 <span class="course-math" data-tex="u.d=\delta(s,u)" data-display="false"><code>u.d=\delta(s,u)</code></span>，矛盾。
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-15.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-15" width="400" height="194" loading="lazy" decoding="async">运行时间：<span class="course-math" data-tex="O((v+e)\log v)" data-display="false"><code>O((v+e)\log v)</code></span>。如果所有顶点都可达，那么 <span class="course-math" data-tex="v\leq e+1" data-display="false"><code>v\leq e+1</code></span>，可以写成 <span class="course-math" data-tex="O(e\log v)" data-display="false"><code>O(e\log v)</code></span>。
 {% endraw %}

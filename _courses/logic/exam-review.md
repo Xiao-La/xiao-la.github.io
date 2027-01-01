@@ -5,7 +5,7 @@ course_title: "数理逻辑导论"
 section: ""
 status: "completed"
 created_at: "2026-06-08T20:15:52+08:00"
-updated_at: "2026-10-09T17:01:15+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 ai: true
 order: 6
@@ -19,8 +19,7 @@ excerpt: "数理逻辑导论 · Exam Review - 考试复习"
 
 {% raw %}
 
-
-> **考试范围**：命题逻辑 (PL) + 一阶逻辑 (FOL) 的语法、语义、形式化证明系统。
+> **考试范围**：命题逻辑（PL） + 一阶逻辑（FOL）的语法、语义、形式化证明系统。
 > **不考**：预备知识、可靠性与完备性的*证明*、霍尔逻辑。
 
 ---
@@ -54,11 +53,11 @@ excerpt: "数理逻辑导论 · Exam Review - 考试复习"
 
 | 概念 | 说明 |
 |------|------|
-| **字母表 (Alphabet)** | 原子命题 <span class="course-math" data-tex="p,q,r,\dots" data-display="false"><code>p,q,r,\dots</code></span>；连接词 <span class="course-math" data-tex="\neg,\land,\lor,\to,\leftrightarrow" data-display="false"><code>\neg,\land,\lor,\to,\leftrightarrow</code></span>；标点 <span class="course-math" data-tex="(,)" data-display="false"><code>(,)</code></span> |
-| **良构公式 (wff)** | 归纳定义：atom 是 wff；若 <span class="course-math" data-tex="\alpha,\beta" data-display="false"><code>\alpha,\beta</code></span> 是 wff，则 <span class="course-math" data-tex="(\neg\alpha), (\alpha\land\beta), (\alpha\lor\beta), (\alpha\to\beta), (\alpha\leftrightarrow\beta)" data-display="false"><code>(\neg\alpha), (\alpha\land\beta), (\alpha\lor\beta), (\alpha\to\beta), (\alpha\leftrightarrow\beta)</code></span> 也是 wff |
-| **解析树 (Parse Tree)** | 展示公式构造过程的树，叶节点 = atom，内部节点 = 主连接词 |
-| **主连接词 (Leading Connective)** | 解析树根节点的连接词 |
-| **子公式 (Subformula)** | 解析树中任意节点对应的公式 |
+| **字母表（Alphabet）** | 原子命题 <span class="course-math" data-tex="p,q,r,\dots" data-display="false"><code>p,q,r,\dots</code></span>；连接词 <span class="course-math" data-tex="\neg,\land,\lor,\to,\leftrightarrow" data-display="false"><code>\neg,\land,\lor,\to,\leftrightarrow</code></span>；标点 <span class="course-math" data-tex="(,)" data-display="false"><code>(,)</code></span> |
+| **良构公式（wff）** | 归纳定义：atom 是 wff；若 <span class="course-math" data-tex="\alpha,\beta" data-display="false"><code>\alpha,\beta</code></span> 是 wff，则 <span class="course-math" data-tex="(\neg\alpha), (\alpha\land\beta), (\alpha\lor\beta), (\alpha\to\beta), (\alpha\leftrightarrow\beta)" data-display="false"><code>(\neg\alpha), (\alpha\land\beta), (\alpha\lor\beta), (\alpha\to\beta), (\alpha\leftrightarrow\beta)</code></span> 也是 wff |
+| **解析树（Parse Tree）** | 展示公式构造过程的树，叶节点 = atom，内部节点 = 主连接词 |
+| **主连接词（Leading Connective）** | 解析树根节点的连接词 |
+| **子公式（Subformula）** | 解析树中任意节点对应的公式 |
 
 
 ### WFF 的性质
@@ -67,12 +66,12 @@ excerpt: "数理逻辑导论 · Exam Review - 考试复习"
 
 - **括号性质**：WFF 的任意**真前缀**中，左括号严格多于右括号；任意**真后缀**中，右括号严格多于左括号
 - 因此，真前缀和真后缀都**不是** WFF
-- **唯一可读性定理 (Unique Readability)**：每个 WFF 有唯一的构造方式
+- **唯一可读性定理（Unique Readability）**：每个 WFF 有唯一的构造方式
 
 > 判定是 WFF → 用构造规则（解析树）；判定不是 WFF → 可用括号性质。
 
 
-### 惯例 (Convention)
+### 惯例（Convention）
 {: #section-5 }
 
 
@@ -117,15 +116,15 @@ excerpt: "数理逻辑导论 · Exam Review - 考试复习"
 - **I.H.**: 对 <span class="course-math" data-tex="\alpha, \beta" data-display="false"><code>\alpha, \beta</code></span> 成立，即 <span class="course-math" data-tex="s_\alpha = c_\alpha+1" data-display="false"><code>s_\alpha = c_\alpha+1</code></span>, <span class="course-math" data-tex="s_\beta = c_\beta+1" data-display="false"><code>s_\beta = c_\beta+1</code></span>
 - **Inductive Step**:
   - <span class="course-math" data-tex="\neg\alpha" data-display="false"><code>\neg\alpha</code></span>: <span class="course-math" data-tex="s&#x27; = s_\alpha" data-display="false"><code>s&#x27; = s_\alpha</code></span>, <span class="course-math" data-tex="c&#x27; = c_\alpha" data-display="false"><code>c&#x27; = c_\alpha</code></span>，故 <span class="course-math" data-tex="s&#x27; = c&#x27;+1" data-display="false"><code>s&#x27; = c&#x27;+1</code></span> ✓
-  - <span class="course-math" data-tex="\alpha * \beta" data-display="false"><code>\alpha * \beta</code></span>（<span class="course-math" data-tex="*" data-display="false"><code>*</code></span> 为二元连接词）: <span class="course-math" data-tex="s&#x27; = s_\alpha + s_\beta" data-display="false"><code>s&#x27; = s_\alpha + s_\beta</code></span>, <span class="course-math" data-tex="c&#x27; = c_\alpha + c_\beta + 1" data-display="false"><code>c&#x27; = c_\alpha + c_\beta + 1</code></span>
+  - <span class="course-math" data-tex="\alpha * \beta" data-display="false"><code>\alpha * \beta</code></span>（<span class="course-math" data-tex="*" data-display="false"><code>*</code></span> 为二元连接词）：<span class="course-math" data-tex="s&#x27; = s_\alpha + s_\beta" data-display="false"><code>s&#x27; = s_\alpha + s_\beta</code></span>, <span class="course-math" data-tex="c&#x27; = c_\alpha + c_\beta + 1" data-display="false"><code>c&#x27; = c_\alpha + c_\beta + 1</code></span>
     - <span class="course-math" data-tex="s&#x27; = (c_\alpha+1)+(c_\beta+1) = (c_\alpha+c_\beta+1)+1 = c&#x27;+1" data-display="false"><code>s&#x27; = (c_\alpha+1)+(c_\beta+1) = (c_\alpha+c_\beta+1)+1 = c&#x27;+1</code></span> ✓
 
 **A2.4** 自然语言 → PL 形式化：
 
 | 自然语言 | 关键点 | 公式 |
 |----------|--------|------|
-| I will eat a fruit **if** it is an apple | "if" = 前置条件 | <span class="course-math" data-tex="A \to E" data-display="false"><code>A \to E</code></span> |
-| I will eat a fruit **only if** it is an apple | "only if" = 必要条件 | <span class="course-math" data-tex="E \to A" data-display="false"><code>E \to A</code></span> |
+| I will eat a fruit **if** it is an apple | “if” = 前置条件 | <span class="course-math" data-tex="A \to E" data-display="false"><code>A \to E</code></span> |
+| I will eat a fruit **only if** it is an apple | “only if” = 必要条件 | <span class="course-math" data-tex="E \to A" data-display="false"><code>E \to A</code></span> |
 | I will eat an apple or an orange **but not both** | XOR | <span class="course-math" data-tex="(A \lor O) \land \neg(A \land O)" data-display="false"><code>(A \lor O) \land \neg(A \land O)</code></span> |
 | **If** I ace CS, I will apply; **otherwise** I will take another course | if-else 分支 | <span class="course-math" data-tex="(A \to R) \land (\neg A \to C)" data-display="false"><code>(A \to R) \land (\neg A \to C)</code></span> |
 | I will carry an umbrella **unless** it is sunny | unless = XOR（按题目要求） | <span class="course-math" data-tex="(U \lor S) \land \neg(U \land S)" data-display="false"><code>(U \lor S) \land \neg(U \land S)</code></span> |
@@ -146,17 +145,17 @@ excerpt: "数理逻辑导论 · Exam Review - 考试复习"
 {: #section-8 }
 
 
-**真值赋值 (Truth Valuation)**：<span class="course-math" data-tex="v: \text{Atom}(\mathscr{L}^P) \to \{0,1\}" data-display="false"><code>v: \text{Atom}(\mathscr{L}^P) \to \{0,1\}</code></span>
+**真值赋值（Truth Valuation）**：<span class="course-math" data-tex="v: \text{Atom}(\mathscr{L}^P) \to \{0,1\}" data-display="false"><code>v: \text{Atom}(\mathscr{L}^P) \to \{0,1\}</code></span>
 
 | 分类 | 定义 | 简记 |
 |------|------|------|
-| **永真式 (Tautology)** | <span class="course-math" data-tex="\forall v, A^v = 1" data-display="false"><code>\forall v, A^v = 1</code></span> | <span class="course-math" data-tex="\vDash A" data-display="false"><code>\vDash A</code></span> |
-| **永假式 (Contradiction)** | <span class="course-math" data-tex="\forall v, A^v = 0" data-display="false"><code>\forall v, A^v = 0</code></span> | — |
-| **可满足的 (Satisfiable)** | <span class="course-math" data-tex="\exists v, A^v = 1" data-display="false"><code>\exists v, A^v = 1</code></span> | — |
+| **永真式（Tautology）** | <span class="course-math" data-tex="\forall v, A^v = 1" data-display="false"><code>\forall v, A^v = 1</code></span> | <span class="course-math" data-tex="\vDash A" data-display="false"><code>\vDash A</code></span> |
+| **永假式（Contradiction）** | <span class="course-math" data-tex="\forall v, A^v = 0" data-display="false"><code>\forall v, A^v = 0</code></span> | — |
+| **可满足的（Satisfiable）** | <span class="course-math" data-tex="\exists v, A^v = 1" data-display="false"><code>\exists v, A^v = 1</code></span> | — |
 
 **逻辑等价**：<span class="course-math" data-tex="A \equiv B" data-display="false"><code>A \equiv B</code></span> 当且仅当 <span class="course-math" data-tex="A \leftrightarrow B" data-display="false"><code>A \leftrightarrow B</code></span> 是永真式。
 
-**语义蕴含 (Entailment)**：<span class="course-math" data-tex="\Sigma \vDash \alpha" data-display="false"><code>\Sigma \vDash \alpha</code></span> 当且仅当 <span class="course-math" data-tex="\forall v" data-display="false"><code>\forall v</code></span>，若 <span class="course-math" data-tex="\Sigma^v = 1" data-display="false"><code>\Sigma^v = 1</code></span> 则 <span class="course-math" data-tex="\alpha^v = 1" data-display="false"><code>\alpha^v = 1</code></span>。
+**语义蕴含（Entailment）**：<span class="course-math" data-tex="\Sigma \vDash \alpha" data-display="false"><code>\Sigma \vDash \alpha</code></span> 当且仅当 <span class="course-math" data-tex="\forall v" data-display="false"><code>\forall v</code></span>，若 <span class="course-math" data-tex="\Sigma^v = 1" data-display="false"><code>\Sigma^v = 1</code></span> 则 <span class="course-math" data-tex="\alpha^v = 1" data-display="false"><code>\alpha^v = 1</code></span>。
 - <span class="course-math" data-tex="\varnothing \vDash A" data-display="false"><code>\varnothing \vDash A</code></span> ⟺ <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 是永真式
 - <span class="course-math" data-tex="A \vDash B" data-display="false"><code>A \vDash B</code></span> ⟺ <span class="course-math" data-tex="A \to B" data-display="false"><code>A \to B</code></span> 是永真式
 
@@ -167,15 +166,15 @@ excerpt: "数理逻辑导论 · Exam Review - 考试复习"
 
 | 方法 | 适用场景 |
 |------|----------|
-| 真值表 (Truth Table) | 通用，<span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个 atom 需要 <span class="course-math" data-tex="2^n" data-display="false"><code>2^n</code></span> 行 |
-| 赋值树 (Valuation Tree) | 比真值表更紧凑，逐步分支 |
+| 真值表（Truth Table） | 通用，<span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个 atom 需要 <span class="course-math" data-tex="2^n" data-display="false"><code>2^n</code></span> 行 |
+| 赋值树（Valuation Tree） | 比真值表更紧凑，逐步分支 |
 | 反证法 | 假设存在 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 使 <span class="course-math" data-tex="\Sigma^v=1" data-display="false"><code>\Sigma^v=1</code></span> 且 <span class="course-math" data-tex="\alpha^v=0" data-display="false"><code>\alpha^v=0</code></span>，导出矛盾 |
 
 - **证明蕴含**：真值表中 <span class="course-math" data-tex="\Sigma^v=1" data-display="false"><code>\Sigma^v=1</code></span> 的每一行都有 <span class="course-math" data-tex="\alpha^v=1" data-display="false"><code>\alpha^v=1</code></span>；或反证法
 - **证明不蕴含**：找到一个反例赋值即可
 
 
-### 完备集 (Adequate Set)
+### 完备集（Adequate Set）
 {: #section-10 }
 
 
@@ -185,7 +184,7 @@ excerpt: "数理逻辑导论 · Exam Review - 考试复习"
 
 **证明完备**：从标准全集 <span class="course-math" data-tex="\{\neg, \land, \lor, \to, \leftrightarrow\}" data-display="false"><code>\{\neg, \land, \lor, \to, \leftrightarrow\}</code></span> 出发，说明每个连接词都能用目标集合表示。
 
-**证明不完备**：找到目标集合构造出的所有公式共享某个"不变性质"（如 parity），而某个连接词（如 <span class="course-math" data-tex="\land" data-display="false"><code>\land</code></span>）不具备。
+**证明不完备**：找到目标集合构造出的所有公式共享某个“不变性质”（如 parity），而某个连接词（如 <span class="course-math" data-tex="\land" data-display="false"><code>\land</code></span>）不具备。
 
 
 ### CNF / DNF
@@ -196,7 +195,7 @@ excerpt: "数理逻辑导论 · Exam Review - 考试复习"
 |---|---|---|
 | 形式 | <span class="course-math" data-tex="\bigwedge_i (\bigvee_j l_{ij})" data-display="false"><code>\bigwedge_i (\bigvee_j l_{ij})</code></span> | <span class="course-math" data-tex="\bigvee_i (\bigwedge_j l_{ij})" data-display="false"><code>\bigvee_i (\bigwedge_j l_{ij})</code></span> |
 | 从真值表构造 | 取值为 **0** 的行，每行否定后合取 | 取值为 **1** 的行，每行析取 |
-| 主范式 (Principal) | 每个子句包含所有命题变量恰好一次 | 同左 |
+| 主范式（Principal） | 每个子句包含所有命题变量恰好一次 | 同左 |
 
 > 定理：任意公式都等价于某个 CNF 和某个 DNF。
 
@@ -241,7 +240,7 @@ excerpt: "数理逻辑导论 · Exam Review - 考试复习"
 2. <span class="course-math" data-tex="(A \to C) \lor (B \to C) \vDash (A \lor B) \to C" data-display="false"><code>(A \to C) \lor (B \to C) \vDash (A \lor B) \to C</code></span> → **不成立**。反例：<span class="course-math" data-tex="A=1, B=0, C=0" data-display="false"><code>A=1, B=0, C=0</code></span>：
    <span class="course-math course-math-display" data-tex="(1 \to 0) \lor (0 \to 0) = 0 \lor 1 = 1, \quad (1 \lor 0) \to 0 = 1 \to 0 = 0" data-display="true"><code>(1 \to 0) \lor (0 \to 0) = 0 \lor 1 = 1, \quad (1 \lor 0) \to 0 = 1 \to 0 = 0</code></span>
 
-**A3.4** 给定 <span class="course-math" data-tex="(A_i \to B_i)^v = 1\;(1 \le i \le n)" data-display="false"><code>(A_i \to B_i)^v = 1\;(1 \le i \le n)</code></span>，<span class="course-math" data-tex="(A_1 \lor \dots \lor A_n)^v = 1" data-display="false"><code>(A_1 \lor \dots \lor A_n)^v = 1</code></span>，<span class="course-math" data-tex="(B_i \land B_j)^v = 0\;(i \neq j)" data-display="false"><code>(B_i \land B_j)^v = 0\;(i \neq j)</code></span>，证明 <span class="course-math" data-tex="(B_i \to A_i)^v = 1" data-display="false"><code>(B_i \to A_i)^v = 1</code></span>。
+**A3.4** 给定 <span class="course-math" data-tex="(A_i \to B_i)^v = 1\;(1 \leq i \leq n)" data-display="false"><code>(A_i \to B_i)^v = 1\;(1 \leq i \leq n)</code></span>，<span class="course-math" data-tex="(A_1 \lor \dots \lor A_n)^v = 1" data-display="false"><code>(A_1 \lor \dots \lor A_n)^v = 1</code></span>，<span class="course-math" data-tex="(B_i \land B_j)^v = 0\;(i \neq j)" data-display="false"><code>(B_i \land B_j)^v = 0\;(i \neq j)</code></span>，证明 <span class="course-math" data-tex="(B_i \to A_i)^v = 1" data-display="false"><code>(B_i \to A_i)^v = 1</code></span>。
 
 **证明**（反证法）：假设存在 <span class="course-math" data-tex="t" data-display="false"><code>t</code></span> 使 <span class="course-math" data-tex="(B_t \to A_t)^v = 0" data-display="false"><code>(B_t \to A_t)^v = 0</code></span>，则 <span class="course-math" data-tex="B_t^v = 1, A_t^v = 0" data-display="false"><code>B_t^v = 1, A_t^v = 0</code></span>。由于 <span class="course-math" data-tex="\bigvee_i A_i" data-display="false"><code>\bigvee_i A_i</code></span> 为真，存在 <span class="course-math" data-tex="p \neq t" data-display="false"><code>p \neq t</code></span> 使 <span class="course-math" data-tex="A_p^v = 1" data-display="false"><code>A_p^v = 1</code></span>。由 <span class="course-math" data-tex="A_p \to B_p" data-display="false"><code>A_p \to B_p</code></span> 为真得 <span class="course-math" data-tex="B_p^v = 1" data-display="false"><code>B_p^v = 1</code></span>。于是 <span class="course-math" data-tex="B_t^v = B_p^v = 1" data-display="false"><code>B_t^v = B_p^v = 1</code></span> 且 <span class="course-math" data-tex="p \neq t" data-display="false"><code>p \neq t</code></span>，与 <span class="course-math" data-tex="(B_t \land B_p)^v = 0" data-display="false"><code>(B_t \land B_p)^v = 0</code></span> 矛盾。
 
@@ -398,7 +397,7 @@ excerpt: "数理逻辑导论 · Exam Review - 考试复习"
 | PBC (反证法) | <span class="course-math" data-tex="\dfrac{\boxed{\neg\alpha \cdots \perp}}{\alpha}" data-display="false"><code>\dfrac{\boxed{\neg\alpha \cdots \perp}}{\alpha}</code></span> |
 | LEM (排中律) | <span class="course-math" data-tex="\vdash \alpha \lor \neg\alpha" data-display="false"><code>\vdash \alpha \lor \neg\alpha</code></span> |
 
-> 子证明 (Subproof) 内可以用**外部**的行；外部**不能**用子证明内部的行。
+> 子证明（Subproof）内可以用**外部**的行；外部**不能**用子证明内部的行。
 
 **可靠性与完备性**（考试只需了解概念）：
 - **Soundness**：<span class="course-math" data-tex="\Sigma \vdash A \implies \Sigma \vDash A" data-display="false"><code>\Sigma \vdash A \implies \Sigma \vDash A</code></span>
@@ -512,8 +511,8 @@ c.  p ∨ q                   [...]
 k+1. α                      [∨e c, c+1-j, j+1-k]
 ```
 
-令 <span class="course-math" data-tex="\Sigma_1 = \Sigma \cup \{p\}" data-display="false"><code>\Sigma_1 = \Sigma \cup \{p\}</code></span>, <span class="course-math" data-tex="\Sigma_2 = \Sigma \cup \{q\}" data-display="false"><code>\Sigma_2 = \Sigma \cup \{q\}</code></span>。由 I.H.（对 <span class="course-math" data-tex="\le k" data-display="false"><code>\le k</code></span> 行的证明成立）：
-- <span class="course-math" data-tex="\Sigma \vDash p \lor q" data-display="false"><code>\Sigma \vDash p \lor q</code></span>（因为 <span class="course-math" data-tex="p \lor q" data-display="false"><code>p \lor q</code></span> 在 <span class="course-math" data-tex="\le k" data-display="false"><code>\le k</code></span> 行被证明）
+令 <span class="course-math" data-tex="\Sigma_1 = \Sigma \cup \{p\}" data-display="false"><code>\Sigma_1 = \Sigma \cup \{p\}</code></span>, <span class="course-math" data-tex="\Sigma_2 = \Sigma \cup \{q\}" data-display="false"><code>\Sigma_2 = \Sigma \cup \{q\}</code></span>。由 I.H.（对 <span class="course-math" data-tex="\leq k" data-display="false"><code>\leq k</code></span> 行的证明成立）：
+- <span class="course-math" data-tex="\Sigma \vDash p \lor q" data-display="false"><code>\Sigma \vDash p \lor q</code></span>（因为 <span class="course-math" data-tex="p \lor q" data-display="false"><code>p \lor q</code></span> 在 <span class="course-math" data-tex="\leq k" data-display="false"><code>\leq k</code></span> 行被证明）
 - <span class="course-math" data-tex="\Sigma_1 \vDash \alpha" data-display="false"><code>\Sigma_1 \vDash \alpha</code></span>（子证明 c+1 到 j 在 <span class="course-math" data-tex="\Sigma_1" data-display="false"><code>\Sigma_1</code></span> 下是完备证明）
 - <span class="course-math" data-tex="\Sigma_2 \vDash \alpha" data-display="false"><code>\Sigma_2 \vDash \alpha</code></span>（子证明 j+1 到 k 在 <span class="course-math" data-tex="\Sigma_2" data-display="false"><code>\Sigma_2</code></span> 下是完备证明）
 
@@ -528,7 +527,7 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 ---
 
 
-### 例题：Assignment 5.1 (用 Soundness 做语义论证)
+### 例题：Assignment 5.1（用 Soundness 做语义论证）
 {: #section-20 }
 
 
@@ -605,13 +604,15 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 ### 项的归纳定义
 {: #section-25 }
 
+
 1. 常量和变量都是项
 2. 若 <span class="course-math" data-tex="f^n" data-display="false"><code>f^n</code></span> 是 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 元函数，<span class="course-math" data-tex="t_1,\dots,t_n" data-display="false"><code>t_1,\dots,t_n</code></span> 是项，则 <span class="course-math" data-tex="f^n(t_1,\dots,t_n)" data-display="false"><code>f^n(t_1,\dots,t_n)</code></span> 是项
 3. 只有以上生成的才是项
 
 
-### 原子公式 (Atom)
+### 原子公式（Atom）
 {: #section-26 }
+
 
 - <span class="course-math" data-tex="P(t_1,\dots,t_n)" data-display="false"><code>P(t_1,\dots,t_n)</code></span>，其中 <span class="course-math" data-tex="P" data-display="false"><code>P</code></span> 是 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 元谓词，<span class="course-math" data-tex="t_i" data-display="false"><code>t_i</code></span> 是项
 - <span class="course-math" data-tex="t_1 = t_2" data-display="false"><code>t_1 = t_2</code></span>（等号是一种特殊的二元谓词）
@@ -619,6 +620,7 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 
 ### 公式的归纳定义
 {: #section-27 }
+
 
 1. <span class="course-math" data-tex="\text{Atom}(\mathscr{L}) \subseteq \text{Form}(\mathscr{L})" data-display="false"><code>\text{Atom}(\mathscr{L}) \subseteq \text{Form}(\mathscr{L})</code></span>
 2. 若 <span class="course-math" data-tex="\alpha \in \text{Form}" data-display="false"><code>\alpha \in \text{Form}</code></span>，则 <span class="course-math" data-tex="(\neg\alpha) \in \text{Form}" data-display="false"><code>(\neg\alpha) \in \text{Form}</code></span>
@@ -628,6 +630,7 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 
 ### 优先级
 {: #section-28 }
+
 
 1. 括号优先
 2. <span class="course-math" data-tex="\forall x, \exists x" data-display="false"><code>\forall x, \exists x</code></span> 与 <span class="course-math" data-tex="\neg" data-display="false"><code>\neg</code></span> 同级，高于所有二元连接词
@@ -643,7 +646,7 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 | "Every A is B" | <span class="course-math" data-tex="\forall x (A(x) \to B(x))" data-display="false"><code>\forall x (A(x) \to B(x))</code></span> |
 | "Some A is B" | <span class="course-math" data-tex="\exists x (A(x) \land B(x))" data-display="false"><code>\exists x (A(x) \land B(x))</code></span> |
 | "Only A are B" | <span class="course-math" data-tex="\forall x (B(x) \to A(x))" data-display="false"><code>\forall x (B(x) \to A(x))</code></span> |
-| "No A is B" | <span class="course-math" data-tex="\forall x (A(x) \to \neg B(x))" data-display="false"><code>\forall x (A(x) \to \neg B(x))</code></span> 或 <span class="course-math" data-tex="\neg\exists x(A(x) \land B(x))" data-display="false"><code>\neg\exists x(A(x) \land B(x))</code></span> |
+| “No A is B” | <span class="course-math" data-tex="\forall x (A(x) \to \neg B(x))" data-display="false"><code>\forall x (A(x) \to \neg B(x))</code></span> 或 <span class="course-math" data-tex="\neg\exists x(A(x) \land B(x))" data-display="false"><code>\neg\exists x(A(x) \land B(x))</code></span> |
 | "All things that are both A and B are C" | <span class="course-math" data-tex="\forall x(A(x) \land B(x) \to C(x))" data-display="false"><code>\forall x(A(x) \land B(x) \to C(x))</code></span> |
 | 量词顺序 | <span class="course-math" data-tex="\forall x \exists y" data-display="false"><code>\forall x \exists y</code></span> ≠ <span class="course-math" data-tex="\exists y \forall x" data-display="false"><code>\exists y \forall x</code></span>（见 A5.5(d)(e) 的区别） |
 
@@ -662,7 +665,7 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 | 2 | <span class="course-math" data-tex="Q(x, P(a), b)" data-display="false"><code>Q(x, P(a), b)</code></span> | ❌ | <span class="course-math" data-tex="P(a)" data-display="false"><code>P(a)</code></span> 是公式不是项 |
 | 3 | <span class="course-math" data-tex="P(g(f(a), g(x, f(x))))" data-display="false"><code>P(g(f(a), g(x, f(x))))</code></span> | ✅ | atom — 函数嵌套合法 |
 | 4 | <span class="course-math" data-tex="R(a, R(a, a))" data-display="false"><code>R(a, R(a, a))</code></span> | ❌ | <span class="course-math" data-tex="R(a,a)" data-display="false"><code>R(a,a)</code></span> 是公式不是项 |
-| 5 | <span class="course-math" data-tex="g(a, g(x, y))" data-display="false"><code>g(a, g(x, y))</code></span> | ❌ | 这是项 (term)，不是公式 |
+| 5 | <span class="course-math" data-tex="g(a, g(x, y))" data-display="false"><code>g(a, g(x, y))</code></span> | ❌ | 这是项（term），不是公式 |
 | 6 | <span class="course-math" data-tex="\forall x(\neg P(x))" data-display="false"><code>\forall x(\neg P(x))</code></span> | ✅ | wff |
 | 7 | <span class="course-math" data-tex="\exists R(f(a), x)" data-display="false"><code>\exists R(f(a), x)</code></span> | ❌ | <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 是谓词不能被量化 |
 | 8 | <span class="course-math" data-tex="\exists x Q(x, f(x), b) \to \forall x R(a, x)" data-display="false"><code>\exists x Q(x, f(x), b) \to \forall x R(a, x)</code></span> | ✅ | wff |
@@ -674,9 +677,9 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 |------|-----|--------|
 | (a) Mary admires every professor | <span class="course-math" data-tex="\forall x (P(x) \to A(m, x))" data-display="false"><code>\forall x (P(x) \to A(m, x))</code></span> | 不能写成 <span class="course-math" data-tex="\forall x A(m, P(x))" data-display="false"><code>\forall x A(m, P(x))</code></span>（<span class="course-math" data-tex="P(x)" data-display="false"><code>P(x)</code></span> 是公式，不是项） |
 | (b) Some professor admires Mary | <span class="course-math" data-tex="\exists x (P(x) \land A(x, m))" data-display="false"><code>\exists x (P(x) \land A(x, m))</code></span> | 存在用 <span class="course-math" data-tex="\land" data-display="false"><code>\land</code></span> |
-| (c) No student attended every lecture | <span class="course-math" data-tex="\neg\exists x (S(x) \land \forall y (L(y) \to B(x, y)))" data-display="false"><code>\neg\exists x (S(x) \land \forall y (L(y) \to B(x, y)))</code></span> | "no" = 不存在 |
+| (c) No student attended every lecture | <span class="course-math" data-tex="\neg\exists x (S(x) \land \forall y (L(y) \to B(x, y)))" data-display="false"><code>\neg\exists x (S(x) \land \forall y (L(y) \to B(x, y)))</code></span> | “no” = 不存在 |
 | (d) No lecture was attended by every student | <span class="course-math" data-tex="\neg\exists x (L(x) \land \forall y (S(y) \to B(y, x)))" data-display="false"><code>\neg\exists x (L(x) \land \forall y (S(y) \to B(y, x)))</code></span> | 语态转换，量词位置变了 |
-| (e) No lecture was attended by any student | <span class="course-math" data-tex="\forall x (L(x) \to \forall y (S(y) \to \neg B(y, x)))" data-display="false"><code>\forall x (L(x) \to \forall y (S(y) \to \neg B(y, x)))</code></span> | "any" 在 "no" 的语境中 = 全称 |
+| (e) No lecture was attended by any student | <span class="course-math" data-tex="\forall x (L(x) \to \forall y (S(y) \to \neg B(y, x)))" data-display="false"><code>\forall x (L(x) \to \forall y (S(y) \to \neg B(y, x)))</code></span> | “any” 在 “no” 的语境中 = 全称 |
 
 **A5.5** 自由形式化（自己定义谓词）：
 
@@ -704,11 +707,11 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 
 | 概念 | 定义 |
 |------|------|
-| **自由变元 (Free Variable)** | 该次出现不被任何对应变量的量词绑定 |
-| **约束变元 (Bound Variable)** | 该次出现被对应变量的量词绑定 |
-| **句子 (Sentence)** | 无自由变元的公式（也称闭公式） |
-| **阐释 (Interpretation) <span class="course-math" data-tex="\mathcal{I}" data-display="false"><code>\mathcal{I}</code></span>** | Domain + 常量/函数/谓词的具体含义 |
-| **环境 (Environment) <span class="course-math" data-tex="E" data-display="false"><code>E</code></span>** | 给自由变元赋值 |
+| **自由变元（Free Variable）** | 该次出现不被任何对应变量的量词绑定 |
+| **约束变元（Bound Variable）** | 该次出现被对应变量的量词绑定 |
+| **句子（Sentence）** | 无自由变元的公式（也称闭公式） |
+| **阐释（Interpretation）<span class="course-math" data-tex="\mathcal{I}" data-display="false"><code>\mathcal{I}</code></span>** | Domain + 常量/函数/谓词的具体含义 |
+| **环境（Environment）<span class="course-math" data-tex="E" data-display="false"><code>E</code></span>** | 给自由变元赋值 |
 
 
 ### 语义定义
@@ -729,9 +732,9 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 
 | | 定义 |
 |---|------|
-| **Valid (永真)** | 对所有 <span class="course-math" data-tex="\mathcal{I}, E" data-display="false"><code>\mathcal{I}, E</code></span> 都为真（记 <span class="course-math" data-tex="\vDash \alpha" data-display="false"><code>\vDash \alpha</code></span>） |
-| **Satisfiable (可满足)** | 存在 <span class="course-math" data-tex="\mathcal{I}, E" data-display="false"><code>\mathcal{I}, E</code></span> 使其为真 |
-| **Unsatisfiable (不可满足)** | 对所有 <span class="course-math" data-tex="\mathcal{I}, E" data-display="false"><code>\mathcal{I}, E</code></span> 都为假 |
+| **Valid（永真）** | 对所有 <span class="course-math" data-tex="\mathcal{I}, E" data-display="false"><code>\mathcal{I}, E</code></span> 都为真（记 <span class="course-math" data-tex="\vDash \alpha" data-display="false"><code>\vDash \alpha</code></span>） |
+| **Satisfiable（可满足）** | 存在 <span class="course-math" data-tex="\mathcal{I}, E" data-display="false"><code>\mathcal{I}, E</code></span> 使其为真 |
+| **Unsatisfiable（不可满足）** | 对所有 <span class="course-math" data-tex="\mathcal{I}, E" data-display="false"><code>\mathcal{I}, E</code></span> 都为假 |
 
 > **FOL 的不可判定性**：不存在通用算法判定任意 FOL 公式是否为 valid。（PL 可用真值表判定）
 
@@ -783,10 +786,10 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 
 | 公式 | 自然语言含义 | 真值 |
 |------|-------------|------|
-| <span class="course-math" data-tex="\forall x P(g(x,a), y)" data-display="false"><code>\forall x P(g(x,a), y)</code></span> | "对所有自然数 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span>, <span class="course-math" data-tex="x \times 2 = 1" data-display="false"><code>x \times 2 = 1</code></span>" | **False**（<span class="course-math" data-tex="x=0" data-display="false"><code>x=0</code></span> 时 <span class="course-math" data-tex="0\neq 1" data-display="false"><code>0\neq 1</code></span>） |
-| <span class="course-math" data-tex="\forall x(P(f(x,a), y) \to \forall y P(f(y,a), x))" data-display="false"><code>\forall x(P(f(x,a), y) \to \forall y P(f(y,a), x))</code></span> | "对所有 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span>，若 <span class="course-math" data-tex="x+2=1" data-display="false"><code>x+2=1</code></span>，则对所有 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span>, <span class="course-math" data-tex="y+2=x" data-display="false"><code>y+2=x</code></span>" | **True**（前提 <span class="course-math" data-tex="x+2=1" data-display="false"><code>x+2=1</code></span> 在 <span class="course-math" data-tex="\mathbb{N}" data-display="false"><code>\mathbb{N}</code></span> 上恒假） |
-| <span class="course-math" data-tex="\forall x \forall y \exists z P(f(x,y), z)" data-display="false"><code>\forall x \forall y \exists z P(f(x,y), z)</code></span> | "对所有 <span class="course-math" data-tex="x,y" data-display="false"><code>x,y</code></span>，存在 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 使 <span class="course-math" data-tex="x+y=z" data-display="false"><code>x+y=z</code></span>" | **True** |
-| <span class="course-math" data-tex="\exists x P(f(x,y), g(x,z))" data-display="false"><code>\exists x P(f(x,y), g(x,z))</code></span> | "存在 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 使 <span class="course-math" data-tex="x+1 = x \times 2" data-display="false"><code>x+1 = x \times 2</code></span>" | **True**（<span class="course-math" data-tex="x=1" data-display="false"><code>x=1</code></span>: <span class="course-math" data-tex="1+1=2, 1\times2=2" data-display="false"><code>1+1=2, 1\times2=2</code></span>） |
+| <span class="course-math" data-tex="\forall x P(g(x,a), y)" data-display="false"><code>\forall x P(g(x,a), y)</code></span> | “对所有自然数 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span>, <span class="course-math" data-tex="x \times 2 = 1" data-display="false"><code>x \times 2 = 1</code></span>” | **False**（<span class="course-math" data-tex="x=0" data-display="false"><code>x=0</code></span> 时 <span class="course-math" data-tex="0\neq 1" data-display="false"><code>0\neq 1</code></span>） |
+| <span class="course-math" data-tex="\forall x(P(f(x,a), y) \to \forall y P(f(y,a), x))" data-display="false"><code>\forall x(P(f(x,a), y) \to \forall y P(f(y,a), x))</code></span> | “对所有 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span>，若 <span class="course-math" data-tex="x+2=1" data-display="false"><code>x+2=1</code></span>，则对所有 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span>, <span class="course-math" data-tex="y+2=x" data-display="false"><code>y+2=x</code></span>” | **True**（前提 <span class="course-math" data-tex="x+2=1" data-display="false"><code>x+2=1</code></span> 在 <span class="course-math" data-tex="\mathbb{N}" data-display="false"><code>\mathbb{N}</code></span> 上恒假） |
+| <span class="course-math" data-tex="\forall x \forall y \exists z P(f(x,y), z)" data-display="false"><code>\forall x \forall y \exists z P(f(x,y), z)</code></span> | “对所有 <span class="course-math" data-tex="x,y" data-display="false"><code>x,y</code></span>，存在 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 使 <span class="course-math" data-tex="x+y=z" data-display="false"><code>x+y=z</code></span>” | **True** |
+| <span class="course-math" data-tex="\exists x P(f(x,y), g(x,z))" data-display="false"><code>\exists x P(f(x,y), g(x,z))</code></span> | “存在 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 使 <span class="course-math" data-tex="x+1 = x \times 2" data-display="false"><code>x+1 = x \times 2</code></span>” | **True**（<span class="course-math" data-tex="x=1" data-display="false"><code>x=1</code></span>: <span class="course-math" data-tex="1+1=2, 1\times2=2" data-display="false"><code>1+1=2, 1\times2=2</code></span>） |
 
 **A6.4** 判定 valid / satisfiable / unsatisfiable：
 
@@ -806,7 +809,7 @@ k+1. α                      [∨e c, c+1-j, j+1-k]
 
 
 
-### 替换 (Substitution)
+### 替换（Substitution）
 {: #section-39 }
 
 

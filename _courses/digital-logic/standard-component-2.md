@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "completed"
 created_at: "2026-11-17T14:28:13+08:00"
-updated_at: "2026-12-09T16:45:19+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 6
 layout: "course"
@@ -101,7 +101,7 @@ Serial to Parallel Converter：
 {: #section-4 }
 
 
-也可以叫 串行/涟漪（Serial/Ripple） 计数器。低位的进位去触发高位的变化，所以变化从低位传递到高位时，会有逐级累积的延迟。
+也可以叫 串行/涟漪（Serial/Ripple）计数器。低位的进位去触发高位的变化，所以变化从低位传递到高位时，会有逐级累积的延迟。
 
 4-bit Binary Ripple Counter：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Standard%20Component%202%20-%20%E6%A0%87%E5%87%86%E7%BB%84%E4%BB%B6%EF%BC%88%E6%97%B6%E5%BA%8F%E7%94%B5%E8%B7%AF%EF%BC%89-11.png' | relative_url }}{% raw %}" alt="Standard Component 2 - 标准组件（时序电路）-11" width="194" height="528" loading="lazy" decoding="async"><img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Standard%20Component%202%20-%20%E6%A0%87%E5%87%86%E7%BB%84%E4%BB%B6%EF%BC%88%E6%97%B6%E5%BA%8F%E7%94%B5%E8%B7%AF%EF%BC%89-12.webp' | relative_url }}{% raw %}" alt="Standard Component 2 - 标准组件（时序电路）-12" width="506" height="222" loading="lazy" decoding="async">
@@ -110,6 +110,7 @@ Serial to Parallel Converter：
 类似的可以用 JKFF 实现 BCD Counter。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Standard%20Component%202%20-%20%E6%A0%87%E5%87%86%E7%BB%84%E4%BB%B6%EF%BC%88%E6%97%B6%E5%BA%8F%E7%94%B5%E8%B7%AF%EF%BC%89-13.png' | relative_url }}{% raw %}" alt="Standard Component 2 - 标准组件（时序电路）-13" width="564" height="370" loading="lazy" decoding="async"><img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Standard%20Component%202%20-%20%E6%A0%87%E5%87%86%E7%BB%84%E4%BB%B6%EF%BC%88%E6%97%B6%E5%BA%8F%E7%94%B5%E8%B7%AF%EF%BC%89-14.webp' | relative_url }}{% raw %}" alt="Standard Component 2 - 标准组件（时序电路）-14" width="604" height="190" loading="lazy" decoding="async">
 
+
 ### 同步计数器（Synchronous Binary Counters）
 {: #section-5 }
 
@@ -117,13 +118,14 @@ Serial to Parallel Converter：
 4-bit Synchronous Binary Counter：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Standard%20Component%202%20-%20%E6%A0%87%E5%87%86%E7%BB%84%E4%BB%B6%EF%BC%88%E6%97%B6%E5%BA%8F%E7%94%B5%E8%B7%AF%EF%BC%89-15.webp' | relative_url }}{% raw %}" alt="Standard Component 2 - 标准组件（时序电路）-15" width="340" height="602" loading="lazy" decoding="async">
 也可以做 Count Up / Count Down:<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Standard%20Component%202%20-%20%E6%A0%87%E5%87%86%E7%BB%84%E4%BB%B6%EF%BC%88%E6%97%B6%E5%BA%8F%E7%94%B5%E8%B7%AF%EF%BC%89-16.webp' | relative_url }}{% raw %}" alt="Standard Component 2 - 标准组件（时序电路）-16" width="449" height="276" loading="lazy" decoding="async">其他：
-- Ring Counter：循环的 Shift Register。这个可以代替我们用 2 bit counter + decoder （先按二进制计数，再 decode 成独热码）的效果
+- Ring Counter：循环的 Shift Register。这个可以代替我们用 2 bit counter + decoder（先按二进制计数，再 decode 成独热码）的效果
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Standard%20Component%202%20-%20%E6%A0%87%E5%87%86%E7%BB%84%E4%BB%B6%EF%BC%88%E6%97%B6%E5%BA%8F%E7%94%B5%E8%B7%AF%EF%BC%89-17.webp' | relative_url }}{% raw %}" alt="Standard Component 2 - 标准组件（时序电路）-17" width="597" height="231" loading="lazy" decoding="async">
 - Johnson Counter：把上面的 Ring Counter 改成：把最右边的取反接到最左边，循环向右移位。
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Standard%20Component%202%20-%20%E6%A0%87%E5%87%86%E7%BB%84%E4%BB%B6%EF%BC%88%E6%97%B6%E5%BA%8F%E7%94%B5%E8%B7%AF%EF%BC%89-18.webp' | relative_url }}{% raw %}" alt="Standard Component 2 - 标准组件（时序电路）-18" width="559" height="300" loading="lazy" decoding="async">这样我们就用 4 个 FF 产生了八种可以区分的状态。我们可以通过一些 AND GATE 把它转化为独热码的形式：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Standard%20Component%202%20-%20%E6%A0%87%E5%87%86%E7%BB%84%E4%BB%B6%EF%BC%88%E6%97%B6%E5%BA%8F%E7%94%B5%E8%B7%AF%EF%BC%89-19.webp' | relative_url }}{% raw %}" alt="Standard Component 2 - 标准组件（时序电路）-19" width="482" height="301" loading="lazy" decoding="async">
+
 
 ### 设计同步计数器
 {: #section-6 }

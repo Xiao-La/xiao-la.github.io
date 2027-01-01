@@ -5,7 +5,7 @@ course_title: "高等数学（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-05-07T12:53:21+08:00"
-updated_at: "2026-10-13T12:13:22+08:00"
+updated_at: "2027-01-01T16:37:58+08:00"
 reference: false
 order: 11
 layout: "course"
@@ -20,7 +20,7 @@ excerpt: "高等数学（上）/（下） · Multiple Integral - 多重积分"
 
 二重积分（Double Integral）用黎曼和定义：
 <span class="course-math course-math-display" data-tex="\lim_{ n \to \infty } \sum_{i=1}^n f(x_{i},y_{i})\Delta A_{i}:=\iint _{R}f(x,y)\,\mathrm{d}x\,\mathrm{d}y" data-display="true"><code>\lim_{ n \to \infty } \sum_{i=1}^n f(x_{i},y_{i})\Delta A_{i}:=\iint _{R}f(x,y)\,\mathrm{d}x\,\mathrm{d}y</code></span>
-有时 <span class="course-math" data-tex="\mathrm{d}x\,\mathrm{d}y" data-display="false"><code>\mathrm{d}x\,\mathrm{d}y</code></span> 写成 <span class="course-math" data-tex="\mathrm{d}A" data-display="false"><code>\mathrm{d}A</code></span>。**当 <span class="course-math" data-tex="f\ge0" data-display="false"><code>f\ge0</code></span> 时，它的几何意义是曲面 <span class="course-math" data-tex="z=f(x,y)" data-display="false"><code>z=f(x,y)</code></span> 与 <span class="course-math" data-tex="xy" data-display="false"><code>xy</code></span> 平面间的体积；一般情况下是带符号的体积。**
+有时 <span class="course-math" data-tex="\mathrm{d}x\,\mathrm{d}y" data-display="false"><code>\mathrm{d}x\,\mathrm{d}y</code></span> 写成 <span class="course-math" data-tex="\mathrm{d}A" data-display="false"><code>\mathrm{d}A</code></span>。**当 <span class="course-math" data-tex="f\geq0" data-display="false"><code>f\geq0</code></span> 时，它的几何意义是曲面 <span class="course-math" data-tex="z=f(x,y)" data-display="false"><code>z=f(x,y)</code></span> 与 <span class="course-math" data-tex="xy" data-display="false"><code>xy</code></span> 平面间的体积；一般情况下是带符号的体积。**
 要计算二重积分，我们把它转化为累次积分（Iterated integral/Repeated integral），也就是切成横条或竖条计算面积，再把面积积分成体积。这种方法就是富比尼定理（Fubini's Theorem）：
 - 若 <span class="course-math" data-tex="f(x,y)" data-display="false"><code>f(x,y)</code></span> 在区域 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 内连续，若区域 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 用 <span class="course-math" data-tex="a\leq x\leq b, g_{1}(x)\leq y\leq g_{2}(x)" data-display="false"><code>a\leq x\leq b, g_{1}(x)\leq y\leq g_{2}(x)</code></span> 定义，且 <span class="course-math" data-tex="g_{1},g_{2}" data-display="false"><code>g_{1},g_{2}</code></span> 在 <span class="course-math" data-tex="\left[ a,b \right]" data-display="false"><code>\left[ a,b \right]</code></span> 上连续，则有
 
@@ -47,11 +47,11 @@ excerpt: "高等数学（上）/（下） · Multiple Integral - 多重积分"
 
 柱坐标（Cylindrical Coordinates）<span class="course-math" data-tex="(r,\theta,z)" data-display="false"><code>(r,\theta,z)</code></span>：和极坐标相同，对于固定的 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span>，可以替换 <span class="course-math" data-tex="x=r\cos\theta,y=r\sin\theta,\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z=r\,\mathrm{d} r\,\mathrm{d} \theta\,\mathrm{d}z" data-display="false"><code>x=r\cos\theta,y=r\sin\theta,\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z=r\,\mathrm{d} r\,\mathrm{d} \theta\,\mathrm{d}z</code></span>。
 
-球坐标(Spherical Coordinates) <span class="course-math" data-tex="(\rho,\theta,\phi)" data-display="false"><code>(\rho,\theta,\phi)</code></span>：
+球坐标（Spherical Coordinates）<span class="course-math" data-tex="(\rho,\theta,\phi)" data-display="false"><code>(\rho,\theta,\phi)</code></span>：
 <span class="course-math course-math-display" data-tex="\begin{cases}&#10;x=\rho\sin \phi \cos\theta \\&#10;y=\rho\sin \phi \sin\theta \\&#10;z=\rho\cos \phi&#10;\end{cases}" data-display="true"><code>\begin{cases}&#10;x=\rho\sin \phi \cos\theta \\&#10;y=\rho\sin \phi \sin\theta \\&#10;z=\rho\cos \phi&#10;\end{cases}</code></span>
 积分区域与球面有关时，考虑用球坐标。
 <span class="course-math course-math-display" data-tex="\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z=\rho^{2}\sin \phi\,\mathrm{d} \rho\,\mathrm{d}\theta\,\mathrm{d}\phi" data-display="true"><code>\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z=\rho^{2}\sin \phi\,\mathrm{d} \rho\,\mathrm{d}\theta\,\mathrm{d}\phi</code></span>
-往往是先积 <span class="course-math" data-tex="\rho" data-display="false"><code>\rho</code></span> ，再积 <span class="course-math" data-tex="\phi" data-display="false"><code>\phi</code></span> ，最后积 <span class="course-math" data-tex="\theta" data-display="false"><code>\theta</code></span>。
+往往是先积 <span class="course-math" data-tex="\rho" data-display="false"><code>\rho</code></span>，再积 <span class="course-math" data-tex="\phi" data-display="false"><code>\phi</code></span>，最后积 <span class="course-math" data-tex="\theta" data-display="false"><code>\theta</code></span>。
 
 对于一般的换元
 <span class="course-math course-math-display" data-tex="x=g(u,v),y=h(u,v)" data-display="true"><code>x=g(u,v),y=h(u,v)</code></span>
@@ -69,7 +69,7 @@ excerpt: "高等数学（上）/（下） · Multiple Integral - 多重积分"
 以及关于 <span class="course-math" data-tex="yz" data-display="false"><code>yz</code></span> 平面的一阶矩
 <span class="course-math course-math-display" data-tex="M_{yz}=\iiint_{D}x\delta\,\mathrm{d}V" data-display="true"><code>M_{yz}=\iiint_{D}x\delta\,\mathrm{d}V</code></span>
 那么质心的 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 坐标为
-<span class="course-math course-math-display" data-tex="\bar{x}= \frac{M_{yz}}{M}" data-display="true"><code>\bar{x}= \frac{M_{yz}}{M}</code></span>
+<span class="course-math course-math-display" data-tex="\overline{x}= \frac{M_{yz}}{M}" data-display="true"><code>\overline{x}= \frac{M_{yz}}{M}</code></span>
 
 三维空间中的转动惯量/质量惯性矩/二阶矩（Moments of inertia/Second Moment）（关于某个直线 <span class="course-math" data-tex="L" data-display="false"><code>L</code></span>）
 <span class="course-math course-math-display" data-tex="I=\iiint_{D}r^{2}\,\mathrm{d}m=\iiint _{D}r^{2}\delta\,\mathrm{d}V" data-display="true"><code>I=\iiint_{D}r^{2}\,\mathrm{d}m=\iiint _{D}r^{2}\delta\,\mathrm{d}V</code></span>

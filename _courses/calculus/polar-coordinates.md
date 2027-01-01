@@ -5,7 +5,7 @@ course_title: "高等数学（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-02-21T11:22:04+08:00"
-updated_at: "2026-10-13T11:47:00+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 7
 layout: "course"
@@ -44,11 +44,12 @@ excerpt: "高等数学（上）/（下） · Polar Coordinates - 极坐标"
 其中 <span class="course-math" data-tex="\mathbf{v}=\mathbf{r}&#x27;(t), \mathbf{T}= \mathbf{v} / \lvert \mathbf{v} \rvert" data-display="false"><code>\mathbf{v}=\mathbf{r}&#x27;(t), \mathbf{T}= \mathbf{v} / \lvert \mathbf{v} \rvert</code></span>。
 定义曲率半径（The radius of curvature）：
 <span class="course-math course-math-display" data-tex="\rho=\frac{1}{\kappa}" data-display="true"><code>\rho=\frac{1}{\kappa}</code></span>
-对于 <span class="course-math" data-tex="y=f(x)" data-display="false"><code>y=f(x)</code></span> ：
+对于 <span class="course-math" data-tex="y=f(x)" data-display="false"><code>y=f(x)</code></span>：
 - 令 <span class="course-math" data-tex="\mathbf{r}(t)=t \mathbf{i}+f(t)\mathbf{j}" data-display="false"><code>\mathbf{r}(t)=t \mathbf{i}+f(t)\mathbf{j}</code></span>。
 - 那么 <span class="course-math" data-tex="\mathbf{v}=\mathbf{i}+f&#x27;(t)\mathbf{j}" data-display="false"><code>\mathbf{v}=\mathbf{i}+f&#x27;(t)\mathbf{j}</code></span>。
 - 那么 <span class="course-math" data-tex="\lvert \mathbf{v} \rvert=\sqrt{ 1+[f&#x27;(t)]^{2} }" data-display="false"><code>\lvert \mathbf{v} \rvert=\sqrt{ 1+[f&#x27;(t)]^{2} }</code></span>，且有 <span class="course-math" data-tex="\mathbf{T}=\mathbf{v} / \lvert \mathbf{v} \rvert" data-display="false"><code>\mathbf{T}=\mathbf{v} / \lvert \mathbf{v} \rvert</code></span>。
-- 最终可以推出  <span class="course-math course-math-display" data-tex="\kappa=\frac{1}{\lvert \mathbf{v} \rvert} \lvert \frac{\mathrm{d}\mathbf{T}}{\mathrm{d}t}\rvert = \frac{\lvert y&#x27;&#x27; \rvert}{(1+(y&#x27;)^{2})^{3/2}}" data-display="true"><code>\kappa=\frac{1}{\lvert \mathbf{v} \rvert} \lvert \frac{\mathrm{d}\mathbf{T}}{\mathrm{d}t}\rvert = \frac{\lvert y&#x27;&#x27; \rvert}{(1+(y&#x27;)^{2})^{3/2}}</code></span>
+- 最终可以推出 <span class="course-math course-math-display" data-tex="\kappa=\frac{1}{\lvert \mathbf{v} \rvert} \lvert \frac{\mathrm{d}\mathbf{T}}{\mathrm{d}t}\rvert = \frac{\lvert y&#x27;&#x27; \rvert}{(1+(y&#x27;)^{2})^{3/2}}" data-display="true"><code>\kappa=\frac{1}{\lvert \mathbf{v} \rvert} \lvert \frac{\mathrm{d}\mathbf{T}}{\mathrm{d}t}\rvert = \frac{\lvert y&#x27;&#x27; \rvert}{(1+(y&#x27;)^{2})^{3/2}}</code></span>
+
 
 ### 求闭合曲线面积（简单闭曲线，沿逆时针方向）
 {: #section-2 }
@@ -59,6 +60,7 @@ excerpt: "高等数学（上）/（下） · Polar Coordinates - 极坐标"
 
 ## 极坐标
 {: #section-3 }
+
 
 笛卡尔坐标（Cartesian Coordinates）用笛卡尔平面的 <span class="course-math" data-tex="x,y" data-display="false"><code>x,y</code></span> 坐标记作 <span class="course-math" data-tex="(x,y)" data-display="false"><code>(x,y)</code></span>。
 极坐标（Polar Coordinates）用到原点的距离 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 和极角 <span class="course-math" data-tex="\theta" data-display="false"><code>\theta</code></span> 记作 <span class="course-math" data-tex="(r,\theta)" data-display="false"><code>(r,\theta)</code></span>。
@@ -76,11 +78,13 @@ excerpt: "高等数学（上）/（下） · Polar Coordinates - 极坐标"
 
 <span class="course-math course-math-display" data-tex="\frac{\mathrm{d}y}{\mathrm{d}x}= \frac{\frac{\mathrm{d}y}{\mathrm{d}\theta}}{\frac{\mathrm{d}x}{\mathrm{d}\theta}}=\frac{r&#x27;(\theta)\sin\theta+r(\theta)\cos\theta}{r&#x27;(\theta)\cos\theta-r(\theta)\sin\theta}" data-display="true"><code>\frac{\mathrm{d}y}{\mathrm{d}x}= \frac{\frac{\mathrm{d}y}{\mathrm{d}\theta}}{\frac{\mathrm{d}x}{\mathrm{d}\theta}}=\frac{r&#x27;(\theta)\sin\theta+r(\theta)\cos\theta}{r&#x27;(\theta)\cos\theta-r(\theta)\sin\theta}</code></span>
 
+
 ### 求面积
 {: #section-5 }
 
 
 <span class="course-math course-math-display" data-tex="A=\frac{1}{2}\int_{\theta_{1}}^{\theta_{2}} r^2\,\mathrm{d}\theta" data-display="true"><code>A=\frac{1}{2}\int_{\theta_{1}}^{\theta_{2}} r^2\,\mathrm{d}\theta</code></span>
+
 
 ### 求弧长
 {: #section-6 }

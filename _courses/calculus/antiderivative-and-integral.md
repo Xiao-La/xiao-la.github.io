@@ -5,7 +5,7 @@ course_title: "高等数学（上）/（下）"
 section: "上"
 status: "completed"
 created_at: "2025-10-28T17:03:23+08:00"
-updated_at: "2026-10-13T11:47:00+08:00"
+updated_at: "2027-01-01T16:37:58+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -17,7 +17,8 @@ excerpt: "高等数学（上）/（下） · Antiderivative and Integral - 积�
 ---
 
 {% raw %}
-前置： <a href="{% endraw %}{{ '/courses/calculus/limit-and-derivative/' | relative_url }}{% raw %}">Limit and Derivative - 极限与导数</a>
+前置：<a href="{% endraw %}{{ '/courses/calculus/limit-and-derivative/' | relative_url }}{% raw %}">Limit and Derivative - 极限与导数</a>
+
 
 ## 概念与定义
 {: #section-1 }
@@ -25,11 +26,11 @@ excerpt: "高等数学（上）/（下） · Antiderivative and Integral - 积�
 
 定积分的定义：对黎曼和 <span class="course-math" data-tex="\sum^{n}_{i=1}f\left( a+ \frac{b-a}{n} i \right) \times \frac{b-a}{n}" data-display="false"><code>\sum^{n}_{i=1}f\left( a+ \frac{b-a}{n} i \right) \times \frac{b-a}{n}</code></span> 取极限。
 **Lower / Upper Sum**：取区间的最小值/最大值为代表做黎曼和。
-**Average Value** <span class="course-math" data-tex="\text{av}(f) = \frac{1}{b-a}\int^{b}_{a}f(x)\,\mathrm{d}x" data-display="false"><code>\text{av}(f) = \frac{1}{b-a}\int^{b}_{a}f(x)\,\mathrm{d}x</code></span> 。
+**Average Value** <span class="course-math" data-tex="\text{av}(f) = \frac{1}{b-a}\int^{b}_{a}f(x)\,\mathrm{d}x" data-display="false"><code>\text{av}(f) = \frac{1}{b-a}\int^{b}_{a}f(x)\,\mathrm{d}x</code></span>。
 **Centroid：** 几何中心，即质量均匀的物体的质心
 **Improper Integral（反常积分）：**
-1. Type 1： <span class="course-math" data-tex="\int_{b}^{\infty}y\,\mathrm{d}x=\lim_{ a \to \infty } \int _b^a  y\,\mathrm{d}x" data-display="false"><code>\int_{b}^{\infty}y\,\mathrm{d}x=\lim_{ a \to \infty } \int _b^a  y\,\mathrm{d}x</code></span>
-2. Type 2：定义在 <span class="course-math" data-tex="\left [ b,a \right)" data-display="false"><code>\left [ b,a \right)</code></span> 上的函数 <span class="course-math" data-tex="y(x)" data-display="false"><code>y(x)</code></span> ， <span class="course-math" data-tex="\int_{b}^a y\,\mathrm{d}x= \lim_{ c \to a^- } \int_{b}^c y\,\mathrm{d}x" data-display="false"><code>\int_{b}^a y\,\mathrm{d}x= \lim_{ c \to a^- } \int_{b}^c y\,\mathrm{d}x</code></span>
+1. Type 1：<span class="course-math" data-tex="\int_{b}^{\infty}y\,\mathrm{d}x=\lim_{ a \to \infty } \int _b^a  y\,\mathrm{d}x" data-display="false"><code>\int_{b}^{\infty}y\,\mathrm{d}x=\lim_{ a \to \infty } \int _b^a  y\,\mathrm{d}x</code></span>
+2. Type 2：定义在 <span class="course-math" data-tex="\left [ b,a \right)" data-display="false"><code>\left [ b,a \right)</code></span> 上的函数 <span class="course-math" data-tex="y(x)" data-display="false"><code>y(x)</code></span>，<span class="course-math" data-tex="\int_{b}^a y\,\mathrm{d}x= \lim_{ c \to a^- } \int_{b}^c y\,\mathrm{d}x" data-display="false"><code>\int_{b}^a y\,\mathrm{d}x= \lim_{ c \to a^- } \int_{b}^c y\,\mathrm{d}x</code></span>
 
 
 ## 定理
@@ -56,9 +57,9 @@ excerpt: "高等数学（上）/（下） · Antiderivative and Integral - 积�
 2. 对非负被积函数，若被积函数不大于一个反常积分收敛的非负函数，则该积分也收敛。
 3. 对非负被积函数，若被积函数不小于一个反常积分发散的非负函数，则该积分也发散。
 4. 若在端点处 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 和 <span class="course-math" data-tex="g" data-display="false"><code>g</code></span> 同阶，即其比值趋于有限的正数（非负函数），则 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 和 <span class="course-math" data-tex="g" data-display="false"><code>g</code></span> 同敛散。
-    具体而言，比如要判断 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 处端点是否可积，则可以用泰勒近似找一个同阶的幂函数，然后用下面的特例来判断即可；比如要判断无穷远处是否可积，则可以用抓大头的想法找一个同阶的幂函数，然后用下面的特例来判断即可。
+   具体而言，比如要判断 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 处端点是否可积，则可以用泰勒近似找一个同阶的幂函数，然后用下面的特例来判断即可；比如要判断无穷远处是否可积，则可以用抓大头的想法找一个同阶的幂函数，然后用下面的特例来判断即可。
 5. 特例：
-   <span class="course-math" data-tex="\int_{0}^t \frac{1}{x^p}\,\mathrm{d}x" data-display="false"><code>\int_{0}^t \frac{1}{x^p}\,\mathrm{d}x</code></span> 收敛当且仅当  <span class="course-math" data-tex="p&lt;1" data-display="false"><code>p&lt;1</code></span>；<span class="course-math" data-tex="\int_{t}^{\infty} \frac{1}{x^p}\,\mathrm{d}x" data-display="false"><code>\int_{t}^{\infty} \frac{1}{x^p}\,\mathrm{d}x</code></span> 收敛当且仅当 <span class="course-math" data-tex="p&gt;1" data-display="false"><code>p&gt;1</code></span>。
+   <span class="course-math" data-tex="\int_{0}^t \frac{1}{x^p}\,\mathrm{d}x" data-display="false"><code>\int_{0}^t \frac{1}{x^p}\,\mathrm{d}x</code></span> 收敛当且仅当 <span class="course-math" data-tex="p&lt;1" data-display="false"><code>p&lt;1</code></span>；<span class="course-math" data-tex="\int_{t}^{\infty} \frac{1}{x^p}\,\mathrm{d}x" data-display="false"><code>\int_{t}^{\infty} \frac{1}{x^p}\,\mathrm{d}x</code></span> 收敛当且仅当 <span class="course-math" data-tex="p&gt;1" data-display="false"><code>p&gt;1</code></span>。
 
 
 ## 积分应用
@@ -79,15 +80,15 @@ excerpt: "高等数学（上）/（下） · Antiderivative and Integral - 积�
 - Pappus’s Theorem for Surface Areas：<span class="course-math" data-tex="A=2\pi \rho L" data-display="false"><code>A=2\pi \rho L</code></span>，即弧长乘质心走的距离（旋转轴在曲线平面内且不穿过曲线）
 
 求平面图形质心
-<span class="course-math course-math-display" data-tex="\bar{x}= \frac{\int \tilde{x}\,\mathrm{d}m}{\int\,\mathrm{d}m},\bar{y}= \frac{\int \tilde{y}\,\mathrm{d}m}{\int\,\mathrm{d}m}" data-display="true"><code>\bar{x}= \frac{\int \tilde{x}\,\mathrm{d}m}{\int\,\mathrm{d}m},\bar{y}= \frac{\int \tilde{y}\,\mathrm{d}m}{\int\,\mathrm{d}m}</code></span>
+<span class="course-math course-math-display" data-tex="\overline{x}= \frac{\int \tilde{x}\,\mathrm{d}m}{\int\,\mathrm{d}m},\overline{y}= \frac{\int \tilde{y}\,\mathrm{d}m}{\int\,\mathrm{d}m}" data-display="true"><code>\overline{x}= \frac{\int \tilde{x}\,\mathrm{d}m}{\int\,\mathrm{d}m},\overline{y}= \frac{\int \tilde{y}\,\mathrm{d}m}{\int\,\mathrm{d}m}</code></span>
 - 若密度分布不均匀，有密度分布函数 <span class="course-math" data-tex="\delta" data-display="false"><code>\delta</code></span>，则 <span class="course-math" data-tex="\mathrm{d}m=\delta\,\mathrm{d}A" data-display="false"><code>\mathrm{d}m=\delta\,\mathrm{d}A</code></span>。
 - 若密度仅依赖 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span>（均匀密度也适用），求两个函数包着的区域质心，其竖直截条高度为 <span class="course-math" data-tex="y=f(x)-g(x)" data-display="false"><code>y=f(x)-g(x)</code></span>，则可以将 <span class="course-math" data-tex="\tilde{y}" data-display="false"><code>\tilde{y}</code></span> 写成 <span class="course-math" data-tex="\frac{1}{2}(f(x)+g(x))" data-display="false"><code>\frac{1}{2}(f(x)+g(x))</code></span>：
-  <span class="course-math course-math-display" data-tex="\bar{x}= \frac{1}{M} \int \delta x (f(x)-g(x))\,\mathrm{d}x" data-display="true"><code>\bar{x}= \frac{1}{M} \int \delta x (f(x)-g(x))\,\mathrm{d}x</code></span>
+  <span class="course-math course-math-display" data-tex="\overline{x}= \frac{1}{M} \int \delta x (f(x)-g(x))\,\mathrm{d}x" data-display="true"><code>\overline{x}= \frac{1}{M} \int \delta x (f(x)-g(x))\,\mathrm{d}x</code></span>
 
-<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;\bar{y}&amp;= \frac{1}{M} \int \frac{f(x)+g(x)}{2} \delta  (f(x)-g(x))\,\mathrm{d}x\\&#10;&amp;= \frac{1}{M} \int \frac{\delta}{2}[f^2(x)-g^2(x)]\,\mathrm{d}x&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;\bar{y}&amp;= \frac{1}{M} \int \frac{f(x)+g(x)}{2} \delta  (f(x)-g(x))\,\mathrm{d}x\\&#10;&amp;= \frac{1}{M} \int \frac{\delta}{2}[f^2(x)-g^2(x)]\,\mathrm{d}x&#10;\end{aligned}</code></span>
+<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;\overline{y}&amp;= \frac{1}{M} \int \frac{f(x)+g(x)}{2} \delta  (f(x)-g(x))\,\mathrm{d}x\\&#10;&amp;= \frac{1}{M} \int \frac{\delta}{2}[f^2(x)-g^2(x)]\,\mathrm{d}x&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;\overline{y}&amp;= \frac{1}{M} \int \frac{f(x)+g(x)}{2} \delta  (f(x)-g(x))\,\mathrm{d}x\\&#10;&amp;= \frac{1}{M} \int \frac{\delta}{2}[f^2(x)-g^2(x)]\,\mathrm{d}x&#10;\end{aligned}</code></span>
 
 求几何中心（即 <span class="course-math" data-tex="\delta" data-display="false"><code>\delta</code></span> 是常数的情况）
-<span class="course-math course-math-display" data-tex="\bar{x}= \frac{\int \tilde{x}\,\mathrm{d}A}{A}, \bar y=\frac{\int \tilde{y}\,\mathrm{d}A}{A}" data-display="true"><code>\bar{x}= \frac{\int \tilde{x}\,\mathrm{d}A}{A}, \bar y=\frac{\int \tilde{y}\,\mathrm{d}A}{A}</code></span>
+<span class="course-math course-math-display" data-tex="\overline{x}= \frac{\int \tilde{x}\,\mathrm{d}A}{A}, \overline{y}=\frac{\int \tilde{y}\,\mathrm{d}A}{A}" data-display="true"><code>\overline{x}= \frac{\int \tilde{x}\,\mathrm{d}A}{A}, \overline{y}=\frac{\int \tilde{y}\,\mathrm{d}A}{A}</code></span>
 
 求定积分的数值估计
 **The Trapezoidal Rule：** 用梯形近似面积。

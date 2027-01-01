@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-04-11T12:05:26+08:00"
-updated_at: "2026-10-13T12:14:19+08:00"
+updated_at: "2027-01-01T16:36:19+08:00"
 reference: false
 order: 12
 layout: "course"
@@ -20,6 +20,7 @@ excerpt: "大学物理（上）/（下） · Magnetism and Induction - 磁学与
 地磁场与经线之间存在一个磁偏角（Magnetic Declination）。与地面还存在一个磁倾角（Magnetic Inclination）。
 目前没有发现磁单极子，任何磁体都有两极。磁场线是闭合的圈，在外部从 N 极走到 S 极，内部从 S 极回到 N 极。
 
+
 ## 磁场力（Magnetic Force）
 {: #section-1 }
 
@@ -29,7 +30,7 @@ excerpt: "大学物理（上）/（下） · Magnetism and Induction - 磁学与
 {: #section-2 }
 
 
-通过移动电荷在磁场中受到的磁场力来定义磁感应强度（Magnetic Flux Density）<span class="course-math" data-tex="B" data-display="false"><code>B</code></span>，国际单位为特斯拉（<span class="course-math" data-tex="\mathrm{T}" data-display="false"><code>\mathrm{T}</code></span>），也有单位高斯（<span class="course-math" data-tex="\text{G}" data-display="false"><code>\text{G}</code></span>），这里 <span class="course-math" data-tex="1\,\mathrm{T}=10000\text{G}" data-display="false"><code>1\,\mathrm{T}=10000\text{G}</code></span>。
+通过移动电荷在磁场中受到的磁场力来定义磁感应强度（Magnetic Flux Density）<span class="course-math" data-tex="B" data-display="false"><code>B</code></span>，国际单位为特斯拉（<span class="course-math" data-tex="\mathrm{T}" data-display="false"><code>\mathrm{T}</code></span>），也有单位高斯（<span class="course-math" data-tex="\text{G}" data-display="false"><code>\text{G}</code></span>），这里 <span class="course-math" data-tex="1\,\mathrm{T}=10000\,\mathrm{G}" data-display="false"><code>1\,\mathrm{T}=10000\,\mathrm{G}</code></span>。
 <span class="course-math course-math-display" data-tex="\mathbf{F}=q\mathbf{v}\times \mathbf{B}" data-display="true"><code>\mathbf{F}=q\mathbf{v}\times \mathbf{B}</code></span>
 洛伦兹力（Lorentz Force）：
 <span class="course-math course-math-display" data-tex="\mathbf{F}=q(\mathbf{E}+\mathbf{v}\times \mathbf{B})" data-display="true"><code>\mathbf{F}=q(\mathbf{E}+\mathbf{v}\times \mathbf{B})</code></span>
@@ -41,7 +42,7 @@ excerpt: "大学物理（上）/（下） · Magnetism and Induction - 磁学与
 显然带电粒子垂直于磁场入射，所受的磁场力会使其做匀速圆周运动。
 如果在平行于磁场方向有速度，就会做一个螺旋状运动。
 
-回旋加速器（Cyclotron）：由于  <span class="course-math" data-tex="T=\frac{2\pi m}{qB},r=\frac{mv}{qB}" data-display="false"><code>T=\frac{2\pi m}{qB},r=\frac{mv}{qB}</code></span>，通过周期性改变电场的方向即可做到一直加速。
+回旋加速器（Cyclotron）：由于 <span class="course-math" data-tex="T=\frac{2\pi m}{qB},r=\frac{mv}{qB}" data-display="false"><code>T=\frac{2\pi m}{qB},r=\frac{mv}{qB}</code></span>，通过周期性改变电场的方向即可做到一直加速。
 质谱仪（Mass Spectrometer）：测量粒子的质量。
 
 
@@ -91,10 +92,8 @@ excerpt: "大学物理（上）/（下） · Magnetism and Induction - 磁学与
 其中 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 为某点到导线的垂直距离。
 若导线不是直的，则可以分解为 <span class="course-math" data-tex="x,y,z" data-display="false"><code>x,y,z</code></span> 三个分量分别积分。
 <span class="course-math" data-tex="1\,\mathrm{A}" data-display="false"><code>1\,\mathrm{A}</code></span> 曾通过两根平行直导线之间磁场力的大小来定义。
-一个角度为 <span class="course-math" data-tex="\varphi" data-display="false"><code>\varphi</code></span>  圆弧形导线：
-<span class="course-math course-math-display" data-tex="B=\int \frac{\mu_{0}}{4\pi} \frac{ir\,\mathrm{d}\theta}{r^{2}}=\frac{\mu_{0}i\varphi}{4\pi r}" data-display="true"><code>B=\int \frac{\mu_{0}}{4\pi} \frac{ir\,\mathrm{d}\theta}{r^{2}}=\frac{\mu_{0}i\varphi}{4\pi r}</code></span>
-
-
+一个角度为 <span class="course-math" data-tex="\phi" data-display="false"><code>\phi</code></span> 圆弧形导线：
+<span class="course-math course-math-display" data-tex="B=\int \frac{\mu_{0}}{4\pi} \frac{ir\,\mathrm{d}\theta}{r^{2}}=\frac{\mu_{0}i\phi}{4\pi r}" data-display="true"><code>B=\int \frac{\mu_{0}}{4\pi} \frac{ir\,\mathrm{d}\theta}{r^{2}}=\frac{\mu_{0}i\phi}{4\pi r}</code></span>
 
 
 ### 安培定律（Ampere's Law）
@@ -111,7 +110,7 @@ excerpt: "大学物理（上）/（下） · Magnetism and Induction - 磁学与
 *或者，定义磁场强度（The Intensity of a magnetic field）为 <span class="course-math" data-tex="H" data-display="false"><code>H</code></span>，有 <span class="course-math" data-tex="\oint \mathbf{H}\cdot \mathrm{d}\mathbf{l}=I_{\mathrm{enc}}" data-display="false"><code>\oint \mathbf{H}\cdot \mathrm{d}\mathbf{l}=I_{\mathrm{enc}}</code></span>.
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Magnetism%20-%20%E7%A3%81%E5%AD%A6-2.webp' | relative_url }}{% raw %}" alt="Magnetism - 磁学-2" width="426" height="296" loading="lazy" decoding="async">
-理想的螺线管 (Solenoid)：
+理想的螺线管（Solenoid）：
 <span class="course-math course-math-display" data-tex="\oint \mathbf{B}\cdot \mathrm{d}\mathbf{l}=BL=\mu_{0} nLI\implies B=\mu_{0}nI" data-display="true"><code>\oint \mathbf{B}\cdot \mathrm{d}\mathbf{l}=BL=\mu_{0} nLI\implies B=\mu_{0}nI</code></span>
 其中 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 为匝数的线密度（<span class="course-math" data-tex="\text{/m}" data-display="false"><code>\text{/m}</code></span>）。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Magnetism%20-%20%E7%A3%81%E5%AD%A6-3.webp' | relative_url }}{% raw %}" alt="Magnetism - 磁学-3" width="530" height="232" loading="lazy" decoding="async">
@@ -121,6 +120,7 @@ excerpt: "大学物理（上）/（下） · Magnetism and Induction - 磁学与
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Magnetism%20-%20%E7%A3%81%E5%AD%A6-4.webp' | relative_url }}{% raw %}" alt="Magnetism - 磁学-4" width="471" height="281" loading="lazy" decoding="async">
 电流平板（Current Sheet）：假设电流线密度均匀且为 <span class="course-math" data-tex="J_{S}" data-display="false"><code>J_{S}</code></span>，有
 <span class="course-math course-math-display" data-tex="\oint \mathbf{B}\cdot \mathrm{d}\mathbf{r}=2BL=\mu_{0} (J_{S}L)\implies B=\frac{1}{2}\mu_{0}J_{S}" data-display="true"><code>\oint \mathbf{B}\cdot \mathrm{d}\mathbf{r}=2BL=\mu_{0} (J_{S}L)\implies B=\frac{1}{2}\mu_{0}J_{S}</code></span>
+
 
 ### 电磁感应
 {: #section-8 }
@@ -147,7 +147,7 @@ excerpt: "大学物理（上）/（下） · Magnetism and Induction - 磁学与
 {: #section-9 }
 
 
-变化的电流会产生变化的磁场，从而产生感应电动势，来抵抗电流的变化，这就叫自感电动势 （Self-Induced emf）。
+变化的电流会产生变化的磁场，从而产生感应电动势，来抵抗电流的变化，这就叫自感电动势（Self-Induced emf）。
 定义自感的电感（Self-Inductance）：
 <span class="course-math course-math-display" data-tex="L= \frac{N\Phi_{B}}{i}" data-display="true"><code>L= \frac{N\Phi_{B}}{i}</code></span>
 电感是元器件自己的属性，单位为亨利（Henry）。
@@ -169,7 +169,7 @@ RL 电路：
 <span class="course-math course-math-display" data-tex="u_{B}= \frac{U_{B}}{Al}= \frac{Li^{2}}{2Al}= \frac{B^{2}}{2\mu_{0}}" data-display="true"><code>u_{B}= \frac{U_{B}}{Al}= \frac{Li^{2}}{2Al}= \frac{B^{2}}{2\mu_{0}}</code></span>
 
 互感（Mutual Induction）：一个螺线管中电流变化，会引发磁场变化，引发另一个螺线管中产生感应电动势。
-线圈 2 关于线圈 1 的互感强度(Mutual Inductance)：
+线圈 2 关于线圈 1 的互感强度（Mutual Inductance）：
 <span class="course-math course-math-display" data-tex="M_{21}= \frac{N_{2}\Phi_{21}}{i_{1}}" data-display="true"><code>M_{21}= \frac{N_{2}\Phi_{21}}{i_{1}}</code></span>
 从而有 <span class="course-math" data-tex="\varepsilon_{2}=-M_{21} \frac{\mathrm{d}i_{1}}{\mathrm{d}t}" data-display="false"><code>\varepsilon_{2}=-M_{21} \frac{\mathrm{d}i_{1}}{\mathrm{d}t}</code></span>。
 类似的，<span class="course-math" data-tex="\varepsilon_{1}=-M_{12} \frac{\mathrm{d}i_{2}}{\mathrm{d}t}" data-display="false"><code>\varepsilon_{1}=-M_{12} \frac{\mathrm{d}i_{2}}{\mathrm{d}t}</code></span>。

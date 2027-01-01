@@ -5,7 +5,7 @@ course_title: "高等数学（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-05-19T17:43:41+08:00"
-updated_at: "2026-12-31T23:01:36+08:00"
+updated_at: "2027-01-01T16:37:58+08:00"
 reference: false
 order: 12
 layout: "course"
@@ -17,7 +17,6 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 ---
 
 {% raw %}
-
 
 
 ## 线积分与向量场
@@ -44,16 +43,16 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 若 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 为闭合曲线，则也把这个向量线积分叫做环流量（Circulation）。
 另外若 <span class="course-math" data-tex="\mathbf{F}=\langle M,N\rangle" data-display="false"><code>\mathbf{F}=\langle M,N\rangle</code></span> 且简单闭曲线 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 沿逆时针方向，<span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 为外法向单位向量，则穿过 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 的向外通量（Flux）为：
 <span class="course-math course-math-display" data-tex="\oint_{C} \mathbf{F}\cdot \mathbf{n}\,\mathrm{d}s=\oint_{C}(M\,\mathrm{d}y-N\,\mathrm{d}x)" data-display="true"><code>\oint_{C} \mathbf{F}\cdot \mathbf{n}\,\mathrm{d}s=\oint_{C}(M\,\mathrm{d}y-N\,\mathrm{d}x)</code></span>
-可以写成点乘 <span class="course-math" data-tex="\mathbf{F}\cdot \langle \mathrm{d}y,-\mathrm{d}x\rangle" data-display="false"><code>\mathbf{F}\cdot \langle \mathrm{d}y,-\mathrm{d}x\rangle</code></span>。 计算方式同样可以参数化。
+可以写成点乘 <span class="course-math" data-tex="\mathbf{F}\cdot \langle \mathrm{d}y,-\mathrm{d}x\rangle" data-display="false"><code>\mathbf{F}\cdot \langle \mathrm{d}y,-\mathrm{d}x\rangle</code></span>。计算方式同样可以参数化。
 
-保守场 （Conservative Field）：在保守场 <span class="course-math" data-tex="\mathbf{F}" data-display="false"><code>\mathbf{F}</code></span> 中，沿着一条路径的积分只和起点和终点有关，也就是说，存在一个标量的势函数（Potential Function） <span class="course-math" data-tex="f" data-display="false"><code>f</code></span>，使得
+保守场（Conservative Field）：在保守场 <span class="course-math" data-tex="\mathbf{F}" data-display="false"><code>\mathbf{F}</code></span> 中，沿着一条路径的积分只和起点和终点有关，也就是说，存在一个标量的势函数（Potential Function）<span class="course-math" data-tex="f" data-display="false"><code>f</code></span>，使得
 <span class="course-math course-math-display" data-tex="\mathbf{F}=\nabla f" data-display="true"><code>\mathbf{F}=\nabla f</code></span>
 **（保守场是梯度场）**
 那么有线积分基本定理（Fundamental Theorem of Line Integrals）：任意路径 <span class="course-math" data-tex="C:A\to B" data-display="false"><code>C:A\to B</code></span>，有
 <span class="course-math course-math-display" data-tex="\int_{C}\mathbf{F}\cdot \mathrm{d}\mathbf{r}=f(B)-f(A)" data-display="true"><code>\int_{C}\mathbf{F}\cdot \mathrm{d}\mathbf{r}=f(B)-f(A)</code></span>
 
 定义连通区域（Connected Domain）：完整的一块，可以从任意一点沿着光滑曲线走到另一点。
-定义单连通区域（Simply Connected Domain）：连通且没有洞，也就是说可以缩点：**在区域里随便画一个闭合的圈 (loop)，这个圈一定能像橡皮筋一样一直缩小到一个点，且在缩小的过程中**绝对不会碰到区域的外部。
+定义单连通区域（Simply Connected Domain）：连通且没有洞，也就是说可以缩点：**在区域里随便画一个闭合的圈（loop），这个圈一定能像橡皮筋一样一直缩小到一个点，且在缩小的过程中**绝对不会碰到区域的外部。
 
 判定保守场的一个必要条件：对于向量场 <span class="course-math" data-tex="\mathbf{F}=\langle P,Q\rangle" data-display="false"><code>\mathbf{F}=\langle P,Q\rangle</code></span>，若它是保守场，则必有
 <span class="course-math course-math-display" data-tex="\frac{ \partial {P} }{ \partial y } =\frac{ \partial Q }{ \partial x }" data-display="true"><code>\frac{ \partial {P} }{ \partial y } =\frac{ \partial Q }{ \partial x }</code></span>
@@ -71,7 +70,6 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 也被称为**旋度的 k 分量** the k-component of the curl，记作 <span class="course-math" data-tex="(\operatorname{curl} \mathbf{F})\cdot \mathbf{k}" data-display="false"><code>(\operatorname{curl} \mathbf{F})\cdot \mathbf{k}</code></span>
 定义散度（Divergence）：
 <span class="course-math course-math-display" data-tex="\frac{ \partial M }{ \partial x } +\frac{ \partial N }{ \partial y } =\nabla \cdot \mathbf{F}" data-display="true"><code>\frac{ \partial M }{ \partial x } +\frac{ \partial N }{ \partial y } =\nabla \cdot \mathbf{F}</code></span>
-
 
 格林公式（Green's Theorem）：设 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 是分段光滑、正向（逆时针）的简单闭曲线，围成区域 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span>；<span class="course-math" data-tex="M,N" data-display="false"><code>M,N</code></span> 在包含 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 的开区域内有连续一阶偏导。
 那么有环流量-旋度（Circulation-Curl）形式（右边是旋度的 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 分量）：
@@ -91,16 +89,15 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 {: #section-2 }
 
 
-
 沿着某个曲面做积分，由于曲面有两个自由度，其参数化需要两个变元，曲面的参数方程可以写成：
 <span class="course-math course-math-display" data-tex="\mathbf{r}(u,v)=x(u,v)\mathbf{i}+y(u,v)\mathbf{j}+z(u,v)\mathbf{k}" data-display="true"><code>\mathbf{r}(u,v)=x(u,v)\mathbf{i}+y(u,v)\mathbf{j}+z(u,v)\mathbf{k}</code></span>
 曲面平滑（Smooth）的定义：
-1. 偏导向量 <span class="course-math" data-tex="\mathbf{r}_u = \frac{\partial \mathbf{r}}{\partial u}" data-display="false"><code>\mathbf{r}_u = \frac{\partial \mathbf{r}}{\partial u}</code></span> 和 <span class="course-math" data-tex="\mathbf{r}_v = \frac{\partial \mathbf{r}}{\partial v}" data-display="false"><code>\mathbf{r}_v = \frac{\partial \mathbf{r}}{\partial v}</code></span> 必须处处**连续 (Continuous)** 。
-2. 它们的叉乘（向量积）**<span class="course-math" data-tex="\mathbf{r}_u \times \mathbf{r}_v" data-display="false"><code>\mathbf{r}_u \times \mathbf{r}_v</code></span> 在区域内部绝不能为零向量 <span class="course-math" data-tex="\mathbf{0}" data-display="false"><code>\mathbf{0}</code></span>** 。
+1. 偏导向量 <span class="course-math" data-tex="\mathbf{r}_u = \frac{\partial \mathbf{r}}{\partial u}" data-display="false"><code>\mathbf{r}_u = \frac{\partial \mathbf{r}}{\partial u}</code></span> 和 <span class="course-math" data-tex="\mathbf{r}_v = \frac{\partial \mathbf{r}}{\partial v}" data-display="false"><code>\mathbf{r}_v = \frac{\partial \mathbf{r}}{\partial v}</code></span> 必须处处**连续（Continuous）**。
+2. 它们的叉乘（向量积）**<span class="course-math" data-tex="\mathbf{r}_u \times \mathbf{r}_v" data-display="false"><code>\mathbf{r}_u \times \mathbf{r}_v</code></span> 在区域内部绝不能为零向量 <span class="course-math" data-tex="\mathbf{0}" data-display="false"><code>\mathbf{0}</code></span>**。
 
 在线积分中，弧长与参数的微小量的换算为 <span class="course-math" data-tex="\mathrm{d}s=\lvert \mathbf{r}&#x27;(t) \rvert\,\mathrm{d}t" data-display="false"><code>\mathrm{d}s=\lvert \mathbf{r}&#x27;(t) \rvert\,\mathrm{d}t</code></span>。在面积分中，考虑在两个参量上走一小步，形成的微小平行四边形面积为两个切向量的叉乘，故而面积与参数的微小量的换算为：
 <span class="course-math course-math-display" data-tex="\mathrm{d}\sigma=\lvert \mathbf{r}_{u}\times \mathbf{r}_{v} \rvert\,\mathrm{d}u\,\mathrm{d}v" data-display="true"><code>\mathrm{d}\sigma=\lvert \mathbf{r}_{u}\times \mathbf{r}_{v} \rvert\,\mathrm{d}u\,\mathrm{d}v</code></span>
-其中  <span class="course-math" data-tex="\mathbf{r}_{u},\mathbf{r}_{v}" data-display="false"><code>\mathbf{r}_{u},\mathbf{r}_{v}</code></span> 为 <span class="course-math" data-tex="\mathbf{r}" data-display="false"><code>\mathbf{r}</code></span> 对 <span class="course-math" data-tex="u,v" data-display="false"><code>u,v</code></span> 求偏导的结果。
+其中 <span class="course-math" data-tex="\mathbf{r}_{u},\mathbf{r}_{v}" data-display="false"><code>\mathbf{r}_{u},\mathbf{r}_{v}</code></span> 为 <span class="course-math" data-tex="\mathbf{r}" data-display="false"><code>\mathbf{r}</code></span> 对 <span class="course-math" data-tex="u,v" data-display="false"><code>u,v</code></span> 求偏导的结果。
 
 注意：做这样的换算，都要把积分的区域也做投影！
 
@@ -117,33 +114,32 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 
 总结来说，对于标量曲面积分：
 - **形式 A：参数化曲面 <span class="course-math" data-tex="\mathbf{r}(u,v)" data-display="false"><code>\mathbf{r}(u,v)</code></span> 下**（最通用）
-    <span class="course-math course-math-display" data-tex="\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(\mathbf{r}(u,v)) \, \lvert \mathbf{r}_u \times \mathbf{r}_v\rvert  \, \mathrm{d}u \, \mathrm{d}v" data-display="true"><code>\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(\mathbf{r}(u,v)) \, \lvert \mathbf{r}_u \times \mathbf{r}_v\rvert  \, \mathrm{d}u \, \mathrm{d}v</code></span>
+  <span class="course-math course-math-display" data-tex="\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(\mathbf{r}(u,v)) \, \lvert \mathbf{r}_u \times \mathbf{r}_v\rvert  \, \mathrm{d}u \, \mathrm{d}v" data-display="true"><code>\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(\mathbf{r}(u,v)) \, \lvert \mathbf{r}_u \times \mathbf{r}_v\rvert  \, \mathrm{d}u \, \mathrm{d}v</code></span>
 
 - **形式 B：显式曲面 <span class="course-math" data-tex="z = g(x,y)" data-display="false"><code>z = g(x,y)</code></span> 下**（最常见）
 
-    <span class="course-math course-math-display" data-tex="\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(x,y,g(x,y)) \, \sqrt{\left(\frac{\partial g}{\partial x}\right)^2 + \left(\frac{\partial g}{\partial y}\right)^2 + 1} \, \mathrm{d}x \, \mathrm{d}y" data-display="true"><code>\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(x,y,g(x,y)) \, \sqrt{\left(\frac{\partial g}{\partial x}\right)^2 + \left(\frac{\partial g}{\partial y}\right)^2 + 1} \, \mathrm{d}x \, \mathrm{d}y</code></span>
+  <span class="course-math course-math-display" data-tex="\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(x,y,g(x,y)) \, \sqrt{\left(\frac{\partial g}{\partial x}\right)^2 + \left(\frac{\partial g}{\partial y}\right)^2 + 1} \, \mathrm{d}x \, \mathrm{d}y" data-display="true"><code>\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(x,y,g(x,y)) \, \sqrt{\left(\frac{\partial g}{\partial x}\right)^2 + \left(\frac{\partial g}{\partial y}\right)^2 + 1} \, \mathrm{d}x \, \mathrm{d}y</code></span>
 
 - **形式 C：隐式曲面 <span class="course-math" data-tex="F(x,y,z) = c" data-display="false"><code>F(x,y,z) = c</code></span> 下**（投影法）
 
-    <span class="course-math course-math-display" data-tex="\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(x,y,z) \, \frac{\lvert \nabla F\rvert }{\lvert \nabla F \cdot \mathbf{p}\rvert } \, \mathrm{d}A" data-display="true"><code>\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(x,y,z) \, \frac{\lvert \nabla F\rvert }{\lvert \nabla F \cdot \mathbf{p}\rvert } \, \mathrm{d}A</code></span>
+  <span class="course-math course-math-display" data-tex="\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(x,y,z) \, \frac{\lvert \nabla F\rvert }{\lvert \nabla F \cdot \mathbf{p}\rvert } \, \mathrm{d}A" data-display="true"><code>\iint_S f(x,y,z) \, \mathrm{d}\sigma = \iint_R f(x,y,z) \, \frac{\lvert \nabla F\rvert }{\lvert \nabla F \cdot \mathbf{p}\rvert } \, \mathrm{d}A</code></span>
 
-    _(其中 <span class="course-math" data-tex="\mathbf{p}" data-display="false"><code>\mathbf{p}</code></span> 是垂直于投影平面的单位法向量，通常是 <span class="course-math" data-tex="\mathbf{k}" data-display="false"><code>\mathbf{k}</code></span>)_
+  _（其中 <span class="course-math" data-tex="\mathbf{p}" data-display="false"><code>\mathbf{p}</code></span> 是垂直于投影平面的单位法向量，通常是 <span class="course-math" data-tex="\mathbf{k}" data-display="false"><code>\mathbf{k}</code></span>）_
 
-
-如果我们在曲面 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 上可以选定一个**处处连续变化**的单位法向量场 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span>，使得当你沿着曲面上的任何闭合回路绕一圈回来时，法向量**不会突然反转**，那么这个曲面就叫做**可定向曲面 (Orientable Surface)**。
-**非定向曲面 (Non-orientable Surface)** 的代表——莫比乌斯带。
+如果我们在曲面 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 上可以选定一个**处处连续变化**的单位法向量场 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span>，使得当你沿着曲面上的任何闭合回路绕一圈回来时，法向量**不会突然反转**，那么这个曲面就叫做**可定向曲面（Orientable Surface）**。
+**非定向曲面（Non-orientable Surface）** 的代表——莫比乌斯带。
 
 另外：对曲面求通量，比如有一个场 <span class="course-math" data-tex="\mathbf{F}" data-display="false"><code>\mathbf{F}</code></span>，则 Surface Integral of F over S：
 <span class="course-math course-math-display" data-tex="\iint _{S}\mathbf{F}\cdot \mathbf{n}\,\mathrm{d}\sigma=\iint_{R}\mathbf{F}(\mathbf{r}(u,v))\cdot \frac{\mathbf{r}_{u}\times \mathbf{r}_{v}}{\lvert \mathbf{r}_{u}\times \mathbf{r}_{v} \rvert }\lvert \mathbf{r}_{u}\times \mathbf{r}_{v} \rvert\,\mathrm{d}u\,\mathrm{d}v=\iint_{R}\mathbf{F}(\mathbf{r}(u,v))\cdot(\mathbf{r}_{u}\times \mathbf{r}_{v})\,\mathrm{d}u\,\mathrm{d}v" data-display="true"><code>\iint _{S}\mathbf{F}\cdot \mathbf{n}\,\mathrm{d}\sigma=\iint_{R}\mathbf{F}(\mathbf{r}(u,v))\cdot \frac{\mathbf{r}_{u}\times \mathbf{r}_{v}}{\lvert \mathbf{r}_{u}\times \mathbf{r}_{v} \rvert }\lvert \mathbf{r}_{u}\times \mathbf{r}_{v} \rvert\,\mathrm{d}u\,\mathrm{d}v=\iint_{R}\mathbf{F}(\mathbf{r}(u,v))\cdot(\mathbf{r}_{u}\times \mathbf{r}_{v})\,\mathrm{d}u\,\mathrm{d}v</code></span>
 这里的 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 的方向需要确定：
-- **封闭曲面 (Closed Surfaces)**
-    封闭曲面默认只有两种定向：
-    1. **向外定向 (Outward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 处处指向几何体的**外部**（微积分和物理学默认的**正方向**）。
-    2. **向内定向 (Inward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 处处指向几何体的**内部**。
-- **开放曲面 (Open Surfaces)** —— 如一个雷达锅盖、一个平坦圆盘。
-    开放曲面按题目选定法向方向；对图形曲面 <span class="course-math" data-tex="z=f(x,y)" data-display="false"><code>z=f(x,y)</code></span>，可区分：
-    1. **向上定向 (Upward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 的 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 轴分量（即 <span class="course-math" data-tex="\mathbf{k}" data-display="false"><code>\mathbf{k}</code></span> 分量）必须是**正数**。
-    2. **向下定向 (Downward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 的 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 轴分量必须是**负数**。
+- **封闭曲面（Closed Surfaces）**
+  封闭曲面默认只有两种定向：
+  1. **向外定向（Outward Orientation）**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 处处指向几何体的**外部**（微积分和物理学默认的**正方向**）。
+  2. **向内定向（Inward Orientation）**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 处处指向几何体的**内部**。
+- **开放曲面（Open Surfaces）** —— 如一个雷达锅盖、一个平坦圆盘。
+  开放曲面按题目选定法向方向；对图形曲面 <span class="course-math" data-tex="z=f(x,y)" data-display="false"><code>z=f(x,y)</code></span>，可区分：
+  1. **向上定向（Upward Orientation）**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 的 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 轴分量（即 <span class="course-math" data-tex="\mathbf{k}" data-display="false"><code>\mathbf{k}</code></span> 分量）必须是**正数**。
+  2. **向下定向（Downward Orientation）**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 的 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 轴分量必须是**负数**。
 
 类似于之前的多重积分，还可以求曲面的质量（<span class="course-math" data-tex="\iint \delta\,\mathrm{d}\sigma" data-display="false"><code>\iint \delta\,\mathrm{d}\sigma</code></span>）和质心/转动惯量等。
 
@@ -187,13 +183,12 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 4. **区域内处处无旋：<span class="course-math" data-tex="\nabla \times \mathbf{F} = \mathbf{0}" data-display="false"><code>\nabla \times \mathbf{F} = \mathbf{0}</code></span>**。
 
 
-
 ### 散度定理
 {: #section-4 }
 
 
-> 1. 曲面 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 必须是一个**分段平滑 (Piecewise smooth)** 的**闭合曲面 (Closed Surface)**（比如完整的球面、立方体表面、圆柱体含上下底面）。它包围着一个三维立体区域 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span>。
-> 2. 法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 必须是**向外定向的单位法向量 (Outward unit normal vector)**。
+> 1. 曲面 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 必须是一个**分段平滑（Piecewise smooth）** 的**闭合曲面（Closed Surface）**（比如完整的球面、立方体表面、圆柱体含上下底面）。它包围着一个三维立体区域 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span>。
+> 2. 法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 必须是**向外定向的单位法向量（Outward unit normal vector）**。
 > 3. 向量场 <span class="course-math" data-tex="\mathbf{F} = M\mathbf{i} + N\mathbf{j} + P\mathbf{k}" data-display="false"><code>\mathbf{F} = M\mathbf{i} + N\mathbf{j} + P\mathbf{k}</code></span> 的三个分量在区域 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span> 及其边界 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 上必须有**连续的一阶偏导数**。
 
 **【三维散度定义】**：在三维空间某一点上，流体向外膨胀的微观速率为：
@@ -212,16 +207,16 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
 
 （考点：对于一个场 <span class="course-math" data-tex="\mathbf{G}" data-display="false"><code>\mathbf{G}</code></span>，是否存在某个向量场 <span class="course-math" data-tex="\mathbf{F}" data-display="false"><code>\mathbf{F}</code></span>，使得 <span class="course-math" data-tex="\mathbf{G} = \nabla \times\mathbf{F}" data-display="false"><code>\mathbf{G} = \nabla \times\mathbf{F}</code></span>？只需要去算算 <span class="course-math" data-tex="\nabla \cdot \mathbf{G}" data-display="false"><code>\nabla \cdot \mathbf{G}</code></span>，只要它不为零，就不可能存在 <span class="course-math" data-tex="\mathbf{F}" data-display="false"><code>\mathbf{F}</code></span>）。
 
+
 ### 总结
 {: #section-5 }
 
 
-
-| **定理名称**                                                  | **维度与几何体**                               | **内部积分 (区域上的“导数”累积)**                                                                                                      | **=**   | **边界积分 (边界上的“原函数”表现)**                                                                                         |
+| **定理名称**                                                  | **维度与几何体**                               | **内部积分（区域上的“导数”累积）**                                                                                                      | **=**   | **边界积分（边界上的“原函数”表现）**                                                                                         |
 | --------------------------------------------------------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------- | -------------------------------------------------------------------------------------------------------------- |
-| **微积分基本定理** (Fundamental Theorem)                         | **1 维**<br>线段区间 <span class="course-math" data-tex="[a,b]" data-display="false"><code>[a,b]</code></span>    | <span class="course-math" data-tex="\displaystyle\int_a^b \color{red}{f&#x27;(x)} \, \mathrm{d}x" data-display="false"><code>\displaystyle\int_a^b \color{red}{f&#x27;(x)} \, \mathrm{d}x</code></span><br>_(内部导数的线积分)_                                             | **<span class="course-math" data-tex="=" data-display="false"><code>=</code></span>** | <span class="course-math" data-tex="\displaystyle \color{blue}{f(b) - f(a)}" data-display="false"><code>\displaystyle \color{blue}{f(b) - f(a)}</code></span><br>_(两端点的值相减)_                                         |
-| **格林定理 (环流-旋度)**<br>(Green's - Circulation) | **2 维**<br>平坦闭区域 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span>       | <span class="course-math" data-tex="\displaystyle\iint_R \color{red}{(\nabla \times \mathbf{F}) \cdot \mathbf{k}} \, \mathrm{d}A" data-display="false"><code>\displaystyle\iint_R \color{red}{(\nabla \times \mathbf{F}) \cdot \mathbf{k}} \, \mathrm{d}A</code></span><br>_(内部微观旋度的面积分)_      | **<span class="course-math" data-tex="=" data-display="false"><code>=</code></span>** | <span class="course-math" data-tex="\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathrm{d}\mathbf{r}}" data-display="false"><code>\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathrm{d}\mathbf{r}}</code></span><br>_(边界曲线上的总环流做功)_             |
-| **格林定理 (通量-散度)**<br>(Green's - Flux)        | **2 维**<br>平坦闭区域 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span>       | <span class="course-math" data-tex="\displaystyle\iint_R \color{red}{(\nabla \cdot \mathbf{F})} \, \mathrm{d}A" data-display="false"><code>\displaystyle\iint_R \color{red}{(\nabla \cdot \mathbf{F})} \, \mathrm{d}A</code></span><br>_(内部微观散度的面积分)_                        | **<span class="course-math" data-tex="=" data-display="false"><code>=</code></span>** | <span class="course-math" data-tex="\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathbf{n}} \, \mathrm{d}s" data-display="false"><code>\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathbf{n}} \, \mathrm{d}s</code></span><br>_(穿过边界曲线的总外通量)_        |
-| **斯托克斯定理**<br>(Stokes' Theorem)             | **3 维 (曲面)**<br>空间弯曲曲面 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> | <span class="course-math" data-tex="\displaystyle\iint_S \color{red}{(\nabla \times \mathbf{F}) \cdot \mathbf{n}} \, \mathrm{d}\sigma" data-display="false"><code>\displaystyle\iint_S \color{red}{(\nabla \times \mathbf{F}) \cdot \mathbf{n}} \, \mathrm{d}\sigma</code></span><br>_(曲面微观旋度的面积分)_ | **<span class="course-math" data-tex="=" data-display="false"><code>=</code></span>** | <span class="course-math" data-tex="\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathrm{d}\mathbf{r}}" data-display="false"><code>\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathrm{d}\mathbf{r}}</code></span><br>_(边界铁丝圈上的总环流做功)_            |
-| **散度定理 (高斯公式)**<br>(Divergence Theorem)     | **3 维 (实体)**<br>实心立体空间 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span> | <span class="course-math" data-tex="\displaystyle\iiint_D \color{red}{(\nabla \cdot \mathbf{F})} \, \mathrm{d}V" data-display="false"><code>\displaystyle\iiint_D \color{red}{(\nabla \cdot \mathbf{F})} \, \mathrm{d}V</code></span><br>_(立体微观散度的体积分)_                       | **<span class="course-math" data-tex="=" data-display="false"><code>=</code></span>** | <span class="course-math" data-tex="\displaystyle\iint_S \color{blue}{\mathbf{F} \cdot \mathbf{n}} \, \mathrm{d}\sigma" data-display="false"><code>\displaystyle\iint_S \color{blue}{\mathbf{F} \cdot \mathbf{n}} \, \mathrm{d}\sigma</code></span><br>_(穿过边界闭合曲面的总外通量)_ |
+| **微积分基本定理**（Fundamental Theorem）                         | **1 维**<br>线段区间 <span class="course-math" data-tex="[a,b]" data-display="false"><code>[a,b]</code></span>    | <span class="course-math" data-tex="\displaystyle\int_a^b \color{red}{f&#x27;(x)} \, \mathrm{d}x" data-display="false"><code>\displaystyle\int_a^b \color{red}{f&#x27;(x)} \, \mathrm{d}x</code></span><br>_（内部导数的线积分）_                                             | **<span class="course-math" data-tex="=" data-display="false"><code>=</code></span>** | <span class="course-math" data-tex="\displaystyle \color{blue}{f(b) - f(a)}" data-display="false"><code>\displaystyle \color{blue}{f(b) - f(a)}</code></span><br>_（两端点的值相减）_                                         |
+| **格林定理（环流-旋度）**<br>（Green's - Circulation） | **2 维**<br>平坦闭区域 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span>       | <span class="course-math" data-tex="\displaystyle\iint_R \color{red}{(\nabla \times \mathbf{F}) \cdot \mathbf{k}} \, \mathrm{d}A" data-display="false"><code>\displaystyle\iint_R \color{red}{(\nabla \times \mathbf{F}) \cdot \mathbf{k}} \, \mathrm{d}A</code></span><br>_（内部微观旋度的面积分）_      | **<span class="course-math" data-tex="=" data-display="false"><code>=</code></span>** | <span class="course-math" data-tex="\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathrm{d}\mathbf{r}}" data-display="false"><code>\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathrm{d}\mathbf{r}}</code></span><br>_（边界曲线上的总环流做功）_             |
+| **格林定理（通量-散度）**<br>（Green's - Flux）        | **2 维**<br>平坦闭区域 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span>       | <span class="course-math" data-tex="\displaystyle\iint_R \color{red}{(\nabla \cdot \mathbf{F})} \, \mathrm{d}A" data-display="false"><code>\displaystyle\iint_R \color{red}{(\nabla \cdot \mathbf{F})} \, \mathrm{d}A</code></span><br>_（内部微观散度的面积分）_                        | **<span class="course-math" data-tex="=" data-display="false"><code>=</code></span>** | <span class="course-math" data-tex="\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathbf{n}} \, \mathrm{d}s" data-display="false"><code>\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathbf{n}} \, \mathrm{d}s</code></span><br>_（穿过边界曲线的总外通量）_        |
+| **斯托克斯定理**<br>（Stokes' Theorem）             | **3 维（曲面）**<br>空间弯曲曲面 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> | <span class="course-math" data-tex="\displaystyle\iint_S \color{red}{(\nabla \times \mathbf{F}) \cdot \mathbf{n}} \, \mathrm{d}\sigma" data-display="false"><code>\displaystyle\iint_S \color{red}{(\nabla \times \mathbf{F}) \cdot \mathbf{n}} \, \mathrm{d}\sigma</code></span><br>_（曲面微观旋度的面积分）_ | **<span class="course-math" data-tex="=" data-display="false"><code>=</code></span>** | <span class="course-math" data-tex="\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathrm{d}\mathbf{r}}" data-display="false"><code>\displaystyle\oint_C \color{blue}{\mathbf{F} \cdot \mathrm{d}\mathbf{r}}</code></span><br>_（边界铁丝圈上的总环流做功）_            |
+| **散度定理（高斯公式）**<br>（Divergence Theorem）     | **3 维（实体）**<br>实心立体空间 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span> | <span class="course-math" data-tex="\displaystyle\iiint_D \color{red}{(\nabla \cdot \mathbf{F})} \, \mathrm{d}V" data-display="false"><code>\displaystyle\iiint_D \color{red}{(\nabla \cdot \mathbf{F})} \, \mathrm{d}V</code></span><br>_（立体微观散度的体积分）_                       | **<span class="course-math" data-tex="=" data-display="false"><code>=</code></span>** | <span class="course-math" data-tex="\displaystyle\iint_S \color{blue}{\mathbf{F} \cdot \mathbf{n}} \, \mathrm{d}\sigma" data-display="false"><code>\displaystyle\iint_S \color{blue}{\mathbf{F} \cdot \mathbf{n}} \, \mathrm{d}\sigma</code></span><br>_（穿过边界闭合曲面的总外通量）_ |
 {% endraw %}

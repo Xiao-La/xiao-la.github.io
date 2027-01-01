@@ -5,7 +5,7 @@ course_title: "数据结构与算法分析"
 section: ""
 status: "completed"
 created_at: "2026-11-06T22:04:29+08:00"
-updated_at: "2026-12-09T17:12:05+08:00"
+updated_at: "2027-01-01T16:44:39+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -28,10 +28,11 @@ excerpt: "数据结构与算法分析 · Data Structures"
 
 常见的操作：
 - **Search(S, k)**：返回 key 为 k 的元素的 pointer。
-- **Insert(S, x)**：把 pointer <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 指向的元素加到 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 里 。
+- **Insert(S, x)**：把 pointer <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 指向的元素加到 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 里。
 - **Delete(S, x)**：把 pointer <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 指向的 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中的元素从 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 中删掉。
-- **Minimum(S), Maximum(S)** ：返回 key 最小/最大的元素的 pointer。
-- **Successor(S, x), Predecessor(S, x)** ：返回比 pointer <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 指向的元素的 key  的下一个更大/更小的元素的 pointer。
+- **Minimum(S), Maximum(S)**：返回 key 最小/最大的元素的 pointer。
+- **Successor(S, x), Predecessor(S, x)**：返回比 pointer <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 指向的元素的 key 的下一个更大/更小的元素的 pointer。
+
 
 ## 基本数据结构
 {: #section-1 }
@@ -70,7 +71,7 @@ excerpt: "数据结构与算法分析 · Data Structures"
 </pre>
 
 
-### 队列（Queue） 
+### 队列（Queue）
 {: #section-3 }
 
 
@@ -106,7 +107,7 @@ excerpt: "数据结构与算法分析 · Data Structures"
 {: #section-4 }
 
 
-用一个堆来实现。这里就是把出队操作变成弹出具有最大/最小的 key 的元素。另外，以最大堆实现的 max-priority queue为例，还可以支持增大一个元素的 key，只需要 float up 即可。
+用一个堆来实现。这里就是把出队操作变成弹出具有最大/最小的 key 的元素。另外，以最大堆实现的 max-priority queue 为例，还可以支持增大一个元素的 key，只需要 float up 即可。
 - **handle:** 把一个对象与它在一个数据结构（比如堆）中的位置映射起来。在操作中我们也要去维护每个对象的 handle。
 
 <pre class="course-pseudocode">\begin{algorithm}
@@ -163,11 +164,11 @@ excerpt: "数据结构与算法分析 · Data Structures"
 这些操作最多都是 <span class="course-math" data-tex="O(\log n)" data-display="false"><code>O(\log n)</code></span> 的。
 
 
-### 链表（Linked List）：
+### 链表（Linked List）
 {: #section-5 }
 
 
-除了 key，还对每一个元素 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 存两个 attribute：<span class="course-math" data-tex="x.prev" data-display="false"><code>x.prev</code></span> 和 <span class="course-math" data-tex="x.next" data-display="false"><code>x.next</code></span>，分别指向 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的前驱和后继，这就是双向链表（doubly linked list）。若只存后继，那就是单向链表（singly linked list），把列表的头（head）和尾（tail）接起来，就会有循环链表（circular list）。
+除了 key，还对每一个元素 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 存两个 attribute：<span class="course-math" data-tex="x.\mathit{prev}" data-display="false"><code>x.\mathit{prev}</code></span> 和 <span class="course-math" data-tex="x.\mathit{next}" data-display="false"><code>x.\mathit{next}</code></span>，分别指向 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的前驱和后继，这就是双向链表（doubly linked list）。若只存后继，那就是单向链表（singly linked list），把列表的头（head）和尾（tail）接起来，就会有循环链表（circular list）。
 一个双向链表：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures-8.webp' | relative_url }}{% raw %}" alt="Data Structures-8" width="595" height="72" loading="lazy" decoding="async">
 一些支持的操作：
@@ -211,7 +212,7 @@ excerpt: "数据结构与算法分析 · Data Structures"
 \end{algorithmic}
 \end{algorithm}
 </pre>
-如果我们创建一个 dummy 的 sentinel 元素，记为 <span class="course-math" data-tex="L.nil" data-display="false"><code>L.nil</code></span>，令它的后继为 head，前驱为 tail，那么就得到一个双向的循环链表，这里上述的代码可以简化，因为一些边界情况不用考虑了。
+如果我们创建一个 dummy 的 sentinel 元素，记为 <span class="course-math" data-tex="L.\mathit{nil}" data-display="false"><code>L.\mathit{nil}</code></span>，令它的后继为 head，前驱为 tail，那么就得到一个双向的循环链表，这里上述的代码可以简化，因为一些边界情况不用考虑了。
 
 这里插入和删除一个已知的元素都是 <span class="course-math" data-tex="O(1)" data-display="false"><code>O(1)</code></span> 的。搜索是 <span class="course-math" data-tex="O(n)" data-display="false"><code>O(n)</code></span> 的。
 
@@ -241,25 +242,27 @@ excerpt: "数据结构与算法分析 · Data Structures"
 - 用一个类似链表的结构，每个节点有 attributes T.root, left child pointer, right child pointer, parent pointer，便于遍历。
 - 也可以像之前的 heap 那样，用单个数组实现
 
+
 ### 归纳证明
 {: #section-7 }
 
 
 在树上证明一个命题，可以用归纳法：
 Base case: 说明对“最小的树”成立（依据具体情况，可能是一个空的树，也可能是一个根节点）
-Induction step:  更大的树由根节点，左子树，右子树（可能为空）组成。假设命题对左右子树成立，然后推出对整个树成立。
+Induction step: 更大的树由根节点，左子树，右子树（可能为空）组成。假设命题对左右子树成立，然后推出对整个树成立。
 
 例如，要证明：一个高度至多为 <span class="course-math" data-tex="h" data-display="false"><code>h</code></span> 的二叉树有不多于 <span class="course-math" data-tex="2^{h}" data-display="false"><code>2^{h}</code></span> 个叶节点。
 - Base case：对于 <span class="course-math" data-tex="h=0" data-display="false"><code>h=0</code></span>，那要么是空集，要么是一个根节点，所以 <span class="course-math" data-tex="\#(\text{leaves})\leq1=2^{0}" data-display="false"><code>\#(\text{leaves})\leq1=2^{0}</code></span>。
 - Inductive Step：假设对 <span class="course-math" data-tex="h-1" data-display="false"><code>h-1</code></span> 成立，那么对 <span class="course-math" data-tex="h" data-display="false"><code>h</code></span>，左子树和右子树都满足归纳假设，于是对这个树有 <span class="course-math" data-tex="\#(\text{leaves})\leq2 \cdot 2^{h-1}=2^{h}" data-display="false"><code>\#(\text{leaves})\leq2 \cdot 2^{h-1}=2^{h}</code></span>。
+
 
 ### 二叉搜索树（Binary search tree）
 {: #section-8 }
 
 
 一个二叉树，每个节点 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 满足 binary search tree property：
-- <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的左子树的任一节点 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 满足 <span class="course-math" data-tex="y.key\leq x.key" data-display="false"><code>y.key\leq x.key</code></span>。
-- <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的右子树的任一节点 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 满足 <span class="course-math" data-tex="y.key\geq x.key" data-display="false"><code>y.key\geq x.key</code></span>。
+- <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的左子树的任一节点 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 满足 <span class="course-math" data-tex="y.\mathit{key}\leq x.\mathit{key}" data-display="false"><code>y.\mathit{key}\leq x.\mathit{key}</code></span>。
+- <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的右子树的任一节点 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 满足 <span class="course-math" data-tex="y.\mathit{key}\geq x.\mathit{key}" data-display="false"><code>y.\mathit{key}\geq x.\mathit{key}</code></span>。
 
 二叉搜索树上的一些操作：
 <pre class="course-pseudocode">\begin{algorithm}
@@ -407,6 +410,7 @@ Induction step:  更大的树由根节点，左子树，右子树（可能为空
 
 平衡树（self-balancing trees）通过一些操作让二叉查找树的树高变成 <span class="course-math" data-tex="O(\log n)" data-display="false"><code>O(\log n)</code></span> 的。
 
+
 ### AVL Trees
 {: #section-9 }
 
@@ -416,8 +420,8 @@ Induction step:  更大的树由根节点，左子树，右子树（可能为空
 - 对于每个节点，左子树的树高和右子树的树高最多差 1。
 - 也就是说，对于每个节点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，左右子树分别为 <span class="course-math" data-tex="T_{l},T_{r}" data-display="false"><code>T_{l},T_{r}</code></span>，定义平衡因子（Balance Factor）：
 
-<span class="course-math course-math-display" data-tex="bal(v)=h(T_{l})-h(T_{r})" data-display="true"><code>bal(v)=h(T_{l})-h(T_{r})</code></span>
-- 那么 AVL 树需要保证 <span class="course-math" data-tex="bal(v)\in \{ -1,0,1 \}" data-display="false"><code>bal(v)\in \{ -1,0,1 \}</code></span> 对任意节点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>。
+<span class="course-math course-math-display" data-tex="\mathrm{bal}(v)=h(T_{l})-h(T_{r})" data-display="true"><code>\mathrm{bal}(v)=h(T_{l})-h(T_{r})</code></span>
+- 那么 AVL 树需要保证 <span class="course-math" data-tex="\mathrm{bal}(v)\in \{ -1,0,1 \}" data-display="false"><code>\mathrm{bal}(v)\in \{ -1,0,1 \}</code></span> 对任意节点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>。
 
 **定理：** 令 <span class="course-math" data-tex="\varphi= \frac{\sqrt{5}+1}{2}" data-display="false"><code>\varphi= \frac{\sqrt{5}+1}{2}</code></span>，那么 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个节点的 AVL 树的树高满足
 <span class="course-math course-math-display" data-tex="h\leq \frac{\log n}{\log \varphi}" data-display="true"><code>h\leq \frac{\log n}{\log \varphi}</code></span>
@@ -427,13 +431,13 @@ Induction step:  更大的树由根节点，左子树，右子树（可能为空
 - 对于 <span class="course-math" data-tex="h\geq 2" data-display="false"><code>h\geq 2</code></span>，则必须由一个根节点，一个高度为 <span class="course-math" data-tex="h-1" data-display="false"><code>h-1</code></span> 的子树，和一个高度至少为 <span class="course-math" data-tex="h-2" data-display="false"><code>h-2</code></span> 的子树组成，于是
 
 <span class="course-math course-math-display" data-tex="A(h)=1+A(h-1)+A(h-2)" data-display="true"><code>A(h)=1+A(h-1)+A(h-2)</code></span>
-- 这里有 <span class="course-math" data-tex="A(h)=Fib(h+2)-1" data-display="false"><code>A(h)=Fib(h+2)-1</code></span>，其中 <span class="course-math" data-tex="Fib(k)" data-display="false"><code>Fib(k)</code></span> 为下标从零开始的斐波那契数列（<span class="course-math" data-tex="Fib(0)=Fib(1)=1" data-display="false"><code>Fib(0)=Fib(1)=1</code></span>）。这可以用归纳证明。
--  根据斐波那契数列的闭式公式，有不等式
+- 这里有 <span class="course-math" data-tex="A(h)=\mathrm{Fib}(h+2)-1" data-display="false"><code>A(h)=\mathrm{Fib}(h+2)-1</code></span>，其中 <span class="course-math" data-tex="\mathrm{Fib}(k)" data-display="false"><code>\mathrm{Fib}(k)</code></span> 为下标从零开始的斐波那契数列（<span class="course-math" data-tex="\mathrm{Fib}(0)=\mathrm{Fib}(1)=1" data-display="false"><code>\mathrm{Fib}(0)=\mathrm{Fib}(1)=1</code></span>）。这可以用归纳证明。
+- 根据斐波那契数列的闭式公式，有不等式
 
-<span class="course-math course-math-display" data-tex="Fib(k)\geq \frac{1}{\sqrt{5} }\left[ \varphi^{k+1}-1 \right]" data-display="true"><code>Fib(k)\geq \frac{1}{\sqrt{5} }\left[ \varphi^{k+1}-1 \right]</code></span>
+<span class="course-math course-math-display" data-tex="\mathrm{Fib}(k)\geq \frac{1}{\sqrt{5} }\left[ \varphi^{k+1}-1 \right]" data-display="true"><code>\mathrm{Fib}(k)\geq \frac{1}{\sqrt{5} }\left[ \varphi^{k+1}-1 \right]</code></span>
 - 因此，有
 
-<span class="course-math course-math-display" data-tex="n\geq A(h)= Fib(h+2)-1\geq \frac{1}{\sqrt{5} }\left[ \varphi^{h+3}-1 \right]-1" data-display="true"><code>n\geq A(h)= Fib(h+2)-1\geq \frac{1}{\sqrt{5} }\left[ \varphi^{h+3}-1 \right]-1</code></span>
+<span class="course-math course-math-display" data-tex="n\geq A(h)= \mathrm{Fib}(h+2)-1\geq \frac{1}{\sqrt{5} }\left[ \varphi^{h+3}-1 \right]-1" data-display="true"><code>n\geq A(h)= \mathrm{Fib}(h+2)-1\geq \frac{1}{\sqrt{5} }\left[ \varphi^{h+3}-1 \right]-1</code></span>
 - 化简得到
 
 <span class="course-math course-math-display" data-tex="\sqrt{5}n+\sqrt{5}+1 \geq \varphi ^{h+3}" data-display="true"><code>\sqrt{5}n+\sqrt{5}+1 \geq \varphi ^{h+3}</code></span>
@@ -441,17 +445,17 @@ Induction step:  更大的树由根节点，左子树，右子树（可能为空
 
 <span class="course-math course-math-display" data-tex="h \leq  \frac{\log(\sqrt{5}n+\sqrt{5}+1)}{\log \varphi}-3\leq \frac{\log n}{\log \varphi}" data-display="true"><code>h \leq  \frac{\log(\sqrt{5}n+\sqrt{5}+1)}{\log \varphi}-3\leq \frac{\log n}{\log \varphi}</code></span>
 
-**插入操作。** 插入 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span>，先按正常的 BST 去做；考虑搜索路径，我们从下至上回溯搜索路径，同时做 **重新平衡**。考虑做到了节点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> ，假设它的**右孩子** <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> **在搜索路径上**（左孩子的情况是对称的）。那么有三种情况：
-- <span class="course-math" data-tex="bal(v)=1" data-display="false"><code>bal(v)=1</code></span>。那么，只需要设 <span class="course-math" data-tex="bal(v)=0" data-display="false"><code>bal(v)=0</code></span> 即可。并且，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 这个子树的高度没变，所以不需要再向上回溯了。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures.webp' | relative_url }}{% raw %}" alt="Data Structures" width="480" height="144" loading="lazy" decoding="async">
-- <span class="course-math" data-tex="bal(v)=0" data-display="false"><code>bal(v)=0</code></span>。那么，只需要设 <span class="course-math" data-tex="bal(v)=-1" data-display="false"><code>bal(v)=-1</code></span> 即可。这时候 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 这个子树的高度增加了，所以还需要向上回溯，除非 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 已经是根节点了。
-- <span class="course-math" data-tex="bal(v)=-1" data-display="false"><code>bal(v)=-1</code></span>，那么插入之后，这个子树变得不平衡了！考虑搜索路径上向下连着的三个节点 <span class="course-math" data-tex="v,x,w" data-display="false"><code>v,x,w</code></span>。分两种情况：
-  - <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的右孩子。那么我们需要向左旋转（rotate）这个树：令 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 为 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的 parent，令 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的左子树变成 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的右子树，那么操作之后 <span class="course-math" data-tex="bal(x)=bal(v)=0" data-display="false"><code>bal(x)=bal(v)=0</code></span>。旋转后也不需要再向上回溯。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures-9.webp' | relative_url }}{% raw %}" alt="Data Structures-9" width="413" height="213" loading="lazy" decoding="async">
-  - <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的左孩子。可以先在 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 处右旋一次，再在 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 处左旋一次。这里，最后的结果会是 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 成为了根节点，且 <span class="course-math" data-tex="bal(w)=0" data-display="false"><code>bal(w)=0</code></span>。若初始 <span class="course-math" data-tex="bal(w)=-1" data-display="false"><code>bal(w)=-1</code></span>，那么结果（如下图）为 <span class="course-math" data-tex="bal(v)=1,bal(x)=0" data-display="false"><code>bal(v)=1,bal(x)=0</code></span>。若初始 <span class="course-math" data-tex="bal(w)=1" data-display="false"><code>bal(w)=1</code></span>，那么结果为 <span class="course-math" data-tex="bal(v)=0,bal(x)=-1" data-display="false"><code>bal(v)=0,bal(x)=-1</code></span>。若初始 <span class="course-math" data-tex="bal(w)=0(w=z)" data-display="false"><code>bal(w)=0(w=z)</code></span>，那么 <span class="course-math" data-tex="bal(v)=bal(x)=0" data-display="false"><code>bal(v)=bal(x)=0</code></span>。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures-10.webp' | relative_url }}{% raw %}" alt="Data Structures-10" width="499" height="288" loading="lazy" decoding="async">
+**插入操作。** 插入 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span>，先按正常的 BST 去做；考虑搜索路径，我们从下至上回溯搜索路径，同时做 **重新平衡**。考虑做到了节点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，假设它的**右孩子** <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> **在搜索路径上**（左孩子的情况是对称的）。那么有三种情况：
+- <span class="course-math" data-tex="\mathrm{bal}(v)=1" data-display="false"><code>\mathrm{bal}(v)=1</code></span>。那么，只需要设 <span class="course-math" data-tex="\mathrm{bal}(v)=0" data-display="false"><code>\mathrm{bal}(v)=0</code></span> 即可。并且，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 这个子树的高度没变，所以不需要再向上回溯了。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures.webp' | relative_url }}{% raw %}" alt="Data Structures" width="480" height="144" loading="lazy" decoding="async">
+- <span class="course-math" data-tex="\mathrm{bal}(v)=0" data-display="false"><code>\mathrm{bal}(v)=0</code></span>。那么，只需要设 <span class="course-math" data-tex="\mathrm{bal}(v)=-1" data-display="false"><code>\mathrm{bal}(v)=-1</code></span> 即可。这时候 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 这个子树的高度增加了，所以还需要向上回溯，除非 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 已经是根节点了。
+- <span class="course-math" data-tex="\mathrm{bal}(v)=-1" data-display="false"><code>\mathrm{bal}(v)=-1</code></span>，那么插入之后，这个子树变得不平衡了！考虑搜索路径上向下连着的三个节点 <span class="course-math" data-tex="v,x,w" data-display="false"><code>v,x,w</code></span>。分两种情况：
+  - <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的右孩子。那么我们需要向左旋转（rotate）这个树：令 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 为 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的 parent，令 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的左子树变成 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的右子树，那么操作之后 <span class="course-math" data-tex="\mathrm{bal}(x)=\mathrm{bal}(v)=0" data-display="false"><code>\mathrm{bal}(x)=\mathrm{bal}(v)=0</code></span>。旋转后也不需要再向上回溯。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures-9.webp' | relative_url }}{% raw %}" alt="Data Structures-9" width="413" height="213" loading="lazy" decoding="async">
+  - <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的左孩子。可以先在 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 处右旋一次，再在 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 处左旋一次。这里，最后的结果会是 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 成为了根节点，且 <span class="course-math" data-tex="\mathrm{bal}(w)=0" data-display="false"><code>\mathrm{bal}(w)=0</code></span>。若初始 <span class="course-math" data-tex="\mathrm{bal}(w)=-1" data-display="false"><code>\mathrm{bal}(w)=-1</code></span>，那么结果（如下图）为 <span class="course-math" data-tex="\mathrm{bal}(v)=1,\mathrm{bal}(x)=0" data-display="false"><code>\mathrm{bal}(v)=1,\mathrm{bal}(x)=0</code></span>。若初始 <span class="course-math" data-tex="\mathrm{bal}(w)=1" data-display="false"><code>\mathrm{bal}(w)=1</code></span>，那么结果为 <span class="course-math" data-tex="\mathrm{bal}(v)=0,\mathrm{bal}(x)=-1" data-display="false"><code>\mathrm{bal}(v)=0,\mathrm{bal}(x)=-1</code></span>。若初始 <span class="course-math" data-tex="\mathrm{bal}(w)=0(w=z)" data-display="false"><code>\mathrm{bal}(w)=0(w=z)</code></span>，那么 <span class="course-math" data-tex="\mathrm{bal}(v)=\mathrm{bal}(x)=0" data-display="false"><code>\mathrm{bal}(v)=\mathrm{bal}(x)=0</code></span>。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures-10.webp' | relative_url }}{% raw %}" alt="Data Structures-10" width="499" height="288" loading="lazy" decoding="async">
 
 **删除操作。** 类似地，我们正常按 BST 删完之后，我们回溯搜索路径。这里不妨假设删除减少了 **左子树** 的树高（右子树是对称的）。分三种情况：
-- <span class="course-math" data-tex="bal(v)=1" data-display="false"><code>bal(v)=1</code></span>，那么只需要设 <span class="course-math" data-tex="bal(v)=0" data-display="false"><code>bal(v)=0</code></span> 即可。这里 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 子树的高度减少了，所以需要继续向上回溯。
-- <span class="course-math" data-tex="bal(v)=0" data-display="false"><code>bal(v)=0</code></span>，那么只需要设 <span class="course-math" data-tex="bal(v)=-1" data-display="false"><code>bal(v)=-1</code></span> 即可。这里 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 子树的高度没变，所以不需要再向上回溯。
-- <span class="course-math" data-tex="bal(v)=-1" data-display="false"><code>bal(v)=-1</code></span>。那么左子树会变得比右子树的树高少 <span class="course-math" data-tex="2" data-display="false"><code>2</code></span>！考虑 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的右孩子 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span>（也就是较高的那一侧）。有两种情况：
-  - <span class="course-math" data-tex="bal(x)\in \{ -1,0 \}" data-display="false"><code>bal(x)\in \{ -1,0 \}</code></span>。那么在 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 处向左旋转就好了。这里若 <span class="course-math" data-tex="bal(x)=0" data-display="false"><code>bal(x)=0</code></span>，那么最后 <span class="course-math" data-tex="bal(v)=-1,bal(x)=1" data-display="false"><code>bal(v)=-1,bal(x)=1</code></span>，树高没变，就不用向上回溯了。若 <span class="course-math" data-tex="bal(x)=-1" data-display="false"><code>bal(x)=-1</code></span>，那么最后 <span class="course-math" data-tex="bal(v)=bal(x)=0" data-display="false"><code>bal(v)=bal(x)=0</code></span>，还需要向上回溯，因为树高变了。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures-11.webp' | relative_url }}{% raw %}" alt="Data Structures-11" width="451" height="213" loading="lazy" decoding="async">
-  - <span class="course-math" data-tex="bal(x)=1" data-display="false"><code>bal(x)=1</code></span>。需要两次旋转，旋转完也还要向上回溯。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures-12.webp' | relative_url }}{% raw %}" alt="Data Structures-12" width="483" height="266" loading="lazy" decoding="async">
+- <span class="course-math" data-tex="\mathrm{bal}(v)=1" data-display="false"><code>\mathrm{bal}(v)=1</code></span>，那么只需要设 <span class="course-math" data-tex="\mathrm{bal}(v)=0" data-display="false"><code>\mathrm{bal}(v)=0</code></span> 即可。这里 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 子树的高度减少了，所以需要继续向上回溯。
+- <span class="course-math" data-tex="\mathrm{bal}(v)=0" data-display="false"><code>\mathrm{bal}(v)=0</code></span>，那么只需要设 <span class="course-math" data-tex="\mathrm{bal}(v)=-1" data-display="false"><code>\mathrm{bal}(v)=-1</code></span> 即可。这里 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 子树的高度没变，所以不需要再向上回溯。
+- <span class="course-math" data-tex="\mathrm{bal}(v)=-1" data-display="false"><code>\mathrm{bal}(v)=-1</code></span>。那么左子树会变得比右子树的树高少 <span class="course-math" data-tex="2" data-display="false"><code>2</code></span>！考虑 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的右孩子 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span>（也就是较高的那一侧）。有两种情况：
+  - <span class="course-math" data-tex="\mathrm{bal}(x)\in \{ -1,0 \}" data-display="false"><code>\mathrm{bal}(x)\in \{ -1,0 \}</code></span>。那么在 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 处向左旋转就好了。这里若 <span class="course-math" data-tex="\mathrm{bal}(x)=0" data-display="false"><code>\mathrm{bal}(x)=0</code></span>，那么最后 <span class="course-math" data-tex="\mathrm{bal}(v)=-1,\mathrm{bal}(x)=1" data-display="false"><code>\mathrm{bal}(v)=-1,\mathrm{bal}(x)=1</code></span>，树高没变，就不用向上回溯了。若 <span class="course-math" data-tex="\mathrm{bal}(x)=-1" data-display="false"><code>\mathrm{bal}(x)=-1</code></span>，那么最后 <span class="course-math" data-tex="\mathrm{bal}(v)=\mathrm{bal}(x)=0" data-display="false"><code>\mathrm{bal}(v)=\mathrm{bal}(x)=0</code></span>，还需要向上回溯，因为树高变了。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures-11.webp' | relative_url }}{% raw %}" alt="Data Structures-11" width="451" height="213" loading="lazy" decoding="async">
+  - <span class="course-math" data-tex="\mathrm{bal}(x)=1" data-display="false"><code>\mathrm{bal}(x)=1</code></span>。需要两次旋转，旋转完也还要向上回溯。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Data%20Structures-12.webp' | relative_url }}{% raw %}" alt="Data Structures-12" width="483" height="266" loading="lazy" decoding="async">
 {% endraw %}

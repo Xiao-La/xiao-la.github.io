@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "completed"
 created_at: "2026-12-08T14:16:45+08:00"
-updated_at: "2026-12-16T17:56:28+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 7
 layout: "course"
@@ -57,7 +57,7 @@ excerpt: "数字逻辑 · Arithmetic Circuit - 算术电路"
 **Serial Adder（时间换空间）：** 加数和被加数存在两个寄存器 <span class="course-math" data-tex="A,B" data-display="false"><code>A,B</code></span> 里，然后一位一位送到一个全加器里面，全加器一位一位吐出答案（下面是吐回 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 里面），每一位的进位用一个 FF 来存。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Arithmetic%20Circuit%20-%20%E7%AE%97%E6%9C%AF%E7%94%B5%E8%B7%AF-5.webp' | relative_url }}{% raw %}" alt="Arithmetic Circuit - 算术电路-5" width="304" height="250" loading="lazy" decoding="async">它计算的一个例子：<span class="course-math" data-tex="0101+0111=1100" data-display="false"><code>0101+0111=1100</code></span>，各位进位依次为 <span class="course-math" data-tex="1110" data-display="false"><code>1110</code></span>。
 
-| T | Register A(x) | Register B(y) | z(<span class="course-math" data-tex="C_{\text{in}}" data-display="false"><code>C_{\text{in}}</code></span>) | S | Q(<span class="course-math" data-tex="C_{\text{out}}" data-display="false"><code>C_{\text{out}}</code></span>) |
+| T | Register A (x) | Register B (y) | z (<span class="course-math" data-tex="C_{\text{in}}" data-display="false"><code>C_{\text{in}}</code></span>) | S | Q (<span class="course-math" data-tex="C_{\text{out}}" data-display="false"><code>C_{\text{out}}</code></span>) |
 | --- | --- | --- | --- | --- | --- |
 | 0 | 0101 | 0111 | 0 | 0 | 1 |
 | 1 | 0010 | 0011 | 1 | 0 | 1 |
@@ -66,8 +66,9 @@ excerpt: "数字逻辑 · Arithmetic Circuit - 算术电路"
 | 4 | **1100** | 0000 | 0 | 0 | 0 |
 
 最后寄存器 A 里就是和 <span class="course-math" data-tex="1100" data-display="false"><code>1100</code></span>。
-**Decimal Adder（BCD）：** 用 一些 4 位二进制加法器来实现，主要问题是当结果大于 9 的时候，还要额外加 6（也就是模 16 意义下的减 10）。可以列一个真值表（是否需要加 6 与二进制加法结果 <span class="course-math" data-tex="K,Z_{8}Z_{4}Z_{2}Z_{1}" data-display="false"><code>K,Z_{8}Z_{4}Z_{2}Z_{1}</code></span> 的关系），用卡诺图就得到了是否需要加 6 的结果，也就是十进制加法进位： <span class="course-math" data-tex="C_{out}=K+Z_{8}Z_{4}+Z_{8}Z_{2}" data-display="false"><code>C_{out}=K+Z_{8}Z_{4}+Z_{8}Z_{2}</code></span>，其中 <span class="course-math" data-tex="K" data-display="false"><code>K</code></span> 为二进制加法的进位。
+**Decimal Adder（BCD）：** 用 一些 4 位二进制加法器来实现，主要问题是当结果大于 9 的时候，还要额外加 6（也就是模 16 意义下的减 10）。可以列一个真值表（是否需要加 6 与二进制加法结果 <span class="course-math" data-tex="K,Z_{8}Z_{4}Z_{2}Z_{1}" data-display="false"><code>K,Z_{8}Z_{4}Z_{2}Z_{1}</code></span> 的关系），用卡诺图就得到了是否需要加 6 的结果，也就是十进制加法进位：<span class="course-math" data-tex="C_{out}=K+Z_{8}Z_{4}+Z_{8}Z_{2}" data-display="false"><code>C_{out}=K+Z_{8}Z_{4}+Z_{8}Z_{2}</code></span>，其中 <span class="course-math" data-tex="K" data-display="false"><code>K</code></span> 为二进制加法的进位。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Arithmetic%20Circuit%20-%20%E7%AE%97%E6%9C%AF%E7%94%B5%E8%B7%AF-7.webp' | relative_url }}{% raw %}" alt="Arithmetic Circuit - 算术电路-7" width="400" height="386" loading="lazy" decoding="async">
+
 
 ## 乘法器
 {: #section-2 }
@@ -75,6 +76,7 @@ excerpt: "数字逻辑 · Arithmetic Circuit - 算术电路"
 
 一种特殊的乘法器：相当于列竖式，先产生 partial product，再加起来。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Arithmetic%20Circuit%20-%20%E7%AE%97%E6%9C%AF%E7%94%B5%E8%B7%AF-8.webp' | relative_url }}{% raw %}" alt="Arithmetic Circuit - 算术电路-8" width="400" height="162" loading="lazy" decoding="async">2-bit x 2-bit<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Arithmetic%20Circuit%20-%20%E7%AE%97%E6%9C%AF%E7%94%B5%E8%B7%AF-9.webp' | relative_url }}{% raw %}" alt="Arithmetic Circuit - 算术电路-9" width="400" height="354" loading="lazy" decoding="async">4-bit x 3-bit<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Arithmetic%20Circuit%20-%20%E7%AE%97%E6%9C%AF%E7%94%B5%E8%B7%AF-10.webp' | relative_url }}{% raw %}" alt="Arithmetic Circuit - 算术电路-10" width="400" height="248" loading="lazy" decoding="async">
+
 
 ## Other Arithmetic Functions
 {: #section-3 }
@@ -84,9 +86,9 @@ Reduction：例如加减乘除常量，就是把原来的加法器/减法器等�
 
 位扩展：
 - Zero Extension
-    - 01110101 filled to 16 bits: 0000000001110101 `{{8{0}}, 01110101}`
-    - 11110101 filled to 16 bits: 0000000011110101 `{{8{0}}, 11110101}`
+  - 01110101 filled to 16 bits: 0000000001110101 `{{8{0}}, 01110101}`
+  - 11110101 filled to 16 bits: 0000000011110101 `{{8{0}}, 11110101}`
 - Sign Extension: copies the MSB of the operand into the new positions
-    - 01110101 extended to 16 bits: 0000000001110101 `{{8{a7}}, a7, 1110101}`
-    - 11110101 extended to 16 bits: 1111111111110101 `{{8{a7}}, a7, 1110101}`
+  - 01110101 extended to 16 bits: 0000000001110101 `{{8{a7}}, a7, 1110101}`
+  - 11110101 extended to 16 bits: 1111111111110101 `{{8{a7}}, a7, 1110101}`
 {% endraw %}

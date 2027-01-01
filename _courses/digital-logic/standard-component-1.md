@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "completed"
 created_at: "2026-10-13T15:24:29+08:00"
-updated_at: "2026-11-13T20:14:57+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 4
 layout: "course"
@@ -23,10 +23,9 @@ excerpt: "数字逻辑 · Standard Component 1 - 标准组件（组合电路）"
 {: #section-1 }
 
 
-
 **One-hot Representation.** 用 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个 bit 的比特串表示 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个元素，每串都只有一个 bit 为 1，其他 bit 为 0（或是反过来）。
 
-例如： **3-to-8-Line Decoder.**
+例如：**3-to-8-Line Decoder.**
 
 | <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> | <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> | <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> | <span class="course-math" data-tex="D_0" data-display="false"><code>D_0</code></span> | <span class="course-math" data-tex="D_1" data-display="false"><code>D_1</code></span> | <span class="course-math" data-tex="D_2" data-display="false"><code>D_2</code></span> | <span class="course-math" data-tex="D_3" data-display="false"><code>D_3</code></span> | <span class="course-math" data-tex="D_4" data-display="false"><code>D_4</code></span> | <span class="course-math" data-tex="D_5" data-display="false"><code>D_5</code></span> | <span class="course-math" data-tex="D_6" data-display="false"><code>D_6</code></span> | <span class="course-math" data-tex="D_7" data-display="false"><code>D_7</code></span> |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -49,7 +48,7 @@ excerpt: "数字逻辑 · Standard Component 1 - 标准组件（组合电路）"
 
 例：一个 decoder 可以得到 minterm 的取反，那对 <span class="course-math" data-tex="F=\sum(0,1,2,5,6)" data-display="false"><code>F=\sum(0,1,2,5,6)</code></span>，我们可以：
 - <span class="course-math" data-tex="F=(F&#x27;)&#x27;=((m_{0}+m_{1}+m_{2}+m_{5}+m_{6})&#x27;)&#x27;=(m_{0}&#x27;\cdot m_{1}&#x27;\cdot m_{2}&#x27;\cdot m_{5}&#x27;\cdot m_{6}&#x27;)&#x27;" data-display="false"><code>F=(F&#x27;)&#x27;=((m_{0}+m_{1}+m_{2}+m_{5}+m_{6})&#x27;)&#x27;=(m_{0}&#x27;\cdot m_{1}&#x27;\cdot m_{2}&#x27;\cdot m_{5}&#x27;\cdot m_{6}&#x27;)&#x27;</code></span>，那么只需要接对应的信号出来，做一个 NAND gate 即可。
-- <span class="course-math" data-tex="F=\prod (3,4,7)=m_{3}&#x27;\cdot m_{4}&#x27;\cdot m_{7}&#x27;" data-display="false"><code>F=\prod (3,4,7)=m_{3}&#x27;\cdot m_{4}&#x27;\cdot m_{7}&#x27;</code></span> ，选出对应的信号，做一个 AND gate 即可。
+- <span class="course-math" data-tex="F=\prod (3,4,7)=m_{3}&#x27;\cdot m_{4}&#x27;\cdot m_{7}&#x27;" data-display="false"><code>F=\prod (3,4,7)=m_{3}&#x27;\cdot m_{4}&#x27;\cdot m_{7}&#x27;</code></span>，选出对应的信号，做一个 AND gate 即可。
 
 使能信号 Decoder (Enable)：有一个 Enable 信号，控制电路是否生效。
 反向的 Enable（Active Low）

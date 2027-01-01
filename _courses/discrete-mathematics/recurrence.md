@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "completed"
 created_at: "2026-11-11T20:08:35+08:00"
-updated_at: "2026-12-09T17:46:17+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 8
 layout: "course"
@@ -22,7 +22,7 @@ excerpt: "离散数学 · Recurrence - 递归"
 <span class="course-math course-math-display" data-tex="f(n)=F(f(1),f(2), \dots,f(n-1))" data-display="true"><code>f(n)=F(f(1),f(2), \dots,f(n-1))</code></span>
 例如解汉诺塔的递归算法。
 - 正确性。用 implicit 的归纳法，说明能解 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span> 层的，并且能解 <span class="course-math" data-tex="n-1" data-display="false"><code>n-1</code></span> 层的汉诺塔就能解 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 层的即可。(<span class="course-math" data-tex="[n,0,0]\to[1,n-1,0]\to[0,n-1,1]\to[0,0,n]" data-display="false"><code>[n,0,0]\to[1,n-1,0]\to[0,n-1,1]\to[0,0,n]</code></span>)。
-- 复杂度。<span class="course-math" data-tex="M(n)=2M(n-1)+1,M(1)=1" data-display="false"><code>M(n)=2M(n-1)+1,M(1)=1</code></span>。 可以用 explicit 的归纳法证明 <span class="course-math" data-tex="M(n)=2^{n}-1" data-display="false"><code>M(n)=2^{n}-1</code></span>。
+- 复杂度。<span class="course-math" data-tex="M(n)=2M(n-1)+1,M(1)=1" data-display="false"><code>M(n)=2M(n-1)+1,M(1)=1</code></span>。可以用 explicit 的归纳法证明 <span class="course-math" data-tex="M(n)=2^{n}-1" data-display="false"><code>M(n)=2^{n}-1</code></span>。
 
 **一阶线性递归式（First-Order Linear Recurrence）：** <span class="course-math" data-tex="T(n)" data-display="false"><code>T(n)</code></span> 只和 <span class="course-math" data-tex="T(n-1)" data-display="false"><code>T(n-1)</code></span> 有关，且 <span class="course-math" data-tex="T(n-1)" data-display="false"><code>T(n-1)</code></span> 只有一次。可以写成：
 <span class="course-math course-math-display" data-tex="T(n)=f(n) T(n-1) +g(n)" data-display="true"><code>T(n)=f(n) T(n-1) +g(n)</code></span>
@@ -49,13 +49,13 @@ excerpt: "离散数学 · Recurrence - 递归"
 <span class="course-math course-math-display" data-tex="a_{n}=c_{1}a_{n-1}+c_{2}a_{n-2}+\dots+c_{k}a_{n-k}" data-display="true"><code>a_{n}=c_{1}a_{n-1}+c_{2}a_{n-2}+\dots+c_{k}a_{n-k}</code></span>
 这里 <span class="course-math" data-tex="c_{1},c_{2}, \dots, c_{k}" data-display="false"><code>c_{1},c_{2}, \dots, c_{k}</code></span> 是常数，且 <span class="course-math" data-tex="c_{k}\neq0" data-display="false"><code>c_{k}\neq0</code></span>。
 如果不限定初始条件，可能有很多解；如果有初始条件，解就唯一了。
-注意到，如果 <span class="course-math" data-tex="a_{n}, a_{n}&#x27;" data-display="false"><code>a_{n}, a_{n}&#x27;</code></span> 是解，那么 <span class="course-math" data-tex="a_{n}+a_{n}&#x27;" data-display="false"><code>a_{n}+a_{n}&#x27;</code></span> 和 <span class="course-math" data-tex="\alpha a_{n}" data-display="false"><code>\alpha a_{n}</code></span> 仍然是解，也就是说，它们的线性组合也是解。因此，不妨先关注一个特定形式的解： <span class="course-math" data-tex="a_{n}=r^{n}" data-display="false"><code>a_{n}=r^{n}</code></span>。代入得到
+注意到，如果 <span class="course-math" data-tex="a_{n}, a_{n}&#x27;" data-display="false"><code>a_{n}, a_{n}&#x27;</code></span> 是解，那么 <span class="course-math" data-tex="a_{n}+a_{n}&#x27;" data-display="false"><code>a_{n}+a_{n}&#x27;</code></span> 和 <span class="course-math" data-tex="\alpha a_{n}" data-display="false"><code>\alpha a_{n}</code></span> 仍然是解，也就是说，它们的线性组合也是解。因此，不妨先关注一个特定形式的解：<span class="course-math" data-tex="a_{n}=r^{n}" data-display="false"><code>a_{n}=r^{n}</code></span>。代入得到
 <span class="course-math course-math-display" data-tex="r^{n}=c_{1}r^{n-1}+c_{2}r^{n-2}+\dots+c_{k}r^{n-k}" data-display="true"><code>r^{n}=c_{1}r^{n-1}+c_{2}r^{n-2}+\dots+c_{k}r^{n-k}</code></span>
 <span class="course-math" data-tex="r=0" data-display="false"><code>r=0</code></span> 显然成立。如果 <span class="course-math" data-tex="r\neq0" data-display="false"><code>r\neq0</code></span>，两边同除 <span class="course-math" data-tex="r^{n-k}" data-display="false"><code>r^{n-k}</code></span>，这就相当于解方程
 <span class="course-math course-math-display" data-tex="r^{k}-c_{1}r^{k-1}-\dots-c_{k-1}r-c_{k}=0" data-display="true"><code>r^{k}-c_{1}r^{k-1}-\dots-c_{k-1}r-c_{k}=0</code></span>
 这个方程就叫这个序列的 **特征方程（Characteristic Equation, CE）**。
 
-考虑 2 阶的形式 <span class="course-math" data-tex="a_{n}=c_{1}a_{n-1}+c_{2}a_{n-2}" data-display="false"><code>a_{n}=c_{1}a_{n-1}+c_{2}a_{n-2}</code></span>，它的特征方程是 <span class="course-math" data-tex="r^{2}-c_{1}r-c_{2}=0" data-display="false"><code>r^{2}-c_{1}r-c_{2}=0</code></span>。若它有两个不等的根 <span class="course-math" data-tex="r_{1}\neq r_{2}" data-display="false"><code>r_{1}\neq r_{2}</code></span>，那么 <span class="course-math" data-tex="\{ a_{n} \}" data-display="false"><code>\{ a_{n} \}</code></span> 是解，**当且仅当** 
+考虑 2 阶的形式 <span class="course-math" data-tex="a_{n}=c_{1}a_{n-1}+c_{2}a_{n-2}" data-display="false"><code>a_{n}=c_{1}a_{n-1}+c_{2}a_{n-2}</code></span>，它的特征方程是 <span class="course-math" data-tex="r^{2}-c_{1}r-c_{2}=0" data-display="false"><code>r^{2}-c_{1}r-c_{2}=0</code></span>。若它有两个不等的根 <span class="course-math" data-tex="r_{1}\neq r_{2}" data-display="false"><code>r_{1}\neq r_{2}</code></span>，那么 <span class="course-math" data-tex="\{ a_{n} \}" data-display="false"><code>\{ a_{n} \}</code></span> 是解，**当且仅当**
 <span class="course-math course-math-display" data-tex="a_{n}=\alpha _{1}r_{1}^{n}+\alpha _{2}r_{2}^{n}" data-display="true"><code>a_{n}=\alpha _{1}r_{1}^{n}+\alpha _{2}r_{2}^{n}</code></span>
 证明：
 - "当“：只需要代入递归式验证即可。

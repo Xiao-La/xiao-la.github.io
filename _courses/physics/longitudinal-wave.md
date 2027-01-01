@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "上"
 status: "completed"
 created_at: "2025-11-26T20:02:55+08:00"
-updated_at: "2026-10-09T16:13:40+08:00"
+updated_at: "2027-01-01T16:37:58+08:00"
 reference: false
 order: 7
 layout: "course"
@@ -17,7 +17,7 @@ excerpt: "大学物理（上）/（下） · Longitudinal Wave - 纵波"
 ---
 
 {% raw %}
-前置： <a href="{% endraw %}{{ '/courses/physics/transverse-wave/' | relative_url }}{% raw %}">Transverse Wave - 横波</a>
+前置：<a href="{% endraw %}{{ '/courses/physics/transverse-wave/' | relative_url }}{% raw %}">Transverse Wave - 横波</a>
 
 **纵波（Longitudinal Wave）** 指质点振动方向与波传播方向平行的波。
 
@@ -53,12 +53,12 @@ excerpt: "大学物理（上）/（下） · Longitudinal Wave - 纵波"
 ### 路程差导致的相位差
 {: #section-2 }
 
-<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;s(P,t)&amp;=s_{1}(x,t)+s_{2}(x,t) \\&#10;&amp;=s_{m}\cos(kx_{1}-\omega t)+s_{m}\cos(kx_{2}-\omega t) \\&#10;&amp;=2s_{m}\cos\left( \frac{k\Delta L}{2} \right)\cos(\omega t-\bar{\phi})&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;s(P,t)&amp;=s_{1}(x,t)+s_{2}(x,t) \\&#10;&amp;=s_{m}\cos(kx_{1}-\omega t)+s_{m}\cos(kx_{2}-\omega t) \\&#10;&amp;=2s_{m}\cos\left( \frac{k\Delta L}{2} \right)\cos(\omega t-\bar{\phi})&#10;\end{aligned}</code></span>
-其中 <span class="course-math" data-tex="\Delta L=\lvert x_{2}-x_{1}\rvert , \bar{\phi}=\frac{k(x_{1}+x_{2})}{2}" data-display="false"><code>\Delta L=\lvert x_{2}-x_{1}\rvert , \bar{\phi}=\frac{k(x_{1}+x_{2})}{2}</code></span> 。
+
+<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;s(P,t)&amp;=s_{1}(x,t)+s_{2}(x,t) \\&#10;&amp;=s_{m}\cos(kx_{1}-\omega t)+s_{m}\cos(kx_{2}-\omega t) \\&#10;&amp;=2s_{m}\cos\left( \frac{k\Delta L}{2} \right)\cos(\omega t-\overline{\phi})&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;s(P,t)&amp;=s_{1}(x,t)+s_{2}(x,t) \\&#10;&amp;=s_{m}\cos(kx_{1}-\omega t)+s_{m}\cos(kx_{2}-\omega t) \\&#10;&amp;=2s_{m}\cos\left( \frac{k\Delta L}{2} \right)\cos(\omega t-\overline{\phi})&#10;\end{aligned}</code></span>
+其中 <span class="course-math" data-tex="\Delta L=\lvert x_{2}-x_{1}\rvert , \overline{\phi}=\frac{k(x_{1}+x_{2})}{2}" data-display="false"><code>\Delta L=\lvert x_{2}-x_{1}\rvert , \overline{\phi}=\frac{k(x_{1}+x_{2})}{2}</code></span>。
 由于 <span class="course-math" data-tex="\frac{k\Delta L}{2}=\frac{\pi \Delta L}{\lambda}" data-display="false"><code>\frac{k\Delta L}{2}=\frac{\pi \Delta L}{\lambda}</code></span>，有：
 1. 若 <span class="course-math" data-tex="\Delta L" data-display="false"><code>\Delta L</code></span> 为半波长的偶数倍，则为相长干涉。
 2. 若 <span class="course-math" data-tex="\Delta L" data-display="false"><code>\Delta L</code></span> 为半波长的奇数倍，则为相消干涉。
-
 
 
 ### 节拍
@@ -82,7 +82,7 @@ excerpt: "大学物理（上）/（下） · Longitudinal Wave - 纵波"
 {: #section-5 }
 
 
-波源（Source）的速度为 <span class="course-math" data-tex="v_{S}" data-display="false"><code>v_{S}</code></span> ，检测者（Detector）速度为 <span class="course-math" data-tex="v_{D}" data-display="false"><code>v_{D}</code></span> ，声音的速度为 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，则检测者感受到的声音频率为
+波源（Source）的速度为 <span class="course-math" data-tex="v_{S}" data-display="false"><code>v_{S}</code></span>，检测者（Detector）速度为 <span class="course-math" data-tex="v_{D}" data-display="false"><code>v_{D}</code></span>，声音的速度为 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，则检测者感受到的声音频率为
 <span class="course-math course-math-display" data-tex="f&#x27;=f \frac{v\pm v_{D}}{v\pm v_{S}}" data-display="true"><code>f&#x27;=f \frac{v\pm v_{D}}{v\pm v_{S}}</code></span>
 两者接近，<span class="course-math" data-tex="f&#x27;&gt;f" data-display="false"><code>f&#x27;&gt;f</code></span>，两者远离，<span class="course-math" data-tex="f&#x27;&lt;f" data-display="false"><code>f&#x27;&lt;f</code></span>。
 注意这个公式需要介质没有速度。如果介质有速度，应把介质选为参考系。

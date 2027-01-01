@@ -5,7 +5,7 @@ course_title: "数理逻辑导论"
 section: ""
 status: "completed"
 created_at: "2026-02-25T10:20:41+08:00"
-updated_at: "2026-12-09T17:16:02+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -24,8 +24,8 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 
 集合的基数（Cardinality）为其元素（Element）的个数。
 可以用集合的外延（Extension）和内涵（Intension）定义一个集合。
- - 外延：列出所有元素。
- - 内涵：用某种共性：<span class="course-math" data-tex="\{x\mid \varphi(x)\}" data-display="false"><code>\{x\mid \varphi(x)\}</code></span>。
+- 外延：列出所有元素。
+- 内涵：用某种共性：<span class="course-math" data-tex="\{x\mid \varphi(x)\}" data-display="false"><code>\{x\mid \varphi(x)\}</code></span>。
 
 子集（Subset）和真子集（Proper Subset）的定义与以往相同。
 
@@ -36,6 +36,7 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 - 并集（Union）
 - 交集（Intersection）
 - 差集（Difference）
+
 
 ## 关系（Relation）
 {: #section-2 }
@@ -54,10 +55,11 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 <span class="course-math course-math-display" data-tex="A\times B=\{ \langle x,y \rangle\mid  x \in A , y \in B \}" data-display="true"><code>A\times B=\{ \langle x,y \rangle\mid  x \in A , y \in B \}</code></span>
 集合 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 和 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 的一个二元关系 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 是它们笛卡尔积的子集。
 <span class="course-math course-math-display" data-tex="R \subseteq A\times B" data-display="true"><code>R \subseteq A\times B</code></span>
-<span class="course-math" data-tex="\langle x,y \rangle \in R" data-display="false"><code>\langle x,y \rangle \in R</code></span> 记作 <span class="course-math" data-tex="R(x,y)" data-display="false"><code>R(x,y)</code></span> 或 <span class="course-math" data-tex="xRy" data-display="false"><code>xRy</code></span>，读作 "x is R-related to y"。
+<span class="course-math" data-tex="\langle x,y \rangle \in R" data-display="false"><code>\langle x,y \rangle \in R</code></span> 记作 <span class="course-math" data-tex="R(x,y)" data-display="false"><code>R(x,y)</code></span> 或 <span class="course-math" data-tex="xRy" data-display="false"><code>xRy</code></span>，读作 “x is R-related to y”。
 
-若 <span class="course-math" data-tex="R \subseteq A^2" data-display="false"><code>R \subseteq A^2</code></span> ，则称 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 是 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 上的二元关系。
+若 <span class="course-math" data-tex="R \subseteq A^2" data-display="false"><code>R \subseteq A^2</code></span>，则称 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 是 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 上的二元关系。
 - <span class="course-math" data-tex="&lt;" data-display="false"><code>&lt;</code></span> 是 <span class="course-math" data-tex="\mathbb{N, Z,R}" data-display="false"><code>\mathbb{N, Z,R}</code></span> 上的二元关系。
+
 
 ### N 元关系（N-ary relation）
 {: #section-4 }
@@ -69,13 +71,14 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 - 三元关系（Ternary Relation）
 - ...
 
+
 ### 等价关系（Equivalence Relation）
 {: #section-5 }
 
 
 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 上的二元关系 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 满足条件：
 - 自反（Reflexive）：<span class="course-math" data-tex="\forall x \in A, xRx" data-display="false"><code>\forall x \in A, xRx</code></span>。
-- 对称（Symmetric）： <span class="course-math" data-tex="\forall x,y \in A, xRy\implies yRx" data-display="false"><code>\forall x,y \in A, xRy\implies yRx</code></span>。
+- 对称（Symmetric）：<span class="course-math" data-tex="\forall x,y \in A, xRy\implies yRx" data-display="false"><code>\forall x,y \in A, xRy\implies yRx</code></span>。
 - 传递（Transitive）：<span class="course-math" data-tex="\forall x,y,z \in A, xRy, yRz \implies xRz" data-display="false"><code>\forall x,y,z \in A, xRy, yRz \implies xRz</code></span>。
 
 则称 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 是 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 上的一个等价关系。
@@ -102,7 +105,7 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 若不存在 <span class="course-math" data-tex="y\in A(y \neq x)" data-display="false"><code>y\in A(y \neq x)</code></span> 使得 <span class="course-math" data-tex="yRx" data-display="false"><code>yRx</code></span>，则 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 为该偏序的极小元（Minimal element）。
 若不存在 <span class="course-math" data-tex="y \in A(y \neq x)" data-display="false"><code>y \in A(y \neq x)</code></span> 使得 <span class="course-math" data-tex="xRy" data-display="false"><code>xRy</code></span>，则 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 为该偏序的极大元（Maximal element）。
 - <span class="course-math" data-tex="\leq" data-display="false"><code>\leq</code></span> 是 <span class="course-math" data-tex="\mathbb{N}" data-display="false"><code>\mathbb{N}</code></span> 上的一个偏序。极小元是 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>，无极大元。
-- "<span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 可被 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 整除"是 <span class="course-math" data-tex="\mathbb{N}^+" data-display="false"><code>\mathbb{N}^+</code></span> 上的一个偏序。无极小元，极大元为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。
+- “<span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 可被 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 整除”是 <span class="course-math" data-tex="\mathbb{N}^+" data-display="false"><code>\mathbb{N}^+</code></span> 上的一个偏序。无极小元，极大元为 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span>。
 
 
 ### 全序关系（Total Order/Linear Order Relation）
@@ -110,7 +113,7 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 
 
 一个偏序关系如果满足：
-	若 <span class="course-math" data-tex="x,y \in A" data-display="false"><code>x,y \in A</code></span>，则 <span class="course-math" data-tex="xRy" data-display="false"><code>xRy</code></span> 或 <span class="course-math" data-tex="yRx" data-display="false"><code>yRx</code></span> 总有一个成立。
+    若 <span class="course-math" data-tex="x,y \in A" data-display="false"><code>x,y \in A</code></span>，则 <span class="course-math" data-tex="xRy" data-display="false"><code>xRy</code></span> 或 <span class="course-math" data-tex="yRx" data-display="false"><code>yRx</code></span> 总有一个成立。
 则称其为一个全序关系。
 对全序关系，把元素之间的指向关系画成图，则该图会是一条链。
 
@@ -126,7 +129,7 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 记号：
 <span class="course-math course-math-display" data-tex="f: A\to B" data-display="true"><code>f: A\to B</code></span>
 - 定义域（Domain）为 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>。
-- 陪域/上域（Codomain）为 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> ，是所有可能的取值。
+- 陪域/上域（Codomain）为 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span>，是所有可能的取值。
 - 值域（Range）为实际取到的值，是 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 的子集。
 
 若 <span class="course-math" data-tex="\langle x,y \rangle \in f" data-display="false"><code>\langle x,y \rangle \in f</code></span>，通常记 <span class="course-math" data-tex="f(x)=y" data-display="false"><code>f(x)=y</code></span>。
@@ -136,7 +139,6 @@ excerpt: "数理逻辑导论 · Prerequisite Knowledge - 预备知识"
 - 单射（Injective, one-to-one）：<span class="course-math" data-tex="\forall x_{1},x_{2} \in X, f(x_{1})=f(x_{2})\implies x_{1}=x_{2}" data-display="false"><code>\forall x_{1},x_{2} \in X, f(x_{1})=f(x_{2})\implies x_{1}=x_{2}</code></span>。
 - 满射（Surjective, onto）：<span class="course-math" data-tex="\forall y \in Y, \exists x \in X s.t. f(x)=y" data-display="false"><code>\forall y \in Y, \exists x \in X s.t. f(x)=y</code></span>
 - 双射（Bijective, one-to-one correspondence）：既满足单射也满足满射。
-
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Prerequisite%20Knowledge%20-%20%E9%A2%84%E5%A4%87%E7%9F%A5%E8%AF%86.webp' | relative_url }}{% raw %}" alt="Prerequisite Knowledge - 预备知识" width="425" height="443" loading="lazy" decoding="async">
 

@@ -5,7 +5,7 @@ course_title: "大学化学"
 section: ""
 status: "completed"
 created_at: "2025-11-04T10:04:38+08:00"
-updated_at: "2026-12-09T17:16:02+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -25,7 +25,7 @@ excerpt: "大学化学 · 大化 Midterm Review"
 **Classification of Matter**
 - Heterogeneous
 - Homogeneous
-  - Mixture(Solution)
+  - Mixture (Solution)
   - Pure Substance
     - Element
     - Compound
@@ -62,7 +62,7 @@ excerpt: "大学化学 · 大化 Midterm Review"
   - Just use the element name
   - Label the oxidation state (e.g., copper (II)) if necessary
 - Anion
-  -  -ide  / -ate / -ite / per- / hypo- / hydro- ... , for different type of anions
+  - -ide / -ate / -ite / per- / hypo- / hydro- ... , for different type of anions
 
 **Molecular Compounds**
 - Prefix:
@@ -78,14 +78,13 @@ excerpt: "大学化学 · 大化 Midterm Review"
   - Deca-
 
 
-
 ## Chapter 3
 {: #section-3 }
 
 
 **Formula weight and molecular weight**
 
-**%Element=(number of atoms) <span class="course-math" data-tex="\times" data-display="false"><code>\times</code></span> (atomic weight) / (formula weight) <span class="course-math" data-tex="\times" data-display="false"><code>\times</code></span> 100%**
+**%Element= (number of atoms) <span class="course-math" data-tex="\times" data-display="false"><code>\times</code></span> (atomic weight) / (formula weight) <span class="course-math" data-tex="\times" data-display="false"><code>\times</code></span> 100%**
 
 **Limiting Reactants / Excess Reactants**
 
@@ -108,7 +107,7 @@ excerpt: "大学化学 · 大化 Midterm Review"
 **Solubility of Ionic Compounds**
 - Common Soluble Compounds:
   - <span class="course-math" data-tex="\ce{NO_{3}- / CH_{3}COO-}" data-display="false"><code>\ce{NO_{3}- / CH_{3}COO-}</code></span>: No exception
-  -  <span class="course-math" data-tex="\ce{Cl- / Br- / I- :Ag+, Hg_{2}^2+, Pb^2+}" data-display="false"><code>\ce{Cl- / Br- / I- :Ag+, Hg_{2}^2+, Pb^2+}</code></span>  Precipitation
+  - <span class="course-math" data-tex="\ce{Cl- / Br- / I- :Ag+, Hg_{2}^2+, Pb^2+}" data-display="false"><code>\ce{Cl- / Br- / I- :Ag+, Hg_{2}^2+, Pb^2+}</code></span> Precipitation
   - <span class="course-math" data-tex="\ce{SO_{4}^2-  : Sr^2+, Ba^2+, Hg_{2}^2+, Pb^2+}" data-display="false"><code>\ce{SO_{4}^2-  : Sr^2+, Ba^2+, Hg_{2}^2+, Pb^2+}</code></span> Precipitation
 - Common Insoluble Compounds
   - <span class="course-math" data-tex="\ce{S^2- / OH- : NH_{4}+, \text{alkali metal cations}, Ca^2+, Sr^2+, Ba^2+}" data-display="false"><code>\ce{S^2- / OH- : NH_{4}+, \text{alkali metal cations}, Ca^2+, Sr^2+, Ba^2+}</code></span> Soluble
@@ -142,8 +141,7 @@ excerpt: "大学化学 · 大化 Midterm Review"
 {: #section-5 }
 
 
-
-**Wavelength of different radiation(increasing order)**
+**Wavelength of different radiation (increasing order)**
 - X-ray
 - Ultraviolet
 - Infrared
@@ -167,7 +165,7 @@ excerpt: "大学化学 · 大化 Midterm Review"
 **Quantum Numbers**
 - Principal quantum number - shells/orbitals - <span class="course-math" data-tex="n" data-display="false"><code>n</code></span>
 - Angular quantum number - subshells - <span class="course-math" data-tex="l(0\leq l\leq n-1)" data-display="false"><code>l(0\leq l\leq n-1)</code></span>
-- Magnetic quantum number  - <span class="course-math" data-tex="m_{l} (-l\leq m_{l} \leq l)" data-display="false"><code>m_{l} (-l\leq m_{l} \leq l)</code></span>
+- Magnetic quantum number - <span class="course-math" data-tex="m_{l} (-l\leq m_{l} \leq l)" data-display="false"><code>m_{l} (-l\leq m_{l} \leq l)</code></span>
 - Spin quantum number - <span class="course-math" data-tex="m_{s}(\frac{1}{2} / -\frac{1}{2})" data-display="false"><code>m_{s}(\frac{1}{2} / -\frac{1}{2})</code></span>
 
 **Electron Configuration / Orbital Diagram**
@@ -200,7 +198,7 @@ Exception <span class="course-math" data-tex="\ce{[Ar] 3d^5 4s^1, [Ar] 3d^10 4s^
 - Can be **endothermic or exothermic**
 
 **Metals, nonmetals and metalloids**
-- Metals: lustrous, malleable;  oxides tend to be basic
+- Metals: lustrous, malleable; oxides tend to be basic
 - Nonmetals: dull; gain electron
 - Metals and nonmetals tend to form ionic compound
 
@@ -221,12 +219,12 @@ Exception <span class="course-math" data-tex="\ce{[Ar] 3d^5 4s^1, [Ar] 3d^10 4s^
 - Octet rule
 
 **Lattice Energy**
--  <span class="course-math" data-tex="\ce{NaCl(s)-&gt; Na+(g) + Cl-(g)}, E_{el}=\frac{\kappa Q_{1}Q_{2}}{d}" data-display="false"><code>\ce{NaCl(s)-&gt; Na+(g) + Cl-(g)}, E_{el}=\frac{\kappa Q_{1}Q_{2}}{d}</code></span>
+- <span class="course-math" data-tex="\ce{NaCl(s)-&gt; Na+(g) + Cl-(g)}, E_{el}=\frac{\kappa Q_{1}Q_{2}}{d}" data-display="false"><code>\ce{NaCl(s)-&gt; Na+(g) + Cl-(g)}, E_{el}=\frac{\kappa Q_{1}Q_{2}}{d}</code></span>
 - The energy required to break the ionic bonds
-- <span class="course-math" data-tex="\Delta H_{lattice}=\Delta H\degree_{f}[\ce{Na(g)}] + \Delta H\degree_{f}[\ce{Cl(g)}] + I_{1}(\ce{Na})+E(\ce{Cl}) - \Delta H\degree_{f}[\ce{NaCl(s)}]" data-display="false"><code>\Delta H_{lattice}=\Delta H\degree_{f}[\ce{Na(g)}] + \Delta H\degree_{f}[\ce{Cl(g)}] + I_{1}(\ce{Na})+E(\ce{Cl}) - \Delta H\degree_{f}[\ce{NaCl(s)}]</code></span>
-  - <span class="course-math" data-tex="\Delta H\degree_{f}[\ce{X}]" data-display="false"><code>\Delta H\degree_{f}[\ce{X}]</code></span>: The energy change when forming X
+- <span class="course-math" data-tex="\Delta H_{\mathrm{lattice}}=\Delta H^{\circ}_{f}[\ce{Na(g)}] + \Delta H^{\circ}_{f}[\ce{Cl(g)}] + I_{1}(\ce{Na})+E(\ce{Cl}) - \Delta H^{\circ}_{f}[\ce{NaCl(s)}]" data-display="false"><code>\Delta H_{\mathrm{lattice}}=\Delta H^{\circ}_{f}[\ce{Na(g)}] + \Delta H^{\circ}_{f}[\ce{Cl(g)}] + I_{1}(\ce{Na})+E(\ce{Cl}) - \Delta H^{\circ}_{f}[\ce{NaCl(s)}]</code></span>
+  - <span class="course-math" data-tex="\Delta H^{\circ}_{f}[\ce{X}]" data-display="false"><code>\Delta H^{\circ}_{f}[\ce{X}]</code></span>: The energy change when forming X
   - The addition part: <span class="course-math" data-tex="\ce{Na(s) + \frac{1}{2}Cl_{2}(g) -&gt; Na+(g) + Cl-(g)}" data-display="false"><code>\ce{Na(s) + \frac{1}{2}Cl_{2}(g) -&gt; Na+(g) + Cl-(g)}</code></span>
-  - The subtraction part:  <span class="course-math" data-tex="\ce{Na(s) + \frac{1}{2}Cl_{2}(g) -&gt; NaCl(s)}" data-display="false"><code>\ce{Na(s) + \frac{1}{2}Cl_{2}(g) -&gt; NaCl(s)}</code></span>
+  - The subtraction part: <span class="course-math" data-tex="\ce{Na(s) + \frac{1}{2}Cl_{2}(g) -&gt; NaCl(s)}" data-display="false"><code>\ce{Na(s) + \frac{1}{2}Cl_{2}(g) -&gt; NaCl(s)}</code></span>
 
 **Bond Polarity**
 - Dipoles <span class="course-math" data-tex="\mu=Qr" data-display="false"><code>\mu=Qr</code></span>
@@ -236,9 +234,9 @@ Exception <span class="course-math" data-tex="\ce{[Ar] 3d^5 4s^1, [Ar] 3d^10 4s^
 - Assign the electrons with the Octet Rule (especially for period 2); H and He follow the duet rule
   - Exceptions
     - odd number of electrons (<span class="course-math" data-tex="\ce{NO}" data-display="false"><code>\ce{NO}</code></span>)
-    - less than an octet of valence electron(<span class="course-math" data-tex="\ce{BF3}" data-display="false"><code>\ce{BF3}</code></span>)
+    - less than an octet of valence electron (<span class="course-math" data-tex="\ce{BF3}" data-display="false"><code>\ce{BF3}</code></span>)
     - more than eight valence electrons (an expanded octet) (<span class="course-math" data-tex="\ce{PF5}" data-display="false"><code>\ce{PF5}</code></span>)
-- Formal Charge = Valence electrons - 1/2(bonding electrons) - all nonbonding electrons
+- Formal Charge = Valence electrons - 1/2 (bonding electrons) - all nonbonding electrons
 - Minimized Formal Charge gives the most stable structure
 
 **Resonance Structures**

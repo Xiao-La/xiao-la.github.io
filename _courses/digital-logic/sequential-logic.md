@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "completed"
 created_at: "2026-10-20T15:28:58+08:00"
-updated_at: "2026-12-09T16:49:53+08:00"
+updated_at: "2027-01-01T16:42:27+08:00"
 reference: false
 order: 5
 layout: "course"
@@ -62,7 +62,6 @@ Set / Reset Latch 可以存 1 bit 的信号。
 时序图：
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Sequential%20Logic%20-%20%E6%97%B6%E5%BA%8F%E9%80%BB%E8%BE%91-3.webp' | relative_url }}{% raw %}" alt="Sequential Logic - 时序逻辑-3" width="378" height="153" loading="lazy" decoding="async">
-
 
 
 ### S'R' Latch
@@ -128,6 +127,7 @@ Function Table:
 Latch 是对电平（Level）敏感的；而使用 flip-flop 就可以只对上升沿/下降沿（Edge）敏感。
 想要延迟信号，用多个 Latch 串联是不行的；用多个 Flip-flop 串联就可以。
 
+
 ### D Flip-Flop（DFF）
 {: #section-7 }
 
@@ -155,7 +155,7 @@ Symbol：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Sequential%20Logic%20-%20%E6%97%B6%E5%BA%8F%E9%80%BB%E8%BE%91-13.webp' | relative_url }}{% raw %}" alt="Sequential Logic - 时序逻辑-13" width="470" height="471" loading="lazy" decoding="async">
 这里 X 的值就在第三个时间周期才被 Q3 得到。
 
-也可以使用 3 个 SR Latch 实现 DFF ：
+也可以使用 3 个 SR Latch 实现 DFF：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Sequential%20Logic%20-%20%E6%97%B6%E5%BA%8F%E9%80%BB%E8%BE%91-14.webp' | relative_url }}{% raw %}" alt="Sequential Logic - 时序逻辑-14" width="429" height="400" loading="lazy" decoding="async">
 
 用这个可以实现 **异步 Reset 的 DFF：**
@@ -170,7 +170,7 @@ Symbol：
 {: #section-8 }
 
 
-对于 FF，我们知道 Clock 信号不变的时候，输出的值是不变的；我们只关心上升沿的瞬间。因此，可以把 Function Table 进行简化，只看上升沿时 <span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 和 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span>，这里 D 是在第 t 个时间周期， Q 是在第 t+1 个时间周期 的关系：
+对于 FF，我们知道 Clock 信号不变的时候，输出的值是不变的；我们只关心上升沿的瞬间。因此，可以把 Function Table 进行简化，只看上升沿时 <span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 和 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span>，这里 D 是在第 t 个时间周期，Q 是在第 t+1 个时间周期 的关系：
 
 Function table
 
@@ -190,8 +190,9 @@ D Flip-Flop Characteristic table
 | 0   | 0        | Reset |
 | 1   | 1        | Set   |
 
-这里就有 Characteristic Equation（特性方程 ）：
+这里就有 Characteristic Equation（特性方程）：
 <span class="course-math course-math-display" data-tex="Q_{t+1}=D&#x27; \cdot 0+ D \cdot 1=D" data-display="true"><code>Q_{t+1}=D&#x27; \cdot 0+ D \cdot 1=D</code></span>
+
 
 ### J-K Flip-Flop
 {: #section-9 }
@@ -238,6 +239,7 @@ T: Toggle. 功能就是，当 <span class="course-math" data-tex="T=0" data-disp
 <span class="course-math course-math-display" data-tex="Q_{t+1}=T&#x27;Q_{t}+TQ&#x27;_{t}=T \oplus Q_{t}" data-display="true"><code>Q_{t+1}=T&#x27;Q_{t}+TQ&#x27;_{t}=T \oplus Q_{t}</code></span>
 这可以用 DFF 实现，也可以用 JKFF 实现。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Sequential%20Logic%20-%20%E6%97%B6%E5%BA%8F%E9%80%BB%E8%BE%91-21.webp' | relative_url }}{% raw %}" alt="Sequential Logic - 时序逻辑-21" width="804" height="165" loading="lazy" decoding="async">
+
 
 ## 分析同步时序电路
 {: #section-11 }
@@ -335,7 +337,7 @@ T: Toggle. 功能就是，当 <span class="course-math" data-tex="T=0" data-disp
 | <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> | <span class="course-math" data-tex="c" data-display="false"><code>c</code></span> | <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> | 0 | 0 |
 | <span class="course-math" data-tex="c" data-display="false"><code>c</code></span> | <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> | <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> | 0 | 0 |
 | <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> | <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> | 0 | 1 |
-| <span class="course-math" data-tex="\boldsymbol{e}" data-display="false"><code>\boldsymbol{e}</code></span> | <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> | 0 | 1 |
+| <span class="course-math" data-tex="\mathbf{e}" data-display="false"><code>\mathbf{e}</code></span> | <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> | 0 | 1 |
 | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> | <span class="course-math" data-tex="\cancel{g}\ e" data-display="false"><code>\cancel{g}\ e</code></span> | <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> | 0 | 1 |
 | <span class="course-math" data-tex="\cancel{g}" data-display="false"><code>\cancel{g}</code></span> | <span class="course-math" data-tex="\cancel{a}" data-display="false"><code>\cancel{a}</code></span> | <span class="course-math" data-tex="\cancel{f}" data-display="false"><code>\cancel{f}</code></span> | <span class="course-math" data-tex="\cancel{0}" data-display="false"><code>\cancel{0}</code></span> | <span class="course-math" data-tex="\cancel{1}" data-display="false"><code>\cancel{1}</code></span> |
 
@@ -346,7 +348,7 @@ T: Toggle. 功能就是，当 <span class="course-math" data-tex="T=0" data-disp
 | <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> | <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> | <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> | 0 | 0 |
 | <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> | <span class="course-math" data-tex="c" data-display="false"><code>c</code></span> | <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> | 0 | 0 |
 | <span class="course-math" data-tex="c" data-display="false"><code>c</code></span> | <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> | <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> | 0 | 0 |
-| <span class="course-math" data-tex="\boldsymbol{d}" data-display="false"><code>\boldsymbol{d}</code></span> | <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> | <span class="course-math" data-tex="\cancel{f}\ d" data-display="false"><code>\cancel{f}\ d</code></span> | 0 | 1 |
+| <span class="course-math" data-tex="\mathbf{d}" data-display="false"><code>\mathbf{d}</code></span> | <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> | <span class="course-math" data-tex="\cancel{f}\ d" data-display="false"><code>\cancel{f}\ d</code></span> | 0 | 1 |
 | <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> | <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> | <span class="course-math" data-tex="\cancel{f}\ d" data-display="false"><code>\cancel{f}\ d</code></span> | 0 | 1 |
 | <span class="course-math" data-tex="\cancel{f}" data-display="false"><code>\cancel{f}</code></span> | <span class="course-math" data-tex="\cancel{e}" data-display="false"><code>\cancel{e}</code></span> | <span class="course-math" data-tex="\cancel{f}" data-display="false"><code>\cancel{f}</code></span> | <span class="course-math" data-tex="\cancel{0}" data-display="false"><code>\cancel{0}</code></span> | <span class="course-math" data-tex="\cancel{1}" data-display="false"><code>\cancel{1}</code></span> |
 
@@ -376,7 +378,6 @@ T: Toggle. 功能就是，当 <span class="course-math" data-tex="T=0" data-disp
 | 010 | 000 | 011 | 0 | 0 |
 | 011 | 100 | 011 | 0 | 1 |
 | 100 | 000 | 011 | 0 | 1 |
-
 
 
 ### 激励表（Excitation Table）

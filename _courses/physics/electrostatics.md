@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-02-27T16:45:43+08:00"
-updated_at: "2026-12-09T17:14:08+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 10
 layout: "course"
@@ -31,11 +31,12 @@ excerpt: "大学物理（上）/（下） · Electrostatics - 静电学"
 **库仑定律**：
 <span class="course-math course-math-display" data-tex="F=k \frac{\lvert q_{1}q_{2}\rvert }{r^{2}}" data-display="true"><code>F=k \frac{\lvert q_{1}q_{2}\rvert }{r^{2}}</code></span>
 其中电荷的单位为库伦（Coulomb, <span class="course-math" data-tex="1\,\mathrm{C}=1\,\mathrm{A}\cdot\mathrm{s}" data-display="false"><code>1\,\mathrm{C}=1\,\mathrm{A}\cdot\mathrm{s}</code></span>）。
-并有 <span class="course-math" data-tex="k=\frac{1}{4\pi \varepsilon_{0}}(=8.99\times 10^9\, \mathrm{N}\times\mathrm{m}^2\text{/C}^2)" data-display="false"><code>k=\frac{1}{4\pi \varepsilon_{0}}(=8.99\times 10^9\, \mathrm{N}\times\mathrm{m}^2\text{/C}^2)</code></span>，其中 <span class="course-math" data-tex="\varepsilon_{0}" data-display="false"><code>\varepsilon_{0}</code></span> 为真空介电常数。
+并有 <span class="course-math" data-tex="k=\frac{1}{4\pi \varepsilon_{0}}(=8.99\times 10^9\,\mathrm{N\cdot m^2/C^2})" data-display="false"><code>k=\frac{1}{4\pi \varepsilon_{0}}(=8.99\times 10^9\,\mathrm{N\cdot m^2/C^2})</code></span>，其中 <span class="course-math" data-tex="\varepsilon_{0}" data-display="false"><code>\varepsilon_{0}</code></span> 为真空介电常数。
 矢量形式：
 <span class="course-math course-math-display" data-tex="\mathbf{F}\text{(on 2)}=k \frac{q_{1}q_{2}}{\lVert \mathbf{r}_{2}-\mathbf{r}_{1}\rVert ^3} (\mathbf{r}_{2}-\mathbf{r}_{1})" data-display="true"><code>\mathbf{F}\text{(on 2)}=k \frac{q_{1}q_{2}}{\lVert \mathbf{r}_{2}-\mathbf{r}_{1}\rVert ^3} (\mathbf{r}_{2}-\mathbf{r}_{1})</code></span>
 
-## 电场 （Electric Field）
+
+## 电场（Electric Field）
 {: #section-2 }
 
 
@@ -53,13 +54,13 @@ excerpt: "大学物理（上）/（下） · Electrostatics - 静电学"
 <span class="course-math course-math-display" data-tex="E= \frac{\sigma}{2\varepsilon_{0}}\left( 1- \frac{z}{\sqrt{ z^{2}+R^{2} }} \right)\text{(charged disk)}" data-display="true"><code>E= \frac{\sigma}{2\varepsilon_{0}}\left( 1- \frac{z}{\sqrt{ z^{2}+R^{2} }} \right)\text{(charged disk)}</code></span>
 <span class="course-math course-math-display" data-tex="E=\frac{qz}{4\pi \varepsilon_{0}(z^{2}+R^{2})^{3/2}}\text{(charged ring)}" data-display="true"><code>E=\frac{qz}{4\pi \varepsilon_{0}(z^{2}+R^{2})^{3/2}}\text{(charged ring)}</code></span>
 
-
 电场也满足球壳定理。
 
 孤立导体的性质：
 - 导体的内部电场为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。
 - 导体的电荷都分布在表面。
 - 导体四周的电场与导体表面垂直。
+
 
 ### 电偶极子（Electric Dipole）
 {: #section-3 }
@@ -72,7 +73,7 @@ excerpt: "大学物理（上）/（下） · Electrostatics - 静电学"
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Electrostatics%20-%20%E9%9D%99%E7%94%B5%E5%AD%A6.webp' | relative_url }}{% raw %}" alt="Electrostatics - 静电学" width="284" height="295" loading="lazy" decoding="async">
 则可以推出：
-- 当 <span class="course-math" data-tex="y\gg d" data-display="false"><code>y\gg d</code></span> 时， <span class="course-math" data-tex="E(y)= \frac{\mathbf{p}}{2\pi \varepsilon_{0}y^3}" data-display="false"><code>E(y)= \frac{\mathbf{p}}{2\pi \varepsilon_{0}y^3}</code></span>。
+- 当 <span class="course-math" data-tex="y\gg d" data-display="false"><code>y\gg d</code></span> 时，<span class="course-math" data-tex="E(y)= \frac{\mathbf{p}}{2\pi \varepsilon_{0}y^3}" data-display="false"><code>E(y)= \frac{\mathbf{p}}{2\pi \varepsilon_{0}y^3}</code></span>。
 - 当 <span class="course-math" data-tex="x\gg d" data-display="false"><code>x\gg d</code></span> 时，<span class="course-math" data-tex="\mathbf{E}(x)=- \frac{\mathbf{p}}{4\pi \varepsilon_{0}x^3}" data-display="false"><code>\mathbf{E}(x)=- \frac{\mathbf{p}}{4\pi \varepsilon_{0}x^3}</code></span>。
 
 并且有 <span class="course-math" data-tex="\boldsymbol{\tau}=\mathbf{p}\times \mathbf{E}" data-display="false"><code>\boldsymbol{\tau}=\mathbf{p}\times \mathbf{E}</code></span>，<span class="course-math" data-tex="U=-W=-\int \tau\,\mathrm{d}\theta=-\mathbf{p}\cdot \mathbf{E}" data-display="false"><code>U=-W=-\int \tau\,\mathrm{d}\theta=-\mathbf{p}\cdot \mathbf{E}</code></span>。
@@ -141,6 +142,7 @@ excerpt: "大学物理（上）/（下） · Electrostatics - 静电学"
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Electrostatics%20-%20%E9%9D%99%E7%94%B5%E5%AD%A6-2.webp' | relative_url }}{% raw %}" alt="Electrostatics - 静电学-2" width="204" height="263" loading="lazy" decoding="async">
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;V&amp;=V_{(+)}+V_{(-)}=k\left( \frac{q}{r_{(+)}}-\frac{q}{r_{(-)}} \right) \\&#10;&amp;=kq \frac{r_{(-)}-r_{(+)}}{r_{(+)}r_{{(-)}}}\\&#10;&amp;\xlongequal{r\gg d} kq \frac{d\cos\theta}{r^{2}}\\&#10;&amp;= \frac{1}{4\pi\varepsilon_{0}} \frac{p\cos\theta}{r^{2}}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;V&amp;=V_{(+)}+V_{(-)}=k\left( \frac{q}{r_{(+)}}-\frac{q}{r_{(-)}} \right) \\&#10;&amp;=kq \frac{r_{(-)}-r_{(+)}}{r_{(+)}r_{{(-)}}}\\&#10;&amp;\xlongequal{r\gg d} kq \frac{d\cos\theta}{r^{2}}\\&#10;&amp;= \frac{1}{4\pi\varepsilon_{0}} \frac{p\cos\theta}{r^{2}}&#10;\end{aligned}</code></span>
+
 
 ## 电容器（Capacitor）
 {: #section-7 }

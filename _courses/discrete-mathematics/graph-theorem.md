@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "completed"
 created_at: "2026-11-25T20:35:00+08:00"
-updated_at: "2026-12-21T14:02:42+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 10
 layout: "course"
@@ -42,7 +42,7 @@ excerpt: "离散数学 · Graph Theorem - 图论"
 
 定理：<span class="course-math" data-tex="\sum _{v\in V}\mathrm{deg}^{-}(v)=\sum _{v\in V}\mathrm{deg}^{+}(v)=\lvert E \rvert" data-display="false"><code>\sum _{v\in V}\mathrm{deg}^{-}(v)=\sum _{v\in V}\mathrm{deg}^{+}(v)=\lvert E \rvert</code></span>。
 
-**完全图（Complete Graph） <span class="course-math" data-tex="K_{n}" data-display="false"><code>K_{n}</code></span>：**  一个简单图，每一对不同顶点之间都有连边。
+**完全图（Complete Graph）<span class="course-math" data-tex="K_{n}" data-display="false"><code>K_{n}</code></span>：** 一个简单图，每一对不同顶点之间都有连边。
 （图中是完全图的子图叫 Clique）<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-2.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-2" width="509" height="103" loading="lazy" decoding="async">
 环图（Cycle）<span class="course-math" data-tex="C_{n}" data-display="false"><code>C_{n}</code></span>：<span class="course-math" data-tex="\{ v_{1},v_{2} \},\{ v_{2},v_{3} \},\{ v_{3},v_{4} \}, \dots, \{ v_{n},v_{1} \}" data-display="false"><code>\{ v_{1},v_{2} \},\{ v_{2},v_{3} \},\{ v_{3},v_{4} \}, \dots, \{ v_{n},v_{1} \}</code></span>。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-1.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-1" width="570" height="157" loading="lazy" decoding="async">
@@ -51,7 +51,7 @@ excerpt: "离散数学 · Graph Theorem - 图论"
 类似于集合，图也有子图（subgraph），真子图（proper subgraph），图的并（union of graph）。
 
 
-## 二分图（Bipartite Graph） 与匹配
+## 二分图（Bipartite Graph）与匹配
 {: #section-1 }
 
 
@@ -65,26 +65,26 @@ excerpt: "离散数学 · Graph Theorem - 图论"
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-5.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-5" width="585" height="252" loading="lazy" decoding="async">
 一些拓展
 - LDPC Code
-- Ramsey number <span class="course-math" data-tex="R(3,3)=6" data-display="false"><code>R(3,3)=6</code></span> ：六个人，要么有三个人互相认识，要么有三个人互相不认识。<span class="course-math" data-tex="R(m,n)" data-display="false"><code>R(m,n)</code></span> 就是最少需要几个人使得要么 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 个人互相认识，要么有 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个人互相不认识。这个特例的证明考虑用红边表示认识，蓝边表示不认识，在 <span class="course-math" data-tex="K_{6}" data-display="false"><code>K_{6}</code></span> 中去看同颜色边必然围成三角形。
-- 极值组合问题（Extremal Combinatorics）： Ramsey / Turan 型
+- Ramsey number <span class="course-math" data-tex="R(3,3)=6" data-display="false"><code>R(3,3)=6</code></span>：六个人，要么有三个人互相认识，要么有三个人互相不认识。<span class="course-math" data-tex="R(m,n)" data-display="false"><code>R(m,n)</code></span> 就是最少需要几个人使得要么 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 个人互相认识，要么有 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个人互相不认识。这个特例的证明考虑用红边表示认识，蓝边表示不认识，在 <span class="course-math" data-tex="K_{6}" data-display="false"><code>K_{6}</code></span> 中去看同颜色边必然围成三角形。
+- 极值组合问题（Extremal Combinatorics）：Ramsey / Turan 型
 
 **匹配（match）：** 一个边的子集 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span>，使得没有两条边关联了相同的顶点。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-6.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-6" width="418" height="212" loading="lazy" decoding="async">
 **最大匹配（Maximum matching）：** 一个边数最多的匹配。
 从 <span class="course-math" data-tex="V_{1}" data-display="false"><code>V_{1}</code></span> 到 <span class="course-math" data-tex="V_{2}" data-display="false"><code>V_{2}</code></span> 的 **二分图的完全匹配（Complete matching in a bipartite）：** 每个 <span class="course-math" data-tex="V_{1}" data-display="false"><code>V_{1}</code></span> 中的顶点都是一个匹配中的边的端点，也就是说 <span class="course-math" data-tex="\lvert M \rvert=\lvert V_{1} \rvert" data-display="false"><code>\lvert M \rvert=\lvert V_{1} \rvert</code></span>。
 Hall's marriage theorem（Philip Hall, 1935）（教材 P.659–661）
-- 二分图 <span class="course-math" data-tex="G = (V, E)" data-display="false"><code>G = (V, E)</code></span> 分为 <span class="course-math" data-tex="(V_1, V_2)" data-display="false"><code>(V_1, V_2)</code></span> 有一个 <span class="course-math" data-tex="V_1" data-display="false"><code>V_1</code></span> 到 <span class="course-math" data-tex="V_2" data-display="false"><code>V_2</code></span> 的完全匹配，当且仅当 <span class="course-math" data-tex="&#124;N(A)&#124; \ge &#124;A&#124;" data-display="false"><code>&#124;N(A)&#124; \ge &#124;A&#124;</code></span> 对任何 <span class="course-math" data-tex="V_1" data-display="false"><code>V_1</code></span> 的子集 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>。
-- 证明 only if 是容易的，有完全匹配，那么每个 <span class="course-math" data-tex="V_1" data-display="false"><code>V_1</code></span> 中的顶点都有一条边连到 <span class="course-math" data-tex="V_2" data-display="false"><code>V_2</code></span> 中的一个（互不相同的）顶点，自然有 <span class="course-math" data-tex="&#124;N(A)&#124; \ge &#124;A&#124;" data-display="false"><code>&#124;N(A)&#124; \ge &#124;A&#124;</code></span>。
+- 二分图 <span class="course-math" data-tex="G = (V, E)" data-display="false"><code>G = (V, E)</code></span> 分为 <span class="course-math" data-tex="(V_1, V_2)" data-display="false"><code>(V_1, V_2)</code></span> 有一个 <span class="course-math" data-tex="V_1" data-display="false"><code>V_1</code></span> 到 <span class="course-math" data-tex="V_2" data-display="false"><code>V_2</code></span> 的完全匹配，当且仅当 <span class="course-math" data-tex="\lvert N(A)\rvert\geq \lvert A\rvert" data-display="false"><code>\lvert N(A)\rvert\geq \lvert A\rvert</code></span> 对任何 <span class="course-math" data-tex="V_1" data-display="false"><code>V_1</code></span> 的子集 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>。
+- 证明 only if 是容易的，有完全匹配，那么每个 <span class="course-math" data-tex="V_1" data-display="false"><code>V_1</code></span> 中的顶点都有一条边连到 <span class="course-math" data-tex="V_2" data-display="false"><code>V_2</code></span> 中的一个（互不相同的）顶点，自然有 <span class="course-math" data-tex="\lvert N(A)\rvert\geq \lvert A\rvert" data-display="false"><code>\lvert N(A)\rvert\geq \lvert A\rvert</code></span>。
 - 证明 if 需要对 <span class="course-math" data-tex="V_1" data-display="false"><code>V_1</code></span> 中的顶点个数做强归纳法。
-  - Base Case：<span class="course-math" data-tex="&#124;V_1&#124; = 1" data-display="false"><code>&#124;V_1&#124; = 1</code></span>（唯一顶点至少有 1 个邻居，取该边即可）。
-  - I.H.：对 <span class="course-math" data-tex="&#124;V_1&#124; = j \le k" data-display="false"><code>&#124;V_1&#124; = j \le k</code></span>，“<span class="course-math" data-tex="&#124;N(A)&#124; \ge &#124;A&#124;, \forall A \subseteq V_1 \to" data-display="false"><code>&#124;N(A)&#124; \ge &#124;A&#124;, \forall A \subseteq V_1 \to</code></span> 存在完全匹配”成立。
-  - I.S.：对于二分图 <span class="course-math" data-tex="H = (W, F)" data-display="false"><code>H = (W, F)</code></span>，划分 <span class="course-math" data-tex="(W_1, W_2)" data-display="false"><code>(W_1, W_2)</code></span> 且 <span class="course-math" data-tex="&#124;W_1&#124; = k + 1" data-display="false"><code>&#124;W_1&#124; = k + 1</code></span>，分两种情况讨论：
-    - **Case (i)**：对所有 <span class="course-math" data-tex="1 \le j \le k" data-display="false"><code>1 \le j \le k</code></span>，<span class="course-math" data-tex="W_1" data-display="false"><code>W_1</code></span> 中任意 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 个顶点组成的子集在 <span class="course-math" data-tex="W_2" data-display="false"><code>W_2</code></span> 中都至少有 <span class="course-math" data-tex="j + 1" data-display="false"><code>j + 1</code></span> 个邻居。
+  - Base Case：<span class="course-math" data-tex="\lvert V_1\rvert= 1" data-display="false"><code>\lvert V_1\rvert= 1</code></span>（唯一顶点至少有 1 个邻居，取该边即可）。
+  - I.H.：对 <span class="course-math" data-tex="\lvert V_1\rvert= j \leq k" data-display="false"><code>\lvert V_1\rvert= j \leq k</code></span>，“<span class="course-math" data-tex="\lvert N(A)\rvert\geq \lvert A\rvert, \forall A \subseteq V_1 \to" data-display="false"><code>\lvert N(A)\rvert\geq \lvert A\rvert, \forall A \subseteq V_1 \to</code></span> 存在完全匹配”成立。
+  - I.S.：对于二分图 <span class="course-math" data-tex="H = (W, F)" data-display="false"><code>H = (W, F)</code></span>，划分 <span class="course-math" data-tex="(W_1, W_2)" data-display="false"><code>(W_1, W_2)</code></span> 且 <span class="course-math" data-tex="\lvert W_1\rvert= k + 1" data-display="false"><code>\lvert W_1\rvert= k + 1</code></span>，分两种情况讨论：
+    - **Case (i)**：对所有 <span class="course-math" data-tex="1 \leq j \leq k" data-display="false"><code>1 \leq j \leq k</code></span>，<span class="course-math" data-tex="W_1" data-display="false"><code>W_1</code></span> 中任意 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 个顶点组成的子集在 <span class="course-math" data-tex="W_2" data-display="false"><code>W_2</code></span> 中都至少有 <span class="course-math" data-tex="j + 1" data-display="false"><code>j + 1</code></span> 个邻居。
       - 任取 <span class="course-math" data-tex="v \in W_1" data-display="false"><code>v \in W_1</code></span> 及其一个邻居 <span class="course-math" data-tex="w \in W_2" data-display="false"><code>w \in W_2</code></span>，删去 <span class="course-math" data-tex="v, w" data-display="false"><code>v, w</code></span> 及其关联边得到子图 <span class="course-math" data-tex="(W_1 - \{v\}, W_2 - \{w\})" data-display="false"><code>(W_1 - \{v\}, W_2 - \{w\})</code></span>（删去 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 后每个 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span>-子集仍至少有 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 个邻居）。
       - 由 I.H.，<span class="course-math" data-tex="(W_1 - \{v\}, W_2 - \{w\})" data-display="false"><code>(W_1 - \{v\}, W_2 - \{w\})</code></span> 存在完全匹配；再并上边 <span class="course-math" data-tex="\{v, w\}" data-display="false"><code>\{v, w\}</code></span> 即得 <span class="course-math" data-tex="W_1" data-display="false"><code>W_1</code></span> 到 <span class="course-math" data-tex="W_2" data-display="false"><code>W_2</code></span> 的完全匹配。
-    - **Case (ii)**：存在某个 <span class="course-math" data-tex="1 \le j \le k" data-display="false"><code>1 \le j \le k</code></span> 和 <span class="course-math" data-tex="W_1" data-display="false"><code>W_1</code></span> 的子集 <span class="course-math" data-tex="W_1&#x27;" data-display="false"><code>W_1&#x27;</code></span>（<span class="course-math" data-tex="&#124;W_1&#x27;&#124; = j" data-display="false"><code>&#124;W_1&#x27;&#124; = j</code></span>），它在 <span class="course-math" data-tex="W_2" data-display="false"><code>W_2</code></span> 中恰好有 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 个邻居，记邻居集为 <span class="course-math" data-tex="W_2&#x27;" data-display="false"><code>W_2&#x27;</code></span>。
+    - **Case (ii)**：存在某个 <span class="course-math" data-tex="1 \leq j \leq k" data-display="false"><code>1 \leq j \leq k</code></span> 和 <span class="course-math" data-tex="W_1" data-display="false"><code>W_1</code></span> 的子集 <span class="course-math" data-tex="W_1&#x27;" data-display="false"><code>W_1&#x27;</code></span>（<span class="course-math" data-tex="\lvert W_1&#x27;\rvert= j" data-display="false"><code>\lvert W_1&#x27;\rvert= j</code></span>），它在 <span class="course-math" data-tex="W_2" data-display="false"><code>W_2</code></span> 中恰好有 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 个邻居，记邻居集为 <span class="course-math" data-tex="W_2&#x27;" data-display="false"><code>W_2&#x27;</code></span>。
       - 由 I.H.，存在 <span class="course-math" data-tex="W_1&#x27;" data-display="false"><code>W_1&#x27;</code></span> 到 <span class="course-math" data-tex="W_2&#x27;" data-display="false"><code>W_2&#x27;</code></span> 的完全匹配。
-      - 考虑剩余子图 <span class="course-math" data-tex="K = (W_1 - W_1&#x27;, W_2 - W_2&#x27;)" data-display="false"><code>K = (W_1 - W_1&#x27;, W_2 - W_2&#x27;)</code></span>，可反证其满足 <span class="course-math" data-tex="&#124;N_K(A)&#124; \ge &#124;A&#124;" data-display="false"><code>&#124;N_K(A)&#124; \ge &#124;A&#124;</code></span>：若不然，存在 <span class="course-math" data-tex="t" data-display="false"><code>t</code></span> 个点（<span class="course-math" data-tex="1 \le t \le k + 1 - j" data-display="false"><code>1 \le t \le k + 1 - j</code></span>）的子集 <span class="course-math" data-tex="B \subseteq W_1 - W_1&#x27;" data-display="false"><code>B \subseteq W_1 - W_1&#x27;</code></span> 满足 <span class="course-math" data-tex="&#124;N_K(B)&#124; &lt; t" data-display="false"><code>&#124;N_K(B)&#124; &lt; t</code></span>，则 <span class="course-math" data-tex="W_1&#x27; \cup B" data-display="false"><code>W_1&#x27; \cup B</code></span> 共 <span class="course-math" data-tex="j + t" data-display="false"><code>j + t</code></span> 个点在 <span class="course-math" data-tex="W_2" data-display="false"><code>W_2</code></span> 中的邻居数少于 <span class="course-math" data-tex="j + t" data-display="false"><code>j + t</code></span>，与假设矛盾。
+      - 考虑剩余子图 <span class="course-math" data-tex="K = (W_1 - W_1&#x27;, W_2 - W_2&#x27;)" data-display="false"><code>K = (W_1 - W_1&#x27;, W_2 - W_2&#x27;)</code></span>，可反证其满足 <span class="course-math" data-tex="\lvert N_K(A)\rvert\geq \lvert A\rvert" data-display="false"><code>\lvert N_K(A)\rvert\geq \lvert A\rvert</code></span>：若不然，存在 <span class="course-math" data-tex="t" data-display="false"><code>t</code></span> 个点（<span class="course-math" data-tex="1 \leq t \leq k + 1 - j" data-display="false"><code>1 \leq t \leq k + 1 - j</code></span>）的子集 <span class="course-math" data-tex="B \subseteq W_1 - W_1&#x27;" data-display="false"><code>B \subseteq W_1 - W_1&#x27;</code></span> 满足 <span class="course-math" data-tex="\lvert N_K(B)\rvert&lt; t" data-display="false"><code>\lvert N_K(B)\rvert&lt; t</code></span>，则 <span class="course-math" data-tex="W_1&#x27; \cup B" data-display="false"><code>W_1&#x27; \cup B</code></span> 共 <span class="course-math" data-tex="j + t" data-display="false"><code>j + t</code></span> 个点在 <span class="course-math" data-tex="W_2" data-display="false"><code>W_2</code></span> 中的邻居数少于 <span class="course-math" data-tex="j + t" data-display="false"><code>j + t</code></span>，与假设矛盾。
       - 由 I.H.，<span class="course-math" data-tex="K" data-display="false"><code>K</code></span> 也存在完全匹配；将两个完全匹配合并，即得 <span class="course-math" data-tex="W_1" data-display="false"><code>W_1</code></span> 到 <span class="course-math" data-tex="W_2" data-display="false"><code>W_2</code></span> 的完全匹配。（教材 P.660–661）
 
 扩展
@@ -129,6 +129,7 @@ Hall's marriage theorem（Philip Hall, 1935）（教材 P.659–661）
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-12-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-12-graph" width="261" height="169" loading="lazy" decoding="async">
 <span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;1 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 1 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;1 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 1 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0&#10;\end{bmatrix}</code></span>
 
+
 ## 路径与连通性
 {: #section-3 }
 
@@ -146,6 +147,7 @@ Cut Edges：删掉之后图就不连通的边。
 一个边集合 <span class="course-math" data-tex="E&#x27;" data-display="false"><code>E&#x27;</code></span> 是 edge cut，若 <span class="course-math" data-tex="G-E&#x27;" data-display="false"><code>G-E&#x27;</code></span> 不连通。边连通度 edge connectivity <span class="course-math" data-tex="\lambda(G)" data-display="false"><code>\lambda(G)</code></span> 就是最小的 edge cut 的大小。
 
 长度为 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 的从 <span class="course-math" data-tex="v_{i}" data-display="false"><code>v_{i}</code></span> 到 <span class="course-math" data-tex="v_{j}" data-display="false"><code>v_{j}</code></span> 的路径的数量，等于邻接矩阵的幂 <span class="course-math" data-tex="A^{r}" data-display="false"><code>A^{r}</code></span> 的 <span class="course-math" data-tex="(i,j)" data-display="false"><code>(i,j)</code></span> 分量。（用归纳法证明）
+
 
 ## 图的同构（Isomorphism）
 {: #section-4 }
@@ -173,7 +175,7 @@ Cut Edges：删掉之后图就不连通的边。
 
 欧拉路径（Euler Path）：一个简单路径，包含图中所有边。
 欧拉回路（Euler Circuit）：一个简单回路，包含图中所有边。
-这里的 "Simple" 可以包含重复的顶点。
+这里的 “Simple” 可以包含重复的顶点。
 
 有欧拉回路 <span class="course-math" data-tex="\Leftrightarrow" data-display="false"><code>\Leftrightarrow</code></span> 图连通，每个顶点的度数都是偶数。
 - <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：回路每经过一个顶点，都会给这个顶点贡献度数 2；由于起点和终点一样，也会给这个顶点贡献度数 2。
@@ -240,6 +242,7 @@ TSP（判定性版本是 NPC 的）
 
 单源最短路，2025 Duan Ran 等人改进到 <span class="course-math" data-tex="O(m\log ^{2 / 3}n)" data-display="false"><code>O(m\log ^{2 / 3}n)</code></span>。
 
+
 ## 平面图（Planar Graphs）
 {: #section-8 }
 
@@ -256,7 +259,7 @@ TSP（判定性版本是 NPC 的）
   - Case 1：顶点个数不变。这时候 <span class="course-math" data-tex="r_{k+1}=r_{k}+1,e_{k+1}=e_{k}+1,v_{k+1}=v_{k}" data-display="false"><code>r_{k+1}=r_{k}+1,e_{k+1}=e_{k}+1,v_{k+1}=v_{k}</code></span>，等式仍然成立。
   - Case 2：顶点个数多 1。这时候 <span class="course-math" data-tex="r_{k+1}=r_{k},e_{k+1}=e_{k}+1,v_{k+1}=v_{k}+1" data-display="false"><code>r_{k+1}=r_{k},e_{k+1}=e_{k}+1,v_{k+1}=v_{k}+1</code></span>，等式仍然成立。
 
-定义区域的度（degree of a region）：这个区域边界的边数。如果一条边在边界出现了两次，就给度贡献 2。这里也有握手定理： <span class="course-math" data-tex="2e=\sum _{R}\mathrm{deg}(R)" data-display="false"><code>2e=\sum _{R}\mathrm{deg}(R)</code></span>。
+定义区域的度（degree of a region）：这个区域边界的边数。如果一条边在边界出现了两次，就给度贡献 2。这里也有握手定理：<span class="course-math" data-tex="2e=\sum _{R}\mathrm{deg}(R)" data-display="false"><code>2e=\sum _{R}\mathrm{deg}(R)</code></span>。
 
 **推论 1：** 若 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 是一个连通的简单平面图，且 <span class="course-math" data-tex="v\geq3" data-display="false"><code>v\geq3</code></span>，那么 <span class="course-math" data-tex="e\leq3v-6" data-display="false"><code>e\leq3v-6</code></span>。
 - 每个区域的度至少是 3，那么 <span class="course-math" data-tex="2e=\sum _{R}\mathrm{deg}(R)\geq 3r=3(e-v+2)\implies  e\leq3v-6" data-display="false"><code>2e=\sum _{R}\mathrm{deg}(R)\geq 3r=3(e-v+2)\implies  e\leq3v-6</code></span>。
@@ -280,7 +283,6 @@ TSP（判定性版本是 NPC 的）
 **Kuratowski's Theorem：** 一个图是非平面图，**当且仅当**它有一个同胚于 <span class="course-math" data-tex="K_{3,3}" data-display="false"><code>K_{3,3}</code></span> 或 <span class="course-math" data-tex="K_{5}" data-display="false"><code>K_{5}</code></span> 的子图。
 - 同胚（Homeomorphic）：如果一个图是平面图，那么对它做一次 elementary subdivision，也就是把一条边 <span class="course-math" data-tex="\{ u,v \}" data-display="false"><code>\{ u,v \}</code></span> 换成 <span class="course-math" data-tex="\{ u,w \},\{ w,v \}" data-display="false"><code>\{ u,w \},\{ w,v \}</code></span>，其中 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是一个新顶点，那么得到的图也是平面图。两个图如果都可以从同一个图经过一系列这样的操作得到，那么说它们同胚。
 
-
 应用：集成电路设计，路网设计
 
 
@@ -300,14 +302,14 @@ TSP（判定性版本是 NPC 的）
 - 不失一般性，假设图是连通的。
 - 对顶点个数做归纳法。
 - Base Case：对于一个顶点，用任意颜色染色即可。
-- I.H.： <span class="course-math" data-tex="\leq k" data-display="false"><code>\leq k</code></span> 个顶点的平面图可以做 6-染色。
+- I.H.：<span class="course-math" data-tex="\leq k" data-display="false"><code>\leq k</code></span> 个顶点的平面图可以做 6-染色。
 - I.S.：对于 <span class="course-math" data-tex="k+1" data-display="false"><code>k+1</code></span> 个顶点的平面图，由上面对平面图的推论，存在一个顶点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 使得 <span class="course-math" data-tex="\mathrm{deg}(v)\leq5" data-display="false"><code>\mathrm{deg}(v)\leq5</code></span>，那么删掉这个顶点和关联的边，剩下的 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个顶点可以 6-染色，加回这个顶点，因为它只和 5 个颜色相邻，它还有一个颜色可以选，所以这个图也可以 6-染色。
 
 五色定理的证明：
 - 前面与六色定理一样，还是选取那个 <span class="course-math" data-tex="\mathrm{deg}(v)\leq5" data-display="false"><code>\mathrm{deg}(v)\leq5</code></span> 的顶点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span>，剩下的 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个顶点可以 5-染色，加回这个顶点，接下来对这个顶点进行分类讨论。
 - 如果这个顶点度数 <span class="course-math" data-tex="\leq4" data-display="false"><code>\leq4</code></span>，那么它还有颜色可以选。
 - 如果这个顶点度数恰是 5，但相邻的顶点没有用尽 5 种颜色，那也还有颜色可以选。
-- 如果这个顶点度数恰是 5，但相邻的顶点用尽了 5 种颜色，这种情况就没得选了。考虑只用颜色1 或颜色 3 染色的顶点构成的子图。一种情况是，与 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 相连的染颜色 1 和 颜色 3 的那两个点在子图中不连通，那么我们可以没有冲突地把其中一边的 1, 3 进行互换，这样就省出了一种颜色：
+- 如果这个顶点度数恰是 5，但相邻的顶点用尽了 5 种颜色，这种情况就没得选了。考虑只用颜色 1 或颜色 3 染色的顶点构成的子图。一种情况是，与 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 相连的染颜色 1 和 颜色 3 的那两个点在子图中不连通，那么我们可以没有冲突地把其中一边的 1, 3 进行互换，这样就省出了一种颜色：
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-15.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-15" width="597" height="126" loading="lazy" decoding="async">
 - 另一种情况是，那两个点形成了回路，那么我们考虑颜色 2 和颜色 4 染色的子图，那么与 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 相连的染颜色 2 和颜色 4 的两个点之间不会有回路（否则图就不是平面图，因为被 1 和 3 的回路围住了）。那对 2 和 4 的其中一个路径上顶点颜色交换一下就省出来了。图会长这样：

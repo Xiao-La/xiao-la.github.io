@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "completed"
 created_at: "2026-10-12T15:33:52+08:00"
-updated_at: "2026-12-09T17:09:28+08:00"
+updated_at: "2027-01-01T16:36:19+08:00"
 reference: false
 order: 4
 layout: "course"
@@ -40,13 +40,13 @@ excerpt: "离散数学 · Number Theory - 数论"
 标准除法：对 <span class="course-math" data-tex="a,d" data-display="false"><code>a,d</code></span>，存在唯一的 <span class="course-math" data-tex="q,r" data-display="false"><code>q,r</code></span> 其中 <span class="course-math" data-tex="0\leq{}r&lt;d" data-display="false"><code>0\leq{}r&lt;d</code></span>，使得 <span class="course-math" data-tex="a=dq+r" data-display="false"><code>a=dq+r</code></span>。<span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 是除数（divisor），<span class="course-math" data-tex="q" data-display="false"><code>q</code></span> 是商（quotient），<span class="course-math" data-tex="a" data-display="false"><code>a</code></span> 是被除数（dividend），<span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 是余数（remainder）。
 - 记 <span class="course-math" data-tex="q=a \,\mathrm{ div}\,d" data-display="false"><code>q=a \,\mathrm{ div}\,d</code></span>，<span class="course-math" data-tex="r=a\bmod d" data-display="false"><code>r=a\bmod d</code></span>
 
-同余（Congruent）：若 <span class="course-math" data-tex="m \mid a-b" data-display="false"><code>m \mid a-b</code></span>，那么 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> 与 <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> 模（modulo） <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 同余，记作
+同余（Congruent）：若 <span class="course-math" data-tex="m \mid a-b" data-display="false"><code>m \mid a-b</code></span>，那么 <span class="course-math" data-tex="a" data-display="false"><code>a</code></span> 与 <span class="course-math" data-tex="b" data-display="false"><code>b</code></span> 模（modulo）<span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 同余，记作
 <span class="course-math course-math-display" data-tex="a\equiv{}b\pmod{m}" data-display="true"><code>a\equiv{}b\pmod{m}</code></span>
 这里 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 叫做模数（modulus）。
 由定义：
-<span class="course-math course-math-display" data-tex="a\equiv{}b\pmod{m}\Leftrightarrow{} \exists k,a=b+km" data-display="true"><code>a\equiv{}b\pmod{m}\Leftrightarrow{} \exists k,a=b+km</code></span>
+<span class="course-math course-math-display" data-tex="a\equiv{}b\pmod{m}\iff{} \exists k,a=b+km" data-display="true"><code>a\equiv{}b\pmod{m}\iff{} \exists k,a=b+km</code></span>
 也可证：
-<span class="course-math course-math-display" data-tex="a\equiv{}b\pmod{m}\Leftrightarrow{} a\bmod m=b\bmod m" data-display="true"><code>a\equiv{}b\pmod{m}\Leftrightarrow{} a\bmod m=b\bmod m</code></span>
+<span class="course-math course-math-display" data-tex="a\equiv{}b\pmod{m}\iff{} a\bmod m=b\bmod m" data-display="true"><code>a\equiv{}b\pmod{m}\iff{} a\bmod m=b\bmod m</code></span>
 若 <span class="course-math" data-tex="a\equiv{}b \pmod{m}" data-display="false"><code>a\equiv{}b \pmod{m}</code></span> 和 <span class="course-math" data-tex="c\equiv{}d \pmod{m}" data-display="false"><code>c\equiv{}d \pmod{m}</code></span>，那么有
 <span class="course-math course-math-display" data-tex="a+c\equiv{}b+d \pmod{m}" data-display="true"><code>a+c\equiv{}b+d \pmod{m}</code></span>
 <span class="course-math course-math-display" data-tex="ac\equiv{}bd\pmod{m}" data-display="true"><code>ac\equiv{}bd\pmod{m}</code></span>
@@ -54,6 +54,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 推论：若 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 是一个正整数，则
 <span class="course-math course-math-display" data-tex="(a+b)\bmod m=((a\bmod m)+(b\bmod m))\bmod m" data-display="true"><code>(a+b)\bmod m=((a\bmod m)+(b\bmod m))\bmod m</code></span>
 <span class="course-math course-math-display" data-tex="ab\bmod m = ((a\bmod m)(b\bmod m))\bmod m" data-display="true"><code>ab\bmod m = ((a\bmod m)(b\bmod m))\bmod m</code></span>
+
 
 ## 整数的表示
 {: #section-2 }
@@ -203,7 +204,8 @@ excerpt: "离散数学 · Number Theory - 数论"
 <span class="course-math course-math-display" data-tex="\gcd(a,b)=p_{1}^{\min(a_{1},b_{1})}p_{2}^{\min(a_{2},b_{2})}\dots p_{n}^{\min(a_{n},b_{n})}" data-display="true"><code>\gcd(a,b)=p_{1}^{\min(a_{1},b_{1})}p_{2}^{\min(a_{2},b_{2})}\dots p_{n}^{\min(a_{n},b_{n})}</code></span>
 <span class="course-math course-math-display" data-tex="\operatorname{lcm}(a,b)=p_{1}^{\max(a_{1},b_{1})}p_{2}^{\max(a_{2},b_{2})}\dots p_{n}^{\max(a_{n},b_{n})}" data-display="true"><code>\operatorname{lcm}(a,b)=p_{1}^{\max(a_{1},b_{1})}p_{2}^{\max(a_{2},b_{2})}\dots p_{n}^{\max(a_{n},b_{n})}</code></span>
 
-### 欧几里得算法（辗转相除法, Euclidean Algorithm）
+
+### 欧几里得算法（辗转相除法，Euclidean Algorithm）
 {: #section-4 }
 
 
@@ -223,8 +225,8 @@ excerpt: "离散数学 · Number Theory - 数论"
 \end{algorithm}
 </pre>
 
-
 设 <span class="course-math" data-tex="a&gt;b" data-display="false"><code>a&gt;b</code></span>，欧几里得算法中，while 循环执行的次数是 <span class="course-math" data-tex="O(\log b)" data-display="false"><code>O(\log b)</code></span>。若考虑除法操作的复杂度 <span class="course-math" data-tex="O(\log ^{2}a)" data-display="false"><code>O(\log ^{2}a)</code></span>，总的复杂度可以写成 <span class="course-math" data-tex="O(\log ^{3}a)" data-display="false"><code>O(\log ^{3}a)</code></span>。这是多项式时间的。
+
 
 ### 正确性
 {: #section-5 }
@@ -232,18 +234,19 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 欧几里得算法的正确性依赖于这个引理：
 <span class="course-math course-math-display" data-tex="a=bq+r\to\gcd(a,b)=\gcd(b,r)" data-display="true"><code>a=bq+r\to\gcd(a,b)=\gcd(b,r)</code></span>
-证明：令 <span class="course-math" data-tex="D_{n}" data-display="false"><code>D_{n}</code></span> 表示 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 的所有因子组成的集合，那么 <span class="course-math" data-tex="\gcd(a,b)=\max (D_{a}\cap D_{b})" data-display="false"><code>\gcd(a,b)=\max (D_{a}\cap D_{b})</code></span> 。只需证明
+证明：令 <span class="course-math" data-tex="D_{n}" data-display="false"><code>D_{n}</code></span> 表示 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 的所有因子组成的集合，那么 <span class="course-math" data-tex="\gcd(a,b)=\max (D_{a}\cap D_{b})" data-display="false"><code>\gcd(a,b)=\max (D_{a}\cap D_{b})</code></span>。只需证明
 <span class="course-math course-math-display" data-tex="D_{a}\cap D_{b}=D_{b}\cap D_{r}" data-display="true"><code>D_{a}\cap D_{b}=D_{b}\cap D_{r}</code></span>
 这很容易说明：
 - 若 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 是 <span class="course-math" data-tex="a,b" data-display="false"><code>a,b</code></span> 的因数，那它也是 <span class="course-math" data-tex="r=a-bq" data-display="false"><code>r=a-bq</code></span> 的因数，即 <span class="course-math" data-tex="\text{LHS}\subseteq\text{RHS}" data-display="false"><code>\text{LHS}\subseteq\text{RHS}</code></span>。
 - 若 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 是 <span class="course-math" data-tex="b,r" data-display="false"><code>b,r</code></span> 的因数，那它也是 <span class="course-math" data-tex="a=bq+r" data-display="false"><code>a=bq+r</code></span> 的因数，即 <span class="course-math" data-tex="\text{RHS}\subseteq\text{LHS}" data-display="false"><code>\text{RHS}\subseteq\text{LHS}</code></span>。
 - 那么 <span class="course-math" data-tex="\text{LHS}=\text{RHS}" data-display="false"><code>\text{LHS}=\text{RHS}</code></span>。
 
+
 ### 时间复杂度证明
 {: #section-6 }
 
 
- while 循环的次数 <span class="course-math" data-tex="n=O(\log b)" data-display="false"><code>n=O(\log b)</code></span> 的。一种证明方法：
+while 循环的次数 <span class="course-math" data-tex="n=O(\log b)" data-display="false"><code>n=O(\log b)</code></span> 的。一种证明方法：
 - 每次除法：<span class="course-math" data-tex="r_{i+2}=r_{i}\bmod r_{i+1}" data-display="false"><code>r_{i+2}=r_{i}\bmod r_{i+1}</code></span>，这里 <span class="course-math" data-tex="r_{1}=b" data-display="false"><code>r_{1}=b</code></span>。
 - 我们声称 <span class="course-math" data-tex="r_{i+2}&lt; \frac{1}{2}r_{i}" data-display="false"><code>r_{i+2}&lt; \frac{1}{2}r_{i}</code></span>。分类证明：
 - 若 <span class="course-math" data-tex="r_{i+1}\leq \frac{1}{2}r_{i}" data-display="false"><code>r_{i+1}\leq \frac{1}{2}r_{i}</code></span>，那么直接得到 <span class="course-math" data-tex="r_{i+2}&lt;r_{i+1}\leq \frac{1}{2}r_{i}" data-display="false"><code>r_{i+2}&lt;r_{i+1}\leq \frac{1}{2}r_{i}</code></span>。
@@ -256,10 +259,8 @@ excerpt: "离散数学 · Number Theory - 数论"
 另一种证明方法：注意到
 <span class="course-math course-math-display" data-tex="q_{1},q_{2}, \dots, q _{n-1}\geq1, \quad q _{n} \geq2" data-display="true"><code>q_{1},q_{2}, \dots, q _{n-1}\geq1, \quad q _{n} \geq2</code></span>
 那么
-<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;&amp;r_{n}\geq 1 = f_{2} \\&#10;\implies &amp;r_{n-1}\geq 2r_{n} \geq 2f_{2}=f_{3} \\&#10;\implies &amp;r_{n-2}\geq r_{n-1}+r_{n}\geq f_{3} + f_{2} = f_{4} \\&#10;&amp;\dots \\&#10;\implies &amp; r_{2}\geq r_{3}+r_{4}\geq f_{n-1}+f_{n-2}=f_{n} \\&#10;\implies &amp; b=r_{1}\geq r_{2}+r_{3}\geq f_{n+1}=\Omega(c^{n}) &#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;&amp;r_{n}\geq 1 = f_{2} \\&#10;\implies &amp;r_{n-1}\geq 2r_{n} \geq 2f_{2}=f_{3} \\&#10;\implies &amp;r_{n-2}\geq r_{n-1}+r_{n}\geq f_{3} + f_{2} = f_{4} \\&#10;&amp;\dots \\&#10;\implies &amp; r_{2}\geq r_{3}+r_{4}\geq f_{n-1}+f_{n-2}=f_{n} \\&#10;\implies &amp; b=r_{1}\geq r_{2}+r_{3}\geq f_{n+1}=\Omega(c^{n}) &#10;\end{aligned}</code></span>
+<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;&amp;r_{n}\geq 1 = f_{2} \\&#10;\implies &amp;r_{n-1}\geq 2r_{n} \geq 2f_{2}=f_{3} \\&#10;\implies &amp;r_{n-2}\geq r_{n-1}+r_{n}\geq f_{3} + f_{2} = f_{4} \\&#10;&amp;\dots \\&#10;\implies &amp; r_{2}\geq r_{3}+r_{4}\geq f_{n-1}+f_{n-2}=f_{n} \\&#10;\implies &amp; b=r_{1}\geq r_{2}+r_{3}\geq f_{n+1}=\Omega(c^{n})&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;&amp;r_{n}\geq 1 = f_{2} \\&#10;\implies &amp;r_{n-1}\geq 2r_{n} \geq 2f_{2}=f_{3} \\&#10;\implies &amp;r_{n-2}\geq r_{n-1}+r_{n}\geq f_{3} + f_{2} = f_{4} \\&#10;&amp;\dots \\&#10;\implies &amp; r_{2}\geq r_{3}+r_{4}\geq f_{n-1}+f_{n-2}=f_{n} \\&#10;\implies &amp; b=r_{1}\geq r_{2}+r_{3}\geq f_{n+1}=\Omega(c^{n})&#10;\end{aligned}</code></span>
 于是 <span class="course-math" data-tex="n=O(\log b)" data-display="false"><code>n=O(\log b)</code></span>。
-
-
 
 
 ### 裴蜀定理（Bezout's Theorem）
@@ -271,7 +272,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 证明：考虑欧几里得算法的步骤：
 
-<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;r_0 &amp;= r_1q_1+r_2 &amp;\quad 0\le r_2&lt;r_1,\\&#10;r_1 &amp;= r_2q_2+r_3 &amp;\quad 0\le r_3&lt;r_2,\\&#10;&amp;\ \ \vdots &amp; \\&#10;r_{n-2} &amp;= r_{n-1}q_{n-1}+r_n &amp;\quad 0\le r_n&lt;r_{n-1},\\&#10;r_{n-1} &amp;= r_nq_n\,.&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;r_0 &amp;= r_1q_1+r_2 &amp;\quad 0\le r_2&lt;r_1,\\&#10;r_1 &amp;= r_2q_2+r_3 &amp;\quad 0\le r_3&lt;r_2,\\&#10;&amp;\ \ \vdots &amp; \\&#10;r_{n-2} &amp;= r_{n-1}q_{n-1}+r_n &amp;\quad 0\le r_n&lt;r_{n-1},\\&#10;r_{n-1} &amp;= r_nq_n\,.&#10;\end{aligned}</code></span>
+<span class="course-math course-math-display" data-tex="\begin{aligned}&#10;r_0 &amp;= r_1q_1+r_2 &amp;\quad 0\leq r_2&lt;r_1,\\&#10;r_1 &amp;= r_2q_2+r_3 &amp;\quad 0\leq r_3&lt;r_2,\\&#10;&amp;\ \ \vdots &amp; \\&#10;r_{n-2} &amp;= r_{n-1}q_{n-1}+r_n &amp;\quad 0\leq r_n&lt;r_{n-1},\\&#10;r_{n-1} &amp;= r_nq_n\,.&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;r_0 &amp;= r_1q_1+r_2 &amp;\quad 0\leq r_2&lt;r_1,\\&#10;r_1 &amp;= r_2q_2+r_3 &amp;\quad 0\leq r_3&lt;r_2,\\&#10;&amp;\ \ \vdots &amp; \\&#10;r_{n-2} &amp;= r_{n-1}q_{n-1}+r_n &amp;\quad 0\leq r_n&lt;r_{n-1},\\&#10;r_{n-1} &amp;= r_nq_n\,.&#10;\end{aligned}</code></span>
 
 那么从最后一步开始往前代入：
 <span class="course-math course-math-display" data-tex="\gcd(a,b)=r_{n}=r_{n-2}-r_{n-1}q_{n-1}=\dots=sa+tb" data-display="true"><code>\gcd(a,b)=r_{n}=r_{n-2}-r_{n-1}q_{n-1}=\dots=sa+tb</code></span>
@@ -279,7 +280,7 @@ excerpt: "离散数学 · Number Theory - 数论"
 
 可以用扩展欧几里得算法（Extended Euclidean algorithm）找到裴蜀恒等式。
 
-**推论1：**
+**推论 1：**
 <span class="course-math course-math-display" data-tex="a\mid bc \land \gcd(a,b)=1\to a\mid c" data-display="true"><code>a\mid bc \land \gcd(a,b)=1\to a\mid c</code></span>
 用裴蜀定理证明：存在 <span class="course-math" data-tex="s,t" data-display="false"><code>s,t</code></span> 使得
 <span class="course-math course-math-display" data-tex="\gcd(a,b)=1=sa+tb" data-display="true"><code>\gcd(a,b)=1=sa+tb</code></span>
@@ -367,13 +368,13 @@ excerpt: "离散数学 · Number Theory - 数论"
 <span class="course-math course-math-display" data-tex="x\equiv a_{j}M_{j}y_{j}\equiv a_{j}\pmod{m_{j}}" data-display="true"><code>x\equiv a_{j}M_{j}y_{j}\equiv a_{j}\pmod{m_{j}}</code></span>
 **唯一性。** 可以证明这个解是唯一的。
 
-
 另一种求线性方程组的方式：Back Substitution / 回代。
-- 例如，从 <span class="course-math" data-tex="x\equiv 2 \pmod{3}" data-display="false"><code>x\equiv 2 \pmod{3}</code></span> 得到 <span class="course-math" data-tex="x=3k+2" data-display="false"><code>x=3k+2</code></span>；从 <span class="course-math" data-tex="x\equiv3\pmod{5}" data-display="false"><code>x\equiv3\pmod{5}</code></span> ，代入得到 <span class="course-math" data-tex="3k+2\equiv3\pmod{5}" data-display="false"><code>3k+2\equiv3\pmod{5}</code></span>，进一步得到 <span class="course-math" data-tex="k\equiv2\pmod{5}" data-display="false"><code>k\equiv2\pmod{5}</code></span>，则 <span class="course-math" data-tex="k=5l+2" data-display="false"><code>k=5l+2</code></span>，再代入得 <span class="course-math" data-tex="x=15l+8" data-display="false"><code>x=15l+8</code></span>。以此类推。
+- 例如，从 <span class="course-math" data-tex="x\equiv 2 \pmod{3}" data-display="false"><code>x\equiv 2 \pmod{3}</code></span> 得到 <span class="course-math" data-tex="x=3k+2" data-display="false"><code>x=3k+2</code></span>；从 <span class="course-math" data-tex="x\equiv3\pmod{5}" data-display="false"><code>x\equiv3\pmod{5}</code></span>，代入得到 <span class="course-math" data-tex="3k+2\equiv3\pmod{5}" data-display="false"><code>3k+2\equiv3\pmod{5}</code></span>，进一步得到 <span class="course-math" data-tex="k\equiv2\pmod{5}" data-display="false"><code>k\equiv2\pmod{5}</code></span>，则 <span class="course-math" data-tex="k=5l+2" data-display="false"><code>k=5l+2</code></span>，再代入得 <span class="course-math" data-tex="x=15l+8" data-display="false"><code>x=15l+8</code></span>。以此类推。
 
 若模数不互素：拆。例如方程组 <span class="course-math" data-tex="x\equiv8\pmod{15}, x\equiv2\pmod{21}" data-display="false"><code>x\equiv8\pmod{15}, x\equiv2\pmod{21}</code></span>，模数不互素，那么可以拆：
 - 把 <span class="course-math" data-tex="x\equiv8 \pmod{15}" data-display="false"><code>x\equiv8 \pmod{15}</code></span> 写成 <span class="course-math" data-tex="x=15k+8" data-display="false"><code>x=15k+8</code></span>，那么可以拆 <span class="course-math" data-tex="x\equiv2 \pmod{3}" data-display="false"><code>x\equiv2 \pmod{3}</code></span>，<span class="course-math" data-tex="x\equiv3\pmod{5}" data-display="false"><code>x\equiv3\pmod{5}</code></span> 两个方程。
 - 另一个方程也类似。
+
 
 ## 费马小定理
 {: #section-12 }
@@ -385,14 +386,15 @@ excerpt: "离散数学 · Number Theory - 数论"
 <span class="course-math course-math-display" data-tex="\{ 1,2, \dots, p-1 \}=\{ x,2x, \dots , (p-1)x\quad\pmod{p} \}" data-display="true"><code>\{ 1,2, \dots, p-1 \}=\{ x,2x, \dots , (p-1)x\quad\pmod{p} \}</code></span>
 那么就有：
 <span class="course-math course-math-display" data-tex="1 \cdot2\cdot \dots \cdot (p-1)\equiv x \cdot 2x \cdot \dots \cdot (p-1)x \pmod{p}" data-display="true"><code>1 \cdot2\cdot \dots \cdot (p-1)\equiv x \cdot 2x \cdot \dots \cdot (p-1)x \pmod{p}</code></span>
-那么由于 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 是素数， <span class="course-math" data-tex="2, 3, \dots, p-1" data-display="false"><code>2, 3, \dots, p-1</code></span> 都与 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 互素。于是可以除掉，就得到
+那么由于 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 是素数，<span class="course-math" data-tex="2, 3, \dots, p-1" data-display="false"><code>2, 3, \dots, p-1</code></span> 都与 <span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 互素。于是可以除掉，就得到
 <span class="course-math course-math-display" data-tex="x^{p-1}\equiv1 \pmod{p}" data-display="true"><code>x^{p-1}\equiv1 \pmod{p}</code></span>
+
 
 ### 欧拉定理
 {: #section-13 }
 
 
-欧拉函数（Euler's totient function）： <span class="course-math" data-tex="\phi(n)" data-display="false"><code>\phi(n)</code></span> ，表示 <span class="course-math" data-tex="\mathbb{Z}_{n}" data-display="false"><code>\mathbb{Z}_{n}</code></span> 中与 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 互素的数的个数：
+欧拉函数（Euler's totient function）：<span class="course-math" data-tex="\phi(n)" data-display="false"><code>\phi(n)</code></span>，表示 <span class="course-math" data-tex="\mathbb{Z}_{n}" data-display="false"><code>\mathbb{Z}_{n}</code></span> 中与 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 互素的数的个数：
 <span class="course-math course-math-display" data-tex="\phi(n):= \# \{ x\in \mathbb{Z}_{n}\mid \gcd(x,n)=1 \}" data-display="true"><code>\phi(n):= \# \{ x\in \mathbb{Z}_{n}\mid \gcd(x,n)=1 \}</code></span>
 - <span class="course-math" data-tex="\phi(p)=p-1" data-display="false"><code>\phi(p)=p-1</code></span>
 - <span class="course-math" data-tex="\phi(pq)=(p-1)(q-1)" data-display="false"><code>\phi(pq)=(p-1)(q-1)</code></span>，其中 <span class="course-math" data-tex="p,q" data-display="false"><code>p,q</code></span> 为不同素数。（这是：<span class="course-math" data-tex="(pq-1) - (q-1)-(p-1)" data-display="false"><code>(pq-1) - (q-1)-(p-1)</code></span>）
@@ -414,10 +416,9 @@ excerpt: "离散数学 · Number Theory - 数论"
 {: #section-15 }
 
 
-
 - Division, Primes
 
-  <span class="course-math" data-tex="a=dq+r\qquad q=a\ \text{div}\ d\qquad r=a\ \text{mod}\ d" data-display="false"><code>a=dq+r\qquad q=a\ \text{div}\ d\qquad r=a\ \text{mod}\ d</code></span>
+  <span class="course-math" data-tex="a=dq+r\qquad q=a\ \mathrm{div}\ d\qquad r=a\ \mathrm{mod}\ d" data-display="false"><code>a=dq+r\qquad q=a\ \mathrm{div}\ d\qquad r=a\ \mathrm{mod}\ d</code></span>
 
 - Congruence
 

@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "completed"
 created_at: "2026-09-30T19:28:05+08:00"
-updated_at: "2026-12-21T16:31:20+08:00"
+updated_at: "2027-01-01T16:36:19+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -20,7 +20,7 @@ excerpt: "离散数学 · Algorithm - 算法"
 
 算法：解决问题或用于计算的，有限序列的精确指令。
 
->  Algorithm出自“Algoritmi”，这是花拉子米（al-Khwārizmī）的拉丁文译名。
+>  Algorithm 出自“Algoritmi”，这是花拉子米（al-Khwārizmī）的拉丁文译名。
 
 我们关心随着 input size（记作 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span>）变大，运行时间的渐进表现（Asymptotic behavior）。使用大 <span class="course-math" data-tex="O" data-display="false"><code>O</code></span> 记号表示上界：<span class="course-math" data-tex="f(n)=O(g(n))" data-display="false"><code>f(n)=O(g(n))</code></span> 若
 <span class="course-math course-math-display" data-tex="\exists c&gt;0,n_0,\ \forall n&gt;n_0 , \lvert f(n) \rvert\leq c \lvert g(n) \rvert" data-display="true"><code>\exists c&gt;0,n_0,\ \forall n&gt;n_0 , \lvert f(n) \rvert\leq c \lvert g(n) \rvert</code></span>
@@ -36,16 +36,16 @@ excerpt: "离散数学 · Algorithm - 算法"
 - 这是因为，<span class="course-math" data-tex="n^{n}\leq(n!)^{2}" data-display="false"><code>n^{n}\leq(n!)^{2}</code></span>。
 
 定理：若 <span class="course-math" data-tex="f_{1}(x)=O(g_{1}(x)),f_{2}(x)=O(g_{2}(x))" data-display="false"><code>f_{1}(x)=O(g_{1}(x)),f_{2}(x)=O(g_{2}(x))</code></span>，则
--  <span class="course-math" data-tex="(f_{1}+f_{2})(x)=O(\max(\lvert g_{1}(x)\rvert ,\lvert g_{2}(x)\rvert ))" data-display="false"><code>(f_{1}+f_{2})(x)=O(\max(\lvert g_{1}(x)\rvert ,\lvert g_{2}(x)\rvert ))</code></span>
+- <span class="course-math" data-tex="(f_{1}+f_{2})(x)=O(\max(\lvert g_{1}(x)\rvert ,\lvert g_{2}(x)\rvert ))" data-display="false"><code>(f_{1}+f_{2})(x)=O(\max(\lvert g_{1}(x)\rvert ,\lvert g_{2}(x)\rvert ))</code></span>
 - <span class="course-math" data-tex="(f_{1}f_{2})(x)=O(g_{1}(x)g_{2}(x))" data-display="false"><code>(f_{1}f_{2})(x)=O(g_{1}(x)g_{2}(x))</code></span>
 
 类似于大 <span class="course-math" data-tex="O" data-display="false"><code>O</code></span> 记号，还有表示下界的 <span class="course-math" data-tex="\Omega" data-display="false"><code>\Omega</code></span> 记号，还有表示渐进同阶的 <span class="course-math" data-tex="\Theta" data-display="false"><code>\Theta</code></span> 记号。
 
 计算问题（Computational Problem）：定义了输入和输出。
 实例（Instance）：一个问题的实例是一组问题所需的所有输入。
-正确的算法（Correct Algorithm）： 对所有的输入实例都能给出正确的解答。
+正确的算法（Correct Algorithm）：对所有的输入实例都能给出正确的解答。
 
-时间复杂度（Time complexity）：基础的机器运算（Machine Operations） 的数量。
+时间复杂度（Time complexity）：基础的机器运算（Machine Operations）的数量。
 空间复杂度（Space complexity）：需要的内存量（Amount of memory）。
 复杂度实际上是 input size 的函数。
 **定义 input size：** 能够编码输入数据所需要的最少的比特数。
@@ -58,20 +58,19 @@ excerpt: "离散数学 · Algorithm - 算法"
 对所有足够大的 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span>。其中 <span class="course-math" data-tex="a_{1},a_{2},b_{1},b_{2},c_{1},c_{2}" data-display="false"><code>a_{1},a_{2},b_{1},b_{2},c_{1},c_{2}</code></span> 为正常数。
 
 
-
 ## P, NP, NPC
 {: #section-1 }
 
 
 对于 **判定性问题（Decision Problems）**，我们对于一个输入数据，最终输出 yes / no 两种结果。若问题为 <span class="course-math" data-tex="L" data-display="false"><code>L</code></span>，输入为 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span>，我们可以记 <span class="course-math" data-tex="x\in L" data-display="false"><code>x\in L</code></span> 表示结果为 yes，记 <span class="course-math" data-tex="x\notin L" data-display="false"><code>x\notin L</code></span> 表示结果为 no。
-- 另外还有 **优化问题（Optimization problem）**，要找到一种最优的答案。一般来说，优化问题会有其对应的判定性问题。   
+- 另外还有 **优化问题（Optimization problem）**，要找到一种最优的答案。一般来说，优化问题会有其对应的判定性问题。
 
-例如：背包问题及其判定性版本（Knapsack vs. DKnapsack）。 
+例如：背包问题及其判定性版本（Knapsack vs. DKnapsack）。
 - 这里的优化问题：找到最大的 <span class="course-math" data-tex="\sum _{i \in T}v_{i}" data-display="false"><code>\sum _{i \in T}v_{i}</code></span> 使得 <span class="course-math" data-tex="\sum _{i \in T}w_{i}\leq{}W" data-display="false"><code>\sum _{i \in T}w_{i}\leq{}W</code></span>。
-- 这里的判定性问题：给定 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> ，是否存在一个背包中元素的子集 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>，使得总重量不超过容量 <span class="course-math" data-tex="W" data-display="false"><code>W</code></span>，且总价值至少是 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span>？
+- 这里的判定性问题：给定 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span>，是否存在一个背包中元素的子集 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>，使得总重量不超过容量 <span class="course-math" data-tex="W" data-display="false"><code>W</code></span>，且总价值至少是 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span>？
 - 我们只要解决了优化问题，就可以解决这里的判定性问题（比较 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 与优化的答案即可）。
 
-一般来说，对于互相对应的问题，难度： **Decision Problem <span class="course-math" data-tex="\leq{}" data-display="false"><code>\leq{}</code></span> Optimization Problem**。也就是说，只要能解决优化问题，对应的判定性问题就显然可以解决。**如果我们知道判定性问题是难的，那我们就会知道对应的优化问题也难。** 因此，对判定性问题分类很有意义。
+一般来说，对于互相对应的问题，难度：**Decision Problem <span class="course-math" data-tex="\leq{}" data-display="false"><code>\leq{}</code></span> Optimization Problem**。也就是说，只要能解决优化问题，对应的判定性问题就显然可以解决。**如果我们知道判定性问题是难的，那我们就会知道对应的优化问题也难。** 因此，对判定性问题分类很有意义。
 
 **定义** 一个算法是 **polynomial-time**，若其运行时间是 <span class="course-math" data-tex="O(n^{k})" data-display="false"><code>O(n^{k})</code></span> 的。这里 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 是与 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 无关的常数，而 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 是问题的 **input size**。
 **定义** 一个算法是 **nonpolynomial-time**，若其运行时间不是 <span class="course-math" data-tex="O(n^{k})" data-display="false"><code>O(n^{k})</code></span> 的，对任意 <span class="course-math" data-tex="k\geq{}0" data-display="false"><code>k\geq{}0</code></span>。
@@ -97,7 +96,7 @@ excerpt: "离散数学 · Algorithm - 算法"
 NP 是 nondeterministic polynomial-time。（另一种定义：能在 nondeterministic Turing machine 上多项式时间解决）。
 
 我们有：
-<span class="course-math course-math-display" data-tex="\text{P}\subseteq \text{NP}" data-display="true"><code>\text{P}\subseteq \text{NP}</code></span>
+<span class="course-math course-math-display" data-tex="\mathrm{P}\subseteq \mathrm{NP}" data-display="true"><code>\mathrm{P}\subseteq \mathrm{NP}</code></span>
 而 P 与 NP 是否相等还是悬而未决的。
 
 例：判定合数。这个问题属于 NP。
@@ -112,12 +111,12 @@ DKnapsack 也属于 NP。验证一个子集，只需要求和即可。
 {: #section-4 }
 
 
- 归约（reduction）是问题之间的关系。问题 Q 可以被归约为问题 Q'，若任意问题 Q 的实例都可以被重写为 Q' 的实例。
+归约（reduction）是问题之间的关系。问题 Q 可以被归约为问题 Q'，若任意问题 Q 的实例都可以被重写为 Q' 的实例。
 
 **例如，** Q：乘两个正数，Q'：加两个数，那么 Q 可以被归约为 Q'，通过一个对数变换：
 <span class="course-math course-math-display" data-tex="xy=\exp(\log x+\log y)" data-display="true"><code>xy=\exp(\log x+\log y)</code></span>
 
-**多项式时间归约（Polynomial-Time Reduction）**： 设有问题 <span class="course-math" data-tex="L_{1},L_{2}" data-display="false"><code>L_{1},L_{2}</code></span>，那么 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个多项式时间归约，是一个可在多项式时间内计算的变换 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span>，使得 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 把 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 的任一 yes-input 映射到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个 yes-input，把 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 的任一 no-input 映射到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个 no-input。
+**多项式时间归约（Polynomial-Time Reduction）**：设有问题 <span class="course-math" data-tex="L_{1},L_{2}" data-display="false"><code>L_{1},L_{2}</code></span>，那么 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个多项式时间归约，是一个可在多项式时间内计算的变换 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span>，使得 <span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 把 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 的任一 yes-input 映射到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个 yes-input，把 <span class="course-math" data-tex="L_{1}" data-display="false"><code>L_{1}</code></span> 的任一 no-input 映射到 <span class="course-math" data-tex="L_{2}" data-display="false"><code>L_{2}</code></span> 的一个 no-input。
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Algorithm%20-%20%E7%AE%97%E6%B3%95-1.webp' | relative_url }}{% raw %}" alt="Algorithm - 算法-1" width="413" height="207" loading="lazy" decoding="async">
 记作：
 <span class="course-math course-math-display" data-tex="L_{1}\leq_{{P}}L_{2}" data-display="true"><code>L_{1}\leq_{{P}}L_{2}</code></span>
@@ -127,10 +126,10 @@ DKnapsack 也属于 NP。验证一个子集，只需要求和即可。
 
 **如果 <span class="course-math" data-tex="L_{1}\leq _{P}L_{2}" data-display="false"><code>L_{1}\leq _{P}L_{2}</code></span>，且 <span class="course-math" data-tex="L_{2}\in \mathrm{P}" data-display="false"><code>L_{2}\in \mathrm{P}</code></span>，那么 <span class="course-math" data-tex="L_{1}\in \mathrm{P}" data-display="false"><code>L_{1}\in \mathrm{P}</code></span>**。
 
-归约有传递性：若<span class="course-math" data-tex="L_{1}\leq _{P} L_{2}" data-display="false"><code>L_{1}\leq _{P} L_{2}</code></span> 且 <span class="course-math" data-tex="L_{2}\leq_P L_{3}" data-display="false"><code>L_{2}\leq_P L_{3}</code></span>，那么 <span class="course-math" data-tex="L_{1} \leq_P L_{3}" data-display="false"><code>L_{1} \leq_P L_{3}</code></span>。（把两个归约的函数复合一下）
+归约有传递性：若 <span class="course-math" data-tex="L_{1}\leq _{P} L_{2}" data-display="false"><code>L_{1}\leq _{P} L_{2}</code></span> 且 <span class="course-math" data-tex="L_{2}\leq_P L_{3}" data-display="false"><code>L_{2}\leq_P L_{3}</code></span>，那么 <span class="course-math" data-tex="L_{1} \leq_P L_{3}" data-display="false"><code>L_{1} \leq_P L_{3}</code></span>。（把两个归约的函数复合一下）
 
 
-### Class NP-Complete(NPC)
+### Class NP-Complete (NPC)
 {: #section-5 }
 
 
@@ -148,6 +147,7 @@ DKnapsack 也属于 NP。验证一个子集，只需要求和即可。
 
 假如 <span class="course-math" data-tex="\mathrm{P}\neq{}\mathrm{NP}" data-display="false"><code>\mathrm{P}\neq{}\mathrm{NP}</code></span>，那么可以画这样一个集合关系图：
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Algorithm%20-%20%E7%AE%97%E6%B3%95-3.webp' | relative_url }}{% raw %}" alt="Algorithm - 算法-3" width="351" height="352" loading="lazy" decoding="async">
+
 
 ### 近似算法（Approximation Algorithm）
 {: #section-6 }
@@ -178,8 +178,8 @@ kSAT：判定一个 k-CNF 是否是可满足的。
 于是这个判定问题也就相当于对于每个变量去判定是否同时存在 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 到 <span class="course-math" data-tex="\neg x" data-display="false"><code>\neg x</code></span> 和 <span class="course-math" data-tex="\neg x" data-display="false"><code>\neg x</code></span> 到 <span class="course-math" data-tex="x" data-display="false"><code>x</code></span> 的路径。这些判定都是多项式时间内可以完成的。故 2SAT 属于 P。
 
 Cook's Theorem：
-<span class="course-math course-math-display" data-tex="\mathrm{SAT} \in NPC" data-display="true"><code>\mathrm{SAT} \in NPC</code></span>
-特别的，<span class="course-math" data-tex="3\mathrm{SAT}\in NPC" data-display="false"><code>3\mathrm{SAT}\in NPC</code></span>。我们会用这个来证明一些问题是 NPC 的：只需证明一个问题属于 NP，且 3SAT 可以归约到它。
+<span class="course-math course-math-display" data-tex="\mathrm{SAT} \in \mathrm{NPC}" data-display="true"><code>\mathrm{SAT} \in \mathrm{NPC}</code></span>
+特别的，<span class="course-math" data-tex="3\mathrm{SAT}\in \mathrm{NPC}" data-display="false"><code>3\mathrm{SAT}\in \mathrm{NPC}</code></span>。我们会用这个来证明一些问题是 NPC 的：只需证明一个问题属于 NP，且 3SAT 可以归约到它。
 
 
 ### DCLIQUE 问题
@@ -189,13 +189,14 @@ Cook's Theorem：
 clique：<span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 的一个完全子图。
 CLIQUE 问题：找到一个图的最大的 clique。
 DCLIQUE 问题：给定一个无向图 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 和整数 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span>，判定是否 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 有一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的 clique。
-**定理：** <span class="course-math" data-tex="\mathrm{DCLIQUE}\in NPC" data-display="false"><code>\mathrm{DCLIQUE}\in NPC</code></span>。
+**定理：** <span class="course-math" data-tex="\mathrm{DCLIQUE}\in \mathrm{NPC}" data-display="false"><code>\mathrm{DCLIQUE}\in \mathrm{NPC}</code></span>。
 - 证明 <span class="course-math" data-tex="\mathrm{DCLIQUE}\in NP" data-display="false"><code>\mathrm{DCLIQUE}\in NP</code></span>：证书 certificate 就是一个顶点集 <span class="course-math" data-tex="V&#x27;\subseteq V" data-display="false"><code>V&#x27;\subseteq V</code></span>，且 <span class="course-math" data-tex="\lvert V&#x27; \rvert=k" data-display="false"><code>\lvert V&#x27; \rvert=k</code></span>，那么可以在多项式时间内验证它可以是一个完全子图：只需验证它们之间的边都在 <span class="course-math" data-tex="E" data-display="false"><code>E</code></span> 中。
 - 证明 <span class="course-math" data-tex="\mathrm{3SAT}\leq _{P}\mathrm{DCLIQUE}" data-display="false"><code>\mathrm{3SAT}\leq _{P}\mathrm{DCLIQUE}</code></span>：需要找一个多项式时间的从 <span class="course-math" data-tex="3\mathrm{SAT}" data-display="false"><code>3\mathrm{SAT}</code></span> 到 <span class="course-math" data-tex="\mathrm{DCLIQUE}" data-display="false"><code>\mathrm{DCLIQUE}</code></span> 的变换。对于一个 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 个 clauses 的 <span class="course-math" data-tex="\mathrm{3SAT}" data-display="false"><code>\mathrm{3SAT}</code></span> 的 input，定义这样一个图：clause 内部没有连边，clause 之间的顶点都有连边，除了一个变量和它的 negation 不连边。于是一个 satisfiable 赋值可以映射到一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的 clique，clique 也可以反过来对应到一个赋值。下图是一个 <span class="course-math" data-tex="3" data-display="false"><code>3</code></span> 个 clause 的情况，对应
 
-<span class="course-math course-math-display" data-tex="\phi = C_1 \wedge C_2 \wedge C_3" data-display="true"><code>\phi = C_1 \wedge C_2 \wedge C_3</code></span>
-<span class="course-math course-math-display" data-tex="C_1 = (x_1 \vee \neg x_2 \vee \neg x_3), \ C_2 = (\neg x_1 \vee x_2 \vee x_3), \ C_3 = (x_1 \vee x_2 \vee x_3)" data-display="true"><code>C_1 = (x_1 \vee \neg x_2 \vee \neg x_3), \ C_2 = (\neg x_1 \vee x_2 \vee x_3), \ C_3 = (x_1 \vee x_2 \vee x_3)</code></span>
+<span class="course-math course-math-display" data-tex="\phi = C_1 \land C_2 \land C_3" data-display="true"><code>\phi = C_1 \land C_2 \land C_3</code></span>
+<span class="course-math course-math-display" data-tex="C_1 = (x_1 \lor \neg x_2 \lor \neg x_3), \ C_2 = (\neg x_1 \lor x_2 \lor x_3), \ C_3 = (x_1 \lor x_2 \lor x_3)" data-display="true"><code>C_1 = (x_1 \lor \neg x_2 \lor \neg x_3), \ C_2 = (\neg x_1 \lor x_2 \lor x_3), \ C_3 = (x_1 \lor x_2 \lor x_3)</code></span>
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Algorithm%20-%20%E7%AE%97%E6%B3%95.png' | relative_url }}{% raw %}" alt="Algorithm - 算法" width="314" height="244" loading="lazy" decoding="async">
+
 
 ### DVC 问题
 {: #section-9 }
@@ -204,9 +205,9 @@ DCLIQUE 问题：给定一个无向图 <span class="course-math" data-tex="G" da
 顶点覆盖（vertex cover）：一个顶点集，使得图中的每条边都关联了至少一个集合中的顶点。
 VC 问题：找到一个图的最小的顶点覆盖。
 DVC 问题：顶点覆盖问题的判定性版本，即判定是否存在一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的顶点覆盖。
-**定理：** <span class="course-math" data-tex="\mathrm{DVC}\in NPC" data-display="false"><code>\mathrm{DVC}\in NPC</code></span>。
+**定理：** <span class="course-math" data-tex="\mathrm{DVC}\in \mathrm{NPC}" data-display="false"><code>\mathrm{DVC}\in \mathrm{NPC}</code></span>。
 - 证明 <span class="course-math" data-tex="\mathrm{DVC}\in NP" data-display="false"><code>\mathrm{DVC}\in NP</code></span>：证书 certificate 就是一个大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的顶点集 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span>，暴力检查这是否是一个顶点覆盖是多项式时间 <span class="course-math" data-tex="O(ke)" data-display="false"><code>O(ke)</code></span> 的。
-- 证明 <span class="course-math" data-tex="\mathrm{DCLIQUE}\leq _{P}\mathrm{DVC}" data-display="false"><code>\mathrm{DCLIQUE}\leq _{P}\mathrm{DVC}</code></span>：对于 <span class="course-math" data-tex="\mathrm{DCLIQUE}" data-display="false"><code>\mathrm{DCLIQUE}</code></span> 的输入 <span class="course-math" data-tex="G=(V,E)" data-display="false"><code>G=(V,E)</code></span>，考虑它的补图（complement graph）<span class="course-math" data-tex="\overline{G}=(V,\overline{E})" data-display="false"><code>\overline{G}=(V,\overline{E})</code></span> ，那么一个 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 中大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的 clique <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 就等价于一个 <span class="course-math" data-tex="\overline{G}" data-display="false"><code>\overline{G}</code></span> 中大小为 <span class="course-math" data-tex="\lvert V \rvert-k" data-display="false"><code>\lvert V \rvert-k</code></span> 的顶点覆盖 <span class="course-math" data-tex="V\setminus C" data-display="false"><code>V\setminus C</code></span>。（另外，也等价于 <span class="course-math" data-tex="\overline{G}" data-display="false"><code>\overline{G}</code></span> 中的大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的独立集）。
+- 证明 <span class="course-math" data-tex="\mathrm{DCLIQUE}\leq _{P}\mathrm{DVC}" data-display="false"><code>\mathrm{DCLIQUE}\leq _{P}\mathrm{DVC}</code></span>：对于 <span class="course-math" data-tex="\mathrm{DCLIQUE}" data-display="false"><code>\mathrm{DCLIQUE}</code></span> 的输入 <span class="course-math" data-tex="G=(V,E)" data-display="false"><code>G=(V,E)</code></span>，考虑它的补图（complement graph）<span class="course-math" data-tex="\overline{G}=(V,\overline{E})" data-display="false"><code>\overline{G}=(V,\overline{E})</code></span>，那么一个 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 中大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的 clique <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 就等价于一个 <span class="course-math" data-tex="\overline{G}" data-display="false"><code>\overline{G}</code></span> 中大小为 <span class="course-math" data-tex="\lvert V \rvert-k" data-display="false"><code>\lvert V \rvert-k</code></span> 的顶点覆盖 <span class="course-math" data-tex="V\setminus C" data-display="false"><code>V\setminus C</code></span>。（另外，也等价于 <span class="course-math" data-tex="\overline{G}" data-display="false"><code>\overline{G}</code></span> 中的大小为 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 的独立集）。
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Algorithm%20-%20%E7%AE%97%E6%B3%95-4.webp' | relative_url }}{% raw %}" alt="Algorithm - 算法-4" width="516" height="180" loading="lazy" decoding="async">
 VC 问题的一个近似算法：不断拿出两端顶点**都还没有被选**的边，把它的两端顶点选进顶点覆盖中。

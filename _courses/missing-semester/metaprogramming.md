@@ -5,7 +5,7 @@ course_title: "MIT Missing Semester"
 section: ""
 status: "completed"
 created_at: "2025-10-22T20:05:39+08:00"
-updated_at: "2026-10-13T11:47:00+08:00"
+updated_at: "2027-01-01T16:35:35+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -19,12 +19,14 @@ excerpt: "MIT Missing Semester · Metaprogramming - 元编程"
 {% raw %}
 这里用元编程指代软件开发的流程，而不是具体的代码编写。
 
+
 ## 构建系统
 {: #section-1 }
 
 
 `make` 是最常用的**构建系统**，还有许多**构建系统**工具，它们可以管理依赖，从而自动化的、花销小地构建目标。
-例如，C 项目常用  `CMake`，Java 项目常用 `Maven`。
+例如，C 项目常用 `CMake`，Java 项目常用 `Maven`。
+
 
 ## 依赖管理
 {: #section-2 }
@@ -37,11 +39,13 @@ excerpt: "MIT Missing Semester · Metaprogramming - 元编程"
 
 依赖遵守语义化版本时，主版本相同且版本不低于所需版本，公共 API 应保持兼容（主版本为 0 时不作此保证）。
 
+
 ## 持续集成系统
 {: #section-3 }
 
 
-持续集成（Continuous integration，CI），比如 Github Actions，可以在代码发生变化后，自动运行一些动作。比如 Github Pages 就是在代码更新后执行 `jekyll`  构建网站，并对接到一个域名上。
+持续集成（Continuous integration，CI），比如 Github Actions，可以在代码发生变化后，自动运行一些动作。比如 Github Pages 就是在代码更新后执行 `jekyll` 构建网站，并对接到一个域名上。
+
 
 ## 测试
 {: #section-4 }

@@ -5,7 +5,7 @@ course_title: "生命科学概论"
 section: ""
 status: "completed"
 created_at: "2026-03-09T10:20:36+08:00"
-updated_at: "2026-12-09T17:16:02+08:00"
+updated_at: "2027-01-01T16:36:19+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -19,9 +19,9 @@ excerpt: "生命科学概论 · Brain and Mind - 脑与心智"
 {% raw %}
 考点：ppt 红色
 
- 神经系统的特点：
- - 集中化
- - 头颅化
+神经系统的特点：
+- 集中化
+- 头颅化
 
 脑结构的基本原则：
 - Function is localized（分区的）

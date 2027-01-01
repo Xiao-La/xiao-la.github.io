@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-01-18T18:16:22+08:00"
-updated_at: "2026-12-31T23:01:36+08:00"
+updated_at: "2027-01-01T16:42:27+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -29,8 +29,7 @@ excerpt: "线性代数 · Determinant - 行列式"
 - 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 有两行相同，则 <span class="course-math" data-tex="\det(A)=0" data-display="false"><code>\det(A)=0</code></span>。
 - <span class="course-math" data-tex="\det(A)" data-display="false"><code>\det(A)</code></span> 线性地依赖于每一行：
 
-<span class="course-math course-math-display" data-tex="B=\begin{bmatrix}&#10;\boldsymbol{v}_{1} \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, C=\begin{bmatrix}&#10;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, A=\begin{bmatrix}&#10;c_{1}\boldsymbol{v}_{1}+c_{1}&#x27;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}\implies \det (A)=c_{1}\det(B)+c_{1}&#x27;\det(C)" data-display="true"><code>B=\begin{bmatrix}&#10;\boldsymbol{v}_{1} \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, C=\begin{bmatrix}&#10;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, A=\begin{bmatrix}&#10;c_{1}\boldsymbol{v}_{1}+c_{1}&#x27;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}\implies \det (A)=c_{1}\det(B)+c_{1}&#x27;\det(C)</code></span>
-
+<span class="course-math course-math-display" data-tex="B=\begin{bmatrix}&#10;\mathbf{v}_{1} \\&#10;\mathbf{v}_{2} \\&#10;\dots \\&#10;\mathbf{v}_{n}&#10;\end{bmatrix}, C=\begin{bmatrix}&#10;\mathbf{v}_{1}&#x27; \\&#10;\mathbf{v}_{2} \\&#10;\dots \\&#10;\mathbf{v}_{n}&#10;\end{bmatrix}, A=\begin{bmatrix}&#10;c_{1}\mathbf{v}_{1}+c_{1}&#x27;\mathbf{v}_{1}&#x27; \\&#10;\mathbf{v}_{2} \\&#10;\dots \\&#10;\mathbf{v}_{n}&#10;\end{bmatrix}\implies \det (A)=c_{1}\det(B)+c_{1}&#x27;\det(C)" data-display="true"><code>B=\begin{bmatrix}&#10;\mathbf{v}_{1} \\&#10;\mathbf{v}_{2} \\&#10;\dots \\&#10;\mathbf{v}_{n}&#10;\end{bmatrix}, C=\begin{bmatrix}&#10;\mathbf{v}_{1}&#x27; \\&#10;\mathbf{v}_{2} \\&#10;\dots \\&#10;\mathbf{v}_{n}&#10;\end{bmatrix}, A=\begin{bmatrix}&#10;c_{1}\mathbf{v}_{1}+c_{1}&#x27;\mathbf{v}_{1}&#x27; \\&#10;\mathbf{v}_{2} \\&#10;\dots \\&#10;\mathbf{v}_{n}&#10;\end{bmatrix}\implies \det (A)=c_{1}\det(B)+c_{1}&#x27;\det(C)</code></span>
 
 从这些特性出发，可以证明：
 
@@ -63,15 +62,14 @@ excerpt: "线性代数 · Determinant - 行列式"
 >
 > 1. <span class="course-math" data-tex="d(I)=\frac{\det(IB)}{\det(B)}=1" data-display="false"><code>d(I)=\frac{\det(IB)}{\det(B)}=1</code></span>。
 > 2. 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 两行相同，则 <span class="course-math" data-tex="AB" data-display="false"><code>AB</code></span> 也有两行相同，则 <span class="course-math" data-tex="d(A)= \frac{\det(AB)}{\det(B)}=0" data-display="false"><code>d(A)= \frac{\det(AB)}{\det(B)}=0</code></span>。
-> 3. <span class="course-math course-math-display" data-tex="A_{1}=\begin{bmatrix} \boldsymbol{v}_{1} \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}, A_{2}=\begin{bmatrix} \boldsymbol{v}_{1}&#x27; \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}, A=\begin{bmatrix} c_{1}\boldsymbol{v}_{1}+c_{1}&#x27;\boldsymbol{v}_{1}&#x27; \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}\implies \begin{aligned} d(A)&amp;= \frac{\det(AB)}{\det(B)} \\ &amp;=\frac{c_{1}\det(A_{1}B)+c_{1}&#x27;\det(A_{2}B)}{\det(B)} \\ &amp;=c_{1}d(A_{1})+c_{1}&#x27;d(A_{2}) \end{aligned}" data-display="true"><code>A_{1}=\begin{bmatrix} \boldsymbol{v}_{1} \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}, A_{2}=\begin{bmatrix} \boldsymbol{v}_{1}&#x27; \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}, A=\begin{bmatrix} c_{1}\boldsymbol{v}_{1}+c_{1}&#x27;\boldsymbol{v}_{1}&#x27; \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}\implies \begin{aligned} d(A)&amp;= \frac{\det(AB)}{\det(B)} \\ &amp;=\frac{c_{1}\det(A_{1}B)+c_{1}&#x27;\det(A_{2}B)}{\det(B)} \\ &amp;=c_{1}d(A_{1})+c_{1}&#x27;d(A_{2}) \end{aligned}</code></span>
-
+> 3. <span class="course-math course-math-display" data-tex="A_{1}=\begin{bmatrix} \mathbf{v}_{1} \\ \mathbf{v}_{2} \\ \dots \\ \mathbf{v}_{n} \end{bmatrix}, A_{2}=\begin{bmatrix} \mathbf{v}_{1}&#x27; \\ \mathbf{v}_{2} \\ \dots \\ \mathbf{v}_{n} \end{bmatrix}, A=\begin{bmatrix} c_{1}\mathbf{v}_{1}+c_{1}&#x27;\mathbf{v}_{1}&#x27; \\ \mathbf{v}_{2} \\ \dots \\ \mathbf{v}_{n} \end{bmatrix}\implies \begin{aligned} d(A)&amp;= \frac{\det(AB)}{\det(B)} \\ &amp;=\frac{c_{1}\det(A_{1}B)+c_{1}&#x27;\det(A_{2}B)}{\det(B)} \\ &amp;=c_{1}d(A_{1})+c_{1}&#x27;d(A_{2}) \end{aligned}" data-display="true"><code>A_{1}=\begin{bmatrix} \mathbf{v}_{1} \\ \mathbf{v}_{2} \\ \dots \\ \mathbf{v}_{n} \end{bmatrix}, A_{2}=\begin{bmatrix} \mathbf{v}_{1}&#x27; \\ \mathbf{v}_{2} \\ \dots \\ \mathbf{v}_{n} \end{bmatrix}, A=\begin{bmatrix} c_{1}\mathbf{v}_{1}+c_{1}&#x27;\mathbf{v}_{1}&#x27; \\ \mathbf{v}_{2} \\ \dots \\ \mathbf{v}_{n} \end{bmatrix}\implies \begin{aligned} d(A)&amp;= \frac{\det(AB)}{\det(B)} \\ &amp;=\frac{c_{1}\det(A_{1}B)+c_{1}&#x27;\det(A_{2}B)}{\det(B)} \\ &amp;=c_{1}d(A_{1})+c_{1}&#x27;d(A_{2}) \end{aligned}</code></span>
 
 - <span class="course-math" data-tex="\det (A)=\det(A^{\top})" data-display="false"><code>\det (A)=\det(A^{\top})</code></span>
 
 >  证明：
 > 	 <span class="course-math" data-tex="\forall A,\exists P,L,U,s.t. PA=LU" data-display="false"><code>\forall A,\exists P,L,U,s.t. PA=LU</code></span>。
 > 	 那么 <span class="course-math" data-tex="\det(P)\det(A)=\det(L)\det(U)" data-display="false"><code>\det(P)\det(A)=\det(L)\det(U)</code></span>。
-> 	 另外， <span class="course-math" data-tex="(PA)^{\top}=(LU)^{\top}" data-display="false"><code>(PA)^{\top}=(LU)^{\top}</code></span>，也就是 <span class="course-math" data-tex="A^{\top}P^{\top}=U^{\top}L^{\top}" data-display="false"><code>A^{\top}P^{\top}=U^{\top}L^{\top}</code></span>。
+> 	 另外，<span class="course-math" data-tex="(PA)^{\top}=(LU)^{\top}" data-display="false"><code>(PA)^{\top}=(LU)^{\top}</code></span>，也就是 <span class="course-math" data-tex="A^{\top}P^{\top}=U^{\top}L^{\top}" data-display="false"><code>A^{\top}P^{\top}=U^{\top}L^{\top}</code></span>。
 > 	 那么 <span class="course-math" data-tex="\det(P^{\top})\det(A^{\top})=\det(U^{\top})\det(L^{\top})" data-display="false"><code>\det(P^{\top})\det(A^{\top})=\det(U^{\top})\det(L^{\top})</code></span>。
 > 	 由于 <span class="course-math" data-tex="L,U" data-display="false"><code>L,U</code></span> 都是三角形矩阵，它们的行列式就是对角线元素之乘积。故它们做转置行列式不变。
 > 	 另外，由于 <span class="course-math" data-tex="P^{\top}P=I" data-display="false"><code>P^{\top}P=I</code></span>，有 <span class="course-math" data-tex="\det(P)\det(P^{\top})=1" data-display="false"><code>\det(P)\det(P^{\top})=1</code></span>。另外，由于交换两行给行列式添符号，有 <span class="course-math" data-tex="\det(P)=\pm\det(I)=\pm 1" data-display="false"><code>\det(P)=\pm\det(I)=\pm 1</code></span>。结合两者得到 <span class="course-math" data-tex="\det(P)=\det(P^{\top})" data-display="false"><code>\det(P)=\det(P^{\top})</code></span>。
@@ -81,7 +79,7 @@ excerpt: "线性代数 · Determinant - 行列式"
 
 行列式的几何意义：假设 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 分解为 <span class="course-math" data-tex="A=QR" data-display="false"><code>A=QR</code></span>。
 那么 <span class="course-math" data-tex="\det(A)=\det(Q)\det(R)" data-display="false"><code>\det(A)=\det(Q)\det(R)</code></span>。这里 <span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 是一个正交矩阵，故 <span class="course-math" data-tex="\det(Q^{\top}Q)=1" data-display="false"><code>\det(Q^{\top}Q)=1</code></span>，则 <span class="course-math" data-tex="\det(Q)=\pm 1" data-display="false"><code>\det(Q)=\pm 1</code></span>。
-那么 <span class="course-math" data-tex="\det(A)=\pm \det(R)=\pm \prod \boldsymbol{q}_{i}^{\top}\boldsymbol{a}_{i}" data-display="false"><code>\det(A)=\pm \det(R)=\pm \prod \boldsymbol{q}_{i}^{\top}\boldsymbol{a}_{i}</code></span>。这相当于 <span class="course-math" data-tex="\text{底}\times\text{高}\times\text{高}\times\dots" data-display="false"><code>\text{底}\times\text{高}\times\text{高}\times\dots</code></span>，是一个高维体积。
+那么 <span class="course-math" data-tex="\det(A)=\pm \det(R)=\pm \prod \mathbf{q}_{i}^{\top}\mathbf{a}_{i}" data-display="false"><code>\det(A)=\pm \det(R)=\pm \prod \mathbf{q}_{i}^{\top}\mathbf{a}_{i}</code></span>。这相当于 <span class="course-math" data-tex="\text{底}\times\text{高}\times\text{高}\times\dots" data-display="false"><code>\text{底}\times\text{高}\times\text{高}\times\dots</code></span>，是一个高维体积。
 
 *注意一般 <span class="course-math" data-tex="\det(A+B)\neq \det(A)+\det(B)" data-display="false"><code>\det(A+B)\neq \det(A)+\det(B)</code></span>，例如 <span class="course-math" data-tex="\det(2A)=2^n\det(A)" data-display="false"><code>\det(2A)=2^n\det(A)</code></span>*
 
@@ -94,14 +92,16 @@ excerpt: "线性代数 · Determinant - 行列式"
 #### 求二阶矩阵的行列式
 {: #section-3 }
 
+
 <span class="course-math course-math-display" data-tex="A=\begin{bmatrix}&#10;a &amp; b \\&#10;c &amp; d&#10;\end{bmatrix}" data-display="true"><code>A=\begin{bmatrix}&#10;a &amp; b \\&#10;c &amp; d&#10;\end{bmatrix}</code></span>
- 的行列式为 <span class="course-math" data-tex="\det(A)=ad-bc" data-display="false"><code>\det(A)=ad-bc</code></span>。
- 证明：
- <span class="course-math course-math-display" data-tex="\left\lvert  \begin{matrix} a &amp; b \\&#10;c &amp; d  \end{matrix} \right\rvert  = \left\lvert  \begin{matrix} a &amp; 0 \\&#10;c &amp; d \end{matrix} \right\rvert  + \left\lvert  \begin{matrix} 0 &amp; b \\&#10;c &amp; d \end{matrix} \right\rvert  =  ad \left\lvert  \begin{matrix} 1 &amp; 0 \\&#10;0 &amp; 1 \end{matrix} \right\rvert  +bc \left\lvert  \begin{matrix} 0 &amp; 1 \\&#10;1 &amp; 0 \end{matrix} \right\rvert  = ad-bc" data-display="true"><code>\left\lvert  \begin{matrix} a &amp; b \\&#10;c &amp; d  \end{matrix} \right\rvert  = \left\lvert  \begin{matrix} a &amp; 0 \\&#10;c &amp; d \end{matrix} \right\rvert  + \left\lvert  \begin{matrix} 0 &amp; b \\&#10;c &amp; d \end{matrix} \right\rvert  =  ad \left\lvert  \begin{matrix} 1 &amp; 0 \\&#10;0 &amp; 1 \end{matrix} \right\rvert  +bc \left\lvert  \begin{matrix} 0 &amp; 1 \\&#10;1 &amp; 0 \end{matrix} \right\rvert  = ad-bc</code></span>
+的行列式为 <span class="course-math" data-tex="\det(A)=ad-bc" data-display="false"><code>\det(A)=ad-bc</code></span>。
+证明：
+<span class="course-math course-math-display" data-tex="\left\lvert  \begin{matrix} a &amp; b \\&#10;c &amp; d  \end{matrix} \right\rvert  = \left\lvert  \begin{matrix} a &amp; 0 \\&#10;c &amp; d \end{matrix} \right\rvert  + \left\lvert  \begin{matrix} 0 &amp; b \\&#10;c &amp; d \end{matrix} \right\rvert  =  ad \left\lvert  \begin{matrix} 1 &amp; 0 \\&#10;0 &amp; 1 \end{matrix} \right\rvert  +bc \left\lvert  \begin{matrix} 0 &amp; 1 \\&#10;1 &amp; 0 \end{matrix} \right\rvert  = ad-bc" data-display="true"><code>\left\lvert  \begin{matrix} a &amp; b \\&#10;c &amp; d  \end{matrix} \right\rvert  = \left\lvert  \begin{matrix} a &amp; 0 \\&#10;c &amp; d \end{matrix} \right\rvert  + \left\lvert  \begin{matrix} 0 &amp; b \\&#10;c &amp; d \end{matrix} \right\rvert  =  ad \left\lvert  \begin{matrix} 1 &amp; 0 \\&#10;0 &amp; 1 \end{matrix} \right\rvert  +bc \left\lvert  \begin{matrix} 0 &amp; 1 \\&#10;1 &amp; 0 \end{matrix} \right\rvert  = ad-bc</code></span>
 
 
 #### 求三阶矩阵的行列式
 {: #section-4 }
+
 
 <span class="course-math course-math-display" data-tex="A=\begin{bmatrix}&#10;a_{11} &amp; a_{12} &amp; a_{13} \\&#10;a_{21} &amp; a_{22} &amp; a_{23} \\&#10;a_{31} &amp; a_{32} &amp; a_{33}&#10;\end{bmatrix}" data-display="true"><code>A=\begin{bmatrix}&#10;a_{11} &amp; a_{12} &amp; a_{13} \\&#10;a_{21} &amp; a_{22} &amp; a_{23} \\&#10;a_{31} &amp; a_{32} &amp; a_{33}&#10;\end{bmatrix}</code></span>
 先定义矩阵中 <span class="course-math" data-tex="a_{ij}" data-display="false"><code>a_{ij}</code></span> 的余子式（Minor）<span class="course-math" data-tex="M_{ij}" data-display="false"><code>M_{ij}</code></span> 为删掉第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 行和第 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 列后剩下项所组成矩阵的行列式。
@@ -131,7 +131,7 @@ excerpt: "线性代数 · Determinant - 行列式"
 <span class="course-math course-math-display" data-tex="\det(A)=\sum_{k=1}^n(-1)^{k-1}a_{1k}M_{1k}= \sum_{i=1}^n a_{1i}C_{1i}" data-display="true"><code>\det(A)=\sum_{k=1}^n(-1)^{k-1}a_{1k}M_{1k}= \sum_{i=1}^n a_{1i}C_{1i}</code></span>
 定义行列式对第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 行的拉普拉斯展开（Laplace Expansion）：
 <span class="course-math course-math-display" data-tex="\det(A)= \sum_{k=1}^n a_{ik}C_{ik}" data-display="true"><code>\det(A)= \sum_{k=1}^n a_{ik}C_{ik}</code></span>
-由于 <span class="course-math" data-tex="\det(A)=\det(A^{\top})" data-display="false"><code>\det(A)=\det(A^{\top})</code></span> ，也可以对第 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 列展开：
+由于 <span class="course-math" data-tex="\det(A)=\det(A^{\top})" data-display="false"><code>\det(A)=\det(A^{\top})</code></span>，也可以对第 <span class="course-math" data-tex="j" data-display="false"><code>j</code></span> 列展开：
 <span class="course-math course-math-display" data-tex="\det(A)= \sum_{k=1}^n a_{kj}C_{kj}" data-display="true"><code>\det(A)= \sum_{k=1}^n a_{kj}C_{kj}</code></span>
 
 
@@ -158,12 +158,13 @@ excerpt: "线性代数 · Determinant - 行列式"
 {: #section-7 }
 
 
-对方程 <span class="course-math" data-tex="A\boldsymbol{x}=\boldsymbol{b}" data-display="false"><code>A\boldsymbol{x}=\boldsymbol{b}</code></span>，有 <span class="course-math" data-tex="\boldsymbol{x}=A^{-1}\boldsymbol{b}= \frac{C^{\top}}{\det(A)}\boldsymbol{b}" data-display="false"><code>\boldsymbol{x}=A^{-1}\boldsymbol{b}= \frac{C^{\top}}{\det(A)}\boldsymbol{b}</code></span>。
-<span class="course-math" data-tex="C^{\top}\boldsymbol{b}" data-display="false"><code>C^{\top}\boldsymbol{b}</code></span> 的第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 个分量为：
+对方程 <span class="course-math" data-tex="A\mathbf{x}=\mathbf{b}" data-display="false"><code>A\mathbf{x}=\mathbf{b}</code></span>，有 <span class="course-math" data-tex="\mathbf{x}=A^{-1}\mathbf{b}= \frac{C^{\top}}{\det(A)}\mathbf{b}" data-display="false"><code>\mathbf{x}=A^{-1}\mathbf{b}= \frac{C^{\top}}{\det(A)}\mathbf{b}</code></span>。
+<span class="course-math" data-tex="C^{\top}\mathbf{b}" data-display="false"><code>C^{\top}\mathbf{b}</code></span> 的第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 个分量为：
 <span class="course-math course-math-display" data-tex="C_{1i}b_{1}+C_{2i}b_{2}+\dots+C_{ni}b_{n}" data-display="true"><code>C_{1i}b_{1}+C_{2i}b_{2}+\dots+C_{ni}b_{n}</code></span>
-这可以看成把 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 列替换成 <span class="course-math" data-tex="\boldsymbol{b}" data-display="false"><code>\boldsymbol{b}</code></span> （设为 <span class="course-math" data-tex="B_{i}" data-display="false"><code>B_{i}</code></span>）然后将行列式按第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 列展开。
+这可以看成把 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 列替换成 <span class="course-math" data-tex="\mathbf{b}" data-display="false"><code>\mathbf{b}</code></span>（设为 <span class="course-math" data-tex="B_{i}" data-display="false"><code>B_{i}</code></span>）然后将行列式按第 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span> 列展开。
 这就是 **克莱姆法则（Cramer's Rule）：**
 <span class="course-math course-math-display" data-tex="x_{j}= \frac{\det(B_{j})}{\det(A)}" data-display="true"><code>x_{j}= \frac{\det(B_{j})}{\det(A)}</code></span>
+
 
 ### 用行列式求主元
 {: #section-8 }
@@ -175,6 +176,6 @@ excerpt: "线性代数 · Determinant - 行列式"
 **证明：** 假设 <span class="course-math" data-tex="A=LDU" data-display="false"><code>A=LDU</code></span>，主元就是 <span class="course-math" data-tex="D" data-display="false"><code>D</code></span> 中的对角线元素。那么用分块矩阵的思想有
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;A=LDU&amp;=\begin{bmatrix}&#10;L_{k}  &amp; 0 \\&#10;* &amp; *&#10;\end{bmatrix} \begin{bmatrix}&#10;D_{k} &amp; 0 \\&#10;0 &amp; *&#10;\end{bmatrix}&#10;\begin{bmatrix}&#10;U_{k} &amp; * \\&#10;0 &amp; *&#10;\end{bmatrix} \\&#10;&amp;=\begin{bmatrix}&#10;L_{k}D_{k}U_{k} &amp; * \\&#10;* &amp; *&#10;\end{bmatrix} =\begin{bmatrix}&#10;A_{k} &amp; * \\&#10;* &amp; *&#10;\end{bmatrix}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;A=LDU&amp;=\begin{bmatrix}&#10;L_{k}  &amp; 0 \\&#10;* &amp; *&#10;\end{bmatrix} \begin{bmatrix}&#10;D_{k} &amp; 0 \\&#10;0 &amp; *&#10;\end{bmatrix}&#10;\begin{bmatrix}&#10;U_{k} &amp; * \\&#10;0 &amp; *&#10;\end{bmatrix} \\&#10;&amp;=\begin{bmatrix}&#10;L_{k}D_{k}U_{k} &amp; * \\&#10;* &amp; *&#10;\end{bmatrix} =\begin{bmatrix}&#10;A_{k} &amp; * \\&#10;* &amp; *&#10;\end{bmatrix}&#10;\end{aligned}</code></span>
 所以有 <span class="course-math" data-tex="A_{k}=L_{k}D_{k}U_{k}" data-display="false"><code>A_{k}=L_{k}D_{k}U_{k}</code></span>。
-所以  <span class="course-math" data-tex="\det(A_{k})=\det(L_{k})\det(D_{k})\det(U_{k})=d_{1}d_{2}\dots d_{k}" data-display="false"><code>\det(A_{k})=\det(L_{k})\det(D_{k})\det(U_{k})=d_{1}d_{2}\dots d_{k}</code></span>。
-那么 <span class="course-math" data-tex="d_{k}= \frac{d_{1}d_{2}\dots d_{k}}{d_{1}d_{2}\dots d_{k-1}}=\frac{\det(A_{k})}{\det(A_{k-1})}" data-display="false"><code>d_{k}= \frac{d_{1}d_{2}\dots d_{k}}{d_{1}d_{2}\dots d_{k-1}}=\frac{\det(A_{k})}{\det(A_{k-1})}</code></span> 。
+所以 <span class="course-math" data-tex="\det(A_{k})=\det(L_{k})\det(D_{k})\det(U_{k})=d_{1}d_{2}\dots d_{k}" data-display="false"><code>\det(A_{k})=\det(L_{k})\det(D_{k})\det(U_{k})=d_{1}d_{2}\dots d_{k}</code></span>。
+那么 <span class="course-math" data-tex="d_{k}= \frac{d_{1}d_{2}\dots d_{k}}{d_{1}d_{2}\dots d_{k-1}}=\frac{\det(A_{k})}{\det(A_{k-1})}" data-display="false"><code>d_{k}= \frac{d_{1}d_{2}\dots d_{k}}{d_{1}d_{2}\dots d_{k-1}}=\frac{\det(A_{k})}{\det(A_{k-1})}</code></span>。
 {% endraw %}

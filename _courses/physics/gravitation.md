@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "上"
 status: "completed"
 created_at: "2025-11-10T23:17:07+08:00"
-updated_at: "2026-12-09T17:14:08+08:00"
+updated_at: "2027-01-01T16:36:19+08:00"
 reference: false
 order: 4
 layout: "course"
@@ -17,19 +17,18 @@ excerpt: "大学物理（上）/（下） · Gravitation - 引力"
 ---
 
 {% raw %}
- 牛顿引力定律（Newton's Law of Gravitation）：
+牛顿引力定律（Newton's Law of Gravitation）：
 <span class="course-math course-math-display" data-tex="F=G \frac{m_{1}m_{2}}{r^2}" data-display="true"><code>F=G \frac{m_{1}m_{2}}{r^2}</code></span>
 或
 <span class="course-math course-math-display" data-tex="\mathbf{F}=-G \frac{m_{1}m_{2}}{r^2} \hat{\mathbf{r}}=-G \frac{m_{1}m_{2}}{r^3} \mathbf{r}" data-display="true"><code>\mathbf{F}=-G \frac{m_{1}m_{2}}{r^2} \hat{\mathbf{r}}=-G \frac{m_{1}m_{2}}{r^3} \mathbf{r}</code></span>
-其中 <span class="course-math" data-tex="G=6.67\times 10^{-11} \mathrm{N} \cdot \mathrm{m}^2 \text{/ kg}^2" data-display="false"><code>G=6.67\times 10^{-11} \mathrm{N} \cdot \mathrm{m}^2 \text{/ kg}^2</code></span>。
+其中 <span class="course-math" data-tex="G=6.67\times 10^{-11}\,\mathrm{N\cdot m^2/kg^2}" data-display="false"><code>G=6.67\times 10^{-11}\,\mathrm{N\cdot m^2/kg^2}</code></span>。
 
 
-
-### 叠加原理 （The Principle of Superposition）
+### 叠加原理（The Principle of Superposition）
 {: #section-1 }
 
 
-<span class="course-math course-math-display" data-tex="\mathbf{F}_{1, net} = \sum^{n}_{i=2}\mathbf{F}_{1i}" data-display="true"><code>\mathbf{F}_{1, net} = \sum^{n}_{i=2}\mathbf{F}_{1i}</code></span>
+<span class="course-math course-math-display" data-tex="\mathbf{F}_{1,\mathrm{net}} = \sum^{n}_{i=2}\mathbf{F}_{1i}" data-display="true"><code>\mathbf{F}_{1,\mathrm{net}} = \sum^{n}_{i=2}\mathbf{F}_{1i}</code></span>
 
 
 ### 球壳定理（The Shell Theorem）
@@ -55,9 +54,9 @@ excerpt: "大学物理（上）/（下） · Gravitation - 引力"
 
 
 万有引力是保守力，将无穷远点设为零势能点，即可推出引力势能的表达式。
-双粒子系统： <span class="course-math" data-tex="U(r)=-\int_r^\infty \frac{GMm}{r^{\prime 2}}\,\mathrm{d}r^{\prime}=-\frac{GMm}{r}" data-display="false"><code>U(r)=-\int_r^\infty \frac{GMm}{r^{\prime 2}}\,\mathrm{d}r^{\prime}=-\frac{GMm}{r}</code></span>。
+双粒子系统：<span class="course-math" data-tex="U(r)=-\int_r^\infty \frac{GMm}{r^{\prime 2}}\,\mathrm{d}r^{\prime}=-\frac{GMm}{r}" data-display="false"><code>U(r)=-\int_r^\infty \frac{GMm}{r^{\prime 2}}\,\mathrm{d}r^{\prime}=-\frac{GMm}{r}</code></span>。
 三粒子系统：<span class="course-math" data-tex="U=-\frac{Gm_{1}m_{2}}{r_{12}}-\frac{Gm_{1}m_{3}}{r_{13}}-\frac{Gm_{2}m_{3}}{r_{23}}" data-display="false"><code>U=-\frac{Gm_{1}m_{2}}{r_{12}}-\frac{Gm_{1}m_{3}}{r_{13}}-\frac{Gm_{2}m_{3}}{r_{23}}</code></span>。
-逃逸速度 （Escape Speed）指脱离引力场需要的速度：
+逃逸速度（Escape Speed）指脱离引力场需要的速度：
 <span class="course-math course-math-display" data-tex="E=K+U=\frac{1}{2}mv^2 - \frac{GMm}{r}=0 \implies v=\sqrt{ \frac{2GM}{r} }" data-display="true"><code>E=K+U=\frac{1}{2}mv^2 - \frac{GMm}{r}=0 \implies v=\sqrt{ \frac{2GM}{r} }</code></span>
 
 
