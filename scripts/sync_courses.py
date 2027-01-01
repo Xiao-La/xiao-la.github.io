@@ -152,7 +152,7 @@ def normalize_tables(text):
     while index < len(lines):
         if index + 1 < len(lines) and lines[index].lstrip().startswith('|'):
             separator = lines[index + 1].strip().strip('|').split('|')
-            is_table = all(re.fullmatch(r':?-{3,}:?', c.strip()) for c in separator)
+            is_table = all(re.fullmatch(r':?-+:?', c.strip()) for c in separator)
             if is_table:
                 count += 1
                 if output and output[-1].strip():
@@ -562,6 +562,8 @@ class Exporter:
             return f'{image}[{label}]({self.url_token(url)})'
 
         text = re.sub(r'(!?)\[([^\]\n]+)\]\(([^\s)]+)\)', markdown_link, text)
+        # kramdown only numbers lists written as `1.`, not `1)`.
+        text = re.sub(r'(?m)^([ \t]*(?:>[ \t]*)*\d+)\)(?=[ \t])', r'\1.', text)
         text = end_lazy_lists(text)
         text, tables = normalize_tables(text)
         self.stats['tables'] += tables

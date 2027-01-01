@@ -5,7 +5,7 @@ course_title: "计算机程序设计基础/JavaA"
 section: ""
 status: "completed"
 created_at: "2025-12-22T14:23:58+08:00"
-updated_at: "2026-12-09T17:16:02+08:00"
+updated_at: "2026-12-31T23:01:36+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -472,7 +472,7 @@ p.staticMethod(); // 输出 "Parent static"
 ```java
 Payable p1 = new Alipay();
 ```
-一个类只能继承 `extends`  一个类，但可以实现 ` implements `  很多个接口。
+一个类只能继承 `extends`  一个类，但可以实现 `implements`  很多个接口。
 
 **接口 vs 抽象类**
 

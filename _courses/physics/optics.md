@@ -5,7 +5,7 @@ course_title: "大学物理（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-05-09T15:54:47+08:00"
-updated_at: "2026-12-09T17:14:08+08:00"
+updated_at: "2026-12-31T23:01:36+08:00"
 reference: false
 ai: true
 order: 14
@@ -103,7 +103,7 @@ excerpt: "大学物理（上）/（下） · Optics - 光学"
 
 *   **第 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 级明纹 (Bright):**
     <span class="course-math course-math-display" data-tex="d \sin\theta = m\lambda \quad (m = 0, 1, 2, \dots)" data-display="true"><code>d \sin\theta = m\lambda \quad (m = 0, 1, 2, \dots)</code></span>
-    *(求角度: <span class="course-math" data-tex="\theta = \arcsin(\frac{m\lambda}{d})" data-display="false"><code>\theta = \arcsin(\frac{m\lambda}{d})</code></span>) *
+    *(求角度: <span class="course-math" data-tex="\theta = \arcsin(\frac{m\lambda}{d})" data-display="false"><code>\theta = \arcsin(\frac{m\lambda}{d})</code></span>)*
 *   **第 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 级暗纹 (Dark):**
     <span class="course-math course-math-display" data-tex="d \sin\theta = (m + \frac{1}{2})\lambda \quad (m = 0, 1, 2, \dots)" data-display="true"><code>d \sin\theta = (m + \frac{1}{2})\lambda \quad (m = 0, 1, 2, \dots)</code></span>
     *(注意：<span class="course-math" data-tex="m=1" data-display="false"><code>m=1</code></span> 是第二暗纹，因为它从 <span class="course-math" data-tex="m=0" data-display="false"><code>m=0</code></span> 的第一暗纹开始算)*

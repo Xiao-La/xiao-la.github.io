@@ -5,7 +5,7 @@ course_title: "高等数学（上）/（下）"
 section: "下"
 status: "completed"
 created_at: "2026-05-19T17:43:41+08:00"
-updated_at: "2026-10-13T12:14:19+08:00"
+updated_at: "2026-12-31T23:01:36+08:00"
 reference: false
 order: 12
 layout: "course"
@@ -141,8 +141,7 @@ excerpt: "高等数学（上）/（下） · Vector Calculus - 向量微积分"
     1. **向外定向 (Outward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 处处指向几何体的**外部**（微积分和物理学默认的**正方向**）。
     2. **向内定向 (Inward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 处处指向几何体的**内部**。
 - **开放曲面 (Open Surfaces)** —— 如一个雷达锅盖、一个平坦圆盘。
-
-开放曲面按题目选定法向方向；对图形曲面 <span class="course-math" data-tex="z=f(x,y)" data-display="false"><code>z=f(x,y)</code></span>，可区分：
+    开放曲面按题目选定法向方向；对图形曲面 <span class="course-math" data-tex="z=f(x,y)" data-display="false"><code>z=f(x,y)</code></span>，可区分：
     1. **向上定向 (Upward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 的 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 轴分量（即 <span class="course-math" data-tex="\mathbf{k}" data-display="false"><code>\mathbf{k}</code></span> 分量）必须是**正数**。
     2. **向下定向 (Downward Orientation)**：法向量 <span class="course-math" data-tex="\mathbf{n}" data-display="false"><code>\mathbf{n}</code></span> 的 <span class="course-math" data-tex="z" data-display="false"><code>z</code></span> 轴分量必须是**负数**。
 

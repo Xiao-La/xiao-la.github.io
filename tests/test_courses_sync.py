@@ -285,6 +285,15 @@ class CourseExportTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'updating-course list changed'):
             self.exporter().collect()
 
+    def test_short_table_separators_and_parenthesis_numbering(self):
+        p = self.write('Example/First.md', '| A | B |\n| :-- | :-: |\n| 1 | 2 |\n\nProof.\n\n1) First\n2) Second (see 2) here')
+        e = self.exporter()
+        e.collect()
+        result = e.convert(p)
+        self.assertIn('| A | B |\n| :-- | :-: |\n| 1 | 2 |', result)
+        self.assertEqual(e.stats['tables'], 1)
+        self.assertIn('1. First\n2. Second (see 2) here', result)
+
     def test_callouts_become_quotes_with_bold_titles(self):
         p = self.write('Example/First.md', '> [!quote] Einstein\n> Text $x$.\n\n> [!important]- **Key** idea\n> - Item\n\n'
                        '> [!note]\n> Body\n\n> Plain [link](https://example.com)\n\n```md\n> [!tip] Code\n```')

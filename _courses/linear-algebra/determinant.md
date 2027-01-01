@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-01-18T18:16:22+08:00"
-updated_at: "2026-12-09T17:12:05+08:00"
+updated_at: "2026-12-31T23:01:36+08:00"
 reference: false
 order: 2
 layout: "course"
@@ -60,10 +60,10 @@ excerpt: "线性代数 · Determinant - 行列式"
 > 	 若 <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 可逆，也就是说 <span class="course-math" data-tex="\det(B)\neq 0" data-display="false"><code>\det(B)\neq 0</code></span>，只需要证明 <span class="course-math" data-tex="\frac{\det(AB)}{\det(B)}=\det(A)" data-display="false"><code>\frac{\det(AB)}{\det(B)}=\det(A)</code></span>。
 > 	 构造一个映射 <span class="course-math" data-tex="d: M_{n\times n}\to \mathbb{R}, A \mapsto \frac{\det(AB)}{\det(B)}" data-display="false"><code>d: M_{n\times n}\to \mathbb{R}, A \mapsto \frac{\det(AB)}{\det(B)}</code></span>，那么只需要证明 <span class="course-math" data-tex="d(A)" data-display="false"><code>d(A)</code></span> 和 <span class="course-math" data-tex="\det(A)" data-display="false"><code>\det(A)</code></span> 是同一个映射。
 > 	 检验三个特性即可：
-> 	 1.  <span class="course-math" data-tex="d(I)=\frac{\det(IB)}{\det(B)}=1" data-display="false"><code>d(I)=\frac{\det(IB)}{\det(B)}=1</code></span>。
-> 	 2. 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 两行相同，则 <span class="course-math" data-tex="AB" data-display="false"><code>AB</code></span> 也有两行相同，则 <span class="course-math" data-tex="d(A)= \frac{\det(AB)}{\det(B)}=0" data-display="false"><code>d(A)= \frac{\det(AB)}{\det(B)}=0</code></span>。
-> 	 3.
-<span class="course-math course-math-display" data-tex="A_{1}=\begin{bmatrix}&#10;\boldsymbol{v}_{1} \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, A_{2}=\begin{bmatrix}&#10;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, A=\begin{bmatrix}&#10;c_{1}\boldsymbol{v}_{1}+c_{1}&#x27;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}\implies&#10;\begin{aligned}&#10;d(A)&amp;= \frac{\det(AB)}{\det(B)} \\ &amp;=\frac{c_{1}\det(A_{1}B)+c_{1}&#x27;\det(A_{2}B)}{\det(B)} \\ &amp;=c_{1}d(A_{1})+c_{1}&#x27;d(A_{2})&#10;\end{aligned}" data-display="true"><code>A_{1}=\begin{bmatrix}&#10;\boldsymbol{v}_{1} \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, A_{2}=\begin{bmatrix}&#10;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}, A=\begin{bmatrix}&#10;c_{1}\boldsymbol{v}_{1}+c_{1}&#x27;\boldsymbol{v}_{1}&#x27; \\&#10;\boldsymbol{v}_{2} \\&#10;\dots \\&#10;\boldsymbol{v}_{n}&#10;\end{bmatrix}\implies&#10;\begin{aligned}&#10;d(A)&amp;= \frac{\det(AB)}{\det(B)} \\ &amp;=\frac{c_{1}\det(A_{1}B)+c_{1}&#x27;\det(A_{2}B)}{\det(B)} \\ &amp;=c_{1}d(A_{1})+c_{1}&#x27;d(A_{2})&#10;\end{aligned}</code></span>
+>
+> 1. <span class="course-math" data-tex="d(I)=\frac{\det(IB)}{\det(B)}=1" data-display="false"><code>d(I)=\frac{\det(IB)}{\det(B)}=1</code></span>。
+> 2. 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 两行相同，则 <span class="course-math" data-tex="AB" data-display="false"><code>AB</code></span> 也有两行相同，则 <span class="course-math" data-tex="d(A)= \frac{\det(AB)}{\det(B)}=0" data-display="false"><code>d(A)= \frac{\det(AB)}{\det(B)}=0</code></span>。
+> 3. <span class="course-math course-math-display" data-tex="A_{1}=\begin{bmatrix} \boldsymbol{v}_{1} \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}, A_{2}=\begin{bmatrix} \boldsymbol{v}_{1}&#x27; \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}, A=\begin{bmatrix} c_{1}\boldsymbol{v}_{1}+c_{1}&#x27;\boldsymbol{v}_{1}&#x27; \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}\implies \begin{aligned} d(A)&amp;= \frac{\det(AB)}{\det(B)} \\ &amp;=\frac{c_{1}\det(A_{1}B)+c_{1}&#x27;\det(A_{2}B)}{\det(B)} \\ &amp;=c_{1}d(A_{1})+c_{1}&#x27;d(A_{2}) \end{aligned}" data-display="true"><code>A_{1}=\begin{bmatrix} \boldsymbol{v}_{1} \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}, A_{2}=\begin{bmatrix} \boldsymbol{v}_{1}&#x27; \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}, A=\begin{bmatrix} c_{1}\boldsymbol{v}_{1}+c_{1}&#x27;\boldsymbol{v}_{1}&#x27; \\ \boldsymbol{v}_{2} \\ \dots \\ \boldsymbol{v}_{n} \end{bmatrix}\implies \begin{aligned} d(A)&amp;= \frac{\det(AB)}{\det(B)} \\ &amp;=\frac{c_{1}\det(A_{1}B)+c_{1}&#x27;\det(A_{2}B)}{\det(B)} \\ &amp;=c_{1}d(A_{1})+c_{1}&#x27;d(A_{2}) \end{aligned}</code></span>
 
 
 - <span class="course-math" data-tex="\det (A)=\det(A^{\top})" data-display="false"><code>\det (A)=\det(A^{\top})</code></span>

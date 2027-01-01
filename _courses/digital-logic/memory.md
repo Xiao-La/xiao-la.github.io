@@ -5,7 +5,7 @@ course_title: "数字逻辑"
 section: ""
 status: "completed"
 created_at: "2026-12-15T14:26:28+08:00"
-updated_at: "2026-12-16T17:56:28+08:00"
+updated_at: "2026-12-31T23:04:35+08:00"
 reference: false
 ai: true
 order: 8
@@ -19,7 +19,7 @@ excerpt: "数字逻辑 · Memory - 内存"
 
 {% raw %}
 
-RAM: Random-Access Memory (Volatile)
+RAM: Random-Access Memory (Volatile)，访问任意位置所需的时间都相同
 ROM: Read-Only Memory (Nonvolatile)
 
 
@@ -47,6 +47,12 @@ Static RAM & Dynamic RAM
 |         `1`          |    `0`     | Write to selected word（写选中字）  |
 |         `1`          |    `1`     | Read from selected word（读选中字） |
 
+**读写时序**
+- **存取时间（access time）**：选中一个字并把它读出来所需的时间。
+- **写周期时间（write cycle time）**：完成一次写操作所需的时间。
+- 写入时，先等地址稳定，再激活控制信号，并保持足够长的时间；控制信号撤销后，地址和数据还要再稳定一小段时间。
+
+例如：
 - 已知 CPU 时钟频率 <span class="course-math" data-tex="f = 50\text{ MHz} \implies" data-display="false"><code>f = 50\text{ MHz} \implies</code></span> 时钟周期 <span class="course-math" data-tex="T_{\text{clk}} = \dfrac{1}{50\times 10^6} = 20\text{ ns}" data-display="false"><code>T_{\text{clk}} = \dfrac{1}{50\times 10^6} = 20\text{ ns}</code></span>；
 - 已知存储器存取时间与写周期时间均为 <span class="course-math" data-tex="50\text{ ns}" data-display="false"><code>50\text{ ns}</code></span>；
 - 因为 <span class="course-math" data-tex="50\text{ ns} / 20\text{ ns} = 2.5" data-display="false"><code>50\text{ ns} / 20\text{ ns} = 2.5</code></span> 个周期，故每次读写至少需分配 **3 个 CPU 时钟周期**（<span class="course-math" data-tex="T_1, T_2, T_3" data-display="false"><code>T_1, T_2, T_3</code></span>，共 <span class="course-math" data-tex="60\text{ ns}" data-display="false"><code>60\text{ ns}</code></span>）。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-2.webp' | relative_url }}{% raw %}" alt="Memory - 内存-2" width="776" height="318" loading="lazy" decoding="async"><img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-3.webp' | relative_url }}{% raw %}" alt="Memory - 内存-3" width="492" height="290" loading="lazy" decoding="async">
@@ -109,6 +115,11 @@ Static RAM & Dynamic RAM
 - **一般规模**：<span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 输入、<span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 输出组合电路需 <span class="course-math" data-tex="2^n \times m" data-display="false"><code>2^n \times m</code></span> ROM。
 - **三步设计法**：① 确定 ROM 规模 <span class="course-math" data-tex="\to" data-display="false"><code>\to</code></span> ② 写出编程真值表 <span class="course-math" data-tex="\to" data-display="false"><code>\to</code></span> ③ 真值表直接对应熔丝图（**无需卡诺图化简**）。
 
+例如，用 ROM 实现一个求平方的电路：输入 3 位数 <span class="course-math" data-tex="A_2A_1A_0" data-display="false"><code>A_2A_1A_0</code></span>，输出它的平方 <span class="course-math" data-tex="B_5B_4B_3B_2B_1B_0" data-display="false"><code>B_5B_4B_3B_2B_1B_0</code></span>（最大 <span class="course-math" data-tex="7^2=49" data-display="false"><code>7^2=49</code></span>，需要 6 位）。
+直接做需要 <span class="course-math" data-tex="2^3\times6" data-display="false"><code>2^3\times6</code></span> 的 ROM。但从真值表可以看出 <span class="course-math" data-tex="B_0=A_0" data-display="false"><code>B_0=A_0</code></span>，<span class="course-math" data-tex="B_1=0" data-display="false"><code>B_1=0</code></span>，这两位不用存，所以只需要 <span class="course-math" data-tex="8\times4" data-display="false"><code>8\times4</code></span> ROM：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-11.webp' | relative_url }}{% raw %}" alt="Memory - 内存-11" width="560" height="217" loading="lazy" decoding="async">
+
+
 ### **Programmable Logic Array（PLA）**
 {: #section-6 }
 
@@ -121,13 +132,13 @@ Static RAM & Dynamic RAM
 例如：<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-9.webp' | relative_url }}{% raw %}" alt="Memory - 内存-9" width="573" height="399" loading="lazy" decoding="async">
 *PLA Programming Table*
 
-&#124;                  &#124;     &#124; Inputs  &#124;         &#124;         &#124; Outputs              &#124;                      &#124;
-&#124; :--------------- &#124; :-- &#124; :------ &#124; :------ &#124; :------ &#124; :------------------- &#124; :------------------- &#124;
-&#124; **Product Term** &#124;     &#124; **<span class="course-math" data-tex="A" data-display="false"><code>A</code></span>** &#124; **<span class="course-math" data-tex="B" data-display="false"><code>B</code></span>** &#124; **<span class="course-math" data-tex="C" data-display="false"><code>C</code></span>** &#124; **(T)**<br>**<span class="course-math" data-tex="F_1" data-display="false"><code>F_1</code></span>** &#124; **(C)**<br>**<span class="course-math" data-tex="F_2" data-display="false"><code>F_2</code></span>** &#124;
-&#124; <span class="course-math" data-tex="AB&#x27;" data-display="false"><code>AB&#x27;</code></span>            &#124; 1   &#124; 1       &#124; 0       &#124; —       &#124; 1                    &#124; —                    &#124;
-&#124; <span class="course-math" data-tex="AC" data-display="false"><code>AC</code></span>             &#124; 2   &#124; 1       &#124; —       &#124; 1       &#124; 1                    &#124; 1                    &#124;
-&#124; <span class="course-math" data-tex="BC" data-display="false"><code>BC</code></span>             &#124; 3   &#124; —       &#124; 1       &#124; 1       &#124; —                    &#124; 1                    &#124;
-&#124; <span class="course-math" data-tex="A&#x27;BC&#x27;" data-display="false"><code>A&#x27;BC&#x27;</code></span>          &#124; 4   &#124; 0       &#124; 1       &#124; 0       &#124; 1                    &#124; —                    &#124;
+|                  |     | Inputs  |         |         | Outputs              |                      |
+| :--------------- | :-- | :------ | :------ | :------ | :------------------- | :------------------- |
+| **Product Term** |     | **<span class="course-math" data-tex="A" data-display="false"><code>A</code></span>** | **<span class="course-math" data-tex="B" data-display="false"><code>B</code></span>** | **<span class="course-math" data-tex="C" data-display="false"><code>C</code></span>** | **(T)**<br>**<span class="course-math" data-tex="F_1" data-display="false"><code>F_1</code></span>** | **(C)**<br>**<span class="course-math" data-tex="F_2" data-display="false"><code>F_2</code></span>** |
+| <span class="course-math" data-tex="AB&#x27;" data-display="false"><code>AB&#x27;</code></span>            | 1   | 1       | 0       | —       | 1                    | —                    |
+| <span class="course-math" data-tex="AC" data-display="false"><code>AC</code></span>             | 2   | 1       | —       | 1       | 1                    | 1                    |
+| <span class="course-math" data-tex="BC" data-display="false"><code>BC</code></span>             | 3   | —       | 1       | 1       | —                    | 1                    |
+| <span class="course-math" data-tex="A&#x27;BC&#x27;" data-display="false"><code>A&#x27;BC&#x27;</code></span>          | 4   | 0       | 1       | 0       | 1                    | —                    |
 
 这里 `1` 接通、`—` 断开（或门悬空输入等效为 `0`）；表头 **`(T)`** 表示 XOR 接 `0`（原码），**`(C)`** 表示 XOR 接 `1`（取反）。
 
@@ -142,12 +153,12 @@ Static RAM & Dynamic RAM
     - <span class="course-math" data-tex="F_2" data-display="false"><code>F_2</code></span> 圈 0（<span class="course-math" data-tex="m_1,m_2,m_3,m_4" data-display="false"><code>m_1,m_2,m_3,m_4</code></span>）：<span class="course-math" data-tex="F_2&#x27; = A&#x27;C + A&#x27;B + AB&#x27;C&#x27;" data-display="false"><code>F_2&#x27; = A&#x27;C + A&#x27;B + AB&#x27;C&#x27;</code></span>（3 项）。
 - **最优组合**：选 <span class="course-math" data-tex="(F_1&#x27;, F_2)" data-display="false"><code>(F_1&#x27;, F_2)</code></span>，共享 **<span class="course-math" data-tex="AB" data-display="false"><code>AB</code></span>** 和 **<span class="course-math" data-tex="AC" data-display="false"><code>AC</code></span>** 两项，总共只需 **4 个不同乘积项**（若都用原函数则需 6 项）：
 
-&#124;   (参考)   &#124; Product Term &#124; <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> &#124; <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> &#124; <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> &#124; <span class="course-math" data-tex="F_1" data-display="false"><code>F_1</code></span> (C) &#124; <span class="course-math" data-tex="F_2" data-display="false"><code>F_2</code></span> (T) &#124;
-&#124; :------: &#124; :----------: &#124; :-: &#124; :-: &#124; :-: &#124; :-------: &#124; :-------: &#124;
-&#124;   <span class="course-math" data-tex="AB" data-display="false"><code>AB</code></span>   &#124;      1       &#124;  1  &#124;  1  &#124;  -  &#124;     1     &#124;     1     &#124;
-&#124;   <span class="course-math" data-tex="AC" data-display="false"><code>AC</code></span>   &#124;      2       &#124;  1  &#124;  -  &#124;  1  &#124;     1     &#124;     1     &#124;
-&#124;   <span class="course-math" data-tex="BC" data-display="false"><code>BC</code></span>   &#124;      3       &#124;  -  &#124;  1  &#124;  1  &#124;     1     &#124;     -     &#124;
-&#124; <span class="course-math" data-tex="A&#x27;B&#x27;C&#x27;" data-display="false"><code>A&#x27;B&#x27;C&#x27;</code></span> &#124;      4       &#124;  0  &#124;  0  &#124;  0  &#124;     -     &#124;     1     &#124;
+|   (参考)   | Product Term | <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> | <span class="course-math" data-tex="B" data-display="false"><code>B</code></span> | <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> | <span class="course-math" data-tex="F_1" data-display="false"><code>F_1</code></span> (C) | <span class="course-math" data-tex="F_2" data-display="false"><code>F_2</code></span> (T) |
+| :------: | :----------: | :-: | :-: | :-: | :-------: | :-------: |
+|   <span class="course-math" data-tex="AB" data-display="false"><code>AB</code></span>   |      1       |  1  |  1  |  -  |     1     |     1     |
+|   <span class="course-math" data-tex="AC" data-display="false"><code>AC</code></span>   |      2       |  1  |  -  |  1  |     1     |     1     |
+|   <span class="course-math" data-tex="BC" data-display="false"><code>BC</code></span>   |      3       |  -  |  1  |  1  |     1     |     -     |
+| <span class="course-math" data-tex="A&#x27;B&#x27;C&#x27;" data-display="false"><code>A&#x27;B&#x27;C&#x27;</code></span> |      4       |  0  |  0  |  0  |     -     |     1     |
 
 
 ## 时序可编程器件（FPGA）
@@ -155,8 +166,24 @@ Static RAM & Dynamic RAM
 
 
 FPGA(Field Programmable Gate Array)
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-10.webp' | relative_url }}{% raw %}" alt="Memory - 内存-10" width="643" height="312" loading="lazy" decoding="async">**Simple FPGA Logic Cell（FPGA 逻辑单元内部结构）**
-1. **组合逻辑——查找表（LUT, Look-Up Table）**：本质是一个小型 SRAM，存放真值表，可实现任意 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 输入组合布尔函数（图中为 4 输入 LUT）。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-10.webp' | relative_url }}{% raw %}" alt="Memory - 内存-10" width="643" height="312" loading="lazy" decoding="async">
+**Simple FPGA Logic Cell（FPGA 逻辑单元内部结构）**
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-12.webp' | relative_url }}{% raw %}" alt="Memory - 内存-12" width="420" height="346" loading="lazy" decoding="async">
+1. **组合逻辑——查找表（LUT, Look-Up Table）**：本质是一个小型 SRAM，存放真值表，可实现任意 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 输入组合布尔函数（图中为 6 输入 LUT）。
 2. **算术逻辑——专用进位链（Carry Chain）**：提供 `Carry In` <span class="course-math" data-tex="\to" data-display="false"><code>\to</code></span> `Carry Out` 高速通道，专门加速加法、计数等算术运算。
 3. **寄存器（Register）**：可实现锁存器或 D/JK/SR/T 等触发器功能（带时钟与 `S/R` 置位/复位）；且 LUT 输出既可送入触发器 `D` 端形成时序逻辑，也可直接旁路输出形成纯组合逻辑。
+
+**Simple FPGA Routing Cell（布线单元）**
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-13.webp' | relative_url }}{% raw %}" alt="Memory - 内存-13" width="552" height="305" loading="lazy" decoding="async">
+- **输入**：用 MUX 选择把哪根线接到逻辑块（CLB）的输入。
+- **输出**：用三态缓冲器（Tristate Buffer）选择把输出送到哪根线上。
+- 各段线路之间再由布线开关（Routing Switch）连接，这样就能把多个 CLB 和 I/O 连成完整的电路。
+
+**例子：用 FPGA 实现 JK 触发器**
+JKFF 的特征方程为 <span class="course-math" data-tex="Q(t+1)=JQ(t)&#x27;+K&#x27;Q(t)" data-display="false"><code>Q(t+1)=JQ(t)&#x27;+K&#x27;Q(t)</code></span>，是 <span class="course-math" data-tex="J,K,Q(t)" data-display="false"><code>J,K,Q(t)</code></span> 的 3 输入函数，因此：
+- 用一个 3 输入 LUT（LUT3）存下它的真值表，算出次态；
+- LUT 的输出接到 D 触发器（图中的 FDRE）的 `D` 端，<span class="course-math" data-tex="Q" data-display="false"><code>Q</code></span> 再反馈回 LUT 的输入；
+- <span class="course-math" data-tex="Q&#x27;" data-display="false"><code>Q&#x27;</code></span> 由另一个 1 输入 LUT（LUT1）取反得到。
+
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Memory%20-%20%E5%86%85%E5%AD%98-14.webp' | relative_url }}{% raw %}" alt="Memory - 内存-14" width="600" height="190" loading="lazy" decoding="async">
 {% endraw %}
