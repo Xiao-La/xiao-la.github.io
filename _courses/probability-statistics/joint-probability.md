@@ -5,7 +5,7 @@ course_title: "概率与统计"
 section: ""
 status: "completed"
 created_at: "2026-10-10T16:52:41+08:00"
-updated_at: "2027-01-01T16:42:26+08:00"
+updated_at: "2027-01-01T17:07:38+08:00"
 reference: false
 order: 4
 layout: "course"
@@ -254,7 +254,7 @@ Bilinear Property:
 
 **性质 4：** 若 <span class="course-math" data-tex="\begin{bmatrix}X \\  Y \end{bmatrix}\sim N(\boldsymbol{\mu},\boldsymbol{\Sigma})" data-display="false"><code>\begin{bmatrix}X \\  Y \end{bmatrix}\sim N(\boldsymbol{\mu},\boldsymbol{\Sigma})</code></span>，那么对于任意常数 <span class="course-math" data-tex="c_{1},c_{2}" data-display="false"><code>c_{1},c_{2}</code></span> 有
 <span class="course-math course-math-display" data-tex="c_{1}X+c_{2}Y\sim N(c_{1}\mu _{X}+c_{2}\mu _{Y},c_{1}^{2}\sigma _{X}^{2}+2c_{1}c_{2}\rho \sigma _{X}\sigma _{Y}+c_{2}^{2}\sigma _{Y}^{2})" data-display="true"><code>c_{1}X+c_{2}Y\sim N(c_{1}\mu _{X}+c_{2}\mu _{Y},c_{1}^{2}\sigma _{X}^{2}+2c_{1}c_{2}\rho \sigma _{X}\sigma _{Y}+c_{2}^{2}\sigma _{Y}^{2})</code></span>
-更一般的情况：对于任何 <span class="course-math" data-tex="2\times2" data-display="false"><code>2\times2</code></span> 实矩阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>，有：
+更一般的情况：对于任何 <span class="course-math" data-tex="2\times2" data-display="false"><code>2\times2</code></span> 实矩阵 <span class="course-math" data-tex="\mathbf{A}" data-display="false"><code>\mathbf{A}</code></span>，有：
 <span class="course-math course-math-display" data-tex="\mathbf{A}\begin{bmatrix}&#10;X \\&#10;Y&#10;\end{bmatrix} \sim N(\mathbf{A}\boldsymbol{\mu},\mathbf{A}\boldsymbol{\Sigma}\mathbf{A}^{\top})" data-display="true"><code>\mathbf{A}\begin{bmatrix}&#10;X \\&#10;Y&#10;\end{bmatrix} \sim N(\mathbf{A}\boldsymbol{\mu},\mathbf{A}\boldsymbol{\Sigma}\mathbf{A}^{\top})</code></span>
 
 扩展成多元的情况：

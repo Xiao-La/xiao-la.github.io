@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-03-11T16:31:38+08:00"
-updated_at: "2027-01-01T16:42:27+08:00"
+updated_at: "2027-01-01T17:07:38+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -79,7 +79,7 @@ excerpt: "线性代数 · The Properties of Matrices - 矩阵的性质"
 
 - <span class="course-math" data-tex="A\text{ is invertible} \iff A\mathbf{x}=\mathbf{0}\text{ only has zero solution}" data-display="false"><code>A\text{ is invertible} \iff A\mathbf{x}=\mathbf{0}\text{ only has zero solution}</code></span>
 - <span class="course-math" data-tex="A\text{ is invertible} \iff\operatorname{rank}(A)=n" data-display="false"><code>A\text{ is invertible} \iff\operatorname{rank}(A)=n</code></span>
-- <span class="course-math" data-tex="A\text{ is invertible} \iff N(A)=\{ 0 \}" data-display="false"><code>A\text{ is invertible} \iff N(A)=\{ 0 \}</code></span>
+- <span class="course-math" data-tex="A\text{ is invertible} \iff N(A)=\{ \mathbf{0} \}" data-display="false"><code>A\text{ is invertible} \iff N(A)=\{ \mathbf{0} \}</code></span>
 - <span class="course-math" data-tex="A\text{ is invertible} \iff\text{The columns/rows of A is linear independent}" data-display="false"><code>A\text{ is invertible} \iff\text{The columns/rows of A is linear independent}</code></span>
 
 

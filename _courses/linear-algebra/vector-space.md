@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-03-11T17:54:23+08:00"
-updated_at: "2027-01-01T16:42:27+08:00"
+updated_at: "2027-01-01T17:07:38+08:00"
 reference: false
 order: 4
 layout: "course"
@@ -118,6 +118,6 @@ excerpt: "线性代数 · Vector Space - 向量空间"
 |---|---|---|
 |**行空间 <span class="course-math" data-tex="C(A^{\top})" data-display="false"><code>C(A^{\top})</code></span>**| <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> |直接取 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 的 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 个非零行向量|
 |**列空间 <span class="course-math" data-tex="C(A)" data-display="false"><code>C(A)</code></span>**| <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> |找 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 中的主元列，取**原矩阵 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>** 中对应的列|
-|**零空间 <span class="course-math" data-tex="N(A)" data-display="false"><code>N(A)</code></span>**| <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> |利用 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 求解 <span class="course-math" data-tex="R\mathbf{x}=0" data-display="false"><code>R\mathbf{x}=0</code></span> 的基础解系|
+|**零空间 <span class="course-math" data-tex="N(A)" data-display="false"><code>N(A)</code></span>**| <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> |利用 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 求解 <span class="course-math" data-tex="R\mathbf{x}=\mathbf{0}" data-display="false"><code>R\mathbf{x}=\mathbf{0}</code></span> 的基础解系|
 |**左零空间 <span class="course-math" data-tex="N(A^{\top})" data-display="false"><code>N(A^{\top})</code></span>**| <span class="course-math" data-tex="m-r" data-display="false"><code>m-r</code></span> |取 <span class="course-math" data-tex="E" data-display="false"><code>E</code></span> 中对应 <span class="course-math" data-tex="R" data-display="false"><code>R</code></span> 里全零行所在位置的那几行|
 {% endraw %}

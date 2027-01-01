@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-05-15T17:06:00+08:00"
-updated_at: "2027-01-01T16:42:27+08:00"
+updated_at: "2027-01-01T17:07:38+08:00"
 reference: false
 order: 8
 layout: "course"
@@ -218,7 +218,7 @@ Remark：
 
 那么：
 - <span class="course-math" data-tex="\det(J_{i}-\lambda I)=(\lambda_{i}-\lambda)^n=0\implies\lambda=\lambda_{i}" data-display="false"><code>\det(J_{i}-\lambda I)=(\lambda_{i}-\lambda)^n=0\implies\lambda=\lambda_{i}</code></span>。
-- <span class="course-math course-math-display" data-tex="(J_{i}-\lambda_{i}I)\mathbf{x}=0\implies \mathbf{x}=c\begin{bmatrix}1 \\ 0 \\ \vdots \\ 0\end{bmatrix},\quad c\in\mathbb{C}" data-display="true"><code>(J_{i}-\lambda_{i}I)\mathbf{x}=0\implies \mathbf{x}=c\begin{bmatrix}1 \\ 0 \\ \vdots \\ 0\end{bmatrix},\quad c\in\mathbb{C}</code></span>
+- <span class="course-math course-math-display" data-tex="(J_{i}-\lambda_{i}I)\mathbf{x}=\mathbf{0}\implies \mathbf{x}=c\begin{bmatrix}1 \\ 0 \\ \vdots \\ 0\end{bmatrix},\quad c\in\mathbb{C}" data-display="true"><code>(J_{i}-\lambda_{i}I)\mathbf{x}=\mathbf{0}\implies \mathbf{x}=c\begin{bmatrix}1 \\ 0 \\ \vdots \\ 0\end{bmatrix},\quad c\in\mathbb{C}</code></span>
 
   。
 

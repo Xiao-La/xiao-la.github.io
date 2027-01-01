@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-06-12T01:12:17+08:00"
-updated_at: "2027-01-01T16:43:04+08:00"
+updated_at: "2027-01-01T17:07:38+08:00"
 reference: false
 ai: true
 order: 10
@@ -173,7 +173,7 @@ excerpt: "线性代数 · Final Review - 期末复习"
 - <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 非奇异
 - <span class="course-math" data-tex="A\mathbf{x} = \mathbf{0}" data-display="false"><code>A\mathbf{x} = \mathbf{0}</code></span> 仅有零解
 - <span class="course-math" data-tex="\operatorname{rank}(A) = n" data-display="false"><code>\operatorname{rank}(A) = n</code></span>
-- <span class="course-math" data-tex="N(A) = \{0\}" data-display="false"><code>N(A) = \{0\}</code></span>
+- <span class="course-math" data-tex="N(A) = \{\mathbf{0}\}" data-display="false"><code>N(A) = \{\mathbf{0}\}</code></span>
 - <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 的列/行线性无关
 - <span class="course-math" data-tex="\det(A) \neq 0" data-display="false"><code>\det(A) \neq 0</code></span>
 
@@ -236,7 +236,7 @@ excerpt: "线性代数 · Final Review - 期末复习"
 - **有解条件：** <span class="course-math" data-tex="\mathbf{d}" data-display="false"><code>\mathbf{d}</code></span>（和 <span class="course-math" data-tex="\mathbf{c}" data-display="false"><code>\mathbf{c}</code></span>）的最后 <span class="course-math" data-tex="m-r" data-display="false"><code>m-r</code></span> 个分量为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>（共 <span class="course-math" data-tex="m-r" data-display="false"><code>m-r</code></span> 个条件）
 - **通解：** <span class="course-math" data-tex="\mathbf{x} = \mathbf{x}_p + \mathbf{x}_n" data-display="false"><code>\mathbf{x} = \mathbf{x}_p + \mathbf{x}_n</code></span>
   - <span class="course-math" data-tex="\mathbf{x}_p" data-display="false"><code>\mathbf{x}_p</code></span>：令所有自由变量为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span> 的特解
-  - <span class="course-math" data-tex="\mathbf{x}_n \in N(A)" data-display="false"><code>\mathbf{x}_n \in N(A)</code></span>：解 <span class="course-math" data-tex="A\mathbf{x}=0" data-display="false"><code>A\mathbf{x}=0</code></span> 将自由变量依次置 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span> 得到的 <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> 个特解的线性组合
+  - <span class="course-math" data-tex="\mathbf{x}_n \in N(A)" data-display="false"><code>\mathbf{x}_n \in N(A)</code></span>：解 <span class="course-math" data-tex="A\mathbf{x}=\mathbf{0}" data-display="false"><code>A\mathbf{x}=\mathbf{0}</code></span> 将自由变量依次置 <span class="course-math" data-tex="1" data-display="false"><code>1</code></span> 得到的 <span class="course-math" data-tex="n-r" data-display="false"><code>n-r</code></span> 个特解的线性组合
 
 
 ### 2.3 Linear Independence, Basis, and Dimension
@@ -375,7 +375,7 @@ excerpt: "线性代数 · Final Review - 期末复习"
 <span class="course-math course-math-display" data-tex="C(A) \perp N(A^{\top}), \quad C(A^{\top}) \perp N(A)" data-display="true"><code>C(A) \perp N(A^{\top}), \quad C(A^{\top}) \perp N(A)</code></span>
 <span class="course-math course-math-display" data-tex="C(A)^\perp = N(A^{\top}), \quad C(A^{\top})^\perp = N(A)" data-display="true"><code>C(A)^\perp = N(A^{\top}), \quad C(A^{\top})^\perp = N(A)</code></span>
 
-- 证明 <span class="course-math" data-tex="C(A) \perp N(A^{\top})" data-display="false"><code>C(A) \perp N(A^{\top})</code></span>：<span class="course-math" data-tex="\mathbf{b} \in C(A) \implies \exists \mathbf{x}, A\mathbf{x}=\mathbf{b}" data-display="false"><code>\mathbf{b} \in C(A) \implies \exists \mathbf{x}, A\mathbf{x}=\mathbf{b}</code></span>；<span class="course-math" data-tex="\mathbf{y} \in N(A^{\top}) \implies \mathbf{y}^{\top} A = 0" data-display="false"><code>\mathbf{y} \in N(A^{\top}) \implies \mathbf{y}^{\top} A = 0</code></span>。则 <span class="course-math" data-tex="\mathbf{y}^{\top} \mathbf{b} = \mathbf{y}^{\top}(A\mathbf{x}) = (\mathbf{y}^{\top} A)\mathbf{x} = 0" data-display="false"><code>\mathbf{y}^{\top} \mathbf{b} = \mathbf{y}^{\top}(A\mathbf{x}) = (\mathbf{y}^{\top} A)\mathbf{x} = 0</code></span>
+- 证明 <span class="course-math" data-tex="C(A) \perp N(A^{\top})" data-display="false"><code>C(A) \perp N(A^{\top})</code></span>：<span class="course-math" data-tex="\mathbf{b} \in C(A) \implies \exists \mathbf{x}, A\mathbf{x}=\mathbf{b}" data-display="false"><code>\mathbf{b} \in C(A) \implies \exists \mathbf{x}, A\mathbf{x}=\mathbf{b}</code></span>；<span class="course-math" data-tex="\mathbf{y} \in N(A^{\top}) \implies \mathbf{y}^{\top} A = \mathbf{0}" data-display="false"><code>\mathbf{y} \in N(A^{\top}) \implies \mathbf{y}^{\top} A = \mathbf{0}</code></span>。则 <span class="course-math" data-tex="\mathbf{y}^{\top} \mathbf{b} = \mathbf{y}^{\top}(A\mathbf{x}) = (\mathbf{y}^{\top} A)\mathbf{x} = 0" data-display="false"><code>\mathbf{y}^{\top} \mathbf{b} = \mathbf{y}^{\top}(A\mathbf{x}) = (\mathbf{y}^{\top} A)\mathbf{x} = 0</code></span>
 - 推论：<span class="course-math" data-tex="A\mathbf{x} = \mathbf{b}" data-display="false"><code>A\mathbf{x} = \mathbf{b}</code></span> 相容的等价条件：<span class="course-math" data-tex="\mathbf{y}^{\top}\mathbf{b} = 0,\ \forall \mathbf{y} \in N(A^{\top})" data-display="false"><code>\mathbf{y}^{\top}\mathbf{b} = 0,\ \forall \mathbf{y} \in N(A^{\top})</code></span>
 
 **几何意义：** <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 将行空间 <span class="course-math" data-tex="C(A^{\top})" data-display="false"><code>C(A^{\top})</code></span> 一一映射到列空间 <span class="course-math" data-tex="C(A)" data-display="false"><code>C(A)</code></span>，将零空间 <span class="course-math" data-tex="N(A)" data-display="false"><code>N(A)</code></span> 映射到 <span class="course-math" data-tex="\mathbf{0}" data-display="false"><code>\mathbf{0}</code></span>。任意 <span class="course-math" data-tex="\mathbf{x} = \mathbf{x}_r + \mathbf{x}_n" data-display="false"><code>\mathbf{x} = \mathbf{x}_r + \mathbf{x}_n</code></span>（<span class="course-math" data-tex="\mathbf{x}_r \in C(A^{\top}), \mathbf{x}_n \in N(A)" data-display="false"><code>\mathbf{x}_r \in C(A^{\top}), \mathbf{x}_n \in N(A)</code></span>），<span class="course-math" data-tex="A\mathbf{x} = A\mathbf{x}_r" data-display="false"><code>A\mathbf{x} = A\mathbf{x}_r</code></span>。
@@ -499,7 +499,7 @@ excerpt: "线性代数 · Final Review - 期末复习"
 **抽象内积空间：** 内积 <span class="course-math" data-tex="\langle\cdot,\cdot\rangle: V\times V\to\mathbb{R}" data-display="false"><code>\langle\cdot,\cdot\rangle: V\times V\to\mathbb{R}</code></span> 需满足：
 1. 对称性：<span class="course-math" data-tex="\langle \mathbf{v},\mathbf{w}\rangle = \langle \mathbf{w},\mathbf{v}\rangle" data-display="false"><code>\langle \mathbf{v},\mathbf{w}\rangle = \langle \mathbf{w},\mathbf{v}\rangle</code></span>
 2. 双线性
-3. 正定性：<span class="course-math" data-tex="\langle \mathbf{v},\mathbf{v}\rangle \geq 0" data-display="false"><code>\langle \mathbf{v},\mathbf{v}\rangle \geq 0</code></span>，且 <span class="course-math" data-tex="\mathbf{v}=0 \iff \langle \mathbf{v},\mathbf{v}\rangle = 0" data-display="false"><code>\mathbf{v}=0 \iff \langle \mathbf{v},\mathbf{v}\rangle = 0</code></span>
+3. 正定性：<span class="course-math" data-tex="\langle \mathbf{v},\mathbf{v}\rangle \geq 0" data-display="false"><code>\langle \mathbf{v},\mathbf{v}\rangle \geq 0</code></span>，且 <span class="course-math" data-tex="\mathbf{v}=\mathbf{0} \iff \langle \mathbf{v},\mathbf{v}\rangle = 0" data-display="false"><code>\mathbf{v}=\mathbf{0} \iff \langle \mathbf{v},\mathbf{v}\rangle = 0</code></span>
 
 例——函数拟合：定义 <span class="course-math" data-tex="\langle f,g\rangle = \int_0^1 f(t)g(t)\,\mathrm{d}t" data-display="false"><code>\langle f,g\rangle = \int_0^1 f(t)g(t)\,\mathrm{d}t</code></span>，用 Gram-Schmidt 找 <span class="course-math" data-tex="\{1, t\}" data-display="false"><code>\{1, t\}</code></span> 的正交基 <span class="course-math" data-tex="\{1, t-\frac{1}{2}\}" data-display="false"><code>\{1, t-\frac{1}{2}\}</code></span>，则可直接投影。
 

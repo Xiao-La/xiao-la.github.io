@@ -102,6 +102,8 @@ const OPERATOR_ALIASES = [
   [/<-|←/g, '='],
   [/<>/g, '!='],
   [/&&/g, 'and'],
+  // `||x||` where an operand is expected is a norm, not two ors.
+  [/(^|[=<>+\-*/(,]|\\[A-Za-z]+)(\s*)\|\|(?=[^\s|])((?:(?!\|\|)[\s\S])*?[^\s|])\|\|/g, '$1$2\\lVert $3 \\rVert'],
   [/\|\|/g, 'or'],
   // C / Python negation `!done`, `!(a and b)`; a factorial `n!` and `!=` stay.
   [/(^|[\s(])!(?=[A-Za-z(])/g, '$1not '],
@@ -133,14 +135,22 @@ PS.normalizeOperators = function normalizeOperators(text) {
   return applyAll(String(text == null ? '' : text), OPERATOR_ALIASES);
 };
 
+/** The same for a condition, where nothing is assigned: `x<-1` compares x with -1. */
+PS.normalizeCondition = (text) => PS.normalizeOperators(String(text == null ? '' : text).replace(/<-(?!-)/g, '< -'));
+
 /** ASCII operators and logic words → TeX (inside math). */
 PS.texOperators = function texOperators(text, words = true) {
   const value = applyAll(String(text), SYMBOL_TEX);
   return words ? applyAll(value, WORD_TEX) : value;
 };
 
-// Font commands keep their argument as written; mask them while rewriting.
-const FONT_GROUP = /\\(?:text|textbf|textit|texttt|textrm|textsf|textup|textsc|mathrm|mathit|mathbf|mathsf|mathtt|operatorname|Call)\{[^{}]*\}/g;
+// Font commands keep their argument as written; mask them while rewriting. So do the
+// names of environments and colors, which are not identifiers.
+const FONT_GROUP = new RegExp([
+  String.raw`\\(?:text|textbf|textit|texttt|textrm|textsf|textup|textsc|mathrm|mathit|mathsf|mathtt|operatorname\*?|Call|begin|end|color|textcolor)\{[^{}]*\}`,
+  // Symbols, possibly with a script or accent inside: \mathbf{x_{1}}.
+  String.raw`\\(?:mathbf|textbf|mathcal|mathbb|mathfrak|mathscr|boldsymbol|bm|pmb)\{(?:[^{}]|\{[^{}]*\})*\}`,
+].join('|'), 'g');
 
 PS.maskFontGroups = function maskFontGroups(tex, transform) {
   const kept = [];
@@ -254,13 +264,19 @@ function escapePlain(text) {
   return out.replace(SNAKE_NAME, (all, before, name) => `${before}\\mathit{${name.replace(/_/g, '\\_')}}`);
 }
 
+// A name escapePlain would write back (two or more characters before the first `_`).
+const ESCAPED_NAME = /(^|[^\\A-Za-z0-9])([A-Za-z][A-Za-z0-9]+(?:\\_[A-Za-z0-9]+)+)(?![A-Za-z0-9({])/g;
+
 /** The reverse, when nothing but escaped specials carries a backslash. */
-function unescapePlain(text) {
+function unescapePlain(text, prose = false) {
   const value = String(text == null ? '' : text);
   if (!value.includes('\\')) return value;
-  const plain = value
-    .replace(/\\mathit\{([A-Za-z][A-Za-z0-9]*(?:\\_[A-Za-z0-9]+)+)\}/g, '$1')
-    .replace(ESCAPED_SPECIAL, '$1');
+  const names = value
+    .replace(/\\mathit\{([A-Za-z][A-Za-z0-9]+(?:\\_[A-Za-z0-9]+)+)\}(?![({])/g, '$1')
+    .replace(ESCAPED_NAME, (all, before, name) => before + name.replace(/\\_/g, '_'));
+  // In math any other `_` is a subscript, so `a\_b` keeps its backslash.
+  if (!prose && names.includes('\\_')) return value;
+  const plain = names.replace(ESCAPED_SPECIAL, '$1');
   return plain.includes('\\') ? value : plain;
 }
 PS.escapePlain = escapePlain;
@@ -272,14 +288,55 @@ function isSingleMath(text) {
 }
 
 const subscript = (all, letter, digits) => (digits.length === 1 ? `${letter}_${digits}` : `${letter}_{${digits}}`);
-// Not before "(": an explicit \mathrm{Parent}(i) is a function name the
-// author chose to set upright, not a procedure call (see PS.splitCalls).
-const UNWRAP_FONT = /\\(?:text(?:bf|it|rm|sf|up)?|mathrm|mathit|mathbf)\{([^{}]*)\}(?!\()/g;
+/** `x_{12}` → `x_12` in the builder; after a longer name the braces tell it from a snake_case name. */
+const plainSubscripts = (text) => text.replace(/([A-Za-z])_\{(\d+)\}/g, (all, letter, digits, offset) => (precededBy(text, offset, /[A-Za-z0-9]/) ? all : subscript(all, letter, digits)));
+
+/*
+ * Fonts the builder adds by itself, so they are dropped when reading: \mathrm{key} is the
+ * name `key`. Everything that says more than that stays as written:
+ * - bold symbols (the matrix \mathbf{M}, not the variable M), except words older notes set bold;
+ * - one upright letter (\mathrm{d}x, A^{\mathrm{T}});
+ * - a group that would run into its neighbour (\mathit{A}\mathit{x} is not the name `Ax`);
+ * - not before "(": an explicit \mathrm{Parent}(i) is a function name the author chose to
+ *   set upright, not a procedure call (see PS.splitCalls).
+ */
+const UNWRAP_FONT = /\\(text(?:bf|it|rm|up)?|mathrm|mathit|mathbf)\{([^{}]*)\}(?!\()(?:_([A-Za-z0-9]))?/g;
+const BOLD_LOGIC = /^(?:and|or|not|to|downto)$/;
+const BOLD_CONSTANT = /^(?:error|spawn|sync|true|false|nil|null|none)$/i;
+const PLAIN_GROUP = String.raw`\\(?:text(?:it|rm|up)?|mathrm|mathit)\{`;
+const TOUCHES_BEFORE = new RegExp(`(?:[A-Za-z0-9]|${PLAIN_GROUP}[^{}]*[A-Za-z0-9]\\})$`);
+const TOUCHES_AFTER = new RegExp(`^(?:[A-Za-z0-9]|${PLAIN_GROUP}[A-Za-z0-9])`);
+
+function unwrapGroup(all, font, inner, sub, offset, text) {
+  const word = inner.trim();
+  const tail = sub ? `_${sub}` : '';
+  if (/bf$/.test(font)) {
+    if (BOLD_LOGIC.test(word)) return ` ${word} ${tail}`;
+    if (!BOLD_CONSTANT.test(word)) return all;
+  }
+  if (/^[A-Za-z]$/.test(word) && !/it$/.test(font)) return all;
+  // heap\_size: unescapePlain shows it as heap_size when the rest is plain as well.
+  if (inner.includes('\\_')) return all;
+  const before = text.slice(0, offset);
+  const command = inCommand(text, offset);
+  if (/^[A-Za-z0-9]/.test(inner) && !command && TOUCHES_BEFORE.test(before)) return all;
+  if (!sub && /[A-Za-z0-9]$/.test(inner) && TOUCHES_AFTER.test(text.slice(offset + all.length))) return all;
+  if (inner.length > 1 && /[_^]$/.test(before)) return `{${inner}}${tail}`;
+  // key_1 would read as one snake_case name.
+  return `${command ? ' ' : ''}${inner}${sub && word.length > 1 ? `_{${sub}}` : tail}`;
+}
+
+/** `\ ` around words is written by normalizeExpr and dropped here; any other space is the author's. */
+const dropWordGaps = (text) => text.replace(/\\\\|\\ /g, (all, offset) => {
+  if (all !== '\\ ') return all;
+  const word = /(?:^|[^\\A-Za-z])[A-Za-z]{2,}\s*$/.test(text.slice(0, offset)) || /^\s*[A-Za-z]{2,}/.test(text.slice(offset + 2));
+  return word ? ' ' : all;
+});
 
 /**
  * Normalize a LaTeX fragment into something better for the visual editor:
  * drop `$` delimiters, turn \gets into "=", unwrap \mathrm/\text/\textbf, etc.
- * (\texttt marks code identifiers and is kept.)
+ * (\texttt marks code identifiers and is kept; see UNWRAP_FONT for the rest.)
  */
 function fromMath(text) {
   let value = String(text == null ? '' : text).trim();
@@ -292,12 +349,14 @@ function fromMath(text) {
   // (`\textbf{not} $S.\mathrm{empty}()$`) only inside the math runs: outside them the
   // font is the author's (bold keywords) and must survive a save.
   const unwrap = (text) => {
+    // Matrices and cases are written by hand, \text{otherwise} included.
+    if (/\\begin\{/.test(text)) return text;
     // An explicit italic all-caps name (\mathit{KB}) is a variable, not the constant KB.
     const kept = [];
-    let chunk = text.replace(/\\mathit\{[A-Z][A-Z0-9]+\}/g, (group) => `\u0002${kept.push(group) - 1}\u0003`);
+    let chunk = text.replace(/\\(?:mathit|textit)\{[A-Z][A-Z0-9]+\}/g, (group) => `\u0002${kept.push(group) - 1}\u0003`);
     for (let previous = null; previous !== chunk;) {
       previous = chunk;
-      chunk = chunk.replace(UNWRAP_FONT, '$1');
+      chunk = chunk.replace(UNWRAP_FONT, unwrapGroup);
     }
     return chunk
       .replace(/\\textsc\{([a-z]+)\}/g, (all, word) => word.toUpperCase())
@@ -308,16 +367,12 @@ function fromMath(text) {
     ? value.split(/(\$[^$]*\$)/).map((chunk, index) => (index % 2 ? unwrap(chunk) : chunk)).join('')
     // Prose without any math (`\Return \textbf{true}`) keeps its fonts as written.
     : single ? unwrap(value) : value;
-  value = value
-    .replace(/([A-Za-z])_\{(\d+)\}/g, subscript)
-    .replace(/\\textbackslash\b/g, '\\')
-    .replace(/\\_/g, '_')
-    .replace(/\\[,;: ]/g, ' ');
+  value = dropWordGaps(plainSubscripts(value).replace(/\\textbackslash\b/g, '\\'));
   // In math, the builder's spellings of what normalizeExpr writes as TeX.
   if (single || mixed) value = plainFunctions(value);
   // `\State \text{}` is the empty placeholder of a comment-only line.
   value = value.replace(/\\text\{\}/g, '').replace(/[ \t]+/g, ' ').trim();
-  return mixed ? value : unescapePlain(value);
+  return mixed ? value : unescapePlain(value, !single);
 }
 
 /** `\lfloor n/2 \rfloor` → `floor(n/2)`, `\sqrt{n}` → `sqrt(n)`, `\infty` → `∞` (see normalizeExpr). */
@@ -537,9 +592,23 @@ const LOGIC_SOURCE = /\\Call\b|\\textbf\{(?:and|or|not|error|spawn|sync)\}|\\tex
 // Between the bounds of a for head, in or outside math.
 const FOR_TO = /\s*(?:\\(?:text|textbf|mathbf|mathrm|textrm)\{\s*(?:to|downto)\s*\}|\\(?:to|To|DownTo)\b|\b(?:to|downto)\b)\s*/i;
 
-/** `$i = 1 \to n$`: both bounds in one math run → `$i = 1$ \To $n$`. */
+// The word alone in a font group, as its own math run or outside math.
+const FONT_TO = /\\(?:text|textbf|mathbf|mathrm|textrm)\{\s*(to|downto)\s*\}/gi;
+const FONT_TO_RUN = new RegExp(`^\\$\\s*${FONT_TO.source}\\s*\\$$`, 'i');
+const toCommand = (word) => (/^downto$/i.test(word) ? '\\DownTo' : '\\To');
+
+/**
+ * `$i = 1 \to n$`: both bounds in one math run → `$i = 1$ \To $n$`.
+ * `$i = 1$ $\mathbf{to}$ $n$`: the word in a font group between them → the same.
+ */
 function splitForMath(content) {
-  if (!isSingleMath(content)) return content;
+  if (!isSingleMath(content)) {
+    return content.split(/(\$[^$]*\$)/).map((chunk, index) => {
+      if (index % 2 === 0) return chunk.replace(FONT_TO, (all, word) => toCommand(word));
+      const run = chunk.match(FONT_TO_RUN);
+      return run ? toCommand(run[1]) : chunk;
+    }).join('');
+  }
   const inner = content.trim().slice(1, -1);
   const word = inner.match(FOR_TO);
   if (!word) return content;
@@ -550,7 +619,8 @@ function splitForMath(content) {
 /** `{ field: value, fieldMath: wasSingleMath }` for a math-carrying field. */
 function mathField(name, raw) {
   // Older notes set the logic words bold; CLRS has them roman, as plain words.
-  const source = (raw == null ? '' : raw).replace(/\\textbf\{(and|or|not)\}/g, '$1');
+  const source = (raw == null ? '' : raw).replace(/\\textbf\{(and|or|not)\}/g, (all, word, offset, text) => (
+    `${/[A-Za-z0-9}]/.test(text[offset - 1] || '') ? ' ' : ''}${word}${/[A-Za-z0-9\\]/.test(text[offset + all.length] || '') ? ' ' : ''}`));
   const plain = LOGIC_SOURCE.test(source) ? callsToPlain(source) : null;
   if (plain != null) return { [name]: plain, [`${name}Math`]: true };
   return { [name]: fromMath(source), [`${name}Math`]: isSingleMath(source) };
@@ -558,7 +628,8 @@ function mathField(name, raw) {
 
 /** A condition field: a single `=` there is a test, read (and saved) as `==`. */
 function conditionField(name, raw) {
-  const out = mathField(name, raw);
+  // Nothing is assigned in a condition: `x<-1` is a test.
+  const out = mathField(name, raw == null ? raw : raw.replace(/<-(?!-)/g, '< -'));
   const value = out[name];
   out[name] = out[`${name}Math`]
     ? PS.asComparison(value)
@@ -944,7 +1015,7 @@ function withComment(target, comment) {
 const KEYWORD_WORDS = new Set(['and', 'or', 'not']);
 
 // A word rendered upright in math; spaces next to one are real word gaps.
-const WORDISH = String.raw`\\(?:mathrm|text|textbf|textsc)\{[^{}]*\}`;
+const WORDISH = String.raw`\\(?:mathrm|text|textbf|textsc)\{[^{}]{2,}\}`;
 const SPACE_AFTER_WORD = new RegExp(`(${WORDISH})\\s+(?=[A-Za-z0-9(\\[“‘"']|${WORDISH})`, 'g');
 const SPACE_BEFORE_WORD = new RegExp(`([A-Za-z0-9\\])”’"'])\\s+(?=${WORDISH})`, 'g');
 // True when `index` sits inside a control word like \alpha.
@@ -1015,7 +1086,7 @@ function normalizeExpr(expr) {
       .replace(/([A-Za-z])_\{(\d+)\}/g, subscript)
       .replace(/([A-Za-z])_?(\d+)/g, subscript)
       .replace(/([A-Za-z])-([A-Za-z])/g, '$1\\text{-}$2')
-      .replace(/\b[A-Za-z]{2,}\b/g, (word, offset, text) => {
+      .replace(/\b[A-Za-z]{2,}(?![A-Za-z0-9])/g, (word, offset, text) => {
         if (text[offset - 1] === '\\') return word;
         const before = text.slice(0, offset);
         const after = text.slice(offset + word.length);
@@ -1606,7 +1677,7 @@ PS.typedLine = function typedLine(raw, options = {}) {
 /** A new node for a typed line (not else / else if / until / end, which attach to others). */
 PS.nodeFromTyped = function nodeFromTyped(typed) {
   const f = typed.fields;
-  const math = (key, value) => ({ [key]: PS.normalizeOperators(value || ''), [`${key}Math`]: !hasCjkText(value) });
+  const math = (key, value) => ({ [key]: key === 'cond' ? PS.normalizeCondition(value) : PS.normalizeOperators(value || ''), [`${key}Math`]: !hasCjkText(value) });
   switch (typed.kind) {
     case 'if': return PS.node('if', { branches: [Object.assign({ body: [] }, math('cond', f.cond))], elseBody: null });
     case 'while': return PS.node('while', Object.assign({ body: [] }, math('cond', f.cond)));
@@ -1860,7 +1931,7 @@ PS.parsePlain = function parsePlain(source) {
     if (doWhile && top().owner && top().owner.type === 'repeat') {
       const repeat = top().owner;
       const cond = invertCondition(cleanCondition(doWhile[1]));
-      Object.assign(repeat, { until: PS.normalizeOperators(cond), untilMath: !hasCjkText(cond) });
+      Object.assign(repeat, { until: PS.normalizeCondition(cond), untilMath: !hasCjkText(cond) });
       if (item.comment != null) repeat.untilComment = item.comment;
       stack.pop();
       settle();
@@ -1918,7 +1989,7 @@ PS.parsePlain = function parsePlain(source) {
             if (explicit && braces && !opensBrace(text)) return;
           }
         } else {
-          const branch = { cond: PS.normalizeOperators(typed.fields.cond), condMath: !hasCjkText(typed.fields.cond), body: [] };
+          const branch = { cond: PS.normalizeCondition(typed.fields.cond), condMath: !hasCjkText(typed.fields.cond), body: [] };
           if (item.comment != null) branch.comment = item.comment;
           ifNode.branches.push(branch);
           list = branch.body;
@@ -1942,7 +2013,7 @@ PS.parsePlain = function parsePlain(source) {
     if (typed && typed.kind === 'until') {
       const repeat = explicit && top().owner && top().owner.type === 'repeat' ? top().owner : lastIn(top().list);
       if (repeat && repeat.type === 'repeat') {
-        repeat.until = PS.normalizeOperators(typed.fields.cond);
+        repeat.until = PS.normalizeCondition(typed.fields.cond);
         repeat.untilMath = !hasCjkText(typed.fields.cond);
         if (item.comment != null) repeat.untilComment = item.comment;
         if (explicit && top().owner === repeat) stack.pop();
@@ -1955,7 +2026,7 @@ PS.parsePlain = function parsePlain(source) {
       const repeat = lastIn(top().list);
       if (repeat && repeat.type === 'repeat' && repeat.doWhile && !repeat.until && !(next && next.indent > item.indent)) {
         const cond = invertCondition(typed.fields.cond);
-        Object.assign(repeat, { until: PS.normalizeOperators(cond), untilMath: !hasCjkText(cond) });
+        Object.assign(repeat, { until: PS.normalizeCondition(cond), untilMath: !hasCjkText(cond) });
         return;
       }
     }
@@ -2117,12 +2188,23 @@ PS.parsePasted = function parsePasted(text) {
   const GETS = String.raw`\mathrel{\mkern1.8mu{=}\mkern1.8mu}`;
   const STARTS_WITH_OP = new RegExp(`^\\s*${EDGE_OP}`);
 
+  /** Inside braces, \left…\right or an environment, where a formula cannot be cut. */
+  function isNested(before) {
+    let depth = 0;
+    for (const [token] of before.matchAll(/\\(?:left|right|begin|end)(?![A-Za-z])|\\[\s\S]|[{}]/g)) {
+      if (token === '{' || token === '\\left' || token === '\\begin') depth += 1;
+      else if (token === '}' || token === '\\right' || token === '\\end') depth -= 1;
+    }
+    return depth > 0;
+  }
+
   function splitConstants(tex, prose) {
     const tokens = [];
     let last = 0;
     let previousConstant = false;
     const pushMath = (piece, nextConstant) => {
-      let value = piece.trim();
+      let value = piece.trim()
+        .replace(/\\textsc\{([A-Za-z]+)\}/g, (all, word) => `\\mathrm{${/[A-Z]/.test(word) ? word : word.toUpperCase()}}`);
       if (!value) return;
       if (previousConstant && STARTS_WITH_OP.test(value)) value = `{}${value}`;
       if (nextConstant && ENDS_WITH_OP.test(value)) value = `${value}{}`;
@@ -2132,6 +2214,7 @@ PS.parsePasted = function parsePasted(text) {
     };
     CONSTANT_TEX.lastIndex = 0;
     for (let match; (match = CONSTANT_TEX.exec(tex));) {
+      if (isNested(tex.slice(0, match.index))) continue;
       pushMath(tex.slice(last, match.index), true);
       // \textsc{...} as written (\textsc{Evaluate} keeps its capital); legacy \text{NIL} → nil.
       tokens.push({ type: 'constant', value: match[1] || match[2].toLowerCase() });
