@@ -1,19 +1,19 @@
 ---
-title: "Graph Theorem - 图论"
+title: "Graph Theory - 图论"
 course_id: "discrete-mathematics"
 course_title: "离散数学"
 section: ""
 status: "completed"
 created_at: "2026-11-25T20:35:00+08:00"
-updated_at: "2027-01-01T16:35:35+08:00"
+updated_at: "2027-01-02T15:23:53+08:00"
 reference: false
 order: 10
 layout: "course"
-permalink: "/courses/discrete-mathematics/graph-theorem/"
+permalink: "/courses/discrete-mathematics/graph-theory/"
 course_page: true
 doc_type: "note"
-description: "离散数学 · Graph Theorem - 图论"
-excerpt: "离散数学 · Graph Theorem - 图论"
+description: "离散数学 · Graph Theory - 图论"
+excerpt: "离散数学 · Graph Theory - 图论"
 ---
 
 {% raw %}
@@ -43,10 +43,10 @@ excerpt: "离散数学 · Graph Theorem - 图论"
 定理：<span class="course-math" data-tex="\sum _{v\in V}\mathrm{deg}^{-}(v)=\sum _{v\in V}\mathrm{deg}^{+}(v)=\lvert E \rvert" data-display="false"><code>\sum _{v\in V}\mathrm{deg}^{-}(v)=\sum _{v\in V}\mathrm{deg}^{+}(v)=\lvert E \rvert</code></span>。
 
 **完全图（Complete Graph）<span class="course-math" data-tex="K_{n}" data-display="false"><code>K_{n}</code></span>：** 一个简单图，每一对不同顶点之间都有连边。
-（图中是完全图的子图叫 Clique）<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-2.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-2" width="509" height="103" loading="lazy" decoding="async">
+（图中是完全图的子图叫 Clique）<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-2.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-2" width="509" height="103" loading="lazy" decoding="async">
 环图（Cycle）<span class="course-math" data-tex="C_{n}" data-display="false"><code>C_{n}</code></span>：<span class="course-math" data-tex="\{ v_{1},v_{2} \},\{ v_{2},v_{3} \},\{ v_{3},v_{4} \}, \dots, \{ v_{n},v_{1} \}" data-display="false"><code>\{ v_{1},v_{2} \},\{ v_{2},v_{3} \},\{ v_{3},v_{4} \}, \dots, \{ v_{n},v_{1} \}</code></span>。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-1.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-1" width="570" height="157" loading="lazy" decoding="async">
-轮图（Wheel）<span class="course-math" data-tex="W_{n}" data-display="false"><code>W_{n}</code></span>：环图加上一个额外的顶点。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论" width="545" height="157" loading="lazy" decoding="async"><span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 立方体 <span class="course-math" data-tex="Q_{n}" data-display="false"><code>Q_{n}</code></span> (n-dimensional hypercube, or n-cube)：相邻顶点之间有一位不同。是一个正则图，<span class="course-math" data-tex="\lvert V \rvert=2^{n},\lvert E \rvert=n\cdot2^{n-1}" data-display="false"><code>\lvert V \rvert=2^{n},\lvert E \rvert=n\cdot2^{n-1}</code></span>。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-3.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-3" width="547" height="233" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-1.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-1" width="570" height="157" loading="lazy" decoding="async">
+轮图（Wheel）<span class="course-math" data-tex="W_{n}" data-display="false"><code>W_{n}</code></span>：环图加上一个额外的顶点。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论" width="545" height="157" loading="lazy" decoding="async"><span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 立方体 <span class="course-math" data-tex="Q_{n}" data-display="false"><code>Q_{n}</code></span> (n-dimensional hypercube, or n-cube)：相邻顶点之间有一位不同。是一个正则图，<span class="course-math" data-tex="\lvert V \rvert=2^{n},\lvert E \rvert=n\cdot2^{n-1}" data-display="false"><code>\lvert V \rvert=2^{n},\lvert E \rvert=n\cdot2^{n-1}</code></span>。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-3.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-3" width="547" height="233" loading="lazy" decoding="async">
 
 类似于集合，图也有子图（subgraph），真子图（proper subgraph），图的并（union of graph）。
 
@@ -56,20 +56,20 @@ excerpt: "离散数学 · Graph Theorem - 图论"
 
 
 顶点可以划分为 <span class="course-math" data-tex="V_{1},V_{2}" data-display="false"><code>V_{1},V_{2}</code></span> 两个集合，每条边在 <span class="course-math" data-tex="V_{1}" data-display="false"><code>V_{1}</code></span> 和 <span class="course-math" data-tex="V_{2}" data-display="false"><code>V_{2}</code></span> 的顶点之间连。
-另一种定义：可以做二染色（用两种颜色染色顶点，使得相邻的顶点必须染不同的颜色）。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-4.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-4" width="456" height="208" loading="lazy" decoding="async">性质：回路长度（girth）都是偶数且大于等于 4。判定二分图可以试着染色，或者用一些性质，比如找到一个三角形，就不可能是二分图。
+另一种定义：可以做二染色（用两种颜色染色顶点，使得相邻的顶点必须染不同的颜色）。<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-4.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-4" width="456" height="208" loading="lazy" decoding="async">性质：回路长度（girth）都是偶数且大于等于 4。判定二分图可以试着染色，或者用一些性质，比如找到一个三角形，就不可能是二分图。
 
 - <span class="course-math" data-tex="C_{n}" data-display="false"><code>C_{n}</code></span> 在 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 是偶数的时候是二分图。
 - <span class="course-math" data-tex="Q_{n}" data-display="false"><code>Q_{n}</code></span> 是二分图。（用比特串中 1 的个数的奇偶性来划分）
 
 **完全二分图（Complete Bipartite Graph）：** <span class="course-math" data-tex="K_{m,n}" data-display="false"><code>K_{m,n}</code></span>，<span class="course-math" data-tex="\lvert V_{1} \rvert=m,\lvert V_{2} \rvert=n" data-display="false"><code>\lvert V_{1} \rvert=m,\lvert V_{2} \rvert=n</code></span>，每一对 <span class="course-math" data-tex="V_{1},V_{2}" data-display="false"><code>V_{1},V_{2}</code></span> 的顶点都有连边。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-5.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-5" width="585" height="252" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-5.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-5" width="585" height="252" loading="lazy" decoding="async">
 一些拓展
 - LDPC Code
 - Ramsey number <span class="course-math" data-tex="R(3,3)=6" data-display="false"><code>R(3,3)=6</code></span>：六个人，要么有三个人互相认识，要么有三个人互相不认识。<span class="course-math" data-tex="R(m,n)" data-display="false"><code>R(m,n)</code></span> 就是最少需要几个人使得要么 <span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 个人互相认识，要么有 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个人互相不认识。这个特例的证明考虑用红边表示认识，蓝边表示不认识，在 <span class="course-math" data-tex="K_{6}" data-display="false"><code>K_{6}</code></span> 中去看同颜色边必然围成三角形。
 - 极值组合问题（Extremal Combinatorics）：Ramsey / Turan 型
 
 **匹配（match）：** 一个边的子集 <span class="course-math" data-tex="M" data-display="false"><code>M</code></span>，使得没有两条边关联了相同的顶点。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-6.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-6" width="418" height="212" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-6.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-6" width="418" height="212" loading="lazy" decoding="async">
 **最大匹配（Maximum matching）：** 一个边数最多的匹配。
 从 <span class="course-math" data-tex="V_{1}" data-display="false"><code>V_{1}</code></span> 到 <span class="course-math" data-tex="V_{2}" data-display="false"><code>V_{2}</code></span> 的 **二分图的完全匹配（Complete matching in a bipartite）：** 每个 <span class="course-math" data-tex="V_{1}" data-display="false"><code>V_{1}</code></span> 中的顶点都是一个匹配中的边的端点，也就是说 <span class="course-math" data-tex="\lvert M \rvert=\lvert V_{1} \rvert" data-display="false"><code>\lvert M \rvert=\lvert V_{1} \rvert</code></span>。
 Hall's marriage theorem（Philip Hall, 1935）（教材 P.659–661）
@@ -98,7 +98,7 @@ Hall's marriage theorem（Philip Hall, 1935）（教材 P.659–661）
 
 
 **邻接表（Adjacency list）：** 存每个顶点的邻居。适合稀疏图，有向图。不好表示重边。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-7-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-7-graph" width="169" height="147" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-7-graph.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-7-graph" width="169" height="147" loading="lazy" decoding="async">
 
 | Vertex | Adjacent Vertices |
 | --- | --- |
@@ -108,7 +108,7 @@ Hall's marriage theorem（Philip Hall, 1935）（教材 P.659–661）
 | <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> | <span class="course-math" data-tex="c,e" data-display="false"><code>c,e</code></span> |
 | <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> | <span class="course-math" data-tex="a,c,d" data-display="false"><code>a,c,d</code></span> |
 
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-8-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-8-graph" width="202" height="170" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-8-graph.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-8-graph" width="202" height="170" loading="lazy" decoding="async">
 
 | Initial Vertex | Terminal Vertices |
 | --- | --- |
@@ -119,14 +119,14 @@ Hall's marriage theorem（Philip Hall, 1935）（教材 P.659–661）
 | <span class="course-math" data-tex="e" data-display="false"><code>e</code></span> | <span class="course-math" data-tex="b,c,d" data-display="false"><code>b,c,d</code></span> |
 
 **邻接矩阵（Adjacency Matrices）：** 有边 <span class="course-math" data-tex="(i,j)" data-display="false"><code>(i,j)</code></span> 则 <span class="course-math" data-tex="a_{ij}=1" data-display="false"><code>a_{ij}=1</code></span>，否则为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。若有重边可以用对应位置的数字表示重边的条数。矩阵的大小为 <span class="course-math" data-tex="n^{2}" data-display="false"><code>n^{2}</code></span>。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-9-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-9-graph" width="110" height="132" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-9-graph.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-9-graph" width="110" height="132" loading="lazy" decoding="async">
 <span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;0 &amp; 1 &amp; 1 &amp; 1 \\&#10;1 &amp; 0 &amp; 1 &amp; 0 \\&#10;1 &amp; 1 &amp; 0 &amp; 0 \\&#10;1 &amp; 0 &amp; 0 &amp; 0&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;0 &amp; 1 &amp; 1 &amp; 1 \\&#10;1 &amp; 0 &amp; 1 &amp; 0 \\&#10;1 &amp; 1 &amp; 0 &amp; 0 \\&#10;1 &amp; 0 &amp; 0 &amp; 0&#10;\end{bmatrix}</code></span>
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-10-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-10-graph" width="162" height="154" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-10-graph.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-10-graph" width="162" height="154" loading="lazy" decoding="async">
 <span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;0 &amp; 3 &amp; 0 &amp; 2 \\&#10;3 &amp; 0 &amp; 1 &amp; 1 \\&#10;0 &amp; 1 &amp; 1 &amp; 2 \\&#10;2 &amp; 1 &amp; 2 &amp; 0&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;0 &amp; 3 &amp; 0 &amp; 2 \\&#10;3 &amp; 0 &amp; 1 &amp; 1 \\&#10;0 &amp; 1 &amp; 1 &amp; 2 \\&#10;2 &amp; 1 &amp; 2 &amp; 0&#10;\end{bmatrix}</code></span>
 **关联矩阵（Incidence matrices）** 有边 <span class="course-math" data-tex="e_{j}" data-display="false"><code>e_{j}</code></span> 关联 <span class="course-math" data-tex="v_{i}" data-display="false"><code>v_{i}</code></span> 则 <span class="course-math" data-tex="m_{ij}=1" data-display="false"><code>m_{ij}=1</code></span>，否则为 <span class="course-math" data-tex="0" data-display="false"><code>0</code></span>。矩阵大小为 <span class="course-math" data-tex="n\cdot m" data-display="false"><code>n\cdot m</code></span>。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-11-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-11-graph" width="265" height="170" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-11-graph.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-11-graph" width="265" height="170" loading="lazy" decoding="async">
 <span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 1 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 \\&#10;1 &amp; 0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 1 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 \\&#10;1 &amp; 0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0&#10;\end{bmatrix}</code></span>
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-12-graph.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-12-graph" width="261" height="169" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-12-graph.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-12-graph" width="261" height="169" loading="lazy" decoding="async">
 <span class="course-math course-math-display" data-tex="\begin{bmatrix}&#10;1 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 1 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0&#10;\end{bmatrix}" data-display="true"><code>\begin{bmatrix}&#10;1 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 1 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 \\&#10;0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0&#10;\end{bmatrix}</code></span>
 
 
@@ -278,7 +278,7 @@ TSP（判定性版本是 NPC 的）
 - 这几个式子推出 <span class="course-math" data-tex="\frac{1}{p}+ \frac{1}{q}= \frac{1}{2}+\frac{1}{e}" data-display="false"><code>\frac{1}{p}+ \frac{1}{q}= \frac{1}{2}+\frac{1}{e}</code></span>。
 - 这里 <span class="course-math" data-tex="p,q\geq3" data-display="false"><code>p,q\geq3</code></span> 为正整数，要让 <span class="course-math" data-tex="\frac{1}{p}+\frac{1}{q}&gt; \frac{1}{2}" data-display="false"><code>\frac{1}{p}+\frac{1}{q}&gt; \frac{1}{2}</code></span>，<span class="course-math" data-tex="p" data-display="false"><code>p</code></span> 和 <span class="course-math" data-tex="q" data-display="false"><code>q</code></span> 的取值就只有 <span class="course-math" data-tex="(3,3),(3,4),(4,3),(3,5),(5,3)" data-display="false"><code>(3,3),(3,4),(4,3),(3,5),(5,3)</code></span> 这五组，对应五种正多面体。
 
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-14.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-14" width="466" height="130" loading="lazy" decoding="async">凸多面体可以做平面嵌入，也就是说，选定一个面无限扩大，让其他顶点向上面做投影。所以它们是平面图，适用于欧拉公式。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-14.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-14" width="466" height="130" loading="lazy" decoding="async">凸多面体可以做平面嵌入，也就是说，选定一个面无限扩大，让其他顶点向上面做投影。所以它们是平面图，适用于欧拉公式。
 
 **Kuratowski's Theorem：** 一个图是非平面图，**当且仅当**它有一个同胚于 <span class="course-math" data-tex="K_{3,3}" data-display="false"><code>K_{3,3}</code></span> 或 <span class="course-math" data-tex="K_{5}" data-display="false"><code>K_{5}</code></span> 的子图。
 - 同胚（Homeomorphic）：如果一个图是平面图，那么对它做一次 elementary subdivision，也就是把一条边 <span class="course-math" data-tex="\{ u,v \}" data-display="false"><code>\{ u,v \}</code></span> 换成 <span class="course-math" data-tex="\{ u,w \},\{ w,v \}" data-display="false"><code>\{ u,w \},\{ w,v \}</code></span>，其中 <span class="course-math" data-tex="w" data-display="false"><code>w</code></span> 是一个新顶点，那么得到的图也是平面图。两个图如果都可以从同一个图经过一系列这样的操作得到，那么说它们同胚。
@@ -311,10 +311,10 @@ TSP（判定性版本是 NPC 的）
 - 如果这个顶点度数恰是 5，但相邻的顶点没有用尽 5 种颜色，那也还有颜色可以选。
 - 如果这个顶点度数恰是 5，但相邻的顶点用尽了 5 种颜色，这种情况就没得选了。考虑只用颜色 1 或颜色 3 染色的顶点构成的子图。一种情况是，与 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 相连的染颜色 1 和 颜色 3 的那两个点在子图中不连通，那么我们可以没有冲突地把其中一边的 1, 3 进行互换，这样就省出了一种颜色：
 
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-15.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-15" width="597" height="126" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-15.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-15" width="597" height="126" loading="lazy" decoding="async">
 - 另一种情况是，那两个点形成了回路，那么我们考虑颜色 2 和颜色 4 染色的子图，那么与 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 相连的染颜色 2 和颜色 4 的两个点之间不会有回路（否则图就不是平面图，因为被 1 和 3 的回路围住了）。那对 2 和 4 的其中一个路径上顶点颜色交换一下就省出来了。图会长这样：
 
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-16.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-16" width="582" height="186" loading="lazy" decoding="async">一些特殊图的染色数：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-16.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-16" width="582" height="186" loading="lazy" decoding="async">一些特殊图的染色数：
 - <span class="course-math" data-tex="\chi(K_{n})=n" data-display="false"><code>\chi(K_{n})=n</code></span>
 - <span class="course-math" data-tex="\chi(K_{m,n})=2" data-display="false"><code>\chi(K_{m,n})=2</code></span>（二分图）
 - <span class="course-math" data-tex="\chi(C_{2k})=2" data-display="false"><code>\chi(C_{2k})=2</code></span>（二分图）
@@ -346,7 +346,7 @@ height <span class="course-math" data-tex="h" data-display="false"><code>h</code
 
 树有三种遍历方式：前序遍历，中序遍历，后序遍历（preorder, inorder, postorder traversal）
 可以通过递归定义。这也等价于：画一个包裹线，前序就是在第一次碰到某个点就访问，中序就是第二次，后序就是最后一次。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theorem%20-%20%E5%9B%BE%E8%AE%BA-17.webp' | relative_url }}{% raw %}" alt="Graph Theorem - 图论-17" width="390" height="304" loading="lazy" decoding="async">表达式树：一个二叉树，叶子节点是操作数，内部节点是运算符。那么根据对树的遍历方式不同，就会有表达式的不同记号：前缀（Prefix / Polish），中缀（Infix），后缀（Postfix / reverse Polish notation）。中缀需要加括号（否则有歧义），前缀和后缀都不需要，用栈就可以算。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Theory%20-%20%E5%9B%BE%E8%AE%BA-17.webp' | relative_url }}{% raw %}" alt="Graph Theory - 图论-17" width="390" height="304" loading="lazy" decoding="async">表达式树：一个二叉树，叶子节点是操作数，内部节点是运算符。那么根据对树的遍历方式不同，就会有表达式的不同记号：前缀（Prefix / Polish），中缀（Infix），后缀（Postfix / reverse Polish notation）。中缀需要加括号（否则有歧义），前缀和后缀都不需要，用栈就可以算。
 
 
 ### 生成树（Spanning Tree）

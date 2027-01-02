@@ -1239,14 +1239,14 @@
         "order": 9
       },
       {
-        "title": "Graph Theorem - 图论",
-        "url": "/courses/discrete-mathematics/graph-theorem/",
+        "title": "Graph Theory - 图论",
+        "url": "/courses/discrete-mathematics/graph-theory/",
         "course_id": "discrete-mathematics",
         "course_title": "离散数学",
         "section": "",
         "status": "completed",
         "created_at": "2026-11-25T20:35:00+08:00",
-        "updated_at": "2027-01-01T16:35:35+08:00",
+        "updated_at": "2027-01-02T15:23:53+08:00",
         "reference": false,
         "order": 10
       }
