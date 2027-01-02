@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "completed"
 created_at: "2026-09-03T17:09:42+08:00"
-updated_at: "2027-01-01T16:37:58+08:00"
+updated_at: "2027-01-02T13:56:19+08:00"
 reference: false
 order: 1
 layout: "course"
@@ -47,6 +47,11 @@ excerpt: "离散数学 · Set and Function - 集合与函数"
 
 <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Set%20and%20Function%20-%20%E9%9B%86%E5%90%88%E4%B8%8E%E5%87%BD%E6%95%B0.webp' | relative_url }}{% raw %}" alt="Set and Function - 集合与函数" width="173" height="168" loading="lazy" decoding="async">
 - 若 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 可数，则 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 的任意子集都可数。（加一个 filter 去掉不在子集里的，形成新的序列）
+- 若 <span class="course-math" data-tex="A,B" data-display="false"><code>A,B</code></span> 可数，则 <span class="course-math" data-tex="A\times B" data-display="false"><code>A\times B</code></span> 可数。和 <span class="course-math" data-tex="\mathbb{Q}^{+}" data-display="false"><code>\mathbb{Q}^{+}</code></span> 一样，依次去列 <span class="course-math" data-tex="i+j=2" data-display="false"><code>i+j=2</code></span>，<span class="course-math" data-tex="i+j=3" data-display="false"><code>i+j=3</code></span> …… 的 <span class="course-math" data-tex="(a_{i},b_{j})" data-display="false"><code>(a_{i},b_{j})</code></span>。
+  - 例如 <span class="course-math" data-tex="\mathbb{Z}^{+}\times \mathbb{Z}^{+}" data-display="false"><code>\mathbb{Z}^{+}\times \mathbb{Z}^{+}</code></span> 可数，这样列的话 <span class="course-math" data-tex="(m,n)" data-display="false"><code>(m,n)</code></span> 排在第 <span class="course-math" data-tex="f(m,n)=\frac{(m+n-2)(m+n-1)}{2}+m" data-display="false"><code>f(m,n)=\frac{(m+n-2)(m+n-1)}{2}+m</code></span> 个，<span class="course-math" data-tex="f" data-display="false"><code>f</code></span> 是双射。
+  - 推广：有限个可数集的笛卡尔积可数，例如 <span class="course-math" data-tex="\mathbb{N}^{n}" data-display="false"><code>\mathbb{N}^{n}</code></span>。
+- 可数个可数集的并集可数。设 <span class="course-math" data-tex="A_{i}=\{ a_{i1},a_{i2},\dots \}" data-display="false"><code>A_{i}=\{ a_{i1},a_{i2},\dots \}</code></span>，同样按 <span class="course-math" data-tex="i+j" data-display="false"><code>i+j</code></span> 从小到大去列 <span class="course-math" data-tex="a_{ij}" data-display="false"><code>a_{ij}</code></span>，再加一个 filter 去掉重复的。
+  - 例如 <span class="course-math" data-tex="\displaystyle\bigcup_{n\in \mathbb{Z}^{+}}\mathbb{N}^{n}" data-display="false"><code>\displaystyle\bigcup_{n\in \mathbb{Z}^{+}}\mathbb{N}^{n}</code></span> 可数。
 - 非空有限字母表 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 上的有限字符串集 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span> 是可数无穷的。先按长度、再在同一长度内按字典序枚举即可。
 - 从上面这条，可以推出，所有 Java 程序组成的集合是可数的。（加一个 filter: Java Compiler）。
 
@@ -56,6 +61,8 @@ excerpt: "离散数学 · Set and Function - 集合与函数"
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;r_{1}=0.d_{11}d_{12}d_{13}\dots \\&#10;r_{2}=0.d_{21}d_{22}d_{23}\dots \\&#10;r_{3}=0.d_{31}d_{32}d_{33}\dots \\&#10;\dots\dots&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;r_{1}=0.d_{11}d_{12}d_{13}\dots \\&#10;r_{2}=0.d_{21}d_{22}d_{23}\dots \\&#10;r_{3}=0.d_{31}d_{32}d_{33}\dots \\&#10;\dots\dots&#10;\end{aligned}</code></span>
 - 那么可以构造这样一个小数 <span class="course-math" data-tex="r=0.d_{1}d_{2}d_{3}\dots" data-display="false"><code>r=0.d_{1}d_{2}d_{3}\dots</code></span>，令 <span class="course-math" data-tex="d_{i}=2" data-display="false"><code>d_{i}=2</code></span> 若 <span class="course-math" data-tex="d_{ii}\neq{2}" data-display="false"><code>d_{ii}\neq{2}</code></span>，令 <span class="course-math" data-tex="d_{i}=3" data-display="false"><code>d_{i}=3</code></span> 若 <span class="course-math" data-tex="d_{ii}=2" data-display="false"><code>d_{ii}=2</code></span>。那么 <span class="course-math" data-tex="r" data-display="false"><code>r</code></span> 与上面列的任何一个小数都至少有一位不同，所以它没有被列在这个表里。这就造成了矛盾。因此 <span class="course-math" data-tex="\mathbb{R}" data-display="false"><code>\mathbb{R}</code></span> 不可数。这就是 Cantor Diagonalization Argument.
 - <span class="course-math" data-tex="\mathcal{P}(\mathbb{N})" data-display="false"><code>\mathcal{P}(\mathbb{N})</code></span> 不可数。假设它可数，由于 <span class="course-math" data-tex="\mathbb{N}" data-display="false"><code>\mathbb{N}</code></span> 的每个子集可以用一串唯一的比特串（bit string）表示（若 <span class="course-math" data-tex="j\in S" data-display="false"><code>j\in S</code></span> 则 <span class="course-math" data-tex="b_{j}=1" data-display="false"><code>b_{j}=1</code></span>）。那么可以用 Cantor Diagonalization Argument 构造出一个尚未列出的比特串（也就是尚未列出的子集）。
+- 若 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 不可数，<span class="course-math" data-tex="B" data-display="false"><code>B</code></span> 可数，则 <span class="course-math" data-tex="A-B" data-display="false"><code>A-B</code></span> 不可数。否则 <span class="course-math" data-tex="A\subseteq (A-B)\cup B" data-display="false"><code>A\subseteq (A-B)\cup B</code></span>，右边是两个可数集的并，可数，那么 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 也可数，矛盾。
+  - 例如 <span class="course-math" data-tex="(\mathbb{R}\times \mathbb{Z})-(\mathbb{Z}\times \mathbb{Z})" data-display="false"><code>(\mathbb{R}\times \mathbb{Z})-(\mathbb{Z}\times \mathbb{Z})</code></span> 不可数。
 
 **Schroder-Bernstein Theorem**：
 <span class="course-math course-math-display" data-tex="(\lvert A \rvert \leq \lvert B \rvert\land\lvert B \rvert \leq \lvert A \rvert )\to \lvert A \rvert =\lvert B \rvert" data-display="true"><code>(\lvert A \rvert \leq \lvert B \rvert\land\lvert B \rvert \leq \lvert A \rvert )\to \lvert A \rvert =\lvert B \rvert</code></span>
