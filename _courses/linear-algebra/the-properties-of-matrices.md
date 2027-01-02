@@ -5,7 +5,7 @@ course_title: "线性代数"
 section: ""
 status: "completed"
 created_at: "2026-03-11T16:31:38+08:00"
-updated_at: "2027-01-01T17:07:38+08:00"
+updated_at: "2027-01-02T15:27:30+08:00"
 reference: false
 order: 3
 layout: "course"
@@ -17,7 +17,7 @@ excerpt: "线性代数 · The Properties of Matrices - 矩阵的性质"
 ---
 
 {% raw %}
-<a href="{% endraw %}{{ '/courses/linear-algebra/matrices-and-system-of-linear-equations/' | relative_url }}{% raw %}">Matrices and System of Linear Equations -  矩阵与线性方程组</a>
+<a href="{% endraw %}{{ '/courses/linear-algebra/matrices-and-system-of-linear-equations/' | relative_url }}{% raw %}">Matrices and System of Linear Equations - 矩阵与线性方程组</a>
 
 
 ## 矩阵的逆

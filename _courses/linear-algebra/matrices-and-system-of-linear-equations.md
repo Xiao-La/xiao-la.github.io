@@ -1,5 +1,5 @@
 ---
-title: "Matrices and System of Linear Equations -  矩阵与线性方程组"
+title: "Matrices and System of Linear Equations - 矩阵与线性方程组"
 course_id: "linear-algebra"
 course_title: "线性代数"
 section: ""
@@ -12,8 +12,8 @@ layout: "course"
 permalink: "/courses/linear-algebra/matrices-and-system-of-linear-equations/"
 course_page: true
 doc_type: "note"
-description: "线性代数 · Matrices and System of Linear Equations -  矩阵与线性方程组"
-excerpt: "线性代数 · Matrices and System of Linear Equations -  矩阵与线性方程组"
+description: "线性代数 · Matrices and System of Linear Equations - 矩阵与线性方程组"
+excerpt: "线性代数 · Matrices and System of Linear Equations - 矩阵与线性方程组"
 ---
 
 {% raw %}

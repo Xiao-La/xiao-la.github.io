@@ -1,19 +1,19 @@
 ---
-title: "Recurrence - 递归"
+title: "Recurrence - 递归式"
 course_id: "discrete-mathematics"
 course_title: "离散数学"
 section: ""
 status: "completed"
 created_at: "2026-11-11T20:08:35+08:00"
-updated_at: "2027-01-01T16:35:35+08:00"
+updated_at: "2027-01-02T15:30:23+08:00"
 reference: false
 order: 8
 layout: "course"
 permalink: "/courses/discrete-mathematics/recurrence/"
 course_page: true
 doc_type: "note"
-description: "离散数学 · Recurrence - 递归"
-excerpt: "离散数学 · Recurrence - 递归"
+description: "离散数学 · Recurrence - 递归式"
+excerpt: "离散数学 · Recurrence - 递归式"
 ---
 
 {% raw %}
@@ -58,7 +58,7 @@ excerpt: "离散数学 · Recurrence - 递归"
 考虑 2 阶的形式 <span class="course-math" data-tex="a_{n}=c_{1}a_{n-1}+c_{2}a_{n-2}" data-display="false"><code>a_{n}=c_{1}a_{n-1}+c_{2}a_{n-2}</code></span>，它的特征方程是 <span class="course-math" data-tex="r^{2}-c_{1}r-c_{2}=0" data-display="false"><code>r^{2}-c_{1}r-c_{2}=0</code></span>。若它有两个不等的根 <span class="course-math" data-tex="r_{1}\neq r_{2}" data-display="false"><code>r_{1}\neq r_{2}</code></span>，那么 <span class="course-math" data-tex="\{ a_{n} \}" data-display="false"><code>\{ a_{n} \}</code></span> 是解，**当且仅当**
 <span class="course-math course-math-display" data-tex="a_{n}=\alpha _{1}r_{1}^{n}+\alpha _{2}r_{2}^{n}" data-display="true"><code>a_{n}=\alpha _{1}r_{1}^{n}+\alpha _{2}r_{2}^{n}</code></span>
 证明：
-- "当“：只需要代入递归式验证即可。
+- “当”：只需要代入递归式验证即可。
 
 <span class="course-math course-math-display" data-tex="\begin{aligned}&#10;&amp;c_{1}a_{n-1}+c_{2}a_{n-2} \\&#10;= &amp;  c_{1}(\alpha_{1}r_{1}^{n-1}+\alpha _{2}r_{2}^{n-1})+c_{2}(\alpha_{1}r_{1}^{n-2}+\alpha _{2}r_{2}^{n-2}) \\&#10;= &amp; \alpha _{1} r_{1}^{n-2}(c_{1}r_{1}+c_{2})+ \alpha _{2}r_{2}^{n-2}(c_{1}r_{2}+c_{2}) \\&#10;=&amp; \alpha_{1}r_{1}^{n-2} \cdot r_{1}^{2} + \alpha_{2}r_{2}^{n-2}\cdot r_{2}^{2} \\&#10;=&amp; \alpha_{1} r_{1}^{n} + \alpha _{2} r_{2}^{n}=a_{n}&#10;\end{aligned}" data-display="true"><code>\begin{aligned}&#10;&amp;c_{1}a_{n-1}+c_{2}a_{n-2} \\&#10;= &amp;  c_{1}(\alpha_{1}r_{1}^{n-1}+\alpha _{2}r_{2}^{n-1})+c_{2}(\alpha_{1}r_{1}^{n-2}+\alpha _{2}r_{2}^{n-2}) \\&#10;= &amp; \alpha _{1} r_{1}^{n-2}(c_{1}r_{1}+c_{2})+ \alpha _{2}r_{2}^{n-2}(c_{1}r_{2}+c_{2}) \\&#10;=&amp; \alpha_{1}r_{1}^{n-2} \cdot r_{1}^{2} + \alpha_{2}r_{2}^{n-2}\cdot r_{2}^{2} \\&#10;=&amp; \alpha_{1} r_{1}^{n} + \alpha _{2} r_{2}^{n}=a_{n}&#10;\end{aligned}</code></span>
 - “仅当”：如果初始条件确定了，那么 <span class="course-math" data-tex="a_{n}" data-display="false"><code>a_{n}</code></span> 就会完全确定下来。而因为 <span class="course-math" data-tex="r_{1}\neq r_{2}" data-display="false"><code>r_{1}\neq r_{2}</code></span>，方程组 <span class="course-math" data-tex="\alpha_{1}+\alpha_{2}=a_{0},\ \alpha_{1}r_{1}+\alpha_{2}r_{2}=a_{1}" data-display="false"><code>\alpha_{1}+\alpha_{2}=a_{0},\ \alpha_{1}r_{1}+\alpha_{2}r_{2}=a_{1}</code></span> 总有解，也就是说对任意初始条件，都能找到这种形式的一个解。那么它就应该是唯一的解。

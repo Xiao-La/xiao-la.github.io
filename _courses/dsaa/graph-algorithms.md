@@ -1,19 +1,19 @@
 ---
-title: "Graph Algorithm"
+title: "Graph Algorithms"
 course_id: "dsaa"
 course_title: "数据结构与算法分析"
 section: ""
 status: "completed"
 created_at: "2026-12-01T16:26:46+08:00"
-updated_at: "2027-01-01T16:44:39+08:00"
+updated_at: "2027-01-02T15:27:30+08:00"
 reference: false
 order: 6
 layout: "course"
-permalink: "/courses/dsaa/graph-algorithm/"
+permalink: "/courses/dsaa/graph-algorithms/"
 course_page: true
 doc_type: "note"
-description: "数据结构与算法分析 · Graph Algorithm"
-excerpt: "数据结构与算法分析 · Graph Algorithm"
+description: "数据结构与算法分析 · Graph Algorithms"
+excerpt: "数据结构与算法分析 · Graph Algorithms"
 ---
 
 {% raw %}
@@ -38,7 +38,7 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 
 
 广度优先搜索（Breadth-First search / BFS）：从一个源点（source）出发，可以计算出到每个点要经过的最短边数，构建出 BFS 树（breadth-first tree）。我们每次关注已访问和未访问顶点之间的边界（frontier）。使用一个队列来做。每次取出队首的顶点，然后把它的所有邻居加到队尾。
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm.webp' | relative_url }}{% raw %}" alt="Graph Algorithm" width="623" height="288" loading="lazy" decoding="async">具体来说可以给每个顶点赋予一个颜色来表示状态：白色表示未访问，灰色表示已访问但还需要处理，黑色表示已访问且不需要处理了。每个顶点有属性 <span class="course-math" data-tex="v.\mathit{colour},v.d,v.\pi" data-display="false"><code>v.\mathit{colour},v.d,v.\pi</code></span>，这里 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 表示到 <span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 的距离，<span class="course-math" data-tex="\pi" data-display="false"><code>\pi</code></span> 表示 BFS 树上的 parent 节点。于是伪代码为：
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms.webp' | relative_url }}{% raw %}" alt="Graph Algorithms" width="623" height="288" loading="lazy" decoding="async">具体来说可以给每个顶点赋予一个颜色来表示状态：白色表示未访问，灰色表示已访问但还需要处理，黑色表示已访问且不需要处理了。每个顶点有属性 <span class="course-math" data-tex="v.\mathit{colour},v.d,v.\pi" data-display="false"><code>v.\mathit{colour},v.d,v.\pi</code></span>，这里 <span class="course-math" data-tex="d" data-display="false"><code>d</code></span> 表示到 <span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 的距离，<span class="course-math" data-tex="\pi" data-display="false"><code>\pi</code></span> 表示 BFS 树上的 parent 节点。于是伪代码为：
 <pre class="course-pseudocode">\begin{algorithm}
 \begin{algorithmic}
   \Procedure{BFS}{$G, s$}
@@ -100,7 +100,7 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 - 如果永远不变灰，也成立。
 
 **Lemma2：** 若 <span class="course-math" data-tex="v_{i}" data-display="false"><code>v_{i}</code></span> 和 <span class="course-math" data-tex="v_{j}" data-display="false"><code>v_{j}</code></span> 在 BFS 的过程中入队，且 <span class="course-math" data-tex="v_{i}" data-display="false"><code>v_{i}</code></span> 比 <span class="course-math" data-tex="v_{j}" data-display="false"><code>v_{j}</code></span> 先入队，那 <span class="course-math" data-tex="v_{j}" data-display="false"><code>v_{j}</code></span> 入队时，有 <span class="course-math" data-tex="v_{i}.d\leq v_{j}.d" data-display="false"><code>v_{i}.d\leq v_{j}.d</code></span>。下图可以用来说明：
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-2.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-2" width="317" height="226" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms-2.webp' | relative_url }}{% raw %}" alt="Graph Algorithms-2" width="317" height="226" loading="lazy" decoding="async">
 **Theorem：** BFS 会访问所有可以从 <span class="course-math" data-tex="s" data-display="false"><code>s</code></span> 出发得到的顶点，且结束时 <span class="course-math" data-tex="v.d=\delta(s,v)" data-display="false"><code>v.d=\delta(s,v)</code></span> 对所有顶点 <span class="course-math" data-tex="v\in V" data-display="false"><code>v\in V</code></span>。
 - 反证法。假设存在一些顶点 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 使得 <span class="course-math" data-tex="v.d\neq \delta(s,v)" data-display="false"><code>v.d\neq \delta(s,v)</code></span>。
 - 令 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是这些顶点中 <span class="course-math" data-tex="\delta(s,v)" data-display="false"><code>\delta(s,v)</code></span> 最小的那个。
@@ -167,7 +167,7 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 - 否则，<span class="course-math" data-tex="[u.d,u.f]" data-display="false"><code>[u.d,u.f]</code></span> 和 <span class="course-math" data-tex="[v.d,v.f]" data-display="false"><code>[v.d,v.f]</code></span> 无交，它们互不是后代。
 - 直观理解就是这相当于栈的入栈和出栈时间。
 
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-5.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-5" width="207" height="248" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms-5.webp' | relative_url }}{% raw %}" alt="Graph Algorithms-5" width="207" height="248" loading="lazy" decoding="async">
 **White-path theorem**
 - <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 在 DFS 树中是 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代 <span class="course-math" data-tex="\Leftrightarrow" data-display="false"><code>\Leftrightarrow</code></span> 在 <span class="course-math" data-tex="u.d" data-display="false"><code>u.d</code></span> 这个时刻，<span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 存在一个顶点都是白色的路径。
 - <span class="course-math" data-tex="\Rightarrow" data-display="false"><code>\Rightarrow</code></span>：如果 <span class="course-math" data-tex="u=v" data-display="false"><code>u=v</code></span>，那么显然成立，因为此时 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 是白色的，路径只包含这一个顶点。如果 <span class="course-math" data-tex="u\neq v" data-display="false"><code>u\neq v</code></span>，那么 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是真后代，<span class="course-math" data-tex="u.d&lt;v.d" data-display="false"><code>u.d&lt;v.d</code></span>，因此 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 此时是白色的。这对所有的 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的后代都成立，因此有一个白色的路径。
@@ -184,7 +184,7 @@ excerpt: "数据结构与算法分析 · Graph Algorithm"
 3. Forward edges：DFS 树中一个顶点指向它的后代的非树边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是黑色的，且更晚被访问到：<span class="course-math" data-tex="u.d&lt;v.d" data-display="false"><code>u.d&lt;v.d</code></span>。
 4. Cross edges：其他边。判定条件：边 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 被发现时，<span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 是黑色的，且更早被访问到：<span class="course-math" data-tex="u.d&gt;v.d" data-display="false"><code>u.d&gt;v.d</code></span>。
 
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-6.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-6" width="376" height="279" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms-6.webp' | relative_url }}{% raw %}" alt="Graph Algorithms-6" width="376" height="279" loading="lazy" decoding="async">
 **定理：** 对于无向图，每条边要么是 tree edge，要么是 back edge。
 - 若 <span class="course-math" data-tex="\{ u,v \}" data-display="false"><code>\{ u,v \}</code></span> 是一个边，不失一般性，设 <span class="course-math" data-tex="u.d&lt;v.d" data-display="false"><code>u.d&lt;v.d</code></span>。
 - 那么 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 肯定比 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 结束得更早。
@@ -252,7 +252,7 @@ DFS 结束的顺序，反过来就是拓扑序：
 **证明：**
 
 从左到右把第一遍产生的 DFS 树画出来：
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-9.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-9" width="400" height="166" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms-9.webp' | relative_url }}{% raw %}" alt="Graph Algorithms-9" width="400" height="166" loading="lazy" decoding="async">
 树之间的边只能从右到左，否则在 DFS 的时候就会合并成同一个树。
 
 **找到第一个 SCC。**
@@ -262,7 +262,7 @@ DFS 结束的顺序，反过来就是拓扑序：
 
 **删掉第一个 SCC。**
 <span class="course-math" data-tex="C" data-display="false"><code>C</code></span> 是一个 <span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 的连通的部分，因此删掉它后，<span class="course-math" data-tex="T_{l}" data-display="false"><code>T_{l}</code></span> 会剩下一些子树：
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-10.png' | relative_url }}{% raw %}" alt="Graph Algorithm-10" width="347" height="275" loading="lazy" decoding="async">我们发现，剩下的部分，也就是 <span class="course-math" data-tex="T_{1},T_{2}, \dots, T_{l-1}" data-display="false"><code>T_{1},T_{2}, \dots, T_{l-1}</code></span> 加上那些剩下的子树，恰好是 <span class="course-math" data-tex="G-C" data-display="false"><code>G-C</code></span> 这个图的 DFS 森林，而且最重要的是：对 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 进行 DFS 的时间戳可以直接视为对 <span class="course-math" data-tex="G-C" data-display="false"><code>G-C</code></span> 进行 DFS 的时间戳（相对顺序不变）！于是可以不断重复这个过程找下一个 SCC。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms-10.png' | relative_url }}{% raw %}" alt="Graph Algorithms-10" width="347" height="275" loading="lazy" decoding="async">我们发现，剩下的部分，也就是 <span class="course-math" data-tex="T_{1},T_{2}, \dots, T_{l-1}" data-display="false"><code>T_{1},T_{2}, \dots, T_{l-1}</code></span> 加上那些剩下的子树，恰好是 <span class="course-math" data-tex="G-C" data-display="false"><code>G-C</code></span> 这个图的 DFS 森林，而且最重要的是：对 <span class="course-math" data-tex="G" data-display="false"><code>G</code></span> 进行 DFS 的时间戳可以直接视为对 <span class="course-math" data-tex="G-C" data-display="false"><code>G-C</code></span> 进行 DFS 的时间戳（相对顺序不变）！于是可以不断重复这个过程找下一个 SCC。
 
 **通过对 SCC 个数的数学归纳法证明。**
 Base Case: 只有一个 SCC，那上面我们证明了它可以正确找到。
@@ -291,7 +291,7 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
 \end{algorithm}
 </pre>
 
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-11.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-11" width="554" height="196" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms-11.webp' | relative_url }}{% raw %}" alt="Graph Algorithms-11" width="554" height="196" loading="lazy" decoding="async">
 定义割（cut）：一个 <span class="course-math" data-tex="V" data-display="false"><code>V</code></span> 的划分 <span class="course-math" data-tex="(S,V \setminus S)" data-display="false"><code>(S,V \setminus S)</code></span>.
 - 如果一条边（edge）恰好有一个端点（endpoint）位于 S 中，则称该边**横跨（crosses）** 该割（cut）。
 - 如果边集 A 中没有任何边横跨某个割，则称该割**尊重（respects）** 边集 A。
@@ -305,12 +305,12 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
 - 由于在 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 中，<span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 到 <span class="course-math" data-tex="v" data-display="false"><code>v</code></span> 的路径是唯一的，删掉 <span class="course-math" data-tex="(x,y)" data-display="false"><code>(x,y)</code></span> 会把 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span> 断成两半，加回 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 就会重新连起两半，所以会形成一个新的生成树 <span class="course-math" data-tex="T&#x27;=T- \{ (x,y) \} \cup \{ (u,v) \}" data-display="false"><code>T&#x27;=T- \{ (x,y) \} \cup \{ (u,v) \}</code></span>。
 - 这里 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是横跨的轻边，所以 <span class="course-math" data-tex="w(u,v)\leq w(x,y)" data-display="false"><code>w(u,v)\leq w(x,y)</code></span>。于是 <span class="course-math" data-tex="w(T&#x27;)\leq w(T)" data-display="false"><code>w(T&#x27;)\leq w(T)</code></span>，因此 <span class="course-math" data-tex="T&#x27;" data-display="false"><code>T&#x27;</code></span> 一定是个 MST。于是加 <span class="course-math" data-tex="(u,v)" data-display="false"><code>(u,v)</code></span> 是 safe choice：加了它之后，<span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 仍然被包含在某个 MST 中。
 
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-12.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-12" width="252" height="235" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms-12.webp' | relative_url }}{% raw %}" alt="Graph Algorithms-12" width="252" height="235" loading="lazy" decoding="async">
 上面加边的过程中，会形成一个森林 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span>，任选一个树 <span class="course-math" data-tex="T" data-display="false"><code>T</code></span>，那么横跨 <span class="course-math" data-tex="(T,V\setminus T)" data-display="false"><code>(T,V\setminus T)</code></span> 的轻边就是一个 safe choice。于是只要不断选可以连接孤立的树的轻边即可（把边从小到大排序，如果是可以连接孤立的树的边，就加进去），这就是 Kruskal's Algorithm。
 我们需要并查集（Union-Find Set）来判定一条边是否连接了孤立的树：一种支持查找所在集合 Find-Set(u) 以及合并两个集合 Union(u,v) 操作的数据结构。
 两种 naive 的实现：
 **Linked lists: Find-Set: <span class="course-math" data-tex="O(1)" data-display="false"><code>O(1)</code></span>; Union: <span class="course-math" data-tex="O(n)" data-display="false"><code>O(n)</code></span>** **Disjoint-set Forest: Find-Set: <span class="course-math" data-tex="O(n)" data-display="false"><code>O(n)</code></span>; Union: <span class="course-math" data-tex="O(1)" data-display="false"><code>O(1)</code></span>**
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-13.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-13" width="968" height="294" loading="lazy" decoding="async">按秩合并和路径压缩可以用来加速这个 disjoint-set forest：<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-14.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-14" width="664" height="168" loading="lazy" decoding="async">时间复杂度：<span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 个操作，<span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个元素，运行时间 <span class="course-math" data-tex="O(m \alpha(n))=O(m\log n)" data-display="false"><code>O(m \alpha(n))=O(m\log n)</code></span>。这里 <span class="course-math" data-tex="\alpha(n)" data-display="false"><code>\alpha(n)</code></span> 增长很慢，实践中可以认为是常数。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms-13.webp' | relative_url }}{% raw %}" alt="Graph Algorithms-13" width="968" height="294" loading="lazy" decoding="async">按秩合并和路径压缩可以用来加速这个 disjoint-set forest：<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms-14.webp' | relative_url }}{% raw %}" alt="Graph Algorithms-14" width="664" height="168" loading="lazy" decoding="async">时间复杂度：<span class="course-math" data-tex="m" data-display="false"><code>m</code></span> 个操作，<span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个元素，运行时间 <span class="course-math" data-tex="O(m \alpha(n))=O(m\log n)" data-display="false"><code>O(m \alpha(n))=O(m\log n)</code></span>。这里 <span class="course-math" data-tex="\alpha(n)" data-display="false"><code>\alpha(n)</code></span> 增长很慢，实践中可以认为是常数。
 
 <pre class="course-pseudocode">\begin{algorithm}
 \begin{algorithmic}
@@ -406,5 +406,5 @@ I.S.: 那么对于 <span class="course-math" data-tex="k" data-display="false"><
 - 那么从 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 到 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 的路径 <span class="course-math" data-tex="p_{2}" data-display="false"><code>p_{2}</code></span> 的距离非负，因此 <span class="course-math" data-tex="y.d =\delta(s,y)\leq \delta(s,u)\leq u.d" data-display="false"><code>y.d =\delta(s,y)\leq \delta(s,u)\leq u.d</code></span>。
 - 由于 <span class="course-math" data-tex="u" data-display="false"><code>u</code></span> 在 <span class="course-math" data-tex="y" data-display="false"><code>y</code></span> 之前加入 <span class="course-math" data-tex="S" data-display="false"><code>S</code></span>，有 <span class="course-math" data-tex="u.d\leq y.d" data-display="false"><code>u.d\leq y.d</code></span>。因此 <span class="course-math" data-tex="u.d=y.d" data-display="false"><code>u.d=y.d</code></span>。于是 <span class="course-math" data-tex="u.d=\delta(s,u)" data-display="false"><code>u.d=\delta(s,u)</code></span>，矛盾。
 
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithm-15.webp' | relative_url }}{% raw %}" alt="Graph Algorithm-15" width="400" height="194" loading="lazy" decoding="async">运行时间：<span class="course-math" data-tex="O((v+e)\log v)" data-display="false"><code>O((v+e)\log v)</code></span>。如果所有顶点都可达，那么 <span class="course-math" data-tex="v\leq e+1" data-display="false"><code>v\leq e+1</code></span>，可以写成 <span class="course-math" data-tex="O(e\log v)" data-display="false"><code>O(e\log v)</code></span>。
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Graph%20Algorithms-15.webp' | relative_url }}{% raw %}" alt="Graph Algorithms-15" width="400" height="194" loading="lazy" decoding="async">运行时间：<span class="course-math" data-tex="O((v+e)\log v)" data-display="false"><code>O((v+e)\log v)</code></span>。如果所有顶点都可达，那么 <span class="course-math" data-tex="v\leq e+1" data-display="false"><code>v\leq e+1</code></span>，可以写成 <span class="course-math" data-tex="O(e\log v)" data-display="false"><code>O(e\log v)</code></span>。
 {% endraw %}

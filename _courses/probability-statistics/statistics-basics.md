@@ -1,24 +1,24 @@
 ---
-title: "Statistics Basic - 统计基础"
+title: "Statistics Basics - 统计基础"
 course_id: "probability-statistics"
 course_title: "概率与统计"
 section: ""
 status: "completed"
 created_at: "2026-11-20T18:00:00+08:00"
-updated_at: "2027-01-01T16:42:27+08:00"
+updated_at: "2027-01-02T15:27:30+08:00"
 reference: false
 order: 6
 layout: "course"
-permalink: "/courses/probability-statistics/statistics-basic/"
+permalink: "/courses/probability-statistics/statistics-basics/"
 course_page: true
 doc_type: "note"
-description: "概率与统计 · Statistics Basic - 统计基础"
-excerpt: "概率与统计 · Statistics Basic - 统计基础"
+description: "概率与统计 · Statistics Basics - 统计基础"
+excerpt: "概率与统计 · Statistics Basics - 统计基础"
 ---
 
 {% raw %}
 概率和统计的关系：
-<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Statistics%20Basic%20-%20%E7%BB%9F%E8%AE%A1%E5%9F%BA%E7%A1%80.webp' | relative_url }}{% raw %}" alt="Statistics Basic - 统计基础" width="540" height="184" loading="lazy" decoding="async">
+<img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Statistics%20Basics%20-%20%E7%BB%9F%E8%AE%A1%E5%9F%BA%E7%A1%80.webp' | relative_url }}{% raw %}" alt="Statistics Basics - 统计基础" width="540" height="184" loading="lazy" decoding="async">
 
 
 ## 抽样

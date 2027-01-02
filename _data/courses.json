@@ -324,7 +324,7 @@
         "order": 9
       },
       {
-        "title": "Partial Derivatives -  偏导数",
+        "title": "Partial Derivatives - 偏导数",
         "url": "/courses/calculus/partial-derivatives/",
         "course_id": "calculus",
         "course_title": "高等数学（上）/（下）",
@@ -372,7 +372,7 @@
     "count": 10,
     "notes": [
       {
-        "title": "Matrices and System of Linear Equations -  矩阵与线性方程组",
+        "title": "Matrices and System of Linear Equations - 矩阵与线性方程组",
         "url": "/courses/linear-algebra/matrices-and-system-of-linear-equations/",
         "course_id": "linear-algebra",
         "course_title": "线性代数",
@@ -403,7 +403,7 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-03-11T16:31:38+08:00",
-        "updated_at": "2027-01-01T17:07:38+08:00",
+        "updated_at": "2027-01-02T15:27:30+08:00",
         "reference": false,
         "order": 3
       },
@@ -1035,14 +1035,14 @@
     "count": 7,
     "notes": [
       {
-        "title": "Probability Basic - 概率基础",
-        "url": "/courses/probability-statistics/probability-basic/",
+        "title": "Probability Basics - 概率基础",
+        "url": "/courses/probability-statistics/probability-basics/",
         "course_id": "probability-statistics",
         "course_title": "概率与统计",
         "section": "",
         "status": "completed",
         "created_at": "2026-09-09T16:58:35+08:00",
-        "updated_at": "2027-01-01T16:36:19+08:00",
+        "updated_at": "2027-01-02T15:27:30+08:00",
         "reference": false,
         "order": 1
       },
@@ -1095,14 +1095,14 @@
         "order": 5
       },
       {
-        "title": "Statistics Basic - 统计基础",
-        "url": "/courses/probability-statistics/statistics-basic/",
+        "title": "Statistics Basics - 统计基础",
+        "url": "/courses/probability-statistics/statistics-basics/",
         "course_id": "probability-statistics",
         "course_title": "概率与统计",
         "section": "",
         "status": "completed",
         "created_at": "2026-11-20T18:00:00+08:00",
-        "updated_at": "2027-01-01T16:42:27+08:00",
+        "updated_at": "2027-01-02T15:27:30+08:00",
         "reference": false,
         "order": 6
       },
@@ -1210,19 +1210,19 @@
         "section": "",
         "status": "completed",
         "created_at": "2026-11-09T14:04:06+08:00",
-        "updated_at": "2027-01-01T16:35:35+08:00",
+        "updated_at": "2027-01-02T15:30:23+08:00",
         "reference": false,
         "order": 7
       },
       {
-        "title": "Recurrence - 递归",
+        "title": "Recurrence - 递归式",
         "url": "/courses/discrete-mathematics/recurrence/",
         "course_id": "discrete-mathematics",
         "course_title": "离散数学",
         "section": "",
         "status": "completed",
         "created_at": "2026-11-11T20:08:35+08:00",
-        "updated_at": "2027-01-01T16:35:35+08:00",
+        "updated_at": "2027-01-02T15:30:23+08:00",
         "reference": false,
         "order": 8
       },
@@ -1432,14 +1432,14 @@
         "order": 5
       },
       {
-        "title": "Graph Algorithm",
-        "url": "/courses/dsaa/graph-algorithm/",
+        "title": "Graph Algorithms",
+        "url": "/courses/dsaa/graph-algorithms/",
         "course_id": "dsaa",
         "course_title": "数据结构与算法分析",
         "section": "",
         "status": "completed",
         "created_at": "2026-12-01T16:26:46+08:00",
-        "updated_at": "2027-01-01T16:44:39+08:00",
+        "updated_at": "2027-01-02T15:27:30+08:00",
         "reference": false,
         "order": 6
       }

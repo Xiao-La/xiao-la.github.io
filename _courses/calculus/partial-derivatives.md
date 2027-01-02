@@ -1,5 +1,5 @@
 ---
-title: "Partial Derivatives -  偏导数"
+title: "Partial Derivatives - 偏导数"
 course_id: "calculus"
 course_title: "高等数学（上）/（下）"
 section: "下"
@@ -12,8 +12,8 @@ layout: "course"
 permalink: "/courses/calculus/partial-derivatives/"
 course_page: true
 doc_type: "note"
-description: "高等数学（上）/（下） · Partial Derivatives -  偏导数"
-excerpt: "高等数学（上）/（下） · Partial Derivatives -  偏导数"
+description: "高等数学（上）/（下） · Partial Derivatives - 偏导数"
+excerpt: "高等数学（上）/（下） · Partial Derivatives - 偏导数"
 ---
 
 {% raw %}

@@ -5,7 +5,7 @@ course_title: "离散数学"
 section: ""
 status: "completed"
 created_at: "2026-11-09T14:04:06+08:00"
-updated_at: "2027-01-01T16:35:35+08:00"
+updated_at: "2027-01-02T15:30:23+08:00"
 reference: false
 order: 7
 layout: "course"
@@ -205,10 +205,10 @@ excerpt: "离散数学 · Counting - 计数"
 
 
 有多少个 <span class="course-math" data-tex="n" data-display="false"><code>n</code></span> 个顶点的二叉树？这个数量就是卡特兰数 <span class="course-math" data-tex="C_{n}" data-display="false"><code>C_{n}</code></span>。
-从这个二叉树的问题，我们有这样一个递推式，也就是枚举左子树的节点个数 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span>：
+从这个二叉树的问题，我们有这样一个递归式，也就是枚举左子树的节点个数 <span class="course-math" data-tex="i" data-display="false"><code>i</code></span>：
 <span class="course-math course-math-display" data-tex="C_{n}= \sum _{i=0}^{n-1}C_{i}C_{n-i-1}" data-display="true"><code>C_{n}= \sum _{i=0}^{n-1}C_{i}C_{n-i-1}</code></span>
 这里 <span class="course-math" data-tex="C_{0}=1" data-display="false"><code>C_{0}=1</code></span>。
-用生成函数可以解这个递推式。令 <span class="course-math" data-tex="f(x)=\sum _{i=0}^{\infty}C_{i}x^{i}" data-display="false"><code>f(x)=\sum _{i=0}^{\infty}C_{i}x^{i}</code></span>。那么考虑 <span class="course-math" data-tex="f^{2}" data-display="false"><code>f^{2}</code></span>，它的 <span class="course-math" data-tex="x^{n}" data-display="false"><code>x^{n}</code></span> 的系数恰好是 <span class="course-math" data-tex="C_{n+1}" data-display="false"><code>C_{n+1}</code></span>！
+用生成函数可以解这个递归式。令 <span class="course-math" data-tex="f(x)=\sum _{i=0}^{\infty}C_{i}x^{i}" data-display="false"><code>f(x)=\sum _{i=0}^{\infty}C_{i}x^{i}</code></span>。那么考虑 <span class="course-math" data-tex="f^{2}" data-display="false"><code>f^{2}</code></span>，它的 <span class="course-math" data-tex="x^{n}" data-display="false"><code>x^{n}</code></span> 的系数恰好是 <span class="course-math" data-tex="C_{n+1}" data-display="false"><code>C_{n+1}</code></span>！
 <span class="course-math course-math-display" data-tex="[x^{n}]_{f^{2}}= \sum _{i=0}^{n} C_{i}C_{n-i}= C_{n+1}" data-display="true"><code>[x^{n}]_{f^{2}}= \sum _{i=0}^{n} C_{i}C_{n-i}= C_{n+1}</code></span>
 于是有 <span class="course-math" data-tex="f ^{2}= \sum _{i=0}^{\infty}C_{i+1}x^{i}" data-display="false"><code>f ^{2}= \sum _{i=0}^{\infty}C_{i+1}x^{i}</code></span>。于是 <span class="course-math" data-tex="xf^{2}+1=f" data-display="false"><code>xf^{2}+1=f</code></span>，解得
 <span class="course-math course-math-display" data-tex="f= \frac{1\pm \sqrt{1-4x}}{2x}" data-display="true"><code>f= \frac{1\pm \sqrt{1-4x}}{2x}</code></span>

@@ -1,19 +1,19 @@
 ---
-title: "Probability Basic - 概率基础"
+title: "Probability Basics - 概率基础"
 course_id: "probability-statistics"
 course_title: "概率与统计"
 section: ""
 status: "completed"
 created_at: "2026-09-09T16:58:35+08:00"
-updated_at: "2027-01-01T16:36:19+08:00"
+updated_at: "2027-01-02T15:27:30+08:00"
 reference: false
 order: 1
 layout: "course"
-permalink: "/courses/probability-statistics/probability-basic/"
+permalink: "/courses/probability-statistics/probability-basics/"
 course_page: true
 doc_type: "note"
-description: "概率与统计 · Probability Basic - 概率基础"
-excerpt: "概率与统计 · Probability Basic - 概率基础"
+description: "概率与统计 · Probability Basics - 概率基础"
+excerpt: "概率与统计 · Probability Basics - 概率基础"
 ---
 
 {% raw %}
@@ -91,7 +91,7 @@ excerpt: "概率与统计 · Probability Basic - 概率基础"
 其中 <span class="course-math" data-tex="k" data-display="false"><code>k</code></span> 是事件 <span class="course-math" data-tex="A" data-display="false"><code>A</code></span> 包含的样本点个数。
 
 >  Simpson's Paradox：即使第一行的两个盒子中，红球比例都比第二行的两个盒子高，合起来时反而是下面的盒子红球比例更高。
->  <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Probability%20Basic%20-%20%E6%A6%82%E7%8E%87%E5%9F%BA%E7%A1%80.webp' | relative_url }}{% raw %}" alt="Probability Basic - 概率基础" width="415" height="139" loading="lazy" decoding="async">
+>  <img class="course-image" src="{% endraw %}{{ '/assets/courses/%E7%AC%94%E8%AE%B0%E4%BE%9D%E8%B5%96/%E5%9B%BE%E7%89%87/Probability%20Basics%20-%20%E6%A6%82%E7%8E%87%E5%9F%BA%E7%A1%80.webp' | relative_url }}{% raw %}" alt="Probability Basics - 概率基础" width="415" height="139" loading="lazy" decoding="async">
 
 计算概率
 - 加法原理（Addition principle）：分类
